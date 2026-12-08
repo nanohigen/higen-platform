@@ -51,9 +51,8 @@ img { display: block; max-width: 100%; }
 }
 .main-nav { min-height: 78px; justify-content: space-between; gap: 28px; }
 .brand { gap: 11px; color: var(--pine); text-decoration: none; flex: none; }
-.wordmark { display: grid; gap: 5px; }
-.wordmark strong { font-size: 27px; font-weight: 760; line-height: .9; letter-spacing: .09em; }
-.wordmark small { font-size: 9px; font-weight: 700; line-height: 1; letter-spacing: .18em; }
+.brand img { width: 68px; height: 68px; object-fit: contain; }
+.brand-line { padding-left: 13px; border-left: 1px solid #afc3b7; font-size: .85rem; font-weight: 650; letter-spacing: .09em; text-transform: uppercase; }
 .nav-links { gap: clamp(14px, 3vw, 40px); }
 .nav-links a, .button, .hero-link, .product-link, .footer a { font-weight: 650; text-decoration: none; }
 .nav-links a { display: inline-flex; align-items: center; min-height: 44px; font-size: .93rem; }
@@ -143,19 +142,31 @@ h2 { margin-top: 10px; font-size: clamp(2rem, 3.2vw, 3.1rem); font-weight: 640; 
 .about { background: #eaf0e6; }
 .split { grid-template-columns: 1fr 1fr; align-items: start; }
 .about-copy > p:last-child, .contact h2 + p { margin-top: 19px; }
-.documents h3 { margin-bottom: 17px; font-size: clamp(1.25rem, 2vw, 1.55rem); }
-.documents details { border-top: 1px solid #b6cbbd; }
-.documents details:last-child { border-bottom: 1px solid #b6cbbd; }
-.documents summary { display: flex; align-items: center; gap: 13px; min-height: 58px; cursor: pointer; list-style: none; font-weight: 600; }
-.documents summary::-webkit-details-marker { display: none; }
-.documents summary::after { content: "+"; margin-left: auto; color: var(--teal); font-size: 1.4rem; font-weight: 400; }
-.documents details[open] summary::after { content: "−"; }
-.documents details > p { padding: 0 22px 16px 0; color: var(--muted); font-size: .95rem; }
-.doc-code { min-width: 44px; color: var(--teal); font: 650 .88rem/1.2 Consolas, monospace; }
+.request-note { align-self: center; max-width: 55ch; padding-left: 24px; border-left: 2px solid #97b49e; }
+.request-note h3 { margin-bottom: 12px; font-size: clamp(1.25rem, 2vw, 1.55rem); }
+.request-note p, .article-lead, .reading p { color: var(--muted); }
+.text-link { display: inline-flex; align-items: center; gap: .5em; min-height: 44px; margin-top: 6px; color: var(--teal); font-weight: 650; }
 .library .section-heading { margin-bottom: 20px; }
-.filters { display: flex; flex-wrap: wrap; gap: 9px; margin-bottom: 18px; }
-.filters button { padding: 8px 14px; min-height: 44px; border: 1px solid var(--line); border-radius: 5px; background: white; color: var(--ink); font: inherit; font-size: .9rem; cursor: pointer; }
-.filters button[aria-pressed="true"] { background: var(--pine); color: white; }
+.language-cards { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 14px; }
+.language-cards a { display: flex; align-items: center; justify-content: space-between; gap: 14px; padding: 18px 22px; border: 1px solid var(--line); border-radius: 8px; background: white; color: var(--teal); font-weight: 650; text-decoration: none; }
+.language-cards a:hover { border-color: var(--teal); text-decoration: underline; }
+.editorial { display: flex; flex-direction: column; min-height: 100vh; }
+.editorial main { flex: 1; }
+.editorial .main-nav { min-height: 78px; }
+.editorial-intro { padding-block: clamp(34px, 5vw, 76px); background: #eaf0e6; border-bottom: 1px solid var(--line); }
+.editorial-intro h1 { max-width: 23ch; font-size: clamp(2.25rem, 4.8vw, 4.25rem); }
+.editorial-intro .article-lead { max-width: 62ch; font-size: 1.13rem; }
+.editorial-main { padding-block: clamp(32px, 5vw, 70px); }
+.reading { max-width: 72ch; overflow-wrap: anywhere; }
+.reading p + p { margin-top: 1em; }
+.reading ul { padding-left: 1.4em; }
+.reading h2, .article-group h2 { margin: 0 0 18px; font-size: clamp(1.4rem, 2.3vw, 2rem); }
+.reading .references { margin-top: 32px; }
+.editorial-meta { margin-top: 18px; color: var(--muted); }
+.section-links { display: flex; flex-wrap: wrap; gap: 4px 24px; margin-bottom: 20px; }
+.section-links a { min-height: 44px; display: inline-flex; align-items: center; color: var(--teal); font-weight: 600; }
+.article-group + .article-group { margin-top: 36px; }
+.editorial .footer a, .editorial .nav-links a { overflow-wrap: anywhere; }
 .news { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 260px), 1fr)); gap: 16px; }
 .library-note { grid-column: 1 / -1; padding: 18px 22px; border-left: 3px solid var(--teal); color: var(--muted); background: #edf2eb; }
 .library-note a, .news-card a { color: var(--teal); }
@@ -163,8 +174,6 @@ h2 { margin-top: 10px; font-size: clamp(2rem, 3.2vw, 3.1rem); font-weight: 640; 
 .news-card .category { color: var(--teal); font-size: .8rem; font-weight: 650; }
 .news-card h3 { margin: 10px 0; font-size: 1.25rem; }
 .news-card p { color: var(--muted); font-size: .94rem; }
-.news-card summary { margin-top: 12px; padding-block: 6px; cursor: pointer; color: var(--teal); }
-.news-card details p { margin-top: 9px; }
 .contact { background: var(--pine); color: white; }
 .contact h2 + p { max-width: 43ch; color: #d7e5d9; }
 .contact-details { display: grid; gap: 5px; padding-left: clamp(18px, 4vw, 58px); border-left: 1px solid #4f7369; font-style: normal; }
@@ -192,9 +201,11 @@ h2 { margin-top: 10px; font-size: clamp(2rem, 3.2vw, 3.1rem); font-weight: 640; 
   html { scroll-padding-top: 120px; }
   .main-nav { display: grid; gap: 0; justify-content: stretch; padding-block: 8px 3px; }
   .brand { width: fit-content; gap: 8px; }
-  .brand img { width: 32px; height: 32px; }
-  .wordmark strong { font-size: 22px; }
-  .wordmark small { font-size: 8px; }
+  .brand img { width: 54px; height: 54px; }
+  .brand-line { font-size: .75rem; padding-left: 9px; }
+  .editorial .main-nav { display: flex; gap: 10px; min-height: 66px; padding-block: 4px; }
+  .editorial .nav-links { gap: 6px; }
+  .editorial .brand-line { display: none; }
   .nav-links { justify-content: space-between; gap: 4px; }
   .nav-links a { padding-inline: 4px; font-size: .86rem; }
   .nav-links .nav-contact { gap: 5px; padding-inline: 11px; min-height: 34px; }
@@ -208,6 +219,7 @@ h2 { margin-top: 10px; font-size: clamp(2rem, 3.2vw, 3.1rem); font-weight: 640; 
   .contact-details { padding: 20px 0 0; border: 0; border-top: 1px solid #4f7369; }
 }
 @media (max-width: 510px) {
+  .language-cards { grid-template-columns: 1fr; }
   .product { display: flex; }
   .product-image { height: 165px; }
   .footer .wrap { flex-wrap: wrap; }

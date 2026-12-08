@@ -2,11 +2,15 @@
   "name": "higen-platform",
   "compatibility_date": "2026-12-08",
   "workers_dev": true,
+  "build": {
+    "command": "node scripts/check.mjs",
+    "watch_dir": ["public", "content", "scripts"]
+  },
   "routes": [
     { "pattern": "nanohigen.com", "custom_domain": true }
   ],
   "assets": {
-    "directory": "./public",
+    "directory": "./dist",
     "not_found_handling": "404-page"
   }
 }

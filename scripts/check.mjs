@@ -1,17 +1,30 @@
-import { existsSync, readFileSync } from "node:fs";
-import { Script } from "node:vm";
 import assert from "node:assert/strict";
+import { existsSync, lstatSync, mkdirSync, readFileSync, rmSync, writeFileSync } from "node:fs";
+import { dirname, join } from "node:path";
+import { fileURLToPath } from "node:url";
+import { hubs, origin, renderPublications } from "./editorial.mjs";
 
-const read = path => readFileSync(new URL("../" + path, import.meta.url), "utf8");
-const html = read("public/index.html");
+const root = fileURLToPath(new URL("../", import.meta.url));
+const read = path => readFileSync(join(root, path), "utf8");
 const config = JSON.parse(read("wrangler.jsonc"));
-const articles = JSON.parse(read("public/articles.json"));
+const records = JSON.parse(read("content/articles.json"));
+const { pages, sitemap } = renderPublications(records);
+const html = read("public/index.html");
+const notFound = read("public/404.html");
+
+// Only these hand-authored public assets and the generated pages are deployed.
+const staticFiles = [
+  "index.html", "404.html", "_headers", "site.css", "assets/higen-logo.png",
+  "assets/structure.svg", "assets/silver.svg", "assets/berberin.svg", "assets/cqds.svg"
+];
 assert.equal(config.name, "higen-platform");
-assert.equal(config.assets.directory, "./public");
+assert.equal(config.assets.directory, "./dist");
 assert.equal(config.assets.not_found_handling, "404-page");
 assert.ok(config.routes.some(route => route.pattern === "nanohigen.com" && route.custom_domain));
-assert.ok(html.includes('lang="vi"'));
-assert.ok(html.includes('<link rel="canonical" href="https://nanohigen.com/">'));
+assert.ok(html.includes('lang="vi"') && html.includes('<link rel="canonical" href="' + origin + '/">'));
+assert.ok(notFound.includes('name="robots" content="noindex"'));
+assert.ok(html.includes('src="/assets/higen-logo.png"') && html.includes("HIGEN gửi hồ sơ riêng"));
+for (const hub of Object.values(hubs)) assert.ok(html.includes('href="' + hub + '"'));
 const catalog = new Map([
   ["nano-silver", ["Nano Silver", "15.000 ppm"]],
   ["nano-berberin", ["Nano Berberin", "10.000 ppm"]],
@@ -28,29 +41,38 @@ for (const [, id, card] of productCards) {
   assert.ok(card.includes('href="mailto:'), "Missing contact link: " + id);
   catalog.delete(id);
 }
-const notFound = read("public/404.html");
-for (const page of [html, notFound]) {
-  for (const [, path] of page.matchAll(/(?:href|src)="(\/(?!\/)[^"#?]+)"/g)) {
-    assert.ok(existsSync(new URL("../public" + path, import.meta.url)), "Missing public file: " + path);
+
+const generated = new Map([["sitemap.xml", sitemap], ["robots.txt", "User-agent: *\nAllow: /\n\nSitemap: " + origin + "/sitemap.xml\n"]]);
+for (const [path, markup] of pages) generated.set(path.slice(1) + "index.html", markup);
+const publicPaths = new Set([...staticFiles, ...generated.keys()].map(path => "/" + path));
+const allPages = new Map([["/", html], ["/404.html", notFound], ...pages]);
+const anchors = new Map([...allPages].map(([path, page]) => [
+  path, new Set([...page.matchAll(/\bid="([^"]+)"/g)].map(match => match[1]))
+]));
+for (const [path, page] of allPages) {
+  for (const [, href] of page.matchAll(/\b(?:href|src)="([^"]+)"/g)) {
+    const link = new URL(href, origin + path);
+    if (link.origin !== origin) continue;
+    assert.ok(anchors.has(link.pathname) || publicPaths.has(link.pathname), "Broken internal link from " + path + " to " + href);
+    if (link.hash) assert.ok(anchors.get(link.pathname)?.has(link.hash.slice(1)), "Broken anchor " + href);
   }
 }
-const ids = new Set([...html.matchAll(/\bid="([^"]+)"/g)].map(m => m[1]));
-for (const [, id] of html.matchAll(/href="#([^"]+)"/g)) assert.ok(ids.has(id), "Broken anchor: " + id);
-assert.ok(html.includes('src="/articles.js"'));
-new Script(read("public/articles.js"), { filename: "articles.js" });
-assert.ok(read("public/404.html").includes("HIGEN"));
-assert.ok(Array.isArray(articles));
-const seen = new Set();
-for (const a of articles) {
-  assert.ok(a && typeof a.id === "string" && /^[a-z0-9-]+$/.test(a.id) && !seen.has(a.id) && !ids.has(a.id), "Invalid or duplicate article id");
-  seen.add(a.id);
-  assert.ok(["knowledge","research","news"].includes(a.category), "Invalid category: " + a.id);
-  assert.equal(a.status, "published", "Only approved public content belongs here");
-  assert.ok(/^\d{4}-\d{2}-\d{2}$/.test(a.date) && !Number.isNaN(Date.parse(a.date)), "Invalid article date");
-  for (const key of ["title","summary"]) assert.ok(typeof a[key] === "string" && a[key].trim(), "Missing " + key);
-  assert.ok(Array.isArray(a.body) && a.body.length && a.body.every(p => typeof p === "string" && p.trim()), "Invalid article body");
-  assert.ok(Array.isArray(a.sources), "Sources must be an array");
-  if (a.category === "research") assert.ok(a.sources.length, "Research requires sources");
-  for (const s of a.sources) assert.ok(typeof s.title === "string" && s.title.trim() && new URL(s.url).protocol === "https:", "Invalid reference");
+for (const path of staticFiles) assert.ok(lstatSync(join(root, "public", path)).isFile(), "Missing regular public asset " + path);
+
+// Dist is a disposable build output. Rebuild it so removed articles disappear.
+const output = join(root, "dist");
+if (existsSync(output)) {
+  assert.ok(lstatSync(output).isDirectory(), "Expected a generated dist directory");
+  rmSync(output, { recursive: true });
 }
-console.log("HIGEN checks passed: " + articles.length + " published articles.");
+for (const path of staticFiles) {
+  const destination = join(output, path);
+  mkdirSync(dirname(destination), { recursive: true });
+  writeFileSync(destination, readFileSync(join(root, "public", path)));
+}
+for (const [path, content] of generated) {
+  const destination = join(output, path);
+  mkdirSync(dirname(destination), { recursive: true });
+  writeFileSync(destination, content);
+}
+console.log("HIGEN built and checked " + allPages.size + " HTML pages with " + records.length + " published article versions.");

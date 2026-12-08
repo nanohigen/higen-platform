@@ -1,5 +1,12 @@
 # Changelog
 
+## 2026-12-08 — v1.2, nhận diện và thư viện song ngữ
+
+- Dùng logo Higen Biotechnology do chủ doanh nghiệp cung cấp trên trang chủ, thư viện và biểu tượng trang.
+- Bỏ phần tra cứu loại tài liệu. Khách gửi yêu cầu riêng cho từng nguyên liệu qua email.
+- Mở `/thu-vien/` và `/en/insights/`. Hệ thống tạo trang HTML riêng, tiêu đề, mô tả và URL chuẩn cho từng bài đã duyệt. Hai bản dịch liên kết với nhau khi cùng khóa dịch.
+- Xuất sitemap và robots.txt từ bản dựng. Worker phục vụ đúng tập tệp công khai đã liệt kê trong lệnh kiểm tra.
+
 ## 2026-12-08 — v1.1, phát hành tại nanohigen.com
 
 - Kết nối tên miền gốc với Worker production. Cloudflare Workers Builds triển khai từ nhánh `main` của GitHub.

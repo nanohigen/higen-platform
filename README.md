@@ -1,38 +1,40 @@
-# higen-platform
-HIGEN Nanomaterials – Website & Enterprise Management System
+# HIGEN Nano Materials
 
-## Website công khai
-Website công khai B2B của HIGEN. Ngày khởi tạo: 08/12/2026.
-- Nano Silver 15.000 ppm
-- Nano Berberin 10.000 ppm
-- Carbon Quantum Dots (chưa chốt hàm lượng)
+Website B2B của Công ty TNHH CNSH HIGEN tại [nanohigen.com](https://nanohigen.com/). Danh mục gồm Nano Silver 15.000 ppm, Nano Berberin 10.000 ppm và Carbon Quantum Dots.
 
-## Cấu trúc
-- public/index.html, public/site.css và public/assets/: trang chủ, giao diện và hình minh họa.
-- public/articles.json: danh sách bài đã được phê duyệt (chỉ nội dung công khai)
-- public/articles.js: hiển thị và lọc theo chuyên mục
-- wrangler.jsonc: Cloudflare Workers Static Assets
+## Đăng bài tiếng Việt và tiếng Anh
 
-## Triển khai lần đầu
-Cloudflare Dashboard > Workers & Pages > Create application > kết nối Git repository.
-Chọn nanohigen/higen-platform, nhánh main.
-Root directory: gốc repository. Build command: node scripts/check.mjs. Deploy command: npx wrangler deploy.
-Miền production nanohigen.com được khai báo trong wrangler.jsonc. Địa chỉ workers.dev vẫn phục vụ để đối chiếu bản triển khai.
-Sau mỗi thay đổi giao diện, kiểm tra trạng thái Ready của đúng commit, HTTPS trên tên miền chính và trang 404.
+| Độc giả | Trang chuyên mục | Đường dẫn mỗi bài |
+| --- | --- | --- |
+| Việt Nam | `/thu-vien/` | `/thu-vien/{id}/` |
+| Quốc tế, tiếng Anh | `/en/insights/` | `/en/insights/{id}/` |
 
-## Biên tập
-Ba chuyên mục: knowledge (Kiến thức nano), research (Nghiên cứu & ứng dụng), news (Tin HIGEN).
-Mỗi bài gồm id duy nhất, category, date (YYYY-MM-DD), title, summary, body (mảng đoạn văn), sources (mảng {title,url}), status: published.
-Chỉ thêm nội dung đã duyệt vào public/articles.json; bản thảo và dữ liệu nội bộ không đưa vào repository công khai.
-Bài nghiên cứu cần nguồn đáng tin cậy và không suy diễn kết quả. Không đăng CoA chưa hoàn thiện, công thức, dữ liệu khách hàng hay dữ liệu kiểm nghiệm chưa xác minh.
+1. Biên tập và duyệt nội dung trong không gian riêng của HIGEN. Kho GitHub này công khai, bao gồm cả các nhánh và lịch sử commit.
+2. Thêm bản đã duyệt vào [content/articles.json](content/articles.json). Mỗi phiên bản ngôn ngữ là một mục. Các trường được mô tả dưới đây.
+3. Chạy `node scripts/check.mjs`. Sau khi thay đổi vào `main`, Cloudflare dựng trang chuyên mục, trang riêng cho từng bài và [sitemap](https://nanohigen.com/sitemap.xml).
+4. Mở URL của bài trên miền chính. Đối chiếu tiêu đề, nội dung, liên kết nguồn và nút chuyển ngôn ngữ nếu đã có bản dịch.
 
-## Quản trị phiên bản
-- MASTER_PLAN.md: lộ trình công khai.
-- TASKS.md: danh sách nhiệm vụ triển khai.
-- DECISIONS.md: quy ước kỹ thuật.
-- CHANGELOG.md: lịch sử thay đổi.
-- scripts/check.mjs: kiểm tra cấu hình, liên kết, JavaScript và cấu trúc bài viết trước deploy (Node.js).
-- public/_headers: bộ tiêu đề bảo mật cơ bản.
+| Trường | Nội dung |
+| --- | --- |
+| `lang` | `vi` hoặc `en`. Bài cũ thiếu trường này dùng tiếng Việt. |
+| `id` | Phần cuối URL dùng chữ thường không dấu, số và dấu gạch nối. Giữ ổn định sau khi xuất bản. |
+| `translationKey` | Khóa chung cho hai phiên bản của cùng một bài. Dùng chữ thường không dấu, số và dấu gạch nối. Có thể để trống bằng cách bỏ trường này. |
+| `category` | `knowledge` cho kiến thức, `research` cho nghiên cứu và ứng dụng, `news` cho tin HIGEN. |
+| `date` | Ngày xuất bản theo dạng `YYYY-MM-DD`. |
+| `title`, `summary`, `body` | Tiêu đề, tóm tắt riêng cho ngôn ngữ đang đăng và nội dung dưới dạng mảng đoạn văn. |
+| `sources` | Mảng đối tượng với `title` và `url` HTTPS. Bài nghiên cứu cần ít nhất một nguồn công khai. |
+| `status` | `published` cho phiên bản đã duyệt. |
 
-## Kiểm thử sau deploy
-Mở trang chủ ở kích thước máy tính và điện thoại. Kiểm tra các mục điều hướng, liên kết email và điện thoại, ba thẻ sản phẩm, hướng dẫn TDS/SDS/CoA, trang 404 và HTTPS. Bộ lọc thư viện xuất hiện khi có bài đã duyệt.
+Bài có thể ra mắt từng ngôn ngữ. Khi cả hai phiên bản có cùng `translationKey`, website tự liên kết chúng và khai báo `hreflang` hai chiều. Dữ liệu bài viết và sơ đồ trang được cập nhật trong cùng một bản triển khai.
+
+## Hồ sơ khách hàng yêu cầu
+
+Khách dùng nút **Yêu cầu hồ sơ** ở thẻ sản phẩm để gửi email đến HIGEN. HIGEN đối chiếu nguyên liệu, mã lô khi cần và gửi tài liệu trực tiếp cho khách. TDS, SDS, TCCS, CoA, công thức, kết quả kiểm nghiệm, bản thảo và thông tin khách hàng được lưu trong hệ thống riêng. Trên website chỉ sử dụng logo, hình minh họa và nội dung đã duyệt để công khai.
+
+## Cấu trúc và triển khai
+
+- `public/index.html`, `public/site.css`, `public/assets/` chứa trang chủ, giao diện và hình ảnh.
+- `content/articles.json` chứa nội dung bài đã duyệt. `scripts/editorial.mjs` dựng hai chuyên mục và các trang bài viết thành HTML tĩnh.
+- `scripts/check.mjs` kiểm tra ba thẻ sản phẩm, ngôn ngữ, nguồn tham khảo, liên kết, sau đó xuất danh sách tệp được phép phục vụ vào `dist/`.
+- `wrangler.jsonc` cấu hình Worker `higen-platform` cho tên miền `nanohigen.com`. Cloudflare Workers Builds theo dõi nhánh `main`. Lệnh kiểm tra là `node scripts/check.mjs`, lệnh triển khai là `npx wrangler deploy`.
+- [TASKS.md](TASKS.md), [MASTER_PLAN.md](MASTER_PLAN.md), [DECISIONS.md](DECISIONS.md) và [CHANGELOG.md](CHANGELOG.md) lưu ưu tiên hằng ngày, lộ trình, quyết định và các bản phát hành.

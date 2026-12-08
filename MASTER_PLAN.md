@@ -6,9 +6,9 @@ The daily release and content priorities are maintained in TASKS.md.
 
 ## Milestones
 1. Completed 2026-12-08. The public website is live over HTTPS on nanohigen.com. Acceptance results are in CHANGELOG.md.
-2. Publish approved technical content in three categories; target three articles per day.
-3. Improve product pages, article URLs, SEO, accessibility and performance.
+2. Publish approved editorial content in three categories for Vietnamese and international readers. The editorial planning target is three articles per day, subject to review.
+3. Localized article URLs and both library indexes are implemented. Continue with editorial publication, product pages, accessibility and performance.
 4. Design private authentication and database for production, QC, inventory and sales before implementing.
-5. Publish only approved product documents and batch-specific CoA through appropriate access controls.
+5. Provide product technical dossiers and batch-specific CoA privately when a customer requests them.
 
 No private formula, QC record, customer data, token or internal document belongs in this public repository.
