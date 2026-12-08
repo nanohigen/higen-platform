@@ -1485,7 +1485,7 @@
       "Ảnh là kết quả quan sát trong điều kiện chụp, không phải phép đo. Độ sáng trên ảnh không tỉ lệ tuyến tính với nồng độ hay hiệu suất lượng tử, và màu trên màn hình còn phụ thuộc thiết bị hiển thị. Khi cần đỉnh phát xạ hoặc so độ sáng, hãy dùng máy huỳnh quang; bài “So sánh độ sáng CQDs: hấp thụ, hiệu suất lượng tử và điều kiện đo” hướng dẫn cách làm.",
       "## Phân biệt huỳnh quang thật với ánh sáng đèn phản xạ",
       "Đèn UV cầm tay thường phát kèm một phần ánh sáng tím nhìn thấy. Ánh sáng này phản xạ trên thành chai, mặt bàn hay nhãn giấy và dễ bị nhầm là mẫu đang phát sáng; một số loại giấy, nhựa và nhãn cũng tự phát huỳnh quang. Ba phép thử đơn giản giúp phân biệt. Thứ nhất, đặt lọ mẫu trắng cùng loại chai, cùng vị trí: nếu lọ trắng cũng sáng tương tự, tín hiệu chủ yếu là phản xạ hoặc huỳnh quang nền. Thứ hai, đổi góc nhìn hoặc góc chiếu: ánh sáng phản xạ thay đổi mạnh theo góc, còn huỳnh quang phát ra mọi hướng nên ổn định hơn. Thứ ba, đặt bộ lọc thông dài chặn bước sóng đèn trước ống kính: phần còn lại sau bộ lọc mới là ánh sáng có bước sóng dài hơn đèn.",
-      "Trên máy huỳnh quang, vấn đề tương tự xuất hiện dưới dạng tán xạ. Đỉnh tại đúng bước sóng kích thích là ánh sáng tán xạ chứ không phải phát xạ của mẫu, và vạch Raman của nước nằm gần đó. Báo cáo kỹ thuật IUPAC của Resch-Genger và Rurack (2013) mô tả quy trình đo cho dung dịch loãng, trong suốt trong cuvet với hình học 0°/90°, và để dung dịch tán xạ ra ngoài phạm vi; với mẫu đục, kết quả cần đọc thận trọng. Bài “Chọn mẫu trắng khi đo huỳnh quang CQDs: trừ nền, tán xạ Rayleigh và đỉnh Raman của nước” và “Chọn bộ lọc quang khi làm việc với CQDs” trình bày chi tiết.",
+      "Trên máy huỳnh quang, vấn đề tương tự xuất hiện dưới dạng tán xạ. Đỉnh tại đúng bước sóng kích thích là ánh sáng tán xạ chứ không phải phát xạ của mẫu, và vạch Raman của nước nằm gần đó. Báo cáo kỹ thuật IUPAC của Resch-Genger và Rurack (2013) mô tả quy trình đo cho dung dịch loãng, trong suốt trong cuvet với hình học 0°/90°, và để dung dịch tán xạ ra ngoài phạm vi; với mẫu đục, kết quả cần đọc thận trọng. Bài “Chọn mẫu trắng khi đo huỳnh quang CQDs: trừ nền, tán xạ Rayleigh và đỉnh Raman của nước” và “Chọn bộ lọc quang khi đo huỳnh quang CQDs: kính lọc kích thích, phát xạ và khi nào dùng LED hay phổ kế” trình bày chi tiết.",
       "## Từ ảnh sàng lọc đến dữ liệu phổ",
       "Cách làm hợp lý là dùng đèn UV để sàng lọc nhanh, ví dụ kiểm tra mẫu còn phát sáng sau khi pha vào nền thử hay không, rồi xác nhận bằng phổ. Khi chuyển sang đo phổ, chọn bước sóng kích thích gần với đèn đã dùng để hai loại dữ liệu đối chiếu được; bài “Phổ kích thích và phổ phát xạ của CQDs khác nhau thế nào? Cách đọc và khi nào dùng EEM” giải thích cách đọc. CoA của HiDots™ ghi đỉnh phát xạ của từng lô so với khoảng yêu cầu 430 – 470 nm; nếu màu bạn quan sát khác kỳ vọng, hãy kiểm tra đèn, nồng độ và mẫu trắng trước khi kết luận về nguyên liệu.",
       "Nếu thử CQDs trên nền in, màng polymer hay bề mặt vật liệu, chính nền đó có thể tự phát huỳnh quang hoặc phản xạ ánh sáng đèn; bài “Thử CQDs trên nền in và bề mặt vật liệu” liệt kê các đối chứng nên có. Màu huỳnh quang là đặc tính quang học của nguyên liệu, không phải bằng chứng về hiệu quả trong một ứng dụng. Khi CQDs được dùng trong thành phẩm nông nghiệp hay sản phẩm thương mại khác, thành phẩm phải được đăng ký hoặc công bố theo quy định chuyên ngành."
@@ -1537,7 +1537,7 @@
       "A photograph is an observation under the capture conditions, not a measurement. Image brightness is not linear with concentration or quantum yield, and the colour on screen also depends on the display. When you need the emission peak or a brightness comparison, use a fluorometer; “Comparing carbon dot brightness: absorbance, quantum yield and matched conditions” explains how.",
       "## Telling real fluorescence from reflected lamp light",
       "Handheld UV lamps often emit some visible violet light as well. That light reflects off vial walls, benches and paper labels and is easily mistaken for sample emission; some papers, plastics and labels also fluoresce on their own. Three simple checks help. First, place a blank in the same type of vial at the same position: if the blank glows similarly, the signal is mostly reflection or background fluorescence. Second, change the viewing or illumination angle: reflected light changes strongly with angle, whereas fluorescence is emitted in all directions and is steadier. Third, put a long-pass filter that blocks the lamp wavelength in front of the lens: what remains behind the filter is light at longer wavelengths than the lamp.",
-      "On a fluorometer the same problem appears as scatter. A peak exactly at the excitation wavelength is scattered light, not sample emission, and the water Raman line sits nearby. The IUPAC technical report by Resch-Genger and Rurack (2013) describes measurement procedures for dilute, transparent solutions in cuvettes with 0°/90° geometry and leaves scattering solutions outside its scope; results for turbid samples need careful reading. “Choosing a blank for carbon dot fluorescence: background subtraction, Rayleigh scatter and the water Raman peak” and “Selecting optical filters for a carbon quantum dot trial” go into detail.",
+      "On a fluorometer the same problem appears as scatter. A peak exactly at the excitation wavelength is scattered light, not sample emission, and the water Raman line sits nearby. The IUPAC technical report by Resch-Genger and Rurack (2013) describes measurement procedures for dilute, transparent solutions in cuvettes with 0°/90° geometry and leaves scattering solutions outside its scope; results for turbid samples need careful reading. “Choosing a blank for carbon dot fluorescence: background subtraction, Rayleigh scatter and the water Raman peak” and “Choosing optical filters for carbon dot fluorescence: excitation and emission filters, and LED versus spectrometer” go into detail.",
       "## From screening photos to spectral data",
       "A sensible workflow is to use a UV lamp for quick screening, for example to check whether a sample still glows after it is mixed into a test matrix, and then confirm with spectra. When you move to spectra, choose an excitation wavelength close to the lamp you used so the two kinds of data can be related; “Excitation vs emission spectra of carbon dots: how to read them and when to use an EEM” explains how to read them. The HiDots™ CoA reports each lot's emission peak against the 430 – 470 nm requirement; if the colour you see differs from what you expect, check the lamp, concentration and blank before drawing conclusions about the material.",
       "If you test CQDs on printed substrates, polymer films or material surfaces, the substrate itself may fluoresce or reflect lamp light; “Evaluating CQDs on printed substrates” lists the controls to include. Fluorescence colour is an optical property of the raw material, not evidence of performance in any application. When CQDs are used in a finished agricultural or other commercial product, that product must be registered or notified under the relevant sector rules."
@@ -6653,7 +6653,7 @@
       "HiDots™ là chấm lượng tử carbon phân tán trong nước với hàm lượng tối thiểu 1.000 ppm, dành cho nghiên cứu quang học, cảm biến huỳnh quang và thử nghiệm ứng dụng trong nông nghiệp; mỗi lô có CoA. Tiêu chuẩn cơ sở gồm tám chỉ tiêu: hàm lượng CQD ≥ 1.000 ppm (≥ 1,0 mg/mL, xác định bằng khối lượng khô); ngoại quan trong, vàng nhạt đến nâu vàng; đỉnh hấp thụ UV-Vis ghi theo lô; đỉnh phát xạ 430 – 470 nm (quang phổ huỳnh quang); QY ≥ 10 % (phương pháp so sánh với quinine sulfate); kích thước 1 – 20 nm (DLS); thế zeta ghi theo lô (ELS, ISO 13099-2); pH 4,0 – 8,0 ở 25 °C.",
       "Khoảng yêu cầu áp dụng cho dung dịch gốc; kết quả đo của từng lô nằm trên CoA gửi kèm hàng. Nguyên liệu cần được đậy kín, bảo quản nơi tối và không để đông đá. Đây là thông số nguyên liệu, không phải hiệu quả của thành phẩm; hiệu quả trong hệ của bạn chỉ xác định được bằng thử nghiệm.",
       "## Đọc CoA: hàm lượng, phát xạ, QY và DLS",
-      "Hàm lượng 1.000 ppm của HiDots™ được xác định bằng khối lượng khô, tức lượng chất rắn còn lại sau khi làm bay hơi nước trong một thể tích mẫu. Phép cân tính mọi thành phần không bay hơi, nên khi so hai nhà cung cấp, hãy hỏi cùng một cơ sở: mg chất khô trên mL hay khối lượng chấm carbon sau tinh sạch. Bài “Khối lượng mẫu CQDs khác gì lượng chất rắn trong mẫu?” giải thích khác biệt này.",
+      "Hàm lượng 1.000 ppm của HiDots™ được xác định bằng khối lượng khô, tức lượng chất rắn còn lại sau khi làm bay hơi nước trong một thể tích mẫu. Phép cân tính mọi thành phần không bay hơi, nên khi so hai nhà cung cấp, hãy hỏi cùng một cơ sở: mg chất khô trên mL hay khối lượng chấm carbon sau tinh sạch. Bài “Hàm lượng CQDs theo khối lượng khô: khác gì chất rắn tổng và cách quy đổi ppm, mg/mL” giải thích khác biệt này.",
       "Đỉnh phát xạ 430 – 470 nm nằm trong vùng xanh lam. Với carbon dots, đỉnh phát xạ thường dịch về phía bước sóng dài khi tăng bước sóng kích thích (Liu và cộng sự, 2020), nên hãy hỏi bước sóng kích thích đã dùng cho CoA. Nếu hệ của bạn kích thích bằng LED hoặc laser ở bước sóng khác, cần đo lại phổ trong đúng cấu hình đó; bài “Phổ kích thích và phổ phát xạ của CQDs khác nhau thế nào? Cách đọc và khi nào dùng EEM” hướng dẫn cách đọc.",
       "QY ≥ 10 % nghĩa là trong điều kiện đo của tiêu chuẩn, ít nhất 10 % số photon được hấp thụ phát ra thành huỳnh quang. Phương pháp so sánh đối chiếu mẫu với một chất chuẩn đã biết QY. Báo cáo kỹ thuật IUPAC của Brouwer (2011) ghi QY của quinine sulfate là 0,546 trong H₂SO₄ 0,5 M ở 25 °C và 0,60 trong HClO₄ 0,1 M, đồng thời cho biết độ hấp thụ tại bước sóng kích thích thường được giữ dưới 0,1 để tránh hiệu ứng lọc trong. Khi đọc CoA, hãy hỏi dung dịch của chất chuẩn, bước sóng kích thích, độ hấp thụ và nhiệt độ đo.",
       "Kích thước 1 – 20 nm theo DLS là kích thước thủy động trung bình của hạt trong chất lỏng; ISO 22412:2025 quy định dùng DLS để đo kích thước thủy động trung bình và phân bố kích thước của các hạt chủ yếu dưới micromet. Con số này thường khác đường kính lõi đo trên ảnh TEM hoặc AFM, vì mỗi kỹ thuật đo một đại lượng khác. Thế zeta và pH mô tả trạng thái bề mặt của dung dịch gốc; sau khi pha vào nền có muối hoặc pH khác, hãy kiểm tra lại độ phân tán như gợi ý trong bài “Sàng lọc CQDs trong môi trường chứa muối”.",
@@ -6716,7 +6716,7 @@
       "HiDots™ are carbon quantum dots dispersed in water at a minimum of 1,000 ppm, intended for optical research, fluorescence sensing and agricultural application trials; every lot ships with a CoA. The manufacturer standard covers eight parameters: CQD content ≥ 1,000 ppm (≥ 1.0 mg/mL, gravimetric); a clear, pale yellow to amber appearance; UV-Vis absorption peak reported per lot; emission peak 430 – 470 nm (PL spectroscopy); QY ≥ 10 % (relative method against quinine sulfate); particle size 1 – 20 nm (DLS); zeta potential reported per lot (ELS, ISO 13099-2); and pH 4.0 – 8.0 at 25 °C.",
       "The requirement ranges apply to the stock dispersion; measured results for each lot appear on the CoA supplied with the goods. Keep the material tightly closed in the dark and do not freeze it. These are raw-material parameters, not finished-product performance, which can only be established by testing in your own system.",
       "## Reading the CoA: content, emission, QY and DLS size",
-      "The 1,000 ppm content of HiDots™ is determined gravimetrically, that is, from the solids left after the water in a known volume is evaporated. Weighing counts every non-volatile component, so when you compare suppliers, ask for the same basis: mg of dry solids per mL, or mass of carbon dots after purification. “Mass basis and total solids in CQD dispersion comparisons” explains the difference.",
+      "The 1,000 ppm content of HiDots™ is determined gravimetrically, that is, from the solids left after the water in a known volume is evaporated. Weighing counts every non-volatile component, so when you compare suppliers, ask for the same basis: mg of dry solids per mL, or mass of carbon dots after purification. “Carbon dot content by dry mass: total solids versus CQD mass, and converting ppm to mg/mL” explains the difference.",
       "An emission peak at 430 – 470 nm lies in the blue region. For carbon dots, the emission peak commonly shifts to longer wavelengths as the excitation wavelength increases (Liu et al., 2020), so ask which excitation wavelength was used for the CoA. If your system excites with an LED or laser at another wavelength, re-measure the spectrum in that configuration; “Excitation vs emission spectra of carbon dots: how to read them and when to use an EEM” shows how to read them.",
       "QY ≥ 10 % means that, under the standard's measurement conditions, at least 10 % of absorbed photons are emitted as fluorescence. The relative method compares the sample with a reference of known QY. The IUPAC technical report by Brouwer (2011) lists quinine sulfate at 0.546 in 0.5 M H₂SO₄ at 25 °C and 0.60 in 0.1 M HClO₄, and notes that absorbance at the excitation wavelength is typically kept below 0.1 to avoid inner filter effects. When reading the CoA, ask for the reference solution, excitation wavelength, absorbance and temperature.",
       "The 1 – 20 nm DLS figure is an average hydrodynamic size of particles in liquid; ISO 22412:2025 applies DLS to average hydrodynamic particle size and to the size distribution of mainly sub-micrometre particles. It usually differs from core diameters measured by TEM or AFM, because each technique measures a different quantity. Zeta potential and pH describe the surface state of the stock; after dilution into a medium with salts or a different pH, re-check dispersion as suggested in “Screening carbon quantum dots in a salt-containing medium”.",
@@ -6792,7 +6792,8 @@
         "url": "https://publications.iupac.org/pac/pdf/2011/pdf/8312x2213.pdf"
       }
     ],
-    "status": "published"
+    "status": "published",
+    "mergedInto": "cqd-library-cqds-chon-bo-loc-quang"
   },
   {
     "id": "choosing-led-or-spectrometer-for-carbon-dot-evaluation",
@@ -6819,7 +6820,8 @@
         "url": "https://publications.iupac.org/pac/pdf/2011/pdf/8312x2213.pdf"
       }
     ],
-    "status": "published"
+    "status": "published",
+    "mergedInto": "cqd-library-cqds-chon-bo-loc-quang"
   },
   {
     "id": "cqds-anh-uv-may-anh-va-camera",
@@ -6880,12 +6882,28 @@
   {
     "id": "cqds-chon-bo-loc-quang",
     "lang": "vi",
-    "title": "Chọn bộ lọc quang khi làm việc với CQDs",
-    "summary": "Bộ lọc giúp giảm ánh sáng kích thích lọt vào vùng ghi tín hiệu phát xạ.",
-    "description": "Bộ lọc giúp giảm ánh sáng kích thích lọt vào vùng ghi tín hiệu phát xạ.",
+    "title": "Chọn bộ lọc quang khi đo huỳnh quang CQDs: kính lọc kích thích, phát xạ và khi nào dùng LED hay phổ kế",
+    "summary": "Cách chọn kính lọc kích thích và phát xạ theo phổ của chấm lượng tử carbon, chặn nhiễu xạ bậc hai trên máy cách tử, và khi nào dùng LED với camera thay cho phổ kế huỳnh quang.",
+    "description": "Chọn bộ lọc quang đo huỳnh quang CQDs: kính lọc kích thích, phát xạ, nhiễu xạ bậc hai, và khi nào dùng LED hay phổ kế cho lần thử đầu.",
     "body": [
-      "Đặt các đường truyền của bộ lọc cạnh phổ nguồn và vùng phát xạ cần đo. Nếu dải cắt lấn vào tín hiệu quan tâm, xem ảnh hưởng trước khi so hai mẫu. Giữ mã hoặc thông số bộ lọc khi bàn giao giữa các nhóm.",
-      "Đo nền cùng bố trí và hỏi phương án hiệu chuẩn nếu cần so định lượng. Một ảnh sáng hơn không nhất thiết do mẫu phát mạnh hơn khi hai thiết bị dùng bộ lọc khác."
+      "Bộ lọc quang trong phép đo huỳnh quang chấm lượng tử carbon (CQDs) có một việc chính: cho ánh sáng kích thích tới mẫu và chặn nó khỏi kênh ghi phát xạ, để đầu thu chỉ nhận ánh sáng do CQDs phát ra. Chọn đúng nghĩa là đặt phổ truyền qua của kính lọc kích thích và kính lọc phát xạ cạnh phổ nguồn sáng và dải phát xạ của mẫu, sao cho hai kính không chồng nhau và kính phát xạ không cắt mất phần tín hiệu cần đo. Với HiDots™, đỉnh phát xạ theo tiêu chuẩn cơ sở là 430 – 470 nm. Bài này cũng trả lời câu hỏi hay gặp ở lần thử đầu: nên dùng LED và camera hay phổ kế huỳnh quang.",
+      "## Bộ lọc quang làm gì trong phép đo huỳnh quang",
+      "Sổ tay Molecular Probes của Thermo Fisher xếp kính lọc bước sóng vào các thành phần bắt buộc của phép đo huỳnh quang, dùng để tách photon phát xạ khỏi photon kích thích. Việc tách này dễ hơn khi độ dịch Stokes lớn, tức khi đỉnh phát xạ nằm xa bước sóng kích thích. Sổ tay khuyên chọn kính lọc phát xạ có dải thông rộng nhất mà vẫn tách tín hiệu đạt yêu cầu: dải quá hẹp làm mất tín hiệu, dải quá rộng để ánh sáng kích thích và nền lọt vào. Sổ tay cũng nhấn mạnh độ nhạy huỳnh quang bị tín hiệu nền làm giảm mạnh, và định lượng huỳnh quang phụ thuộc thiết bị nên cần chất chuẩn tham chiếu.",
+      "Bộ đo dùng kính lọc có kính kích thích đặt sau nguồn sáng và kính phát xạ đặt trước đầu thu. Máy dùng đơn sắc kế chọn bước sóng bằng cách tử và khe, nhưng vẫn cần kính lọc thông dài để chặn nhiễu xạ bậc hai.",
+      "## Chọn kính lọc theo phổ của mẫu và nguồn sáng",
+      "Bước đầu là có phổ thật của mẫu đã pha loãng: phổ hấp thụ UV-Vis để biết vùng mẫu hấp thụ, và phổ phát xạ ở bước sóng kích thích dự định dùng. Với HiDots™, đỉnh hấp thụ UV-Vis được ghi theo lô trên CoA, còn đỉnh phát xạ nằm trong 430 – 470 nm. Phát xạ của nhiều CQDs đổi theo bước sóng kích thích, nên phổ đo ở một bước sóng không đại diện cho mọi nguồn sáng; bài “Phổ kích thích và phổ phát xạ của CQDs khác nhau thế nào? Cách đọc và khi nào dùng EEM” giải thích khi nào cần bản đồ kích thích – phát xạ.",
+      "Sau đó vẽ chồng phổ nguồn sáng, đường truyền qua của hai kính lọc và phổ phát xạ của mẫu trên cùng trục bước sóng. Kiểm tra ba điểm. Thứ nhất, kính kích thích có chặn được phần đuôi của nguồn sáng tràn sang vùng phát xạ không; LED có dải phát rộng hơn vạch laser nên phần đuôi này cần được xem trên phổ thật của LED. Thứ hai, sườn cắt của kính phát xạ có lấn vào phía sóng ngắn của dải 430 – 470 nm không; nếu có, tín hiệu nhỏ đi và hình dạng phổ bị méo. Thứ ba, trong dải thông của kính phát xạ có đỉnh Raman của nước không: với kích thích gần 380 – 400 nm, đỉnh Raman nằm khoảng 436 – 463 nm, trùng dải phát xạ của HiDots™. Bài “Chọn mẫu trắng khi đo huỳnh quang CQDs: trừ nền, tán xạ Rayleigh và đỉnh Raman của nước” trình bày cách nhận biết và trừ nền.",
+      "Báo cáo kỹ thuật IUPAC của Resch-Genger và DeRose (2010) về chất chuẩn huỳnh quang lưu ý phải đặc biệt chú ý tới kính lọc và cài đặt phân cực khi hiệu chuẩn, và hệ số hiệu chỉnh phổ còn phụ thuộc cài đặt phân cực phát xạ. Báo cáo phân biệt phổ đã hiệu chỉnh cho đặc tính riêng của thiết bị với các hiệu ứng do mẫu. Đổi kính lọc là đổi đặc tính thiết bị, nên hệ số hiệu chỉnh và đường chuẩn cũ không còn dùng được.",
+      "## Nhiễu xạ bậc hai: vì sao máy cách tử cần kính lọc thông dài",
+      "Ghi chú kỹ thuật của Edinburgh Instruments giải thích rằng khi đơn sắc kế cách tử đặt ở 600 nm, một phần nhỏ ánh sáng 300 nm cũng lọt qua do nhiễu xạ bậc hai. Trong ví dụ của họ, mẫu kích thích ở 300 nm cho đỉnh tán xạ Rayleigh ở 300 nm, huỳnh quang ở 380 nm, tán xạ bậc hai ở 600 nm và huỳnh quang bậc hai ở 760 nm. Bộ lọc sắp xếp bậc là kính lọc thông dài, chỉ cho bước sóng trên ngưỡng cắt đi qua; kính thông dài 400 nm cho 600 nm đi qua và chặn ánh sáng bậc hai 300 nm.",
+      "Áp vào CQDs: nếu kích thích ở 360 nm và quét phát xạ tới 800 nm, tán xạ bậc hai xuất hiện quanh 720 nm và có thể bị đọc nhầm thành một đỉnh phát xạ đỏ. Kích thích trong vùng 215 – 235 nm lại đặt tán xạ bậc hai đúng vào 430 – 470 nm, chồng lên phát xạ của mẫu. Khi thấy một đỉnh lạ ở bước sóng gấp đôi bước sóng kích thích, bật kính lọc sắp xếp bậc hoặc đổi bước sóng kích thích để kiểm tra trước khi kết luận.",
+      "## LED và camera hay phổ kế huỳnh quang",
+      "Chọn thiết bị theo quyết định cần ra. LED, kính lọc và camera hoặc đầu thu quang hợp với sàng lọc nhanh: mẫu có phát sáng trong cấu hình của thiết bị đích không, và mẫu nào sáng hơn khi mọi thứ khác giữ nguyên. Phổ kế huỳnh quang cần khi phải biết vị trí và hình dạng dải phát xạ, tách phát xạ khỏi tán xạ và nền, đo hiệu suất lượng tử hoặc so với số liệu của phòng thí nghiệm khác.",
+      "Thiết bị LED không nhất thiết kém nếu được thiết kế và đối chiếu cho một đối tượng cụ thể. Friedrichs và cộng sự (2017) chế tạo SmartFluo, gồm điện thoại, giá cuvet, một LED mạnh và các kính lọc để tăng tỷ lệ tín hiệu trên nhiễu và giảm ảnh hưởng của tán xạ, nhằm đo huỳnh quang chlorophyll a trong nước. Trong phòng thí nghiệm, kết quả tương quan tuyến tính với nồng độ chlorophyll a đo bằng thiết bị tham chiếu, trong đó có máy huỳnh quang để bàn PerkinElmer LS 55, với R² = 0,98. Đây là kết quả cho chlorophyll a, không phải CQDs; điều rút ra là thiết bị LED cần được đối chiếu với một phương pháp tham chiếu trước khi dùng để định lượng.",
+      "Hướng dẫn NISTIR 7458 của NIST về hiệu chuẩn thiết bị huỳnh quang lưu ý độ nhạy phổ tương đối của hệ thu có thể thay đổi đáng kể theo bước sóng, và vật liệu tham chiếu có thể dùng làm chuẩn cường độ hằng ngày cho thiết bị dùng kính lọc nếu luôn dùng cùng một kính lọc. Vì vậy khi chuyển nghiên cứu từ phổ kế sang thiết bị LED hoặc ngược lại, giữ một mẫu tham chiếu chung và đo nó trên cả hai cấu hình.",
+      "Cách làm hợp lý cho lần thử đầu: đo phổ hấp thụ và phổ phát xạ của mẫu đã pha loãng trên phổ kế để chọn bước sóng LED và kính lọc; sau đó chuyển sang cấu hình LED cho các lần sàng lọc lặp lại, kèm mẫu trắng và mẫu tham chiếu trong mỗi lần đo. Khi gửi yêu cầu mẫu, nêu nguồn sáng, bước sóng và dải kính lọc của thiết bị đích, như bài “Mua carbon quantum dots HiDots™ làm nguyên liệu R&D: cần kiểm tra gì?” hướng dẫn.",
+      "## Ghi gì để kết quả so sánh được",
+      "Ảnh sáng hơn hay số đếm cao hơn chưa chắc do mẫu phát mạnh hơn khi hai thiết bị dùng kính lọc khác nhau. Báo cáo IUPAC năm 2010 cho rằng khả năng dùng chất chuẩn để so sánh cường độ huỳnh quang giữa các thiết bị gắn liền với việc áp dụng được điều kiện đo giống nhau. Mỗi lần đo nên ghi: nguồn sáng và bước sóng danh định, kèm phổ LED nếu có; mã và dải truyền qua của kính kích thích, kính phát xạ và gương lưỡng sắc; có bật kính lọc sắp xếp bậc không; cuvet hoặc vật chứa; thời gian tích phân và độ khuếch đại; mẫu trắng và mẫu tham chiếu. Bài “Chọn cuvet đo quang CQDs: thạch anh, thủy tinh hay nhựa, hai mặt hay bốn mặt trong” và “Lưu dữ liệu phổ CQDs: cần giữ gì để đối chiếu và chia sẻ được” bổ sung các trường cần lưu."
     ],
     "relatedId": "pho-kich-thich-va-phat-xa-cqds",
     "translationKey": "cqd-library-cqds-chon-bo-loc-quang",
@@ -6894,25 +6912,54 @@
     "date": "2026-12-08",
     "sources": [
       {
-        "title": "IUPAC — Photoluminescence quantum yield standards",
-        "url": "https://publications.iupac.org/pac/pdf/2011/pdf/8312x2213.pdf"
+        "title": "Thermo Fisher Scientific — Molecular Probes Handbook: Introduction to fluorescence techniques",
+        "url": "https://www.thermofisher.com/us/en/home/references/molecular-probes-the-handbook/introduction-to-fluorescence-techniques"
       },
       {
-        "title": "Nanomaterials — Photoluminescence and quenching of carbon dots",
-        "url": "https://pubmed.ncbi.nlm.nih.gov/42274692/"
+        "title": "Resch-Genger U, DeRose PC (2010) — Fluorescence standards: classification, terminology, and recommendations on their selection, use, and production (IUPAC Technical Report). Pure Appl Chem 82:2315–2335",
+        "url": "https://doi.org/10.1351/PAC-REP-09-09-02"
+      },
+      {
+        "title": "DeRose PC (2007) — Standard guide to fluorescence instrument calibration and validation. NISTIR 7458, NIST",
+        "url": "https://nvlpubs.nist.gov/nistpubs/Legacy/IR/nistir7458.pdf"
+      },
+      {
+        "title": "Edinburgh Instruments — Second order diffraction through a monochromator: common errors in fluorescence spectroscopy",
+        "url": "https://edinst.com/?p=18379"
+      },
+      {
+        "title": "Friedrichs A et al. (2017) — SmartFluo: a method and affordable adapter to measure chlorophyll a fluorescence with smartphones. Sensors 17:678",
+        "url": "https://doi.org/10.3390/s17040678"
       }
     ],
-    "status": "published"
+    "status": "published",
+    "updated": "2026-12-09"
   },
   {
     "id": "selecting-optical-filters-for-carbon-quantum-dots",
     "lang": "en",
-    "title": "Selecting optical filters for a carbon quantum dot trial",
-    "summary": "An optical filter helps keep excitation light out of the emission channel.",
-    "description": "An optical filter helps keep excitation light out of the emission channel.",
+    "title": "Choosing optical filters for carbon dot fluorescence: excitation and emission filters, and LED versus spectrometer",
+    "summary": "How to choose excitation and emission filters around the spectra of carbon quantum dots, block second-order diffraction on grating instruments, and decide when an LED-and-camera setup can replace a fluorescence spectrometer.",
+    "description": "Optical filters for carbon dot fluorescence: excitation and emission filters, second-order diffraction, and when to use an LED or a spectrometer.",
     "body": [
-      "Compare filter transmission with the source band and emission window. Check whether the edge clips the target signal and preserve filter identifiers for handover.",
-      "Measure the background in the same optical setup. Differences between filters can change recorded brightness even when samples behave alike."
+      "Optical filters in a carbon quantum dot (CQD) fluorescence measurement have one main job: let excitation light reach the sample and keep it out of the emission channel, so the detector sees only light emitted by the CQDs. Choosing them well means laying the transmission curves of the excitation and emission filters next to the light source spectrum and the sample's emission band, so that the two filters do not overlap and the emission filter does not clip the signal you want. For HiDots™, the manufacturer standard places the emission peak at 430 – 470 nm. This article also answers a common first-trial question: should you use an LED and a camera, or a fluorescence spectrometer?",
+      "## What optical filters do in a fluorescence measurement",
+      "The Thermo Fisher Molecular Probes Handbook lists wavelength filters among the essential elements of a fluorescence measurement, used to isolate emission photons from excitation photons. That separation is easier with a large Stokes shift, when emission lies far from the excitation wavelength. The handbook recommends the widest bandpass emission filter compatible with satisfactory signal isolation: too narrow a band throws signal away, too wide a band lets excitation light and background through. It also stresses that background signals severely compromise fluorescence sensitivity, and that because fluorescence quantitation depends on the instrument, reference standards are essential.",
+      "A filter-based setup usually has an excitation filter (bandpass, after the source) and an emission filter (bandpass or long-pass, before the detector); coaxial systems such as microscopes add a dichroic mirror to split the two light paths. A monochromator-based fluorometer selects wavelengths with a grating and slits, but still needs long-pass filters to block second-order diffraction, as described below.",
+      "## Matching filters to the sample and the light source",
+      "Start with real spectra of the diluted sample: a UV-Vis absorption spectrum to see where it absorbs, and an emission spectrum at the excitation wavelength you plan to use. For HiDots™ the UV-Vis absorption peak is reported per lot on the CoA and the emission peak lies within 430 – 470 nm. Many CQDs change their emission with excitation wavelength, so a spectrum at one wavelength does not represent every light source; “Excitation vs emission spectra of carbon dots: how to read them and when to use an EEM” explains when an excitation–emission map is needed.",
+      "Then overlay four curves on one wavelength axis: the source spectrum, the excitation filter transmission, the emission filter transmission and the sample emission. Check three things. First, does the excitation filter block the tail of the source that spills into the emission region? LEDs emit a broader band than a laser line, so check this tail on the LED's actual spectrum. Second, does the edge of the emission filter cut into the short-wavelength side of the 430 – 470 nm band? If so, the signal drops and the spectral shape is distorted. Third, does the water Raman peak fall in the emission passband? With excitation near 380 – 400 nm, the Raman peak lies at roughly 436 – 463 nm, right inside the HiDots™ emission band. “Choosing a blank for carbon dot fluorescence: background subtraction, Rayleigh scatter and the water Raman peak” shows how to recognise and subtract it.",
+      "The IUPAC technical report on fluorescence standards by Resch-Genger and DeRose (2010) notes that particular attention must be given to filters and polarizer settings during calibration, and that spectral correction factors still depend on emission polarization settings. It distinguishes spectra corrected for instrument-specific properties from sample-related effects. Changing a filter changes the instrument, so old correction factors and calibration curves no longer apply.",
+      "## Second-order diffraction: why grating instruments need long-pass filters",
+      "A technical note from Edinburgh Instruments explains that when a grating monochromator is set to 600 nm, a small fraction of 300 nm light is also transmitted through second-order diffraction. In their example, a sample excited at 300 nm shows Rayleigh scatter at 300 nm, fluorescence at 380 nm, second-order scatter at 600 nm and second-order fluorescence at 760 nm. Order-sorting filters are long-pass filters that transmit only wavelengths above their cut-off; a 400 nm long-pass filter passes 600 nm and blocks the 300 nm second-order light. The note also cites a published case in which emission reported at 600 and 675 nm was in fact second-order light from true emission at 300 and 340 nm.",
+      "For CQDs: excite at 360 nm and scan emission to 800 nm, and second-order scatter appears near 720 nm, where it can be misread as a red emission peak. Excitation at 215 – 235 nm puts second-order scatter right at 430 – 470 nm, on top of the sample emission. When an unexpected peak sits at twice the excitation wavelength, switch on the order-sorting filter or change the excitation wavelength before drawing conclusions.",
+      "## LED and camera, or a fluorescence spectrometer?",
+      "Choose the instrument according to the decision you need to make. An LED, filters and a camera or photodetector suit quick screening: does the sample glow in the target device's configuration, and which sample is brighter when everything else is held constant? A fluorescence spectrometer is needed when you must know the position and shape of the emission band, separate emission from scatter and background, measure quantum yield or compare with another laboratory's data.",
+      "An LED device is not necessarily inferior if it is designed and checked for a specific analyte. Friedrichs et al. (2017) built SmartFluo, combining a smartphone, a cuvette holder, a strong LED and additional filters to enhance the signal-to-noise ratio and suppress the impact of scattering, to measure chlorophyll a fluorescence in water. In laboratory experiments its readings correlated linearly with chlorophyll a concentrations measured by reference instruments, including a PerkinElmer LS 55 benchtop fluorometer, with R² = 0.98. That result is for chlorophyll a, not CQDs; the lesson is that an LED device needs to be checked against a reference method before it is used for quantitation.",
+      "NIST's guide to fluorescence instrument calibration (NISTIR 7458) notes that the relative spectral responsivity of a detection system can change significantly over its wavelength range, and that reference materials can serve as day-to-day intensity standards for filter-based instruments if the same filter is always used. When moving a study from a spectrometer to an LED setup, or the other way round, keep a shared reference sample and measure it in both configurations.",
+      "A sensible first trial: record absorption and emission spectra of the diluted sample on a spectrometer to choose the LED wavelength and filters, then move to the LED setup for repeated screening, with a blank and a reference sample in every session. When requesting a sample, state the light source, wavelength and filter bands of the target device, as described in “Sourcing HiDots™ carbon quantum dots for R&D: what to check”.",
+      "## What to record so results stay comparable",
+      "A brighter image or a higher count does not necessarily mean a stronger emitter when two setups use different filters. The 2010 IUPAC report links the usefulness of standards for comparing fluorescence intensities across instruments to the applicability of identical measurement conditions. For every measurement, record: the light source and nominal wavelength, with the LED spectrum if available; part numbers and passbands of the excitation filter, emission filter and dichroic mirror; whether an order-sorting filter was in place; the cuvette or container; integration time and gain; and the blank and reference sample. “Choosing a cuvette for carbon dot measurements: quartz, glass or plastic, two or four clear windows” and “Saving carbon dot spectral data: what to keep so results can be compared and shared” add the remaining fields."
     ],
     "relatedId": "carbon-dot-excitation-vs-emission-spectra",
     "translationKey": "cqd-library-cqds-chon-bo-loc-quang",
@@ -6921,15 +6968,28 @@
     "date": "2026-12-08",
     "sources": [
       {
-        "title": "IUPAC — Photoluminescence quantum yield standards",
-        "url": "https://publications.iupac.org/pac/pdf/2011/pdf/8312x2213.pdf"
+        "title": "Thermo Fisher Scientific — Molecular Probes Handbook: Introduction to fluorescence techniques",
+        "url": "https://www.thermofisher.com/us/en/home/references/molecular-probes-the-handbook/introduction-to-fluorescence-techniques"
       },
       {
-        "title": "Nanomaterials — Photoluminescence and quenching of carbon dots",
-        "url": "https://pubmed.ncbi.nlm.nih.gov/42274692/"
+        "title": "Resch-Genger U, DeRose PC (2010) — Fluorescence standards: classification, terminology, and recommendations on their selection, use, and production (IUPAC Technical Report). Pure Appl Chem 82:2315–2335",
+        "url": "https://doi.org/10.1351/PAC-REP-09-09-02"
+      },
+      {
+        "title": "DeRose PC (2007) — Standard guide to fluorescence instrument calibration and validation. NISTIR 7458, NIST",
+        "url": "https://nvlpubs.nist.gov/nistpubs/Legacy/IR/nistir7458.pdf"
+      },
+      {
+        "title": "Edinburgh Instruments — Second order diffraction through a monochromator: common errors in fluorescence spectroscopy",
+        "url": "https://edinst.com/?p=18379"
+      },
+      {
+        "title": "Friedrichs A et al. (2017) — SmartFluo: a method and affordable adapter to measure chlorophyll a fluorescence with smartphones. Sensors 17:678",
+        "url": "https://doi.org/10.3390/s17040678"
       }
     ],
-    "status": "published"
+    "status": "published",
+    "updated": "2026-12-09"
   },
   {
     "id": "cqds-ban-do-kich-thich-phat-xa-eem",
@@ -7046,11 +7106,26 @@
   {
     "id": "cqds-chon-cuvet-nhua-thuy-tinh-thach-anh",
     "lang": "vi",
-    "title": "Chọn cuvet cho phép đo quang CQDs",
-    "summary": "Vật liệu và hình học của cuvet ảnh hưởng tới lượng ánh sáng đi qua và tín hiệu nền đo được.",
-    "description": "Vật liệu và hình học của cuvet ảnh hưởng tới lượng ánh sáng đi qua và tín hiệu nền đo được.",
+    "title": "Chọn cuvet đo quang CQDs: thạch anh, thủy tinh hay nhựa, hai mặt hay bốn mặt trong",
+    "summary": "Chọn cuvet cho phép đo UV-Vis và huỳnh quang chấm lượng tử carbon theo vùng bước sóng của vật liệu, số mặt quang học, chiều dài quang trình, cách làm sạch và những gì cần ghi khi bàn giao.",
+    "description": "Chọn cuvet đo quang CQDs: vùng bước sóng của thạch anh, thủy tinh, nhựa; cuvet bốn mặt trong cho huỳnh quang; quang trình và làm sạch.",
     "body": [
-      "Xác nhận cuvet làm việc ở vùng bước sóng mục tiêu. Kiểm tra nền cuvet rỗng hoặc có dung môi theo quy trình. Dùng cùng chiều dài đường quang và hướng đặt giữa các mẫu cần so. Một cuvet bị bẩn hay có dấu vân tay cũng có thể làm tín hiệu khác."
+      "Để đo quang chấm lượng tử carbon (CQDs), chọn cuvet theo ba điều: vật liệu phải trong suốt ở mọi bước sóng dùng tới, kể cả bước sóng kích thích trong vùng UV; phép đo huỳnh quang phải dùng cuvet có bốn mặt quang học trong; và chiều dài quang trình phải hợp với nồng độ mẫu. Với phép đo thông thường ở hình học 0°/90° cho dung dịch CQDs pha loãng trong nước, cuvet thạch anh 10 mm bốn mặt trong là lựa chọn an toàn nhất. Cuvet nhựa và thủy tinh quang học dùng được, nhưng trong vùng bước sóng hẹp hơn.",
+      "## Vật liệu cuvet và vùng bước sóng dùng được",
+      "Theo tài liệu kỹ thuật của Edinburgh Instruments, vùng sử dụng gần đúng của từng vật liệu là: thạch anh khoảng 190 – 2.500 nm; thủy tinh quang học khoảng 340 – 2.500 nm; nhựa UV khoảng 230 – 900 nm; polystyren (PS) và PMMA khoảng 380 – 780 nm. Đây là giá trị chung do một nhà sản xuất thiết bị công bố; vùng thực tế phụ thuộc loại vật liệu và hãng, nên đối chiếu thông số của chính loại cuvet đang dùng.",
+      "Với HiDots™, đỉnh phát xạ theo tiêu chuẩn cơ sở là 430 – 470 nm, nằm trong vùng dùng được của cả bốn vật liệu. Giới hạn nằm ở phía kích thích và phổ hấp thụ. CQDs thường được kích thích trong vùng UV hoặc tím, và phổ hấp thụ UV-Vis (đỉnh hấp thụ của HiDots™ được ghi theo lô trên CoA) thường được quét xuống vùng UV. Ở dưới khoảng 380 nm với PS, PMMA và dưới khoảng 340 nm với thủy tinh quang học, chính thành cuvet hấp thụ ánh sáng, làm phổ hấp thụ sai và giảm ánh sáng kích thích tới mẫu. Khi bước sóng kích thích thấp hơn các ngưỡng này hoặc cần phổ hấp thụ đầy đủ, dùng thạch anh; nhựa UV là phương án rẻ hơn cho vùng trên khoảng 230 nm.",
+      "Tương thích hóa chất cũng quan trọng khi CQDs được thử trong dung môi hay công thức. Edinburgh Instruments ghi PS và PMMA tương thích với dung dịch nước nhưng bị acetone, chloroform và toluene làm hỏng hoặc hòa tan; cuvet thạch anh dán keo không dùng được với toluene, chloroform và nước cường toan vì lớp keo; thủy tinh bị acid hydrofluoric ăn mòn. Với CQDs pha trong nước khử ion, cả bốn loại đều dùng được về mặt hóa học.",
+      "## Cuvet huỳnh quang bốn mặt trong",
+      "Máy huỳnh quang phổ biến thu tín hiệu vuông góc với chùm kích thích, gọi là hình học 0°/90°. Vì vậy cuvet huỳnh quang có bốn mặt quang học trong. Edinburgh Instruments nêu rõ cuvet UV-Vis có hai mặt nhám không dùng được cho huỳnh quang vì chúng làm tán xạ ánh sáng kích thích và giảm độ nhạy. Ngược lại, cuvet bốn mặt trong dùng được cho cả UV-Vis, nên một cuvet thạch anh bốn mặt có thể dùng chung cho hai phép đo của cùng một mẫu, bớt một nguồn sai khác do đổi vật chứa.",
+      "Đánh dấu một mặt cuvet và luôn đặt cùng hướng vào giá đo. Hai mặt quang học không bao giờ hoàn toàn giống nhau, và vị trí chùm sáng trong cuvet ảnh hưởng tới cường độ ghi được. Với mẫu cần so sánh, dùng cùng một cuvet đã làm sạch hoặc các cuvet cùng loại, cùng lô.",
+      "## Chiều dài quang trình và nồng độ mẫu",
+      "Theo định luật Beer–Lambert, độ hấp thụ tỷ lệ với chiều dài quang trình: cùng một dung dịch cho độ hấp thụ ở cuvet 10 mm gấp đôi ở cuvet 5 mm. Sổ tay Molecular Probes của Thermo Fisher nêu khi độ hấp thụ vượt khoảng 0,05 ở quang trình 1 cm, quan hệ giữa cường độ huỳnh quang và nồng độ trở nên phi tuyến. Báo cáo kỹ thuật IUPAC của Resch-Genger và DeRose (2010) yêu cầu dùng dung dịch loãng với độ hấp thụ A ≤ 0,05 cho hình học 0°/90° và cuvet 1 cm khi ghi phổ kích thích của chất chuẩn, và lưu ý phổ kích thích phụ thuộc độ hấp thụ thì cũng phụ thuộc hình học đo.",
+      "Fonin và cộng sự (2014) tính được rằng trong cuvet 10 mm họ khảo sát, tín hiệu đã thấp hơn đường tuyến tính lý tưởng khoảng 12 % ở độ hấp thụ 0,1 và khoảng 38 % ở 0,3; các tác giả cũng nêu cuvet 5 × 5 mm và cuvet đo mặt trước mở rộng vùng độ hấp thụ đo được. Dung dịch gốc HiDots™ ≥ 1.000 ppm vì thế cần pha loãng trước khi đo trong cuvet 10 mm. Nếu mẫu không pha loãng được, như CQDs trong mực hay công thức đậm đặc, cuvet quang trình ngắn hoặc đo mặt trước là lựa chọn; bài “Hiệu ứng lọc trong (inner filter) khi đo huỳnh quang CQDs: nhận biết, pha loãng và hiệu chỉnh” trình bày chi tiết. Cuvet micro tiết kiệm mẫu, nhưng chỉ dùng được khi chùm sáng của máy nằm gọn trong cửa sổ hẹp của nó.",
+      "## Làm sạch, hấp phụ và mẫu trắng của cuvet",
+      "Dấu vân tay, vệt khô và vết xước trên mặt quang học làm tán xạ ánh sáng và có thể tạo nền huỳnh quang. Cầm cuvet ở cạnh hoặc mặt nhám, tráng bằng chính dung môi pha mẫu, lau mặt quang học bằng giấy lau quang học và soi trước nguồn sáng trước khi đo. Hướng dẫn NISTIR 7458 của NIST lưu ý chất phát huỳnh quang hấp phụ lên thành cuvet có thể ảnh hưởng tới phép đo ở nồng độ rất thấp. Khi chuyển từ mẫu đậm sang mẫu loãng, tráng kỹ hoặc dùng cuvet riêng, và đo lại mẫu trắng nếu nghi có tồn dư.",
+      "Đo cuvet chứa dung môi trước mỗi loạt mẫu: phổ này cho thấy nền của chính cuvet và dung môi. Cuvet nhựa dùng một lần tiện cho sàng lọc nhiều mẫu, nhưng nên đo mẫu trắng trên vài chiếc cùng lô để biết độ chênh giữa các cuvet trước khi so những khác biệt nhỏ. Bài “Chọn mẫu trắng khi đo huỳnh quang CQDs: trừ nền, tán xạ Rayleigh và đỉnh Raman của nước” giải thích cách chọn và trừ nền.",
+      "## Ghi gì khi bàn giao phép đo",
+      "Hồ sơ đo nên ghi vật liệu cuvet, hãng và mã, số mặt trong, chiều dài quang trình, thể tích mẫu, hướng đặt, cách làm sạch và phổ mẫu trắng của cuvet. Báo cáo IUPAC năm 2010 gắn khả năng so sánh cường độ huỳnh quang giữa các thiết bị với việc áp dụng được điều kiện đo giống nhau, và cuvet là một phần của điều kiện đó. Khi nhận CoA hoặc dữ liệu từ nhà cung cấp, hỏi loại cuvet và quang trình đã dùng để đo phổ hấp thụ và hiệu suất lượng tử. Bài “Chọn bộ lọc quang khi đo huỳnh quang CQDs: kính lọc kích thích, phát xạ và khi nào dùng LED hay phổ kế” bổ sung phần nguồn sáng và kính lọc."
     ],
     "relatedId": "mau-trang-pho-huynh-quang-cqds",
     "translationKey": "cqd-library-cqds-chon-cuvet-nhua-thuy-tinh-thach-anh",
@@ -7059,24 +7134,52 @@
     "date": "2026-12-08",
     "sources": [
       {
-        "title": "IUPAC — Photoluminescence quantum yield standards",
-        "url": "https://publications.iupac.org/pac/pdf/2011/pdf/8312x2213.pdf"
+        "title": "Edinburgh Instruments — Best cuvette for UV-Vis and fluorescence (materials, wavelength ranges, compatibility)",
+        "url": "https://www.edinst.com/resource/best-cuvette-for-uv-vis-and-fluorescence/"
       },
       {
-        "title": "ICH Q2(R2) — Validation of analytical procedures",
-        "url": "https://ich.org/guidelines/q2/"
+        "title": "Resch-Genger U, DeRose PC (2010) — Fluorescence standards: classification, terminology, and recommendations on their selection, use, and production (IUPAC Technical Report). Pure Appl Chem 82:2315–2335",
+        "url": "https://doi.org/10.1351/PAC-REP-09-09-02"
+      },
+      {
+        "title": "Fonin AV et al. (2014) — Fluorescence of dyes in solutions with high absorbance. Inner filter effect correction. PLoS ONE 9:e103878",
+        "url": "https://doi.org/10.1371/journal.pone.0103878"
+      },
+      {
+        "title": "Thermo Fisher Scientific — Molecular Probes Handbook: Introduction to fluorescence techniques",
+        "url": "https://www.thermofisher.com/us/en/home/references/molecular-probes-the-handbook/introduction-to-fluorescence-techniques"
+      },
+      {
+        "title": "DeRose PC (2007) — Standard guide to fluorescence instrument calibration and validation. NISTIR 7458, NIST",
+        "url": "https://nvlpubs.nist.gov/nistpubs/Legacy/IR/nistir7458.pdf"
       }
     ],
-    "status": "published"
+    "status": "published",
+    "updated": "2026-12-09"
   },
   {
     "id": "choosing-a-cuvette-for-carbon-dot-optics",
     "lang": "en",
-    "title": "Selecting a cuvette for carbon dot measurements",
-    "summary": "Verify that the cuvette material and geometry suit the target wavelengths.",
-    "description": "Verify that the cuvette material and geometry suit the target wavelengths.",
+    "title": "Choosing a cuvette for carbon dot measurements: quartz, glass or plastic, two or four clear windows",
+    "summary": "How to choose a cuvette for UV-Vis and fluorescence measurements of carbon quantum dots: the usable wavelength range of each material, optical windows, pathlength, cleaning and what to record at handover.",
+    "description": "Choosing a cuvette for carbon dot UV-Vis and fluorescence: quartz, glass or plastic ranges, four clear windows, pathlength and cleaning.",
     "body": [
-      "Check blank response, optical path and orientation. Keep these constant across comparison samples and inspect the optical faces for contamination. Record the cuvette type so another analyst can repeat the measurement."
+      "To measure carbon quantum dots (CQDs) optically, choose a cuvette on three criteria: the material must be transparent at every wavelength you use, including UV excitation; fluorescence measurements need a cuvette with four clear optical windows; and the pathlength must suit the sample concentration. For routine 0°/90° measurements of CQDs diluted in water, a 10 mm quartz cuvette with four clear windows is the safest choice. Plastic and optical-glass cuvettes work, but over a narrower wavelength range.",
+      "## Cuvette materials and usable wavelength ranges",
+      "According to technical guidance from Edinburgh Instruments, approximate usable ranges are: quartz about 190 – 2,500 nm; optical glass about 340 – 2,500 nm; UV plastic about 230 – 900 nm; polystyrene (PS) and PMMA about 380 – 780 nm. These are general figures from one instrument maker; the real range depends on the grade and manufacturer, so check the specification of the cuvette you actually use.",
+      "For HiDots™, the manufacturer standard places the emission peak at 430 – 470 nm, inside the usable range of all four materials. The limit is on the excitation and absorption side. CQDs are usually excited in the UV or violet, and UV-Vis absorption spectra (the HiDots™ absorption peak is reported per lot on the CoA) are usually scanned into the UV. Below about 380 nm for PS and PMMA, and below about 340 nm for optical glass, the cuvette wall itself absorbs light, distorting the absorption spectrum and reducing the excitation light that reaches the sample. When excitation lies below these limits or a full absorption spectrum is needed, use quartz; UV plastic is a cheaper option above about 230 nm.",
+      "Chemical compatibility matters when CQDs are tested in solvents or formulations. Edinburgh Instruments notes that PS and PMMA are compatible with aqueous solutions but can be damaged or dissolved by acetone, chloroform and toluene; bonded quartz cuvettes are not compatible with toluene, chloroform or aqua regia because of the bonding adhesive; and glass is corroded by hydrofluoric acid. For CQDs diluted in deionized water, all four types are chemically suitable.",
+      "## Four clear windows for fluorescence",
+      "Most fluorometers collect light at right angles to the excitation beam, the 0°/90° geometry. That is why fluorescence cuvettes have four clear optical windows. Edinburgh Instruments states that two-sided UV-Vis cuvettes, with two frosted sides, cannot be used for fluorescence because they scatter the excitation light and reduce sensitivity. A four-window cuvette, on the other hand, also works for UV-Vis, so a single four-window quartz cuvette can serve both measurements on the same sample and remove one source of difference.",
+      "Mark one face of the cuvette and always place it in the holder the same way round. No two optical faces are exactly alike, and the position of the beam in the cuvette affects the recorded intensity. For samples you intend to compare, use the same cleaned cuvette or cuvettes of the same type and batch.",
+      "## Pathlength and sample concentration",
+      "Under the Beer–Lambert law, absorbance is proportional to pathlength: the same solution gives twice the absorbance in a 10 mm cuvette that it gives in a 5 mm one. The Thermo Fisher Molecular Probes Handbook states that when sample absorbance exceeds about 0.05 in a 1 cm pathlength, the relationship between fluorescence intensity and concentration becomes nonlinear. The IUPAC technical report by Resch-Genger and DeRose (2010) makes dilute solutions with absorbance A ≤ 0.05 for 0°/90° geometry and a 1 cm cell mandatory when recording excitation spectra of standards, and notes that absorbance-dependent excitation spectra introduce a dependence on measurement geometry.",
+      "Fonin et al. (2014) calculated that in the 10 mm cuvette geometry they studied, the signal was already about 12 % below the ideal linear line at an absorbance of 0.1 and about 38 % below it at 0.3; they also note that 5 × 5 mm cells and front-face cells extend the measurable absorbance range. A HiDots™ stock of at least 1,000 ppm therefore needs dilution before measurement in a 10 mm cuvette. If the sample cannot be diluted, for example CQDs in an ink or a concentrated formulation, a short-pathlength or front-face cell is the option; “Inner filter effect in carbon dot fluorescence: how to spot it, dilute and correct” covers this in detail. Micro cuvettes save sample but only work when the instrument's beam fits inside their narrow window.",
+      "## Cleaning, adsorption and the cuvette blank",
+      "Fingerprints, dried residues and scratches on optical faces scatter light and can add fluorescent background. Hold the cuvette by its edges or frosted faces, rinse with the dilution solvent itself, wipe the optical faces with lens tissue and inspect against a light before measuring. NIST's guide NISTIR 7458 notes that fluorophore adsorption to cuvette walls may affect measurements at very low concentrations. When moving from a concentrated sample to a dilute one, rinse thoroughly or use a separate cuvette, and repeat the blank if you suspect carry-over.",
+      "Measure the cuvette filled with solvent before each series: that spectrum shows the background of the cuvette and solvent together. Disposable plastic cuvettes are convenient for screening many samples, but measure blanks in several cuvettes from the same batch to know the cuvette-to-cuvette spread before comparing small differences. “Choosing a blank for carbon dot fluorescence: background subtraction, Rayleigh scatter and the water Raman peak” explains how to choose and subtract the background.",
+      "## What to record at handover",
+      "The measurement record should state the cuvette material, maker and part number, number of clear windows, pathlength, sample volume, orientation, cleaning procedure and the cuvette blank spectrum. The 2010 IUPAC report links comparability of fluorescence intensities across instruments to the applicability of identical measurement conditions, and the cuvette is part of those conditions. When you receive a CoA or data from a supplier, ask which cuvette and pathlength were used for the absorption spectrum and the quantum yield. “Choosing optical filters for carbon dot fluorescence: excitation and emission filters, and LED versus spectrometer” covers light sources and filters."
     ],
     "relatedId": "blank-selection-carbon-dot-fluorescence",
     "translationKey": "cqd-library-cqds-chon-cuvet-nhua-thuy-tinh-thach-anh",
@@ -7085,15 +7188,28 @@
     "date": "2026-12-08",
     "sources": [
       {
-        "title": "IUPAC — Photoluminescence quantum yield standards",
-        "url": "https://publications.iupac.org/pac/pdf/2011/pdf/8312x2213.pdf"
+        "title": "Edinburgh Instruments — Best cuvette for UV-Vis and fluorescence (materials, wavelength ranges, compatibility)",
+        "url": "https://www.edinst.com/resource/best-cuvette-for-uv-vis-and-fluorescence/"
       },
       {
-        "title": "ICH Q2(R2) — Validation of analytical procedures",
-        "url": "https://ich.org/guidelines/q2/"
+        "title": "Resch-Genger U, DeRose PC (2010) — Fluorescence standards: classification, terminology, and recommendations on their selection, use, and production (IUPAC Technical Report). Pure Appl Chem 82:2315–2335",
+        "url": "https://doi.org/10.1351/PAC-REP-09-09-02"
+      },
+      {
+        "title": "Fonin AV et al. (2014) — Fluorescence of dyes in solutions with high absorbance. Inner filter effect correction. PLoS ONE 9:e103878",
+        "url": "https://doi.org/10.1371/journal.pone.0103878"
+      },
+      {
+        "title": "Thermo Fisher Scientific — Molecular Probes Handbook: Introduction to fluorescence techniques",
+        "url": "https://www.thermofisher.com/us/en/home/references/molecular-probes-the-handbook/introduction-to-fluorescence-techniques"
+      },
+      {
+        "title": "DeRose PC (2007) — Standard guide to fluorescence instrument calibration and validation. NISTIR 7458, NIST",
+        "url": "https://nvlpubs.nist.gov/nistpubs/Legacy/IR/nistir7458.pdf"
       }
     ],
-    "status": "published"
+    "status": "published",
+    "updated": "2026-12-09"
   },
   {
     "id": "cqds-hieu-suat-tuong-doi-va-tuyet-doi",
@@ -7374,12 +7490,27 @@
   {
     "id": "cqds-co-so-can-khoi-luong-va-chat-ran",
     "lang": "vi",
-    "title": "Khối lượng mẫu CQDs khác gì lượng chất rắn trong mẫu?",
-    "summary": "Một lượng dung dịch CQDs đem đo chứa cả môi trường mang và các thành phần còn lại theo cách chuẩn bị mẫu.",
-    "description": "Một lượng dung dịch CQDs đem đo chứa cả môi trường mang và các thành phần còn lại theo cách chuẩn bị mẫu.",
+    "title": "Hàm lượng CQDs theo khối lượng khô: khác gì chất rắn tổng và cách quy đổi ppm, mg/mL",
+    "summary": "Khối lượng mẫu, chất rắn tổng và khối lượng chấm lượng tử carbon sau tinh sạch là ba cơ sở khác nhau. Cách đo chất rắn, vì sao chất khô chưa chắc là CQDs, và cách quy đổi ppm, mg/mL, mg/kg.",
+    "description": "Hàm lượng CQDs theo khối lượng khô khác chất rắn tổng và khối lượng mẫu thế nào; cách đo chất rắn và quy đổi ppm, mg/mL, mg/kg.",
     "body": [
-      "Thống nhất đang ghi khối lượng phần mẫu, lượng chất rắn theo phương pháp đã định hay lượng CQDs đã có phép xác định riêng. Chất rắn tổng có thể bao gồm cấu tử ngoài đối tượng quan tâm. Khi chuẩn hóa tín hiệu, nêu cơ sở ngay cạnh đơn vị.",
-      "Nếu mục tiêu là so hiệu năng, chọn cơ sở so đúng ứng dụng trước khi yêu cầu mẫu hoặc báo giá."
+      "Hàm lượng chấm lượng tử carbon (CQDs) theo khối lượng khô là lượng chất rắn còn lại sau khi làm bay hơi nước trong một lượng mẫu đã biết, quy về mg trên mL hoặc ppm. Nó khác khối lượng mẫu đem cân, vốn gồm cả nước, và có thể khác lượng CQDs thật, vì chất khô gồm mọi thành phần không bay hơi như muối, tiền chất chưa phản ứng hay phân tử phát quang nhỏ. Với HiDots™, hàm lượng CQD theo tiêu chuẩn cơ sở là ≥ 1.000 ppm (≥ 1,0 mg/mL), xác định theo khối lượng khô. Khi so hai mẫu hay hai nhà cung cấp, con số chỉ có nghĩa khi ghi rõ cơ sở ngay cạnh đơn vị.",
+      "## Ba cơ sở khối lượng thường bị lẫn",
+      "Cơ sở thứ nhất là khối lượng hoặc thể tích mẫu như nhận, ví dụ 10 g hay 10 mL dung dịch gốc. Con số này dùng khi pha chế: bao nhiêu dung dịch gốc được thêm vào công thức. Cơ sở thứ hai là chất rắn tổng theo một phương pháp xác định, tức phần còn lại sau khi sấy ở nhiệt độ và thời gian đã định. Cơ sở thứ ba là khối lượng CQDs, chỉ biết được khi mẫu đã được tinh sạch đủ để chất khô gần như chỉ còn chấm carbon, hoặc khi có phép xác định riêng cho CQDs.",
+      "Ba cơ sở phục vụ ba câu hỏi khác nhau. Khi tính lượng dung dịch gốc cần thêm, dùng cơ sở thứ nhất kèm hàm lượng ghi trên CoA. Khi so lượng vật liệu giữa hai lô hay hai nhà cung cấp, dùng cùng cơ sở thứ hai hoặc thứ ba, đo cùng phương pháp. Khi so hiệu quả phát quang, khối lượng không phải cơ sở duy nhất; bài “So sánh độ sáng CQDs: hấp thụ, hiệu suất lượng tử và điều kiện đo” giải thích khi nào nên so ở cùng nồng độ khối lượng và khi nào ở cùng độ hấp thụ.",
+      "## Chất rắn tổng được đo thế nào",
+      "Phương pháp 1684 của Cơ quan Bảo vệ Môi trường Hoa Kỳ (EPA) cho nước, chất rắn và bùn là một ví dụ công khai về cách đo. Chất rắn tổng là phần còn lại sau khi làm bay hơi chất lỏng và sấy ở 103 – 105 °C. Phần còn lại sau khi nung ở 550 °C gọi là chất rắn cố định, và phần mất đi khi nung là chất rắn bay hơi. Phương pháp yêu cầu lặp lại sấy, làm nguội và cân đến khi khối lượng thay đổi dưới 4 % hoặc 50 mg, tùy giá trị nào nhỏ hơn.",
+      "Phương pháp này cũng nêu các nguồn sai số đáng chú ý với dung dịch CQDs. Ở 103 – 105 °C, bicarbonat mất CO₂, một phần chất hữu cơ dễ bay hơi và amoni carbonat có thể bay đi, làm kết quả thấp hơn thực tế. Nước có thể bị giữ lại trong cặn hoặc dưới dạng nước kết tinh. Cặn hút ẩm hút nước rất nhanh, nên phải cân ngay và giữ trong bình hút ẩm đến lúc cân. Phần mất khi nung cũng không tách chính xác chất hữu cơ với vô cơ, vì một số muối khoáng phân hủy hoặc bay hơi. EPA 1684 được viết cho mẫu môi trường, không cho CQDs, nhưng các điểm trên cho thấy cùng một mẫu có thể cho chất rắn khác nhau nếu đổi nhiệt độ, thời gian hay cách cân. Vì vậy khi đọc CoA, hỏi nhiệt độ sấy, thời gian, thể tích mẫu và tiêu chí khối lượng không đổi.",
+      "## Vì sao chất khô chưa chắc là CQDs",
+      "Sản phẩm thô của nhiều quy trình tổng hợp CQDs còn chứa tiền chất chưa phản ứng và sản phẩm phụ phân tử nhỏ. Essner và cộng sự (2018) tổng hợp chấm carbon từ acid citric với urea hoặc ethylenediamine, tinh sạch bằng thẩm tích hoặc siêu lọc và kết luận rằng phân tử phát quang tạo ra trong quá trình tổng hợp đóng góp phần lớn phát xạ nếu không được loại bỏ. Những phân tử này cũng nằm trong cặn khô.",
+      "Bài tổng quan của Ullal và cộng sự (2024) trên tạp chí Analyst dẫn một nghiên cứu của Chang và cộng sự trong đó nồng độ phần giữ lại giảm từ 580 xuống dưới 1 mg/mL trong quá trình thẩm tích, còn hiệu suất lượng tử giảm từ 2,2 % xuống 0,6 %; các tác giả đọc kết quả này là mẫu chủ yếu gồm sản phẩm phụ phân tử nhỏ. Tổng quan ghi nhận phần lớn nghiên cứu thẩm tích với màng ngưỡng 1 kDa, nhóm của Chang cho rằng cần khoảng 72 – 120 giờ thẩm tích để loại tạp phát quang mạnh, và ngay cả màng 50 kDa cũng không bảo đảm loại hết. Tổng quan khuyên theo dõi quá trình thẩm tích bằng phổ ở từng giai đoạn và có thể cần kết hợp nhiều kỹ thuật.",
+      "Điều này có nghĩa là hai mẫu cùng ghi 1,0 mg/mL chất khô có thể chứa lượng CQDs rất khác nhau, tùy mức tinh sạch. Khi so nhà cung cấp, hỏi thêm cách tinh sạch (thẩm tích, siêu lọc, sắc ký), ngưỡng màng và thời gian. Bài “Huỳnh quang CQDs đến từ đâu? Lõi carbon, trạng thái bề mặt, phân tử phát quang và cách tách phân đoạn” trình bày cách kiểm tra thành phần phát quang.",
+      "## Quy đổi ppm, mg/mL và mg/kg",
+      "ppm có thể là mg/L (khối lượng trên thể tích) hoặc mg/kg (khối lượng trên khối lượng). Tiêu chuẩn cơ sở của HiDots™ ghi 1.000 ppm kèm 1,0 mg/mL, tức cơ sở khối lượng trên thể tích: 1,0 mg/mL bằng 1.000 mg/L. Phép pha loãng theo thể tích vì thế đơn giản: lấy 1 mL dung dịch gốc 1,0 mg/mL pha thành tổng 100 mL được 10 mg/L. Nếu lô có hàm lượng cao hơn mức tối thiểu, dùng con số trên CoA của lô đó.",
+      "Muốn đổi sang mg/kg, chia mg/L cho khối lượng riêng của dung dịch tính bằng g/mL. HIGEN không công bố khối lượng riêng của HiDots™, nên nếu công thức của bạn tính theo khối lượng, đo khối lượng riêng của chính lô đang dùng thay vì giả định. Bài “Nano Silver 15.000 ppm nghĩa là gì? Cách đọc và quy đổi” trình bày cách quy đổi này với một ví dụ số, và bài “Hàm lượng berberin khác gì tổng chất khô?” nêu cùng vấn đề cơ sở khối lượng với nguyên liệu berberin.",
+      "## Ghi gì khi so sánh và đặt mua",
+      "Mỗi con số hàm lượng nên đi kèm: cơ sở (mẫu như nhận, chất rắn tổng hay CQDs sau tinh sạch); đơn vị (mg/mL, mg/L hay mg/kg); phương pháp, gồm nhiệt độ sấy, thời gian và thể tích mẫu; cách tinh sạch; mã lô và giá trị trên CoA. Khi chuẩn hóa tín hiệu huỳnh quang theo khối lượng, ghi rõ chuẩn hóa theo chất khô hay theo CQDs, vì hai cách cho kết quả khác nhau khi mẫu còn tạp phân tử nhỏ.",
+      "Hàm lượng của dung dịch gốc không nói lên nồng độ sử dụng. Dung dịch gốc HiDots™ cần pha loãng, và nồng độ dùng trong từng ứng dụng phải được tối ưu bằng thử nghiệm; HIGEN không đưa ra nồng độ hay hiệu quả cho thành phẩm. Nếu CQDs được thử trong sản phẩm nông nghiệp hay sản phẩm chuyên ngành khác, thành phẩm phải được đăng ký hoặc công bố theo quy định chuyên ngành trước khi lưu hành. Bài “Mua carbon quantum dots HiDots™ làm nguyên liệu R&D: cần kiểm tra gì?” liệt kê các chỉ tiêu nên đọc trên CoA."
     ],
     "relatedId": "so-sanh-do-sang-cqds-dung-cach",
     "translationKey": "cqd-library-cqds-co-so-can-khoi-luong-va-chat-ran",
@@ -7388,25 +7519,45 @@
     "date": "2026-12-08",
     "sources": [
       {
-        "title": "ICH Q2(R2) — Validation of analytical procedures",
-        "url": "https://ich.org/guidelines/q2/"
+        "title": "US EPA (2001) — Method 1684: Total, fixed, and volatile solids in water, solids, and biosolids (EPA-821-R-01-015)",
+        "url": "https://19january2021snapshot.epa.gov/sites/static/files/2015-10/documents/method_1684_draft_2001.pdf"
       },
       {
-        "title": "Nanomaterials — Photoluminescence and quenching of carbon dots",
-        "url": "https://pubmed.ncbi.nlm.nih.gov/42274692/"
+        "title": "Essner JB et al. (2018) — Artifacts and errors associated with the ubiquitous presence of fluorescent impurities in carbon nanodots. Chem Mater 30:1878–1887",
+        "url": "https://doi.org/10.1021/acs.chemmater.7b04446"
+      },
+      {
+        "title": "Ullal N, Mehta R, Sunil D (2024) — Separation and purification of fluorescent carbon dots – an unmet challenge. Analyst",
+        "url": "https://doi.org/10.1039/D3AN02134C"
       }
     ],
-    "status": "published"
+    "status": "published",
+    "updated": "2026-12-09"
   },
   {
     "id": "carbon-dot-loading-mass-basis-vs-total-solids",
     "lang": "en",
-    "title": "Mass basis and total solids in CQD dispersion comparisons",
-    "summary": "A weighed CQD dispersion can include carrier and other constituents alongside the material of interest.",
-    "description": "A weighed CQD dispersion can include carrier and other constituents alongside the material of interest.",
+    "title": "Carbon dot content by dry mass: total solids versus CQD mass, and converting ppm to mg/mL",
+    "summary": "As-received mass, total solids and the mass of purified carbon quantum dots are three different bases. How solids are measured, why dry residue is not necessarily CQDs, and how to convert ppm, mg/mL and mg/kg.",
+    "description": "Carbon dot content by dry mass vs total solids and as-received mass: how solids are measured and how to convert ppm, mg/mL and mg/kg.",
     "body": [
-      "Specify whether the result uses as-received mass, method-defined total solids or a separately measured CQD quantity. Total solids may include components beyond the target. State the basis next to the normalized signal.",
-      "Choose the comparison basis that fits the intended application before requesting data or pricing."
+      "Carbon quantum dot (CQD) content by dry mass is the solid residue left after evaporating the water from a known amount of sample, expressed as mg per mL or ppm. It differs from the mass of sample you weigh, which includes the water, and it can differ from the true amount of CQDs, because dry residue includes every non-volatile component such as salts, unreacted precursors and small fluorescent molecules. For HiDots™, the manufacturer standard specifies CQD content ≥ 1,000 ppm (≥ 1.0 mg/mL), determined gravimetrically. When comparing two samples or two suppliers, a figure only means something when its basis is stated next to the unit.",
+      "## Three mass bases that are often confused",
+      "The first basis is the as-received mass or volume of sample, for example 10 g or 10 mL of stock dispersion. It is what you use when formulating: how much stock goes into the product. The second is total solids by a defined method, the residue left after drying at a stated temperature and time. The third is the mass of CQDs, known only when the sample has been purified well enough that the dry residue is essentially carbon dots, or when there is a separate determination specific to CQDs.",
+      "Each basis answers a different question. To calculate how much stock to add, use the first basis together with the content on the CoA. To compare the amount of material between two lots or suppliers, use the same second or third basis, measured by the same method. To compare emission efficiency, mass is not the only basis; “Comparing carbon dot brightness: absorbance, quantum yield and matched conditions” explains when to compare at equal mass concentration and when at equal absorbance.",
+      "## How total solids are measured",
+      "US EPA Method 1684 for water, solids and biosolids is a public example of how the measurement works. Total solids are the residue left after evaporating the liquid and drying at 103 – 105 °C. The residue after ignition at 550 °C is fixed solids, and the weight lost on ignition is volatile solids. The method repeats drying, cooling and weighing until the weight change is less than 4 % or 50 mg, whichever is less.",
+      "The method also lists error sources that matter for CQD dispersions. At 103 – 105 °C, bicarbonate loses CO₂ and some volatile organic matter and ammonium carbonate can be lost, biasing results low. Water can be occluded in the residue or held as water of crystallization. Hygroscopic residues take up moisture quickly, so they must be weighed promptly and kept in a desiccator until weighing. Loss on ignition does not separate organic from inorganic matter precisely, because some mineral salts decompose or volatilize. EPA 1684 was written for environmental samples, not CQDs, but these points show that the same sample can give different solids results if temperature, time or weighing practice changes. When reading a CoA, ask for the drying temperature, time, sample volume and constant-weight criterion.",
+      "## Why dry residue is not necessarily CQDs",
+      "The crude product of many CQD syntheses still contains unreacted precursors and small-molecule by-products. Essner et al. (2018) made carbon dots from citric acid with urea or ethylenediamine, purified them by dialysis or ultrafiltration and concluded that molecular fluorophores formed during synthesis contribute the majority of the emission unless they are removed. Those molecules also end up in the dry residue.",
+      "A 2024 review in The Analyst by Ullal et al. cites a study by Chang et al. in which the retentate concentration fell from 580 to below 1 mg/mL during dialysis while the quantum yield dropped from 2.2 % to 0.6 %; the authors read this as showing that the sample was largely composed of small-molecule by-products. The review notes that most studies dialyse with a 1 kDa cut-off membrane, that Chang's group found about 72 – 120 h of dialysis necessary to remove highly emissive molecular impurities, and that even a 50 kDa membrane does not guarantee complete removal. It recommends monitoring dialysis spectroscopically at every stage and notes that more than one technique may be needed.",
+      "In practice, two samples both labelled 1.0 mg/mL dry solids can contain very different amounts of CQDs depending on purification. When comparing suppliers, also ask how the material was purified (dialysis, ultrafiltration, chromatography), with what membrane cut-off and for how long. “Where does carbon dot fluorescence come from? Core, surface states, molecular fluorophores and fractionation” describes how to check what is emitting.",
+      "## Converting ppm, mg/mL and mg/kg",
+      "ppm can mean mg/L (mass per volume) or mg/kg (mass per mass). The HiDots™ manufacturer standard gives 1,000 ppm together with 1.0 mg/mL, which is a mass-per-volume basis: 1.0 mg/mL equals 1,000 mg/L. Volumetric dilution is then straightforward: 1 mL of 1.0 mg/mL stock made up to 100 mL gives 10 mg/L. If a lot exceeds the minimum, use the value on that lot's CoA.",
+      "To convert to mg/kg, divide mg/L by the density of the dispersion in g/mL. HIGEN does not publish a density for HiDots™, so if your formulation works by mass, measure the density of the lot you are using rather than assuming one. “What does 15,000 ppm nano silver mean? Reading and converting it” works through this conversion with a numerical example, and “Berberine assay vs total dry solids” discusses the same mass-basis issue for berberine raw material.",
+      "## What to record when comparing and ordering",
+      "Every content figure should carry: the basis (as received, total solids or purified CQDs); the unit (mg/mL, mg/L or mg/kg); the method, including drying temperature, time and sample volume; the purification route; and the lot number and CoA value. When normalizing a fluorescence signal by mass, state whether it is per mass of dry solids or per mass of CQDs, because the two differ whenever small-molecule impurities remain.",
+      "Stock content says nothing about working concentration. HiDots™ stock must be diluted, and the concentration used in each application has to be optimised by testing; HIGEN gives no dose or performance claim for finished products. If CQDs are trialled in an agricultural or other regulated product, the finished product must be registered or notified under the relevant sector rules before it is placed on the market. “Sourcing HiDots™ carbon quantum dots for R&D: what to check” lists the parameters worth reading on the CoA."
     ],
     "relatedId": "compare-carbon-dot-brightness-fairly",
     "translationKey": "cqd-library-cqds-co-so-can-khoi-luong-va-chat-ran",
@@ -7415,15 +7566,20 @@
     "date": "2026-12-08",
     "sources": [
       {
-        "title": "ICH Q2(R2) — Validation of analytical procedures",
-        "url": "https://ich.org/guidelines/q2/"
+        "title": "US EPA (2001) — Method 1684: Total, fixed, and volatile solids in water, solids, and biosolids (EPA-821-R-01-015)",
+        "url": "https://19january2021snapshot.epa.gov/sites/static/files/2015-10/documents/method_1684_draft_2001.pdf"
       },
       {
-        "title": "Nanomaterials — Photoluminescence and quenching of carbon dots",
-        "url": "https://pubmed.ncbi.nlm.nih.gov/42274692/"
+        "title": "Essner JB et al. (2018) — Artifacts and errors associated with the ubiquitous presence of fluorescent impurities in carbon nanodots. Chem Mater 30:1878–1887",
+        "url": "https://doi.org/10.1021/acs.chemmater.7b04446"
+      },
+      {
+        "title": "Ullal N, Mehta R, Sunil D (2024) — Separation and purification of fluorescent carbon dots – an unmet challenge. Analyst",
+        "url": "https://doi.org/10.1039/D3AN02134C"
       }
     ],
-    "status": "published"
+    "status": "published",
+    "updated": "2026-12-09"
   },
   {
     "id": "cqds-do-pho-trong-nen-mau-phuc-tap",

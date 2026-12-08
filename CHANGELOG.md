@@ -1,5 +1,10 @@
 # Changelog
 
+## 2026-12-09 — tối ưu ba bài thiết bị và hàm lượng CQDs, gộp một chủ đề mỏng
+
+- Viết lại song ngữ "Chọn bộ lọc quang khi đo huỳnh quang CQDs: kính lọc kích thích, phát xạ và khi nào dùng LED hay phổ kế" (trước là "Chọn bộ lọc quang khi làm việc với CQDs"), "Chọn cuvet đo quang CQDs: thạch anh, thủy tinh hay nhựa, hai mặt hay bốn mặt trong" (trước là "Chọn cuvet cho phép đo quang CQDs") và "Hàm lượng CQDs theo khối lượng khô: khác gì chất rắn tổng và cách quy đổi ppm, mg/mL" (trước là "Khối lượng mẫu CQDs khác gì lượng chất rắn trong mẫu?"). Mỗi bản 990–1.490 chữ, 5 mục, nguồn gồm báo cáo IUPAC (Resch-Genger & DeRose 2010), NISTIR 7458, US EPA Method 1684, sổ tay Molecular Probes, tài liệu kỹ thuật Edinburgh Instruments và bài báo có DOI (Friedrichs 2017, Fonin 2014, Essner 2018, Ullal 2024); thông số HiDots™ lấy từ `content/products.json`. Nguồn chung cũ được thay bằng tài liệu sát nội dung từng bài.
+- Gộp "Chọn LED hay phổ kế khi thử CQDs lần đầu?" vào bài bộ lọc quang. Các bài màu dưới đèn UV và mua CQDs cập nhật tên bài mà chúng nhắc tới.
+
 ## 2026-12-09 — tối ưu ba bài dữ liệu đo huỳnh quang CQDs, gộp năm chủ đề mỏng
 
 - Viết lại song ngữ "Huỳnh quang CQDs đến từ đâu? Lõi carbon, trạng thái bề mặt, phân tử phát quang và cách tách phân đoạn" (trước là "Tín hiệu huỳnh quang CQDs có thể đến từ đâu?"), "Chọn mẫu trắng khi đo huỳnh quang CQDs: trừ nền, tán xạ Rayleigh và đỉnh Raman của nước" và "Lưu dữ liệu phổ CQDs: cần giữ gì để đối chiếu và chia sẻ được" (trước là "Nên lưu dữ liệu phổ nào khi thử CQDs?"). Mỗi bản 860–1.350 chữ, 5 mục, nguồn gồm bài báo có DOI (Essner 2018, Hinterberger 2019, Otten 2022, Song 2015, Garg 2026, Xiong 2026, Lawaetz & Stedmon 2009, Murphy 2010, Murphy 2011, Wilkinson 2016, Faria 2018, McDonald & Wilks 1988), báo cáo IUPAC và ICH Q2(R2); thông số HiDots™ lấy từ `content/products.json`.
