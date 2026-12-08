@@ -29,6 +29,8 @@ Website B2B của Công ty TNHH CNSH HIGEN tại [nanohigen.com](https://nanohig
 
 Trong `body`, đoạn bắt đầu bằng `## ` được dựng thành tiêu đề mục (H2) của bài.
 
+Gộp chủ đề: thêm `mergedInto` (translationKey của bài chính) vào cả bản Việt và Anh của chủ đề bị gộp. Trang cũ vẫn tồn tại để không gãy liên kết, nhưng có `noindex`, canonical trỏ về bài chính, chỉ còn câu dẫn sang bài chính và bị loại khỏi thư viện, sitemap, danh sách liên quan.
+
 ## Trang sản phẩm
 
 `content/products.json` chứa nội dung công khai đã duyệt của ba nguyên liệu, gồm bản Việt và Anh. Bản dựng tạo `/san-pham/`, `/en/materials/` và một trang cho mỗi nguyên liệu. Chỉ đưa vào tệp này thông số chủ sở hữu đã duyệt công khai.

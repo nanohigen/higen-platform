@@ -68,6 +68,7 @@ function prepare(records) {
     assert.ok(hasText(a.title) && hasText(a.summary), "Missing title or summary for " + path);
     if (a.description !== undefined) assert.ok(hasText(a.description) && a.description.length <= 155, "Invalid SEO description for " + path);
     if (a.updated !== undefined) assert.ok(typeof a.updated === "string" && /^\d{4}-\d{2}-\d{2}$/.test(a.updated) && a.updated >= a.date, "Invalid update date for " + path);
+    if (a.mergedInto !== undefined) assert.ok(typeof a.mergedInto === "string" && slug.test(a.mergedInto) && a.mergedInto !== a.translationKey, "Invalid mergedInto for " + path);
     if (a.relatedId !== undefined) assert.ok(typeof a.relatedId === "string" && slug.test(a.relatedId) && a.relatedId !== a.id, "Invalid related article for " + path);
     assert.ok(Array.isArray(a.body) && a.body.length && a.body.every(hasText), "Missing article body for " + path);
     assert.ok(Array.isArray(a.sources) && (a.category !== "research" || a.sources.length), "Missing references for " + path);
@@ -87,6 +88,11 @@ function prepare(records) {
     assert.ok(partner, "Missing Vietnamese or English version for " + a.translationKey);
     assert.equal(partner.series, a.series, "Mismatched series for " + a.translationKey);
     if (a.relatedId !== undefined) assert.ok(paths.has(hubs[a.lang] + a.relatedId + "/"), "Missing related article for " + a.id);
+    if (a.mergedInto !== undefined) {
+      const target = translations.get(a.lang + "/" + a.mergedInto);
+      assert.ok(target && target.mergedInto === undefined, "mergedInto must point to a live article for " + a.id);
+      assert.equal(partner.mergedInto, a.mergedInto, "Both language versions must merge into the same topic: " + a.translationKey);
+    }
   }
   return articles.sort((a, b) => b.date.localeCompare(a.date) || a.id.localeCompare(b.id));
 }
@@ -108,7 +114,7 @@ function contactLinks(lang, mobile = false) {
     ${vi ? zalo + phone + whatsApp : whatsApp + phone + zalo}</div>`;
 }
 
-function layout({ lang, path, title, summary, links, intro, body, article, schema = [], type: pageType }) {
+function layout({ lang, path, title, summary, links, intro, body, article, schema = [], type: pageType, canonical, noindex = false }) {
   const t = copy[lang];
   const other = otherLang(lang);
   const switchPath = links[other];
@@ -124,8 +130,8 @@ function layout({ lang, path, title, summary, links, intro, body, article, schem
   <meta name="theme-color" content="#103632">
   <title>${escape(title)} | HIGEN Nano Materials</title>
   <meta name="description" content="${escape(summary)}">
-  <link rel="canonical" href="${origin}${path}">
-${alternates}
+  <link rel="canonical" href="${origin}${canonical ?? path}">
+${noindex ? '  <meta name="robots" content="noindex, follow">' : alternates}
   <meta property="og:type" content="${type}">
 ${article ? `<meta property="article:published_time" content="${article.date}">` : ""}
   <meta property="og:locale" content="${t.locale}">
@@ -158,7 +164,7 @@ ${schema.length ? jsonLd({ "@context": "https://schema.org", "@graph": [organiza
 function indexPage(lang, articles) {
   const t = copy[lang];
   const groups = Object.entries(seriesNames).map(([id, entry]) => ({
-    id, name: entry[lang], entries: articles.filter(a => a.lang === lang && a.series === id)
+    id, name: entry[lang], entries: articles.filter(a => a.lang === lang && a.series === id && !a.mergedInto)
   })).filter(group => group.entries.length);
   const intro = `<div class="editorial-intro"><div class="wrap"><p class="eyebrow">${t.name}</p>
     <h1>${t.title}</h1><p class="article-lead">${t.intro}</p></div></div>`;
@@ -229,7 +235,7 @@ function productPage(product, lang, articles) {
   const threeCols = p.specHead[2] !== "";
   const table = `<table class="spec-table"><thead><tr><th scope="col">${p.specHead[0]}</th><th scope="col">${p.specHead[1]}</th>${threeCols ? `<th scope="col">${p.specHead[2]}</th>` : ""}</tr></thead>
     <tbody>${p.specs.map(([k, v, m]) => `<tr><th scope="row">${escape(k)}</th><td>${escape(v)}</td>${threeCols ? `<td>${escape(m)}</td>` : ""}</tr>`).join("")}</tbody></table>`;
-  const reading = articles.filter(a => a.lang === lang && a.series === product.key).slice(0, 8);
+  const reading = articles.filter(a => a.lang === lang && a.series === product.key && !a.mergedInto).slice(0, 8);
   const intro = `<header class="editorial-intro"><div class="wrap"><p class="eyebrow">${c.hub}</p>
     <h1>${escape(p.name)}</h1><p class="article-lead">${escape(p.lead)}</p>
     <p><a class="button button-lime" href="${mailto(lang, product)}">${c.request} <span aria-hidden="true">↗</span></a></p></div></header>`;
@@ -260,6 +266,17 @@ function productIndex(lang) {
   return layout({ lang, path: productHubs[lang], title: c.hubTitle, summary: c.hubIntro, links: productHubs, intro, body, schema });
 }
 
+function mergedPage(a, target, translation) {
+  const t = copy[a.lang], vi = a.lang === "vi";
+  const path = articlePath(a), targetPath = articlePath(target);
+  const intro = `<header class="editorial-intro"><div class="wrap"><p class="eyebrow">${seriesNames[a.series][a.lang]}</p>
+    <h1>${escape(a.title)}</h1><p class="article-lead">${vi ? "Nội dung này đã được gộp vào một bài đầy đủ hơn." : "This topic has been merged into a more complete article."}</p></div></header>`;
+  const body = `<div class="reading"><p>${escape(a.summary)}</p>
+    <p><a class="text-link" href="${targetPath}">${vi ? "Đọc bài: " : "Read: "}${escape(target.title)} →</a></p>
+    <a class="text-link" href="${hubs[a.lang]}">← ${t.name}</a></div>`;
+  return layout({ lang: a.lang, path, title: a.title, summary: a.summary, links: { [a.lang]: path, [translation.lang]: articlePath(translation) }, intro, body, canonical: targetPath, noindex: true });
+}
+
 export function renderPublications(records, products = []) {
   productList = products;
   const articles = prepare(records);
@@ -268,7 +285,8 @@ export function renderPublications(records, products = []) {
   const articleLookup = new Map(articles.map(a => [a.lang + "/" + a.id, a]));
   for (const a of articles) {
     const partner = translations.get(otherLang(a.lang) + "/" + a.translationKey);
-    const group = articles.filter(candidate => candidate.lang === a.lang && candidate.series === a.series);
+    if (a.mergedInto) { pages.set(articlePath(a), mergedPage(a, translations.get(a.lang + "/" + a.mergedInto), partner)); continue; }
+    const group = articles.filter(candidate => candidate.lang === a.lang && candidate.series === a.series && !candidate.mergedInto);
     const index = group.indexOf(a);
     const selected = articleLookup.get(a.lang + "/" + a.relatedId);
     const next = [...group.slice(index + 1), ...group.slice(0, index)].filter(candidate => candidate !== selected);
@@ -283,7 +301,8 @@ export function renderPublications(records, products = []) {
   const modified = new Map([["/", newest], ...Object.values(hubs).map(path => [path, newest]), ...Object.values(productHubs).map(path => [path, newest])]);
   for (const a of articles) modified.set(articlePath(a), a.updated ?? a.date);
   for (const product of products) for (const lang of Object.keys(productHubs)) modified.set(productPath(product, lang), product.updated);
-  const urls = ["/", ...pages.keys()].map(path => `  <url><loc>${origin}${path}</loc><lastmod>${modified.get(path) ?? newest}</lastmod></url>`);
+  const merged = new Set(articles.filter(a => a.mergedInto).map(articlePath));
+  const urls = ["/", ...[...pages.keys()].filter(path => !merged.has(path))].map(path => `  <url><loc>${origin}${path}</loc><lastmod>${modified.get(path) ?? newest}</lastmod></url>`);
   const sitemap = `<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n${urls.join("\n")}\n</urlset>\n`;
   return { pages, sitemap };
 }

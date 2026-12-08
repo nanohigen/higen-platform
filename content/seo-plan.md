@@ -48,7 +48,11 @@
 
 ## Hàng đợi tối ưu bài cũ
 
-Mỗi lần chạy tối ưu **3 chủ đề** đầu tiên chưa đánh dấu `[x]`, theo thứ tự. Viết lại cả bản Việt và Anh: giữ `id`, `translationKey`, `series`, `date`; cập nhật `title` (thêm từ khóa nếu cần), `summary`, `description`, `body`, `sources`; thêm `updated` là ngày chạy. Nếu hai chủ đề trùng ý định tìm kiếm, gộp nội dung vào bài mạnh hơn và giữ bài kia ngắn gọn, có câu dẫn sang bài chính.
+Tác vụ chạy **mỗi giờ**. Mỗi lần tối ưu **3 chủ đề** đầu tiên còn `[ ]`, theo thứ tự.
+
+Quy trình nhận việc để các lần chạy không đụng nhau: ngay sau khi clone, đổi 3 chủ đề đã chọn thành `[~]`, commit "Claim topics …" và đẩy lên `main` trước khi viết. Bỏ qua chủ đề đang `[~]`. Khi đăng xong đổi thành `[x]`; nếu một `[~]` đã quá 3 giờ chưa xong, coi như bị bỏ dở và được nhận lại. Trước khi đẩy kết quả, chạy `git pull --rebase` lên `main` mới nhất.
+
+Gộp: trước khi viết, xem cả bảng để tìm chủ đề cùng ý định tìm kiếm với chủ đề đang làm. Gộp nội dung hữu ích của chúng vào bài đang tối ưu, thêm `mergedInto` (translationKey bài chính) cho cả hai bản ngôn ngữ của chủ đề bị gộp và đánh dấu chủ đề đó `[x] gộp vào …`. Một lần gộp có thể tính là một trong 3 chủ đề. Viết lại cả bản Việt và Anh: giữ `id`, `translationKey`, `series`, `date`; cập nhật `title` (thêm từ khóa nếu cần), `summary`, `description`, `body`, `sources`; thêm `updated` là ngày chạy. Nếu hai chủ đề trùng ý định tìm kiếm, gộp nội dung vào bài mạnh hơn và giữ bài kia ngắn gọn, có câu dẫn sang bài chính.
 
 | Trạng thái | translationKey | Tiêu đề hiện tại |
 | --- | --- | --- |

@@ -1,5 +1,10 @@
 # Changelog
 
+## 2026-12-08 — hỗ trợ gộp chủ đề
+
+- Trường `mergedInto` cho bài bị gộp: trang giữ nguyên URL, có noindex và canonical về bài chính, bị loại khỏi thư viện, sitemap và danh sách liên quan.
+- Hàng đợi tối ưu chạy mỗi giờ với bước nhận việc `[~]` để tránh trùng lặp giữa các lần chạy.
+
 ## 2026-12-08 — bắt đầu tối ưu bài cũ
 
 - Viết lại cặp bài "Nano Silver 15.000 ppm nghĩa là gì?": giải thích cơ sở mg/kg và mg/L, quy đổi bằng khối lượng riêng, bạc tổng và kích thước hạt, pha loãng và checklist so sánh báo giá.
