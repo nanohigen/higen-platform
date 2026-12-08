@@ -86,9 +86,9 @@ Gộp: trước khi viết, xem cả bảng để tìm chủ đề cùng ý đ�
 | [x] | cqd-inner | Hiệu ứng lọc trong (inner filter) khi đo huỳnh quang CQDs: nhận biết, pha loãng và hiệu chỉnh |
 | [x] | cqd-photo | Độ bền quang của CQDs: đánh giá photobleaching thế nào cho so sánh được |
 | [x] | cqd-bright | So sánh độ sáng CQDs: hấp thụ, hiệu suất lượng tử và điều kiện đo |
-| [ ] | cqd-fractions | Tín hiệu huỳnh quang CQDs có thể đến từ đâu? |
-| [ ] | cqd-blank | Chọn mẫu trắng khi đo huỳnh quang CQDs |
-| [ ] | cqd-export | Nên lưu dữ liệu phổ nào khi thử CQDs? |
+| [~] | cqd-fractions | Tín hiệu huỳnh quang CQDs có thể đến từ đâu? |
+| [~] | cqd-blank | Chọn mẫu trắng khi đo huỳnh quang CQDs |
+| [~] | cqd-export | Nên lưu dữ liệu phổ nào khi thử CQDs? |
 | [x] gộp vào cqd-library-carbon-quantum-dots-nguyen-lieu-rd | cqd-request | Yêu cầu mẫu CQDs cho thử nghiệm quang học |
 | [x] gộp vào cqd-size | cqd-library-cqds-anh-hrtem-va-van-mang | Đọc vân mạng trong ảnh HRTEM của chấm carbon |
 | [x] gộp vào cqd-inner | cqd-library-cqds-anh-huong-nong-do-den-do-thuan | Kiểm tra độ tuyến tính của tín hiệu CQDs theo nồng độ |
