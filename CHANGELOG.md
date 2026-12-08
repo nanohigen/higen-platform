@@ -1,4 +1,17 @@
 # Changelog
+
+## 2026-12-08 — v1.1, phát hành tại nanohigen.com
+
+- Kết nối tên miền gốc với Worker production. Cloudflare Workers Builds triển khai từ nhánh `main` của GitHub.
+- Hoàn thiện trang chủ tiếng Việt với ba nguyên liệu, hàm lượng danh định của Nano Silver và Nano Berberin, yêu cầu hồ sơ theo sản phẩm và mục tra cứu TDS, SDS, CoA. Thư viện hiển thị bộ lọc khi có bài công khai.
+- Sửa hình minh họa tràn khỏi thẻ sản phẩm. Kiểm tra trên tên miền chính ở 320, 390, 768 và 1440 px, cả ba ảnh nằm trong khung và trang không tràn ngang.
+- Xác nhận HTTP 301 đến HTTPS, trang chủ 200 và trang lỗi 404. Đã thử các liên kết điều hướng, thông tin liên hệ và cách quay về trang chủ từ 404.
+- Tắt chèn mã đo hiệu năng trình duyệt (RUM) cho tên miền để khắc phục lỗi console của trang công khai.
+- Cấu hình lệnh kiểm tra `node scripts/check.mjs` trước `npx wrangler deploy`. Bộ kiểm tra đối chiếu tên và hàm lượng danh định theo từng thẻ. Workers Builds bỏ qua các thay đổi chỉ liên quan đến `TASKS.md` và `CHANGELOG.md`.
+- Trong lần đo ngày 08/12, PageSpeed Insights đạt 100 ở cả bốn mục hiệu năng, khả năng tiếp cận, thực hành tốt và SEO trên hai cấu hình. [Báo cáo điện thoại](https://pagespeed.web.dev/analysis/https-nanohigen-com/2wq8g09shdr93bgk8y679h?form_factor=mobile) · [Báo cáo máy tính](https://pagespeed.web.dev/analysis/https-nanohigen-com/2wq8g09shdr93bgk8y679h?form_factor=desktop).
+
+Mã giao diện được nghiệm thu trong các commit `ccd5a2e` và `bb922ba`. Kế hoạch tiếp theo nằm trong `TASKS.md`.
+
 ## 2026-12-08 — v1.0
 - Khởi tạo website công khai HIGEN với ba sản phẩm.
 - Giao diện responsive, minh họa vector khái niệm.

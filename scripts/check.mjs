@@ -12,14 +12,28 @@ assert.equal(config.assets.not_found_handling, "404-page");
 assert.ok(config.routes.some(route => route.pattern === "nanohigen.com" && route.custom_domain));
 assert.ok(html.includes('lang="vi"'));
 assert.ok(html.includes('<link rel="canonical" href="https://nanohigen.com/">'));
-assert.equal((html.match(/<article class="product"/g) || []).length, 3, "Expected three product cards");
+const catalog = new Map([
+  ["nano-silver", ["Nano Silver", "15.000 ppm"]],
+  ["nano-berberin", ["Nano Berberin", "10.000 ppm"]],
+  ["cqds", ["Carbon Quantum Dots", "CQDs"]],
+]);
+const productCards = [...html.matchAll(/<article class="product" id="([^"]+)">([\s\S]*?)<\/article>/g)];
+assert.equal(productCards.length, catalog.size, "Expected three public product cards");
+for (const [, id, card] of productCards) {
+  assert.ok(catalog.has(id), "Unexpected or duplicate product: " + id);
+  const [name, label] = catalog.get(id);
+  assert.ok(card.includes("<h3>" + name + "</h3>"), "Incorrect product name: " + id);
+  const spec = card.match(/<p class="spec">([\s\S]*?)<\/p>/);
+  assert.equal(spec?.[1].replace(/<[^>]+>/g, "").trim(), label, "Incorrect catalog label: " + id);
+  assert.ok(card.includes('href="mailto:'), "Missing contact link: " + id);
+  catalog.delete(id);
+}
 const notFound = read("public/404.html");
 for (const page of [html, notFound]) {
   for (const [, path] of page.matchAll(/(?:href|src)="(\/(?!\/)[^"#?]+)"/g)) {
     assert.ok(existsSync(new URL("../public" + path, import.meta.url)), "Missing public file: " + path);
   }
 }
-for (const name of ["Nano Silver", "Nano Berberin", "Carbon Quantum Dots"]) assert.ok(html.includes(name), "Missing product: " + name);
 const ids = new Set([...html.matchAll(/\bid="([^"]+)"/g)].map(m => m[1]));
 for (const [, id] of html.matchAll(/href="#([^"]+)"/g)) assert.ok(ids.has(id), "Broken anchor: " + id);
 assert.ok(html.includes('src="/articles.js"'));
