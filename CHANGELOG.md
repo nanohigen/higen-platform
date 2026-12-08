@@ -1,5 +1,10 @@
 # Changelog
 
+## 2026-12-09 — tối ưu ba bài đo quang và kích thước CQDs, gộp năm chủ đề mỏng
+
+- Viết lại song ngữ "Phổ kích thích và phổ phát xạ của CQDs khác nhau thế nào? Cách đọc và khi nào dùng EEM", "Màu huỳnh quang CQDs dưới đèn UV: đọc màu, chụp ảnh và tránh nhầm phản xạ" và "Kích thước chấm lượng tử carbon: đọc DLS, TEM, AFM và HRTEM thế nào?". Mỗi bản 1.130–1.500 chữ, 5 mục, nguồn gồm báo cáo IUPAC, OECD TG 125, ISO 22412:2025, NIST RM 8017 và bài báo có DOI (Liu 2020, Xiong 2026, Essner 2018, Murphy 2010, Lawaetz & Stedmon 2009); thông số HiDots™ lấy từ `content/products.json`.
+- Gộp "Bản đồ kích thích–phát xạ EEM dùng khi nào với CQDs?" vào bài phổ; "Chụp ảnh mẫu CQDs dưới UV sao cho so sánh được" và "Phân biệt huỳnh quang CQDs với ánh sáng phản xạ" vào bài màu dưới UV; "AFM và TEM bổ sung gì khi đặc trưng CQDs?" và "Đọc vân mạng trong ảnh HRTEM của chấm carbon" vào bài kích thước. Các bài nano bạc phổ UV-Vis, CQDs là gì và mua CQDs cập nhật tên bài mà chúng nhắc tới.
+
 ## 2026-12-09 — tối ưu ba bài CQDs, gộp ba chủ đề mỏng
 
 - Viết lại song ngữ "Chấm lượng tử carbon (CQDs) là gì? Khác carbon dots và GQDs thế nào", "Mua carbon quantum dots HiDots™ làm nguyên liệu R&D: cần kiểm tra gì?" (trước là "Carbon Quantum Dots cho R&D và lựa chọn nguyên liệu") và "Hiệu suất lượng tử huỳnh quang (QY) của CQDs là gì và đo thế nào?". Mỗi bản 1.110–1.490 chữ, 6 mục, nguồn là hai báo cáo kỹ thuật IUPAC, OECD TG 125, ISO 22412:2025 và bài báo có DOI; thông số HiDots™ lấy từ `content/products.json`.

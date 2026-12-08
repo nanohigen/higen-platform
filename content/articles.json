@@ -386,7 +386,7 @@
       "## Ảnh chụp và quan sát bằng mắt",
       "Màu nhìn bằng mắt hay trên ảnh phụ thuộc ánh sáng, độ dày lớp dung dịch, nền phía sau và chế độ cân bằng trắng tự động của máy ảnh. Một mẫu có thể trông đậm hơn chỉ vì đựng trong chai rộng hơn. Nếu dùng ảnh để theo dõi thay đổi, giữ cùng loại chai, cùng khoảng cách đèn, cùng phơi sáng và nền ảnh cho mọi mẫu, thêm một thẻ xám trung tính để nhận ra sai lệch màu của máy, và lưu ảnh gốc kèm mã mẫu, thời điểm chụp. Ảnh là bằng chứng quan sát; quyết định chấp nhận lô vẫn dựa vào phép đo.",
       "## Khi nào cần phép đo khác",
-      "Câu hỏi về bạc tổng cần phép đo nguyên tố như ICP. Câu hỏi về kích thước cần phương pháp đo kích thước như DLS, TEM hoặc các phương pháp khác trong Hướng dẫn thử nghiệm số 125 của OECD. Câu hỏi về phần bạc hòa tan cần bước tách hoặc kỹ thuật chuyên biệt, như trình bày trong bài “Nano bạc và ion bạc Ag⁺ khác nhau thế nào? Cách phân biệt và đo”. Với chấm lượng tử carbon HiDots™, tính chất cần quan sát là huỳnh quang dưới đèn UV chứ không phải màu hấp thụ; bài “Màu huỳnh quang của CQDs dưới đèn UV” trình bày cách đọc."
+      "Câu hỏi về bạc tổng cần phép đo nguyên tố như ICP. Câu hỏi về kích thước cần phương pháp đo kích thước như DLS, TEM hoặc các phương pháp khác trong Hướng dẫn thử nghiệm số 125 của OECD. Câu hỏi về phần bạc hòa tan cần bước tách hoặc kỹ thuật chuyên biệt, như trình bày trong bài “Nano bạc và ion bạc Ag⁺ khác nhau thế nào? Cách phân biệt và đo”. Với chấm lượng tử carbon HiDots™, tính chất cần quan sát là huỳnh quang dưới đèn UV chứ không phải màu hấp thụ; bài “Màu huỳnh quang CQDs dưới đèn UV: đọc màu, chụp ảnh và tránh nhầm phản xạ” trình bày cách đọc."
     ],
     "sources": [
       {
@@ -450,7 +450,7 @@
       "## Photographs and visual checks",
       "Colour seen by eye or in a photograph depends on lighting, the thickness of liquid, the background and the camera's automatic white balance. One sample can look darker simply because it sits in a wider bottle. If you use photographs to track change, keep the same container, lamp distance, exposure and background for every sample, add a neutral grey card to reveal camera colour shifts, and save the original image with the sample ID and time. Photographs are observations; lot acceptance still rests on measurements.",
       "## When you need another measurement",
-      "Questions about total silver need an elemental assay such as ICP. Questions about size need a sizing method such as DLS, TEM or the other methods in OECD Test Guideline No. 125. Questions about the dissolved fraction need a separation step or a dedicated technique, as described in “Silver nanoparticles vs silver ions: how they differ and how to measure them”. For HiDots™ carbon quantum dots, the property to observe is fluorescence under UV rather than absorption colour; “Interpreting carbon dot fluorescence colour under UV” explains how to read it."
+      "Questions about total silver need an elemental assay such as ICP. Questions about size need a sizing method such as DLS, TEM or the other methods in OECD Test Guideline No. 125. Questions about the dissolved fraction need a separation step or a dedicated technique, as described in “Silver nanoparticles vs silver ions: how they differ and how to measure them”. For HiDots™ carbon quantum dots, the property to observe is fluorescence under UV rather than absorption colour; “Carbon dot fluorescence colour under UV: reading it, photographing it and ruling out reflection” explains how to read it."
     ],
     "sources": [
       {
@@ -1324,7 +1324,7 @@
       "Chấm lượng tử carbon (carbon quantum dots, CQDs) là những hạt nano carbon gần hình cầu, kích thước dưới 20 nm, gồm lõi carbon và lớp bề mặt mang nhiều nhóm chức; phát huỳnh quang là tính chất nội tại của chúng. Trong tài liệu khoa học, CQDs là một lớp của họ carbon dots (CDs), bên cạnh graphene quantum dots (GQDs), carbon nanodots (CNDs) và carbonized polymer dots (CPDs); các lớp khác nhau ở cấu trúc lõi và cơ chế phát quang. Bài này tóm tắt định nghĩa, phân loại, nguồn gốc huỳnh quang và ứng dụng.",
       "## Kích thước, cấu tạo và tính chất quang",
       "Liu và cộng sự (2020) định nghĩa carbon dots là vật liệu carbon gần như không chiều (quasi-0D) với kích thước dưới 20 nm. Xia và cộng sự (2019) mô tả khung carbon lai hóa sp²/sp³ mang nhiều nhóm chức hoặc chuỗi polymer; các nhóm carboxyl, hydroxyl và amin giúp hạt tan rất tốt trong nước. Tùy mức carbon hóa, lõi có thể có mạng tinh thể graphit hoặc ở dạng vô định hình. Theo Xiong và cộng sự (2026), đường kính hạt thường dưới 10 nm.",
-      "Không có một “kích thước” chung cho mọi phép đo: TEM và AFM ghi hình hạt đã làm khô trên đế, còn tán xạ ánh sáng động (DLS) cho kích thước thủy động trong chất lỏng. Hướng dẫn thử nghiệm số 125 của OECD (2023) cho vật liệu nano 1 – 1.000 nm liệt kê cả AFM, TEM, SEM và DLS; xem bài “Đọc dữ liệu kích thước chấm lượng tử carbon”.",
+      "Không có một “kích thước” chung cho mọi phép đo: TEM và AFM ghi hình hạt đã làm khô trên đế, còn tán xạ ánh sáng động (DLS) cho kích thước thủy động trong chất lỏng. Hướng dẫn thử nghiệm số 125 của OECD (2023) cho vật liệu nano 1 – 1.000 nm liệt kê cả AFM, TEM, SEM và DLS; xem bài “Kích thước chấm lượng tử carbon: đọc DLS, TEM, AFM và HRTEM thế nào?”.",
       "## Từ phát hiện tình cờ năm 2004 đến QY 80 %",
       "Năm 2004, khi tinh chế ống nano carbon đơn vách bằng điện di, Xu và cộng sự tách được một tạp chất là các hạt carbon phát huỳnh quang, được xem là lần đầu carbon dots được ghi nhận. Năm 2006, nhóm của Sun đặt tên “carbon dots” cho hạt carbon nano tạo bằng bốc bay laser bia carbon. Sau khi thụ động hóa bề mặt, chúng phát quang mạnh cả trong dung dịch lẫn trạng thái rắn, bền với tẩy quang và không nhấp nháy, nhưng hiệu suất lượng tử (QY) chỉ khoảng 10 % (Liu và cộng sự, 2020).",
       "Năm 2013, Zhu, Yang và cộng sự thủy nhiệt một bước axit citric với ethylenediamine, thu được carbon dots dạng giống polymer có QY khoảng 80 %. Theo Liu và cộng sự, QY 99 % đã được báo cáo cho CPDs trong dung dịch, và nhìn chung hướng tổng hợp “từ trên xuống” cho QY thấp hơn hướng “từ dưới lên”. Đó là mẫu nghiên cứu; bài “Hiệu suất lượng tử huỳnh quang (QY) của CQDs là gì và đo thế nào?” giải thích vì sao các con số QY khó so trực tiếp.",
@@ -1334,7 +1334,7 @@
       "Ranh giới không cứng nhắc: Liu và cộng sự chỉ dùng ba lớp GQDs, CQDs và CPDs, liên hệ với nhau qua số lớp graphene và mức carbon hóa. Tên trên nhãn, kể cả “Carbon Quantum Dots”, không thay được dữ liệu đặc trưng; khi so hai nguyên liệu, hãy so ảnh TEM, phổ hấp thụ và phát xạ đo cùng điều kiện.",
       "## Huỳnh quang của CQDs đến từ đâu?",
       "Cơ chế phát quang vẫn đang được tranh luận. Bốn cơ chế được chấp nhận rộng rãi là phát quang từ lõi carbon có miền liên hợp π với hiệu ứng giam giữ lượng tử, từ trạng thái bề mặt, từ trạng thái phân tử giống chất phát quang hữu cơ, và hiệu ứng tăng cường phát xạ do liên kết ngang (Xia và cộng sự, 2019). Xiong và cộng sự (2026) lưu ý các cơ chế thường cùng tồn tại trong một hệ, và phát xạ thay đổi theo kích thước chưa đủ để chứng minh hiệu ứng giam giữ lượng tử.",
-      "Nhiều carbon dots có phát xạ phụ thuộc bước sóng kích thích: đỉnh phát xạ dịch về phía bước sóng dài khi tăng bước sóng kích thích (Liu và cộng sự, 2020). Theo Xiong và cộng sự, kiểu phát xạ này thường gắn với trạng thái bề mặt, còn phát xạ không phụ thuộc bước sóng kích thích gợi ý chất phát quang phân tử. Vì vậy đỉnh phát xạ chỉ có ý nghĩa khi đi kèm bước sóng kích thích; xem bài “Phổ kích thích và phổ phát xạ CQDs khác nhau thế nào?”.",
+      "Nhiều carbon dots có phát xạ phụ thuộc bước sóng kích thích: đỉnh phát xạ dịch về phía bước sóng dài khi tăng bước sóng kích thích (Liu và cộng sự, 2020). Theo Xiong và cộng sự, kiểu phát xạ này thường gắn với trạng thái bề mặt, còn phát xạ không phụ thuộc bước sóng kích thích gợi ý chất phát quang phân tử. Vì vậy đỉnh phát xạ chỉ có ý nghĩa khi đi kèm bước sóng kích thích; xem bài “Phổ kích thích và phổ phát xạ của CQDs khác nhau thế nào? Cách đọc và khi nào dùng EEM”.",
       "Cần thận trọng nhất với tạp chất phát quang. Essner và cộng sự (2018) tổng hợp carbon dots từ axit citric với urê hoặc ethylenediamine, tinh sạch bằng thẩm tích hoặc siêu lọc, và thấy chất phát quang phân tử sinh ra khi tổng hợp đóng góp phần lớn tín hiệu huỳnh quang; nhóm tác giả kết luận phải loại bỏ triệt để các sản phẩm phụ này thì kết quả mới tin cậy. Bài “Tín hiệu huỳnh quang CQDs có thể đến từ đâu?” bàn cách kiểm tra.",
       "## Ứng dụng đang được nghiên cứu, kể cả nông nghiệp",
       "Liu và cộng sự (2020) chia ứng dụng thành ba nhóm: quang học (cảm biến, mã hóa thông tin, chống hàng giả), năng lượng (xúc tác, đèn LED, quang điện, lưu trữ năng lượng) và y sinh, chẳng hạn chụp ảnh sinh học. So với chấm lượng tử truyền thống chứa cadmium hoặc chì, các tổng quan mô tả carbon dots bền quang hơn, rẻ hơn và độc tính thấp hơn, nhưng cũng nhấn mạnh cần nghiên cứu thêm về độc tính trên mô hình động vật.",
@@ -1399,7 +1399,7 @@
       "Carbon quantum dots (CQDs) are quasi-spherical carbon nanoparticles smaller than 20 nm, built from a carbon core and a surface rich in functional groups, and fluorescence is one of their intrinsic properties. In the scientific literature, CQDs are one class within the wider carbon dot (CD) family, alongside graphene quantum dots (GQDs), carbon nanodots (CNDs) and carbonized polymer dots (CPDs); the classes differ in core structure and emission mechanism. This article summarises the definition, the classes, the origin of the fluorescence and the applications under research.",
       "## Size, structure and optical behaviour",
       "Liu et al. (2020) define carbon dots as quasi-zero-dimensional carbon-based materials smaller than 20 nm. Xia et al. (2019) describe an sp²/sp³ carbon skeleton carrying abundant functional groups or polymer chains; carboxyl, hydroxyl and amine groups give excellent water solubility. Depending on the degree of carbonisation, the core can be graphitic or amorphous. According to Xiong et al. (2026), diameters are typically below 10 nm.",
-      "No single “size” fits every measurement: TEM and AFM image particles dried on a substrate, whereas dynamic light scattering (DLS) reports the hydrodynamic size in liquid. OECD Test Guideline No. 125 (2023) covers 1 – 1,000 nm and includes AFM, TEM, SEM and DLS; see “Interpreting carbon dot particle size measurements”.",
+      "No single “size” fits every measurement: TEM and AFM image particles dried on a substrate, whereas dynamic light scattering (DLS) reports the hydrodynamic size in liquid. OECD Test Guideline No. 125 (2023) covers 1 – 1,000 nm and includes AFM, TEM, SEM and DLS; see “Carbon quantum dot size: how to read DLS, TEM, AFM and HRTEM data”.",
       "## From a chance discovery in 2004 to 80 % quantum yield",
       "In 2004, Xu et al. purified arc-synthesised single-walled carbon nanotubes by electrophoresis and isolated an impurity of fluorescent carbon particles, regarded as the first report of carbon dots. In 2006, Sun's group named laser-ablated nanoscale carbon particles “carbon dots”. After surface passivation they were strongly photoluminescent in solution and in the solid state, resisted photobleaching and did not blink, but their quantum yield (QY) was only about 10 % (Liu et al., 2020).",
       "In 2013, Zhu, Yang and co-workers heated citric acid with ethylenediamine in a one-step hydrothermal reaction and obtained polymer-like carbon dots with a QY of about 80 %. Liu et al. note that a QY of 99 % has been reported for CPDs in solution and that, broadly, top-down routes give lower QY than bottom-up routes. These are research samples; “Carbon dot quantum yield (PLQY): what it means and how to measure it” explains why QY figures are hard to compare.",
@@ -1409,7 +1409,7 @@
       "The boundaries are not rigid: Liu et al. use only three classes (GQDs, CQDs and CPDs), linked through the number of graphene layers and the degree of carbonisation. A label, including “Carbon Quantum Dots”, cannot replace characterisation data; when comparing two materials, compare TEM images and absorption and emission spectra measured under the same conditions.",
       "## Where does CQD fluorescence come from?",
       "The emission mechanism is still debated. Four mechanisms are widely accepted: carbon-core emission from conjugated π-domains with quantum confinement, surface-state emission, molecular-state emission from structures resembling organic fluorophores, and crosslink-enhanced emission (Xia et al., 2019). Xiong et al. (2026) stress that these mechanisms often coexist in one system and that size-dependent emission alone does not prove quantum confinement.",
-      "Many carbon dots show excitation-dependent emission: the peak shifts to longer wavelengths as the excitation wavelength increases (Liu et al., 2020). According to Xiong et al., this behaviour is often associated with surface states, while excitation-independent emission suggests molecular fluorophores. An emission peak therefore only means something together with its excitation wavelength; see “Excitation versus emission spectra for carbon dots”.",
+      "Many carbon dots show excitation-dependent emission: the peak shifts to longer wavelengths as the excitation wavelength increases (Liu et al., 2020). According to Xiong et al., this behaviour is often associated with surface states, while excitation-independent emission suggests molecular fluorophores. An emission peak therefore only means something together with its excitation wavelength; see “Excitation vs emission spectra of carbon dots: how to read them and when to use an EEM”.",
       "The biggest pitfall is fluorescent impurities. Essner et al. (2018) made carbon dots from citric acid with urea or ethylenediamine, purified them by dialysis or ultrafiltration and found that molecular fluorophores formed during synthesis contributed a majority of the emission; they conclude that such by-products must be rigorously removed to obtain reliable results. “Where can fluorescence in a carbon dot sample come from?” discusses how to check.",
       "## Applications under research, including agriculture",
       "Liu et al. (2020) group applications into optical uses (sensors, information encryption, anti-counterfeiting), energy (catalysis, light-emitting diodes, photovoltaics, energy storage) and biomedicine, such as bioimaging. Compared with conventional quantum dots containing cadmium or lead, reviews describe carbon dots as more photostable, cheaper and less toxic, while stressing that more toxicity research in animal models is needed.",
@@ -1468,23 +1468,50 @@
     "series": "cqd",
     "category": "research",
     "date": "2026-12-08",
-    "title": "Màu huỳnh quang của CQDs dưới đèn UV",
-    "summary": "Cách dùng ảnh để sàng lọc rồi kiểm chứng bằng phổ phát xạ.",
+    "title": "Màu huỳnh quang CQDs dưới đèn UV: đọc màu, chụp ảnh và tránh nhầm phản xạ",
+    "summary": "Màu CQDs dưới đèn UV là ánh sáng mẫu phát ra, phụ thuộc đèn, nồng độ và nền. Cách đọc màu, chụp ảnh so sánh được, phân biệt huỳnh quang với ánh sáng đèn phản xạ và khi nào cần chuyển sang đo phổ.",
     "body": [
-      "Màu nhìn thấy dưới đèn UV phụ thuộc vào bước sóng đèn và điều kiện quan sát. Máy ảnh, nền chai và phơi sáng cũng có thể làm hai ảnh khác nhau dù người đo dùng cùng một loại mẫu.",
-      "Nếu mục tiêu là chọn cửa sổ phát xạ, ghi bước sóng đèn để tái lập phép quan sát và đo phổ tại bước sóng kích thích quan tâm. Giữ ảnh và phổ dưới hai mục thông tin riêng."
+      "Màu huỳnh quang của chấm lượng tử carbon (CQDs) dưới đèn UV là màu của ánh sáng mẫu phát ra khi hấp thụ ánh sáng tử ngoại hoặc tím, không phải màu của dung dịch dưới ánh sáng thường. Một dung dịch CQDs có thể trong, vàng nhạt dưới đèn phòng nhưng phát sáng xanh lam dưới đèn UV. Màu nhìn thấy phụ thuộc bước sóng đèn, nồng độ, chai chứa và cách mắt người hay máy ảnh ghi nhận, nên nó chỉ là phép sàng lọc nhanh; kết luận về vị trí phát xạ cần phổ huỳnh quang. Bài này giải thích cách đọc màu, cách chụp ảnh sao cho so sánh được và cách phân biệt huỳnh quang thật với ánh sáng đèn phản xạ.",
+      "## Màu dưới đèn UV khác màu dưới ánh sáng thường thế nào?",
+      "Dưới ánh sáng thường, màu của dung dịch là phần ánh sáng trắng còn lại sau khi mẫu hấp thụ một số bước sóng. Tiêu chuẩn cơ sở HiDots™ Carbon Quantum Dots mô tả ngoại quan là trong, vàng nhạt đến nâu vàng; đó là chỉ tiêu cảm quan dưới ánh sáng thường. Dưới đèn UV, phần lớn ánh sáng nhìn thấy đến từ chính mẫu phát ra. Với HiDots™, đỉnh phát xạ theo quang phổ huỳnh quang nằm trong khoảng 430 – 470 nm, tức vùng xanh lam.",
+      "Hai màu này trả lời hai câu hỏi khác nhau, vì vậy đừng dùng màu hấp thụ để suy ra màu phát xạ hoặc ngược lại. Với nano bạc, màu và phổ UV-Vis là chỉ thị chính của quần thể hạt; với CQDs, tín hiệu cần quan sát là huỳnh quang. Bài “Màu và phổ UV-Vis nói gì về nano bạc? Cách đọc đỉnh hấp thụ” trình bày trường hợp nano bạc.",
+      "## Vì sao cùng một mẫu lại có màu khác nhau?",
+      "Nhiều carbon dots có phát xạ phụ thuộc kích thích: đỉnh huỳnh quang thường dịch về phía bước sóng dài khi tăng bước sóng kích thích (Liu và cộng sự, 2020). Liu và cộng sự lưu ý nhờ đặc tính này, màu phát quang có thể thay đổi theo bước sóng kích thích mà không cần thay đổi cấu trúc hóa học hay kích thước hạt. Do đó hai chiếc đèn có bước sóng danh định khác nhau có thể làm cùng một mẫu hiện màu hơi khác; khi ghi nhận màu, luôn ghi loại đèn và bước sóng danh định.",
+      "Nồng độ cũng ảnh hưởng. Ở dung dịch đặc, ánh sáng đèn bị hấp thụ gần thành chai và một phần ánh sáng phát ra bị hấp thụ lại trên đường đi qua mẫu. Xiong và cộng sự (2026) mô tả hiệu ứng lọc trong như vậy là một nguồn sai lệch khi đọc cường độ huỳnh quang. Kết quả là mẫu đặc có thể trông tối hơn hoặc lệch màu so với mẫu loãng hơn. Môi trường quanh hạt cũng quan trọng: Liu và cộng sự cho biết carbon dots nhạy với nhiệt độ, lực ion và dung môi, còn Xiong và cộng sự nêu phát xạ từ trạng thái phân tử đặc biệt nhạy với dung môi.",
+      "Màu phát quang cũng có thể đến từ thành phần không phải hạt. Essner và cộng sự (2018) cho thấy chất phát quang phân tử sinh ra khi tổng hợp carbon dots từ axit citric có thể đóng góp phần lớn tín hiệu nếu mẫu không được tinh sạch đủ. Hai mẫu sáng giống nhau dưới đèn UV vì thế chưa chắc có cùng thành phần; bài “Tín hiệu huỳnh quang CQDs có thể đến từ đâu?” bàn thêm về điểm này.",
+      "## Chụp ảnh mẫu CQDs dưới UV sao cho so sánh được",
+      "Máy ảnh và điện thoại thường tự chỉnh phơi sáng và cân bằng trắng theo từng khung hình. Khi khung hình gần như chỉ có ánh sáng xanh lam, chế độ tự động có thể kéo màu về trung tính hoặc làm sáng mẫu yếu, nên hai ảnh chụp liên tiếp khó so với nhau. Để ảnh có giá trị so sánh, hãy cố định: phơi sáng, ISO và khẩu độ ở chế độ chỉnh tay; cân bằng trắng đặt cố định thay vì tự động; khoảng cách và góc giữa đèn, mẫu và máy ảnh; cùng loại chai hoặc cuvet và cùng thể tích mẫu; phòng tối hoặc cùng điều kiện ánh sáng nền.",
+      "Đặt các mẫu cần so trong cùng một khung hình, kèm một lọ mẫu trắng chứa nước hoặc dung môi pha. Lọ mẫu trắng cho thấy phần sáng đến từ đèn, chai hay nền chứ không phải từ CQDs. Lưu ảnh gốc chưa xử lý, dạng RAW nếu có, cùng ghi chú loại đèn, bước sóng danh định, bộ lọc nếu dùng, nồng độ và hệ số pha loãng. Nếu chỉnh sửa ảnh, áp cùng một thao tác cho cả bộ và giữ bản gốc.",
+      "Ảnh là kết quả quan sát trong điều kiện chụp, không phải phép đo. Độ sáng trên ảnh không tỉ lệ tuyến tính với nồng độ hay hiệu suất lượng tử, và màu trên màn hình còn phụ thuộc thiết bị hiển thị. Khi cần đỉnh phát xạ hoặc so độ sáng, hãy dùng máy huỳnh quang; bài “So sánh độ sáng CQDs trong cùng điều kiện” hướng dẫn cách làm.",
+      "## Phân biệt huỳnh quang thật với ánh sáng đèn phản xạ",
+      "Đèn UV cầm tay thường phát kèm một phần ánh sáng tím nhìn thấy. Ánh sáng này phản xạ trên thành chai, mặt bàn hay nhãn giấy và dễ bị nhầm là mẫu đang phát sáng; một số loại giấy, nhựa và nhãn cũng tự phát huỳnh quang. Ba phép thử đơn giản giúp phân biệt. Thứ nhất, đặt lọ mẫu trắng cùng loại chai, cùng vị trí: nếu lọ trắng cũng sáng tương tự, tín hiệu chủ yếu là phản xạ hoặc huỳnh quang nền. Thứ hai, đổi góc nhìn hoặc góc chiếu: ánh sáng phản xạ thay đổi mạnh theo góc, còn huỳnh quang phát ra mọi hướng nên ổn định hơn. Thứ ba, đặt bộ lọc thông dài chặn bước sóng đèn trước ống kính: phần còn lại sau bộ lọc mới là ánh sáng có bước sóng dài hơn đèn.",
+      "Trên máy huỳnh quang, vấn đề tương tự xuất hiện dưới dạng tán xạ. Đỉnh tại đúng bước sóng kích thích là ánh sáng tán xạ chứ không phải phát xạ của mẫu, và vạch Raman của nước nằm gần đó. Báo cáo kỹ thuật IUPAC của Resch-Genger và Rurack (2013) mô tả quy trình đo cho dung dịch loãng, trong suốt trong cuvet với hình học 0°/90°, và để dung dịch tán xạ ra ngoài phạm vi; với mẫu đục, kết quả cần đọc thận trọng. Bài “Nhận ra vệt tán xạ trong phổ CQDs” và “Chọn bộ lọc quang khi làm việc với CQDs” trình bày chi tiết.",
+      "## Từ ảnh sàng lọc đến dữ liệu phổ",
+      "Cách làm hợp lý là dùng đèn UV để sàng lọc nhanh, ví dụ kiểm tra mẫu còn phát sáng sau khi pha vào nền thử hay không, rồi xác nhận bằng phổ. Khi chuyển sang đo phổ, chọn bước sóng kích thích gần với đèn đã dùng để hai loại dữ liệu đối chiếu được; bài “Phổ kích thích và phổ phát xạ của CQDs khác nhau thế nào? Cách đọc và khi nào dùng EEM” giải thích cách đọc. CoA của HiDots™ ghi đỉnh phát xạ của từng lô so với khoảng yêu cầu 430 – 470 nm; nếu màu bạn quan sát khác kỳ vọng, hãy kiểm tra đèn, nồng độ và mẫu trắng trước khi kết luận về nguyên liệu.",
+      "Nếu thử CQDs trên nền in, màng polymer hay bề mặt vật liệu, chính nền đó có thể tự phát huỳnh quang hoặc phản xạ ánh sáng đèn; bài “Thử CQDs trên nền in và bề mặt vật liệu” liệt kê các đối chứng nên có. Màu huỳnh quang là đặc tính quang học của nguyên liệu, không phải bằng chứng về hiệu quả trong một ứng dụng. Khi CQDs được dùng trong thành phẩm nông nghiệp hay sản phẩm thương mại khác, thành phẩm phải được đăng ký hoặc công bố theo quy định chuyên ngành."
     ],
     "sources": [
       {
-        "title": "Advances in photoluminescence and quenching mechanisms of carbon dots — PubMed",
-        "url": "https://pubmed.ncbi.nlm.nih.gov/42274692/"
+        "title": "Liu J, Li R, Yang B (2020) — Carbon dots: a new type of carbon-based nanomaterial with wide applications. ACS Cent Sci 6:2179–2195",
+        "url": "https://doi.org/10.1021/acscentsci.0c01306"
       },
       {
-        "title": "IUPAC — Standards for photoluminescence quantum yield in solution",
-        "url": "https://publications.iupac.org/pac/pdf/2011/pdf/8312x2213.pdf"
+        "title": "Xiong Q et al. (2026) — Advances in photoluminescence and quenching mechanism of carbon dots. Nanomaterials 16:686",
+        "url": "https://doi.org/10.3390/nano16110686"
+      },
+      {
+        "title": "Essner JB et al. (2018) — Artifacts and errors associated with the ubiquitous presence of fluorescent impurities in carbon nanodots. Chem Mater 30:1878–1887",
+        "url": "https://doi.org/10.1021/acs.chemmater.7b04446"
+      },
+      {
+        "title": "Resch-Genger U, Rurack K (2013) — Determination of the photoluminescence quantum yield of dilute dye solutions (IUPAC Technical Report). Pure Appl Chem 85:2005–2026",
+        "url": "https://doi.org/10.1351/pac-rep-12-03-03"
       }
     ],
-    "status": "published"
+    "status": "published",
+    "description": "Màu huỳnh quang CQDs dưới đèn UV phụ thuộc đèn, nồng độ và nền. Cách đọc màu, chụp ảnh so sánh được và loại trừ ánh sáng phản xạ.",
+    "relatedId": "pho-kich-thich-va-phat-xa-cqds",
+    "updated": "2026-12-09"
   },
   {
     "id": "carbon-dot-fluorescence-colour-under-uv",
@@ -1493,23 +1520,50 @@
     "series": "cqd",
     "category": "research",
     "date": "2026-12-08",
-    "title": "Interpreting carbon dot fluorescence colour under UV",
-    "summary": "A visual screening photo and a fluorescence spectrum serve different jobs.",
+    "title": "Carbon dot fluorescence colour under UV: reading it, photographing it and ruling out reflection",
+    "summary": "The colour of CQDs under UV is light the sample emits, and it depends on the lamp, concentration and container. How to read it, take comparable photographs, separate fluorescence from reflected lamp light and know when to switch to spectra.",
     "body": [
-      "Appearance under UV depends on the lamp wavelength and viewing conditions. Camera exposure, container fluorescence and background can change the photograph without revealing what happened to the sample spectrum.",
-      "Record the illumination wavelength and use an emission spectrum to select an optical window. A screening image is valuable for orientation if the acquisition conditions are preserved."
+      "The fluorescence colour of carbon quantum dots (CQDs) under a UV lamp is the colour of light the sample emits after absorbing ultraviolet or violet light, not the colour of the liquid under ordinary light. A CQD dispersion can look clear to pale yellow under room lighting yet glow blue under UV. What you see depends on the lamp wavelength, concentration, container and how an eye or camera records it, so it is a quick screen; conclusions about emission position need a fluorescence spectrum. This article explains how to read the colour, how to take photographs that can be compared, and how to tell real fluorescence from reflected lamp light.",
+      "## How does colour under UV differ from colour in ordinary light?",
+      "Under ordinary light, the colour of a liquid is the part of white light left after the sample absorbs some wavelengths. The HiDots™ Carbon Quantum Dots specification describes the appearance as clear, pale yellow to yellow-brown; that is a visual criterion under normal light. Under UV, most of the visible light comes from the sample itself. For HiDots™, the emission peak measured by photoluminescence spectroscopy lies at 430 – 470 nm, in the blue region.",
+      "The two colours answer different questions, so do not infer emission colour from absorption colour or the other way round. For nano silver, colour and the UV-Vis spectrum are the main indicators of the particle population; for CQDs, the signal to watch is fluorescence. “Nano silver UV-Vis spectrum: what colour and the absorption peak tell you” covers the nano silver case.",
+      "## Why can the same sample look different?",
+      "Many carbon dots show excitation-dependent emission: the fluorescence peak commonly shifts to longer wavelengths as the excitation wavelength increases (Liu et al., 2020). Liu et al. note that because of this, emission colour can change with excitation wavelength without any change in chemical structure or particle size. Two lamps with different nominal wavelengths can therefore make the same sample look slightly different; always record the lamp type and nominal wavelength with any colour observation.",
+      "Concentration matters too. In a concentrated dispersion, lamp light is absorbed close to the container wall and part of the emitted light is reabsorbed on its way through the sample. Xiong et al. (2026) describe this inner-filter effect as a source of error when reading fluorescence intensity. A concentrated sample may therefore look darker or shifted in colour compared with a more dilute one. The surroundings matter as well: Liu et al. report that carbon dots are sensitive to temperature, ionic strength and solvent, and Xiong et al. note that molecular-state emission is particularly solvent-sensitive.",
+      "Emission colour may also come from components that are not particles. Essner et al. (2018) showed that molecular fluorophores formed during citric-acid-based carbon dot synthesis can contribute the majority of the emission if the sample is not purified adequately. Two samples that glow alike under UV do not necessarily have the same composition; “Where can fluorescence in a carbon dot sample come from?” discusses this point.",
+      "## Taking comparable photographs of CQD samples under UV",
+      "Cameras and phones usually adjust exposure and white balance frame by frame. When a frame contains almost nothing but blue light, automatic modes may pull the colour towards neutral or brighten a weak sample, so two consecutive shots are hard to compare. To make photographs comparable, fix: exposure, ISO and aperture in manual mode; a set white balance rather than auto; the distance and angle between lamp, sample and camera; the same vial or cuvette type and sample volume; and a dark room or the same background lighting.",
+      "Put all samples to be compared in the same frame together with a blank vial of water or the dilution solvent. The blank shows which light comes from the lamp, the vial or the background rather than from the CQDs. Keep the unprocessed original, RAW if available, with notes on lamp type, nominal wavelength, any filter, concentration and dilution factor. If you edit images, apply the same operation to the whole set and keep the originals.",
+      "A photograph is an observation under the capture conditions, not a measurement. Image brightness is not linear with concentration or quantum yield, and the colour on screen also depends on the display. When you need the emission peak or a brightness comparison, use a fluorometer; “Comparing carbon dot brightness on a fair basis” explains how.",
+      "## Telling real fluorescence from reflected lamp light",
+      "Handheld UV lamps often emit some visible violet light as well. That light reflects off vial walls, benches and paper labels and is easily mistaken for sample emission; some papers, plastics and labels also fluoresce on their own. Three simple checks help. First, place a blank in the same type of vial at the same position: if the blank glows similarly, the signal is mostly reflection or background fluorescence. Second, change the viewing or illumination angle: reflected light changes strongly with angle, whereas fluorescence is emitted in all directions and is steadier. Third, put a long-pass filter that blocks the lamp wavelength in front of the lens: what remains behind the filter is light at longer wavelengths than the lamp.",
+      "On a fluorometer the same problem appears as scatter. A peak exactly at the excitation wavelength is scattered light, not sample emission, and the water Raman line sits nearby. The IUPAC technical report by Resch-Genger and Rurack (2013) describes measurement procedures for dilute, transparent solutions in cuvettes with 0°/90° geometry and leaves scattering solutions outside its scope; results for turbid samples need careful reading. “Recognizing scattering features in carbon dot spectra” and “Selecting optical filters for a carbon quantum dot trial” go into detail.",
+      "## From screening photos to spectral data",
+      "A sensible workflow is to use a UV lamp for quick screening, for example to check whether a sample still glows after it is mixed into a test matrix, and then confirm with spectra. When you move to spectra, choose an excitation wavelength close to the lamp you used so the two kinds of data can be related; “Excitation vs emission spectra of carbon dots: how to read them and when to use an EEM” explains how to read them. The HiDots™ CoA reports each lot's emission peak against the 430 – 470 nm requirement; if the colour you see differs from what you expect, check the lamp, concentration and blank before drawing conclusions about the material.",
+      "If you test CQDs on printed substrates, polymer films or material surfaces, the substrate itself may fluoresce or reflect lamp light; “Evaluating CQDs on printed substrates” lists the controls to include. Fluorescence colour is an optical property of the raw material, not evidence of performance in any application. When CQDs are used in a finished agricultural or other commercial product, that product must be registered or notified under the relevant sector rules."
     ],
     "sources": [
       {
-        "title": "Advances in photoluminescence and quenching mechanisms of carbon dots — PubMed",
-        "url": "https://pubmed.ncbi.nlm.nih.gov/42274692/"
+        "title": "Liu J, Li R, Yang B (2020) — Carbon dots: a new type of carbon-based nanomaterial with wide applications. ACS Cent Sci 6:2179–2195",
+        "url": "https://doi.org/10.1021/acscentsci.0c01306"
       },
       {
-        "title": "IUPAC — Standards for photoluminescence quantum yield in solution",
-        "url": "https://publications.iupac.org/pac/pdf/2011/pdf/8312x2213.pdf"
+        "title": "Xiong Q et al. (2026) — Advances in photoluminescence and quenching mechanism of carbon dots. Nanomaterials 16:686",
+        "url": "https://doi.org/10.3390/nano16110686"
+      },
+      {
+        "title": "Essner JB et al. (2018) — Artifacts and errors associated with the ubiquitous presence of fluorescent impurities in carbon nanodots. Chem Mater 30:1878–1887",
+        "url": "https://doi.org/10.1021/acs.chemmater.7b04446"
+      },
+      {
+        "title": "Resch-Genger U, Rurack K (2013) — Determination of the photoluminescence quantum yield of dilute dye solutions (IUPAC Technical Report). Pure Appl Chem 85:2005–2026",
+        "url": "https://doi.org/10.1351/pac-rep-12-03-03"
       }
     ],
-    "status": "published"
+    "status": "published",
+    "description": "Carbon dot fluorescence colour under UV depends on lamp, concentration and container. How to read it, photograph it fairly and rule out reflection.",
+    "relatedId": "carbon-dot-excitation-vs-emission-spectra",
+    "updated": "2026-12-09"
   },
   {
     "id": "pho-kich-thich-va-phat-xa-cqds",
@@ -1518,23 +1572,59 @@
     "series": "cqd",
     "category": "research",
     "date": "2026-12-08",
-    "title": "Phổ kích thích và phổ phát xạ CQDs khác nhau thế nào?",
-    "summary": "Hai cách quét phổ giúp trả lời hai câu hỏi khác nhau khi chọn thiết bị.",
+    "title": "Phổ kích thích và phổ phát xạ của CQDs khác nhau thế nào? Cách đọc và khi nào dùng EEM",
+    "summary": "Phổ phát xạ cho biết CQDs phát sáng ở đâu, phổ kích thích cho biết nên chiếu sáng ở đâu. Cách đọc hai phổ, vì sao phát xạ carbon dots phụ thuộc bước sóng kích thích, khi nào cần bản đồ EEM và cần ghi gì để so sánh được.",
     "body": [
-      "Phổ phát xạ quét tín hiệu theo bước sóng phát, trong khi giữ bước sóng kích thích đã chọn. Phổ kích thích thay đổi bước sóng kích thích và theo dõi tín hiệu tại bước sóng phát đã chọn.",
-      "Khi yêu cầu dữ liệu, ghi rõ bước sóng cố định của mỗi phép quét. Một đỉnh trong phổ kích thích chỉ có ý nghĩa đầy đủ khi biết đang theo dõi vùng phát xạ nào."
+      "Phổ phát xạ và phổ kích thích của chấm lượng tử carbon (CQDs) là hai phép quét ngược chiều nhau trên cùng một máy huỳnh quang. Phổ phát xạ giữ cố định bước sóng kích thích và ghi cường độ theo bước sóng phát ra, nên cho biết mẫu phát sáng ở vùng nào. Phổ kích thích giữ cố định bước sóng phát được theo dõi và quét bước sóng chiếu vào, nên cho biết ánh sáng nào tạo ra tín hiệu đó hiệu quả nhất. Với carbon dots, hai phổ cần được đọc cùng nhau, vì vị trí đỉnh phát xạ thường thay đổi theo bước sóng kích thích. Khi cần nhìn toàn cảnh, người ta ghép nhiều phổ phát xạ thành bản đồ kích thích–phát xạ (EEM).",
+      "## Phổ phát xạ và phổ kích thích đo cái gì?",
+      "Trong phổ phát xạ, trục hoành là bước sóng phát, còn bước sóng kích thích là một điều kiện đo phải ghi kèm. Một đỉnh phát xạ chỉ có nghĩa đầy đủ khi biết nó được đo ở bước sóng kích thích nào. Trong phổ kích thích, trục hoành là bước sóng chiếu vào, còn bước sóng phát được theo dõi là điều kiện cố định. Một đỉnh trong phổ kích thích vì thế chỉ mô tả vùng phát xạ đang được theo dõi, không mô tả toàn bộ mẫu.",
+      "Với một chất phát quang đơn lẻ và tinh khiết, phổ kích thích thường có hình dạng gần với phổ hấp thụ UV-Vis. Nếu phổ kích thích của mẫu carbon dots khác rõ phổ hấp thụ, đó là gợi ý mẫu có nhiều loại tâm phát quang, hoặc có thành phần hấp thụ ánh sáng nhưng không phát ở bước sóng đang theo dõi. So hai phổ này là bước kiểm tra nhanh trước khi diễn giải sâu hơn.",
+      "Cả hai phổ đều chịu ảnh hưởng của thiết bị: cường độ đèn, hiệu suất cách tử và độ nhạy đầu thu đều thay đổi theo bước sóng. Phổ chưa hiệu chỉnh có thể lệch đỉnh hoặc đổi hình dạng giữa hai máy. Trong nghiên cứu liên phòng thí nghiệm của Murphy và cộng sự (2010) với 20 phòng thí nghiệm ở Mỹ, châu Âu và Úc, dữ liệu do từng phòng tự hiệu chỉnh biến động nhiều hơn so với khi hiệu chỉnh theo một quy trình chung. Độ chính xác của hệ số hiệu chỉnh phổ và cách xử lý mẫu đặc quang học là hai điểm yếu được nêu rõ, và sai khác phụ thuộc bước sóng vẫn còn ngay cả trong dữ liệu đã hiệu chỉnh.",
+      "## Vì sao phát xạ của carbon dots phụ thuộc bước sóng kích thích?",
+      "Liu và cộng sự (2020) tổng kết rằng phần lớn carbon dots, dù là CPDs, CQDs hay GQDs, có phát xạ phụ thuộc kích thích: đỉnh huỳnh quang thường dịch về phía bước sóng dài khi tăng bước sóng kích thích. Nhóm tác giả cho rằng hành vi này và dải phát xạ rộng có thể đến từ nhiều tâm phát quang và sự phân bố rộng của các mức năng lượng. Ngoại lệ cũng có: tổng quan này nêu ví dụ CQDs phát xạ không phụ thuộc kích thích với độ bán rộng khoảng 30 nm.",
+      "Xiong và cộng sự (2026) chia cơ chế phát quang thành trạng thái lõi carbon, trạng thái bề mặt, trạng thái phân tử và phát xạ tăng cường do liên kết ngang, và lưu ý các cơ chế này thường cùng tồn tại trong một hệ. Theo tổng quan này, phát xạ phụ thuộc kích thích thường gắn với trạng thái bề mặt, phát xạ không phụ thuộc kích thích gợi ý chất phát quang phân tử, còn độ nhạy với dung môi là dấu hiệu của đóng góp trạng thái phân tử.",
+      "Điều này có hệ quả thực tế. Essner và cộng sự (2018) cho thấy trong tổng hợp carbon dots từ axit citric, các chất phát quang phân tử sinh ra cùng lúc có thể đóng góp phần lớn tín hiệu nếu không được loại bỏ bằng thẩm tích hoặc siêu lọc. Một phổ kích thích hay phổ phát xạ đẹp vì thế chưa đủ để kết luận tín hiệu đến từ hạt; cần biết mẫu đã được tinh sạch thế nào. Bài “Tín hiệu huỳnh quang CQDs có thể đến từ đâu?” bàn thêm về câu hỏi này.",
+      "## Bản đồ kích thích–phát xạ (EEM) là gì và khi nào cần?",
+      "Bản đồ kích thích–phát xạ (excitation–emission matrix, EEM) là tập hợp nhiều phổ phát xạ đo ở một dãy bước sóng kích thích, trình bày dạng bản đồ đường đồng mức. Từ một EEM có thể cắt ra phổ phát xạ ở bất kỳ bước sóng kích thích nào trong dãy, hoặc phổ kích thích ở bất kỳ bước sóng phát nào. Với vật liệu có phát xạ phụ thuộc kích thích như nhiều carbon dots, EEM cho thấy đỉnh dịch chuyển ra sao và mẫu có mấy vùng phát sáng tách biệt.",
+      "EEM hữu ích khi chọn cặp bước sóng cho thiết bị đích như đèn LED, bộ lọc hay cảm biến; khi so hai lô hoặc hai nhà cung cấp; và khi nghi mẫu có nhiều thành phần phát quang. Nếu bạn chỉ kiểm tra lô theo một điều kiện đo đã thống nhất, một phổ phát xạ ở bước sóng kích thích quy định thường là đủ.",
+      "EEM có những vùng nhiễu dễ nhầm với tín hiệu. Tán xạ Rayleigh nằm dọc đường chéo nơi bước sóng phát bằng bước sóng kích thích, kèm tán xạ bậc hai ở bước sóng gấp đôi. Với mẫu trong nước, đỉnh Raman của nước tạo một dải chạy song song với đường chéo và dịch theo bước sóng kích thích. Lawaetz và Stedmon (2009) dùng chính diện tích đỉnh Raman của nước để chuẩn hóa cường độ, đưa dữ liệu của ba máy khác nhau về một thang chung gọi là đơn vị Raman. Đo nền nước hoặc dung môi trong cùng cuvet rồi trừ đi là bước tối thiểu; bài “Chọn mẫu trắng khi đo huỳnh quang CQDs” và “Nhận ra vệt tán xạ trong phổ CQDs” hướng dẫn chi tiết.",
+      "## Nồng độ và hiệu ứng lọc trong",
+      "Khi mẫu đặc, chính mẫu hấp thụ bớt ánh sáng kích thích trước khi tới vùng quan sát và hấp thụ lại một phần ánh sáng phát ra. Hiệu ứng lọc trong này làm méo cả phổ kích thích lẫn phổ phát xạ, rõ nhất ở vùng mẫu hấp thụ mạnh. Brouwer (2011) khuyến nghị giữ độ hấp thụ dưới 0,1 khi đo hiệu suất lượng tử để tránh hiệu ứng này. Xiong và cộng sự (2026) nêu cách hiệu chỉnh cường độ bằng phương trình dựa trên độ hấp thụ và gợi ý hình học đo mặt trước (front-face) cho hệ hấp thụ mạnh.",
+      "Với dung dịch gốc như HiDots™ ≥ 1.000 ppm, hãy pha loãng trước khi quét phổ, đo UV-Vis của chính dung dịch đã pha và ghi độ hấp thụ tại bước sóng kích thích. Nếu đỉnh phát xạ dịch đi khi chỉ thay đổi nồng độ, hãy nghĩ tới hiệu ứng lọc trong trước khi kết luận vật liệu đã thay đổi. Bài “Hiệu ứng lọc trong khi đo huỳnh quang CQDs” trình bày cách kiểm tra.",
+      "## Cần ghi gì để phổ CQDs so sánh được?",
+      "Một bộ phổ dùng lại được khi đi kèm các thông tin sau: bước sóng kích thích (với phổ phát xạ) hoặc bước sóng phát được theo dõi (với phổ kích thích); độ rộng khe kích thích và khe phát; bước quét và thời gian tích lũy; phổ đã hiệu chỉnh theo thiết bị hay chưa; nồng độ, hệ số pha loãng và độ hấp thụ tại bước sóng kích thích; dung môi, pH và nhiệt độ; loại cuvet và hình học đo; mẫu trắng đã trừ. Với EEM, ghi thêm dãy bước sóng, cách xử lý vùng tán xạ và đơn vị cường độ, ví dụ đơn vị Raman.",
+      "Tiêu chuẩn cơ sở HiDots™ Carbon Quantum Dots quy định đỉnh phát xạ 430 – 470 nm, đo bằng quang phổ huỳnh quang; đỉnh hấp thụ UV-Vis được ghi theo từng lô trên CoA. Khi đối chiếu với dữ liệu của mình, hãy hỏi bước sóng kích thích đã dùng cho CoA và đo lại trong đúng cấu hình thiết bị của bạn. Các số liệu này mô tả nguyên liệu, không phải hiệu quả của một ứng dụng; nếu CQDs được đưa vào thành phẩm như phân bón hay chế phẩm nông nghiệp, thành phẩm phải được đăng ký hoặc công bố theo quy định chuyên ngành. Xem thêm “Hiệu suất lượng tử huỳnh quang (QY) của CQDs là gì và đo thế nào?” và “Màu huỳnh quang CQDs dưới đèn UV: đọc màu, chụp ảnh và tránh nhầm phản xạ”."
     ],
     "sources": [
       {
-        "title": "Advances in photoluminescence and quenching mechanisms of carbon dots — PubMed",
-        "url": "https://pubmed.ncbi.nlm.nih.gov/42274692/"
+        "title": "Liu J, Li R, Yang B (2020) — Carbon dots: a new type of carbon-based nanomaterial with wide applications. ACS Cent Sci 6:2179–2195",
+        "url": "https://doi.org/10.1021/acscentsci.0c01306"
       },
       {
-        "title": "IUPAC — Standards for photoluminescence quantum yield in solution",
-        "url": "https://publications.iupac.org/pac/pdf/2011/pdf/8312x2213.pdf"
+        "title": "Xiong Q et al. (2026) — Advances in photoluminescence and quenching mechanism of carbon dots. Nanomaterials 16:686",
+        "url": "https://doi.org/10.3390/nano16110686"
+      },
+      {
+        "title": "Essner JB et al. (2018) — Artifacts and errors associated with the ubiquitous presence of fluorescent impurities in carbon nanodots. Chem Mater 30:1878–1887",
+        "url": "https://doi.org/10.1021/acs.chemmater.7b04446"
+      },
+      {
+        "title": "Murphy KR et al. (2010) — Measurement of dissolved organic matter fluorescence in aquatic environments: an interlaboratory comparison. Environ Sci Technol 44:9405–9412",
+        "url": "https://doi.org/10.1021/es102362t"
+      },
+      {
+        "title": "Lawaetz AJ, Stedmon CA (2009) — Fluorescence intensity calibration using the Raman scatter peak of water. Appl Spectrosc 63:936–940",
+        "url": "https://doi.org/10.1366/000370209788964548"
+      },
+      {
+        "title": "Brouwer AM (2011) — Standards for photoluminescence quantum yield measurements in solution (IUPAC Technical Report). Pure Appl Chem 83:2213–2228",
+        "url": "https://doi.org/10.1351/PAC-REP-10-09-31"
       }
     ],
-    "status": "published"
+    "status": "published",
+    "description": "Phổ phát xạ CQDs cố định bước sóng kích thích, phổ kích thích cố định bước sóng phát. Cách đọc hai phổ và khi nào cần bản đồ EEM.",
+    "relatedId": "hieu-suat-luong-tu-huynh-quang-cqds",
+    "updated": "2026-12-09"
   },
   {
     "id": "carbon-dot-excitation-vs-emission-spectra",
@@ -1543,23 +1633,59 @@
     "series": "cqd",
     "category": "research",
     "date": "2026-12-08",
-    "title": "Excitation versus emission spectra for carbon dots",
-    "summary": "Two complementary scans answer different wavelength-selection questions.",
+    "title": "Excitation vs emission spectra of carbon dots: how to read them and when to use an EEM",
+    "summary": "An emission spectrum shows where carbon dots emit; an excitation spectrum shows which light drives that emission. How to read both, why carbon dot emission depends on excitation wavelength, when an excitation–emission matrix helps, and what to record.",
     "body": [
-      "An emission scan changes the detection wavelength while holding excitation fixed. An excitation scan changes excitation while the instrument monitors a specified emission wavelength.",
-      "Always record the fixed wavelength with each scan. An excitation peak answers a more specific question once the monitored emission window is known."
+      "Emission and excitation spectra of carbon quantum dots (CQDs) are two opposite scans on the same fluorometer. An emission spectrum holds the excitation wavelength fixed and records intensity across emission wavelengths, so it tells you where the sample emits. An excitation spectrum holds the monitored emission wavelength fixed and scans the incoming light, so it tells you which wavelengths drive that emission most efficiently. For carbon dots the two should be read together, because the emission peak often moves with the excitation wavelength. When the whole picture is needed, many emission spectra are combined into an excitation–emission matrix (EEM).",
+      "## What do emission and excitation spectra measure?",
+      "In an emission spectrum the x-axis is emission wavelength and the excitation wavelength is a measurement condition that must be reported with it. An emission peak only means something once you know which excitation wavelength produced it. In an excitation spectrum the x-axis is the incoming wavelength and the monitored emission wavelength is fixed. A peak in an excitation spectrum therefore describes only the emission band being watched, not the whole sample.",
+      "For a single, pure fluorophore the excitation spectrum usually resembles the UV-Vis absorption spectrum. If a carbon dot sample's excitation spectrum differs clearly from its absorption spectrum, that suggests several kinds of emissive centre, or components that absorb light without emitting at the monitored wavelength. Comparing the two is a quick check before deeper interpretation.",
+      "Both spectra carry instrument effects: lamp output, grating efficiency and detector sensitivity all vary with wavelength. Uncorrected spectra can shift peaks or change shape between two instruments. In an interlaboratory comparison by Murphy et al. (2010) involving 20 laboratories in the US, Europe and Australia, data corrected by each laboratory's own procedure were more variable than data corrected under a common protocol. The accuracy of spectral correction factors and the treatment of optically dense samples were named as weak points, and wavelength-dependent differences remained even in corrected data.",
+      "## Why does carbon dot emission depend on excitation wavelength?",
+      "Liu et al. (2020) summarise that most carbon dots, whether CPDs, CQDs or GQDs, show excitation-dependent emission: the fluorescence peak commonly shifts to longer wavelengths as the excitation wavelength increases. The authors attribute this behaviour and the broad emission band to multiple emissive centres and a wide distribution of energy levels. There are exceptions; the same review cites CQDs with excitation-independent emission and a full width at half maximum of about 30 nm.",
+      "Xiong et al. (2026) group the emission mechanisms into carbon-core states, surface states, molecular states and crosslink-enhanced emission, and note that these often coexist in one system. In their review, excitation-dependent emission is often associated with surface states, excitation-independent emission suggests molecular fluorophores, and solvent sensitivity points to molecular-state contributions.",
+      "This matters in practice. Essner et al. (2018) showed that in carbon dot syntheses from citric acid, molecular fluorophores formed alongside the dots can contribute the majority of the emission unless they are removed by dialysis or ultrafiltration. A clean-looking excitation or emission spectrum is therefore not proof that the signal comes from particles; you need to know how the sample was purified. “Where can fluorescence in a carbon dot sample come from?” discusses this further.",
+      "## What is an excitation–emission matrix (EEM) and when do you need one?",
+      "An excitation–emission matrix is a set of emission spectra recorded across a range of excitation wavelengths and shown as a contour map. From one EEM you can extract the emission spectrum at any excitation wavelength in the range, or the excitation spectrum at any emission wavelength. For materials with excitation-dependent emission, as many carbon dots are, an EEM shows how the peak moves and how many separate emissive regions the sample has.",
+      "An EEM is useful when choosing wavelength pairs for a target device such as an LED, filter set or sensor; when comparing two lots or two suppliers; and when you suspect more than one emitting component. If you only check lots under one agreed condition, a single emission spectrum at the specified excitation wavelength is usually enough. When you take a slice of an EEM to compare with another report, cut it at the excitation coordinate that report used.",
+      "EEMs contain features that are easily mistaken for signal. Rayleigh scatter runs along the diagonal where emission equals excitation wavelength, with second-order scatter at twice the excitation wavelength. In water, the Raman band of water forms a stripe parallel to the diagonal that moves with the excitation wavelength. Lawaetz and Stedmon (2009) used the integrated area of the water Raman peak to calibrate intensity, bringing data from three instruments onto a common scale of Raman units. Measuring water or solvent in the same cuvette and subtracting it is the minimum step; “Choosing a blank for carbon dot fluorescence” and “Recognizing scattering features in carbon dot spectra” give details.",
+      "## Concentration and inner-filter effects",
+      "In a concentrated sample, the sample itself absorbs part of the excitation light before it reaches the observed volume and reabsorbs part of the emitted light. This inner-filter effect distorts both excitation and emission spectra, most strongly where the sample absorbs strongly. Brouwer (2011) recommends keeping absorbance below 0.1 in quantum yield measurements to avoid it. Xiong et al. (2026) describe absorbance-based correction equations for intensity and suggest front-face geometry for strongly absorbing systems.",
+      "With a stock dispersion such as HiDots™ ≥ 1,000 ppm, dilute before scanning, record the UV-Vis spectrum of the diluted solution itself, and note the absorbance at the excitation wavelength. If the emission peak moves when only the concentration changes, consider inner-filter effects before concluding that the material has changed. “Inner-filter effects in carbon dot fluorescence” explains how to check.",
+      "## What to record so carbon dot spectra can be compared",
+      "A spectrum can be reused when it comes with: the excitation wavelength (for emission spectra) or the monitored emission wavelength (for excitation spectra); excitation and emission slit widths; step size and integration time; whether the spectrum is instrument-corrected; concentration, dilution factor and absorbance at the excitation wavelength; solvent, pH and temperature; cuvette type and geometry; and the blank subtracted. For an EEM, also record the wavelength ranges, how scatter regions were handled and the intensity unit, for example Raman units.",
+      "The HiDots™ Carbon Quantum Dots specification sets an emission peak of 430 – 470 nm, measured by photoluminescence spectroscopy; the UV-Vis absorption peak is reported per lot on the certificate of analysis. When comparing with your own data, ask which excitation wavelength was used for the CoA and remeasure in your own instrument configuration. These figures describe the raw material, not the performance of any application; if CQDs go into a finished product such as a fertiliser or agricultural preparation, that product must be registered or notified under the relevant sector rules. See also “Carbon dot quantum yield (PLQY): what it means and how to measure it” and “Carbon dot fluorescence colour under UV: reading it, photographing it and ruling out reflection”."
     ],
     "sources": [
       {
-        "title": "Advances in photoluminescence and quenching mechanisms of carbon dots — PubMed",
-        "url": "https://pubmed.ncbi.nlm.nih.gov/42274692/"
+        "title": "Liu J, Li R, Yang B (2020) — Carbon dots: a new type of carbon-based nanomaterial with wide applications. ACS Cent Sci 6:2179–2195",
+        "url": "https://doi.org/10.1021/acscentsci.0c01306"
       },
       {
-        "title": "IUPAC — Standards for photoluminescence quantum yield in solution",
-        "url": "https://publications.iupac.org/pac/pdf/2011/pdf/8312x2213.pdf"
+        "title": "Xiong Q et al. (2026) — Advances in photoluminescence and quenching mechanism of carbon dots. Nanomaterials 16:686",
+        "url": "https://doi.org/10.3390/nano16110686"
+      },
+      {
+        "title": "Essner JB et al. (2018) — Artifacts and errors associated with the ubiquitous presence of fluorescent impurities in carbon nanodots. Chem Mater 30:1878–1887",
+        "url": "https://doi.org/10.1021/acs.chemmater.7b04446"
+      },
+      {
+        "title": "Murphy KR et al. (2010) — Measurement of dissolved organic matter fluorescence in aquatic environments: an interlaboratory comparison. Environ Sci Technol 44:9405–9412",
+        "url": "https://doi.org/10.1021/es102362t"
+      },
+      {
+        "title": "Lawaetz AJ, Stedmon CA (2009) — Fluorescence intensity calibration using the Raman scatter peak of water. Appl Spectrosc 63:936–940",
+        "url": "https://doi.org/10.1366/000370209788964548"
+      },
+      {
+        "title": "Brouwer AM (2011) — Standards for photoluminescence quantum yield measurements in solution (IUPAC Technical Report). Pure Appl Chem 83:2213–2228",
+        "url": "https://doi.org/10.1351/PAC-REP-10-09-31"
       }
     ],
-    "status": "published"
+    "status": "published",
+    "description": "Carbon dot emission spectra fix the excitation wavelength; excitation spectra fix the emission wavelength. How to read both and when to use an EEM.",
+    "relatedId": "carbon-dot-photoluminescence-quantum-yield",
+    "updated": "2026-12-09"
   },
   {
     "id": "hieu-suat-luong-tu-huynh-quang-cqds",
@@ -1924,23 +2050,58 @@
     "series": "cqd",
     "category": "research",
     "date": "2026-12-08",
-    "title": "Đọc dữ liệu kích thước chấm lượng tử carbon",
-    "summary": "Đối chiếu giới hạn phương pháp và dữ liệu kích thước khi lựa chọn mẫu.",
+    "title": "Kích thước chấm lượng tử carbon: đọc DLS, TEM, AFM và HRTEM thế nào?",
+    "summary": "Kích thước chấm lượng tử carbon phụ thuộc phương pháp: DLS cho đường kính thủy động trong chất lỏng, TEM cho hình chiếu hạt khô, AFM cho chiều cao trên đế, HRTEM cho vân mạng. Cách đọc từng loại số liệu và chỉ tiêu 1 – 20 nm trên CoA HiDots™.",
     "body": [
-      "Khi đọc kích thước CQDs, yêu cầu tên phương pháp, môi trường đo và loại giá trị được tóm tắt. Các phương pháp ảnh và phương pháp trong dung dịch có cách xác định đối tượng khác nhau.",
-      "Nếu số đo ở sát giới hạn hữu ích của phương pháp, hỏi dữ liệu bổ trợ và cách chọn đối tượng phân tích. Tránh dùng một giá trị đơn lẻ để kết luận tất cả hạt có kích thước đó."
+      "Kích thước của chấm lượng tử carbon (CQDs) không phải một con số duy nhất mà phụ thuộc phương pháp đo. Tán xạ ánh sáng động (DLS) cho đường kính thủy động của hạt trong chất lỏng, kính hiển vi điện tử truyền qua (TEM) cho đường kính hình chiếu của hạt đã làm khô trên lưới, kính hiển vi lực nguyên tử (AFM) cho chiều cao của hạt trên đế phẳng, còn ảnh TEM độ phân giải cao (HRTEM) cho thấy vân mạng của miền tinh thể chứ không phải kích thước của cả quần thể. Vì vậy khi đọc một giá trị kích thước, cần biết phương pháp, môi trường đo, loại giá trị trung bình và phân bố đi kèm. Theo Liu và cộng sự (2020), carbon dots là vật liệu carbon gần như không chiều với kích thước dưới 20 nm; Xiong và cộng sự (2026) cho biết đường kính thường dưới 10 nm.",
+      "## Mỗi phương pháp đo đại lượng nào?",
+      "Hướng dẫn thử nghiệm số 125 của OECD (2023) về kích thước và phân bố kích thước của vật liệu nano áp dụng cho khoảng 1 – 1.000 nm và liệt kê nhiều kỹ thuật, trong đó có AFM, TEM, SEM và DLS. Mỗi kỹ thuật nhìn hạt theo một cách khác, nên các con số không thay thế trực tiếp cho nhau.",
+      "DLS: theo ISO 22412:2025, DLS dùng để đo kích thước thủy động trung bình và phân bố kích thước của các hạt chủ yếu dưới micromet phân tán trong chất lỏng. Đường kính thủy động gồm cả lớp nhóm chức và lớp dung môi chuyển động cùng hạt. Kết quả cơ bản tính theo cường độ tán xạ, và hạt lớn tán xạ mạnh hơn hạt nhỏ rất nhiều, nên một lượng nhỏ cụm hạt có thể kéo giá trị trung bình lên. Ví dụ ở vật liệu khác: với vật liệu tham chiếu nano bạc NIST RM 8017, TEM cho 74,6 nm trong khi DLS cho 105,6 nm trên cùng vật liệu.",
+      "TEM: ảnh là hình chiếu hai chiều của hạt đã làm khô trên lưới. Đếm và đo đủ nhiều hạt cho phân bố theo số lượng. Với hạt carbon nhỏ trên màng đỡ cũng bằng carbon, độ tương phản thấp, nên biên hạt khó xác định và hạt rất nhỏ dễ bị bỏ sót; hãy hỏi số hạt đã đo, cách chọn vùng ảnh và quy tắc nhận diện hạt.",
+      "AFM: cho chiều cao của hạt trên đế phẳng với độ phân giải theo phương đứng tốt, trong khi kích thước ngang bị ảnh hưởng bởi hình dạng mũi dò. So chiều cao AFM với đường kính TEM giúp nhận ra hình dạng hạt. Liu và cộng sự (2020) mô tả GQDs là hạt dẹt có kích thước ngang lớn hơn chiều cao, còn CQDs và CPDs thường có dạng cầu; một mẫu có chiều cao AFM nhỏ hơn nhiều so với đường kính TEM gợi ý hạt dạng tấm hơn là dạng cầu.",
+      "## Đọc số liệu: trung bình theo gì, phân bố ra sao?",
+      "Một giá trị kích thước chỉ so được với giá trị khác khi cùng phương pháp và cùng loại trung bình. Với DLS, hỏi rõ đó là đường kính trung bình theo cường độ (z-average) hay là đỉnh của phân bố theo cường độ, thể tích hay số lượng, kèm chỉ số đa phân tán (PDI), nồng độ đo, môi trường pha, nhiệt độ và số lần đo lặp. Phân bố theo thể tích hay số lượng được tính lại từ dữ liệu cường độ bằng mô hình, nên nhạy với giả định về hình dạng và chiết suất.",
+      "Với TEM và AFM, hỏi số hạt được đo, độ phóng đại, cách hiệu chuẩn thang đo và biểu đồ phân bố chứ không chỉ một giá trị trung bình. Kiểm tra thanh tỷ lệ trên ảnh và đối chiếu với kích thước điểm ảnh. Một ảnh “đẹp” chỉ cho thấy vùng được chọn để chụp; nó không đại diện cho mẫu nếu không có số liệu thống kê. Bài “Chỉ số PDI trong báo cáo DLS là gì?” và “D10, D50 và D90 nói gì về phân bố kích thước?” giải thích thêm các đại lượng này.",
+      "## Vân mạng trong ảnh HRTEM nói gì?",
+      "Ảnh HRTEM có thể cho thấy các vân song song bên trong hạt, là dấu hiệu của miền có trật tự tinh thể. Trong một ví dụ được Xiong và cộng sự (2026) tổng hợp, ảnh HRTEM của carbon dots cho thấy mạng tinh thể với khoảng cách mặt 0,21 nm, được mô tả là đặc trưng của lõi carbon graphit. Liu và cộng sự (2020) mô tả GQDs có vân mạng graphene rõ, còn CQDs có cấu trúc graphit nhiều lớp với nhóm chức trên bề mặt.",
+      "Khi đọc vân mạng, đo khoảng cách qua nhiều vân rồi chia trung bình thay vì đo một khoảng, ghi cách hiệu chuẩn độ phóng đại và nêu số hạt có vân trên tổng số hạt đã xem. Vân mạng chỉ cho biết vùng được chụp có trật tự cục bộ; không thấy vân chưa chắc hạt vô định hình, vì hướng hạt và độ dày có thể làm vân không hiện. Cũng không nên dùng một ảnh HRTEM để suy ra phân bố kích thước. Nếu cần bằng chứng về cấu trúc carbon, hãy đối chiếu thêm phổ Raman; bài “Raman bổ sung gì cho hồ sơ đặc trưng chấm carbon?” trình bày điểm này.",
+      "## Vì sao DLS và TEM của CQDs có thể chênh nhau nhiều?",
+      "Ngoài khác biệt cơ bản giữa đường kính thủy động và đường kính hình chiếu, có ít nhất ba lý do khiến hai số liệu của cùng một mẫu CQDs lệch nhau. Thứ nhất, một ít cụm hạt hoặc bụi trong dung dịch làm tăng giá trị DLS, trong khi TEM có thể bỏ qua chúng nếu vùng chụp không có. Thứ hai, quá trình làm khô trên lưới có thể làm hạt kết tụ hoặc ngược lại, chỉ để lại các hạt bám tốt. Thứ ba, mẫu có thể chứa thành phần không phải hạt: Essner và cộng sự (2018) cho thấy chất phát quang phân tử sinh ra khi tổng hợp từ axit citric có thể đóng góp phần lớn huỳnh quang nếu không được loại bỏ bằng thẩm tích hoặc siêu lọc. Các phân tử này không hiện thành hạt trên ảnh TEM nhưng vẫn ảnh hưởng đến tính chất quang của mẫu.",
+      "Kích thước cũng liên quan đến màu phát quang trong một số hệ. Xiong và cộng sự tổng hợp ví dụ CQDs tổng hợp từ axit citric và diaminonaphthalene có đỉnh phát xạ 430, 513, 535, 565 và 604 nm, với kích thước trung bình theo TEM lần lượt 1,95; 2,41; 3,78; 4,90 và 6,68 nm. Tuy vậy, các tác giả lưu ý phát xạ thay đổi theo kích thước chưa đủ để chứng minh hiệu ứng giam giữ lượng tử, vì nhiều cơ chế phát quang thường cùng tồn tại. Bài “Phổ kích thích và phổ phát xạ của CQDs khác nhau thế nào? Cách đọc và khi nào dùng EEM” bàn về các cơ chế này.",
+      "## Đọc chỉ tiêu kích thước 1 – 20 nm trên CoA HiDots™",
+      "Tiêu chuẩn cơ sở HiDots™ Carbon Quantum Dots quy định kích thước hạt 1 – 20 nm đo bằng DLS, nghĩa là kích thước thủy động trong chất lỏng của dung dịch gốc, cùng thế zeta ghi theo lô (ELS, ISO 13099-2) và pH 4,0 – 8,0. Đây không phải đường kính lõi trên ảnh TEM. Nếu dự án cần phân bố theo số lượng hạt, ảnh TEM hoặc chiều cao AFM, hãy nêu rõ trong yêu cầu mẫu để thống nhất phương pháp, số hạt cần đo và cách báo cáo.",
+      "Sau khi pha vào nền có muối, polymer hay pH khác, kích thước thủy động có thể thay đổi do kết tụ hoặc tương tác với nền, nên cần đo lại DLS trong đúng nền đó; bài “Sàng lọc CQDs trong môi trường chứa muối” gợi ý cách sàng lọc. Kích thước là chỉ tiêu của nguyên liệu, không nói lên hiệu quả trong ứng dụng; thành phẩm dùng CQDs trong nông nghiệp hay lĩnh vực khác phải được đăng ký hoặc công bố theo quy định chuyên ngành. Xem thêm “Chấm lượng tử carbon (CQDs) là gì? Khác carbon dots và GQDs thế nào” và “Mua carbon quantum dots HiDots™ làm nguyên liệu R&D: cần kiểm tra gì?”."
     ],
     "sources": [
       {
-        "title": "OECD Test Guideline 125 — Particle size and size distribution",
-        "url": "https://www.oecd.org/en/publications/test-no-125-nanomaterial-particle-size-and-size-distribution-of-nanomaterials_af5f9bda-en.html"
+        "title": "OECD (2023) — Test No. 125: Nanomaterial particle size and size distribution of nanomaterials",
+        "url": "https://doi.org/10.1787/af5f9bda-en"
       },
       {
-        "title": "Advances in photoluminescence and quenching mechanisms of carbon dots — PubMed",
-        "url": "https://pubmed.ncbi.nlm.nih.gov/42274692/"
+        "title": "ISO 22412:2025 — Particle size analysis: Dynamic light scattering (DLS)",
+        "url": "https://www.iso.org/standard/85505.html"
+      },
+      {
+        "title": "Liu J, Li R, Yang B (2020) — Carbon dots: a new type of carbon-based nanomaterial with wide applications. ACS Cent Sci 6:2179–2195",
+        "url": "https://doi.org/10.1021/acscentsci.0c01306"
+      },
+      {
+        "title": "Xiong Q et al. (2026) — Advances in photoluminescence and quenching mechanism of carbon dots. Nanomaterials 16:686",
+        "url": "https://doi.org/10.3390/nano16110686"
+      },
+      {
+        "title": "Essner JB et al. (2018) — Artifacts and errors associated with the ubiquitous presence of fluorescent impurities in carbon nanodots. Chem Mater 30:1878–1887",
+        "url": "https://doi.org/10.1021/acs.chemmater.7b04446"
+      },
+      {
+        "title": "NIST RM 8017 — Polyvinylpyrrolidone coated silver nanoparticles (nominal diameter 75 nm)",
+        "url": "https://tsapps.nist.gov/srmext/certificates/8017.pdf"
       }
     ],
-    "status": "published"
+    "status": "published",
+    "description": "Kích thước chấm lượng tử carbon khác nhau theo DLS, TEM, AFM. Cách đọc từng số liệu, vân mạng HRTEM và chỉ tiêu 1–20 nm trên CoA.",
+    "relatedId": "carbon-quantum-dots-la-gi",
+    "updated": "2026-12-09"
   },
   {
     "id": "interpreting-carbon-dot-particle-size",
@@ -1949,23 +2110,58 @@
     "series": "cqd",
     "category": "research",
     "date": "2026-12-08",
-    "title": "Interpreting carbon dot particle size measurements",
-    "summary": "Match the sizing method and its useful range to a specific decision.",
+    "title": "Carbon quantum dot size: how to read DLS, TEM, AFM and HRTEM data",
+    "summary": "Carbon quantum dot size depends on the method: DLS gives hydrodynamic diameter in liquid, TEM the projected diameter of dried particles, AFM the height on a substrate, and HRTEM lattice fringes. How to read each kind of data and the 1 – 20 nm figure on the HiDots™ CoA.",
     "body": [
-      "Record the sizing technique, measurement medium and statistic used. Imaging and suspension measurements each define the measured objects differently.",
-      "Near the useful limit of a method, review supporting evidence and selection rules. A single average should not be interpreted as a uniform particle size."
+      "The size of carbon quantum dots (CQDs) is not a single number; it depends on the measurement method. Dynamic light scattering (DLS) gives the hydrodynamic diameter of particles in liquid, transmission electron microscopy (TEM) gives the projected diameter of particles dried on a grid, atomic force microscopy (AFM) gives particle height on a flat substrate, and high-resolution TEM (HRTEM) shows lattice fringes of crystalline domains rather than the size of the whole population. When you read a size value, you therefore need the method, the medium, the type of average and the distribution behind it. Liu et al. (2020) define carbon dots as quasi-zero-dimensional carbon materials below 20 nm; Xiong et al. (2026) state that their diameter is typically below 10 nm.",
+      "## What does each method measure?",
+      "OECD Test Guideline No. 125 (2023) on particle size and size distribution of nanomaterials covers roughly 1 – 1,000 nm and lists several techniques, including AFM, TEM, SEM and DLS. Each technique sees particles differently, so the numbers are not directly interchangeable.",
+      "DLS: according to ISO 22412:2025, DLS measures the mean hydrodynamic size and size distribution of mainly submicrometre particles dispersed in liquid. The hydrodynamic diameter includes surface groups and the solvent layer moving with the particle. The primary result is intensity-weighted, and large particles scatter far more strongly than small ones, so a small amount of aggregates can pull the average up. An example from another material: for the NIST RM 8017 silver nanoparticle reference material, TEM gave 74.6 nm while DLS gave 105.6 nm on the same material.",
+      "TEM: the image is a two-dimensional projection of particles dried on a grid. Counting and measuring enough particles gives a number-based distribution. Small carbon particles on a carbon support film have low contrast, so particle edges are hard to define and very small particles are easily missed; ask how many particles were measured, how image areas were chosen and what rule was used to identify a particle.",
+      "AFM: gives particle height on a flat substrate with good vertical resolution, while lateral size is broadened by the tip shape. Comparing AFM height with TEM diameter helps reveal particle shape. Liu et al. (2020) describe GQDs as anisotropic, with lateral dimensions larger than their height, whereas CQDs and CPDs are typically spherical; a sample whose AFM height is much smaller than its TEM diameter suggests sheet-like rather than spherical particles.",
+      "## Reading the numbers: which average, which distribution?",
+      "A size value can only be compared with another obtained by the same method and the same type of average. For DLS, ask whether the figure is the intensity-weighted mean (z-average) or a peak of the intensity, volume or number distribution, together with the polydispersity index (PDI), measurement concentration, dispersant, temperature and number of repeats. Volume and number distributions are recalculated from intensity data using a model, so they are sensitive to assumptions about shape and refractive index.",
+      "For TEM and AFM, ask for the number of particles measured, magnification, scale calibration and the distribution histogram, not just a mean. Check the scale bar against the pixel size. A good-looking image shows only the area chosen for imaging; without statistics it does not represent the sample. “What the DLS polydispersity index can tell you” and “How to read D10, D50 and D90 particle size values” explain these quantities further.",
+      "## What do lattice fringes in HRTEM tell you?",
+      "HRTEM images may show parallel fringes inside a particle, a sign of a crystalline ordered domain. In an example summarised by Xiong et al. (2026), HRTEM images of carbon dots showed crystalline lattices with a d-spacing of 0.21 nm, described as characteristic of a graphitic carbon core. Liu et al. (2020) describe GQDs as having obvious graphene lattices and CQDs as having multilayer graphitic structures with surface groups.",
+      "When reading fringes, measure across several fringes and divide, rather than measuring a single spacing; record how magnification was calibrated; and state how many particles showed fringes out of the total examined. Fringes only show local order in the imaged region. Their absence does not prove that a particle is amorphous, because orientation and thickness can hide them. Nor should a single HRTEM image be used to infer a size distribution. If you need evidence about carbon structure, compare with Raman spectra; “What Raman can contribute to carbon dot characterization” covers this.",
+      "## Why can DLS and TEM for CQDs differ so much?",
+      "Beyond the basic difference between hydrodynamic and projected diameter, at least three factors can make two results for the same CQD sample disagree. First, a few aggregates or dust particles in the liquid raise the DLS value, while TEM may miss them if they are not in the imaged area. Second, drying on the grid can cause particles to aggregate or, conversely, leave only the particles that adhere well. Third, the sample may contain components that are not particles: Essner et al. (2018) showed that molecular fluorophores formed during citric-acid-based synthesis can contribute the majority of the fluorescence unless removed by dialysis or ultrafiltration. These molecules do not appear as particles in TEM but still affect the optical properties of the sample.",
+      "Size is also linked to emission colour in some systems. Xiong et al. summarise an example of CQDs made from citric acid and diaminonaphthalene with emission peaks at 430, 513, 535, 565 and 604 nm and TEM mean sizes of 1.95, 2.41, 3.78, 4.90 and 6.68 nm respectively. The authors caution, however, that size-dependent emission alone is not enough to prove quantum confinement, because several emission mechanisms often coexist. “Excitation vs emission spectra of carbon dots: how to read them and when to use an EEM” discusses these mechanisms.",
+      "## Reading the 1 – 20 nm size figure on a HiDots™ CoA",
+      "The HiDots™ Carbon Quantum Dots specification sets a particle size of 1 – 20 nm by DLS, meaning the hydrodynamic size of the stock dispersion in liquid, together with zeta potential reported per lot (ELS, ISO 13099-2) and pH 4.0 – 8.0. This is not a core diameter from TEM images. If your project needs a number-based distribution, TEM images or AFM heights, state this in your sample request so the method, number of particles and reporting format can be agreed.",
+      "After dilution into a matrix containing salts, polymers or a different pH, the hydrodynamic size can change through aggregation or interaction with the matrix, so remeasure DLS in that matrix; “Screening carbon quantum dots in a salt-containing medium” suggests a screening approach. Size is a raw-material parameter and says nothing about performance in an application; a finished product using CQDs in agriculture or another sector must be registered or notified under the relevant sector rules. See also “What are carbon quantum dots (CQDs)? Carbon dots, GQDs and CPDs explained” and “Sourcing HiDots™ carbon quantum dots for R&D: what to check”."
     ],
     "sources": [
       {
-        "title": "OECD Test Guideline 125 — Particle size and size distribution",
-        "url": "https://www.oecd.org/en/publications/test-no-125-nanomaterial-particle-size-and-size-distribution-of-nanomaterials_af5f9bda-en.html"
+        "title": "OECD (2023) — Test No. 125: Nanomaterial particle size and size distribution of nanomaterials",
+        "url": "https://doi.org/10.1787/af5f9bda-en"
       },
       {
-        "title": "Advances in photoluminescence and quenching mechanisms of carbon dots — PubMed",
-        "url": "https://pubmed.ncbi.nlm.nih.gov/42274692/"
+        "title": "ISO 22412:2025 — Particle size analysis: Dynamic light scattering (DLS)",
+        "url": "https://www.iso.org/standard/85505.html"
+      },
+      {
+        "title": "Liu J, Li R, Yang B (2020) — Carbon dots: a new type of carbon-based nanomaterial with wide applications. ACS Cent Sci 6:2179–2195",
+        "url": "https://doi.org/10.1021/acscentsci.0c01306"
+      },
+      {
+        "title": "Xiong Q et al. (2026) — Advances in photoluminescence and quenching mechanism of carbon dots. Nanomaterials 16:686",
+        "url": "https://doi.org/10.3390/nano16110686"
+      },
+      {
+        "title": "Essner JB et al. (2018) — Artifacts and errors associated with the ubiquitous presence of fluorescent impurities in carbon nanodots. Chem Mater 30:1878–1887",
+        "url": "https://doi.org/10.1021/acs.chemmater.7b04446"
+      },
+      {
+        "title": "NIST RM 8017 — Polyvinylpyrrolidone coated silver nanoparticles (nominal diameter 75 nm)",
+        "url": "https://tsapps.nist.gov/srmext/certificates/8017.pdf"
       }
     ],
-    "status": "published"
+    "status": "published",
+    "description": "Carbon quantum dot size differs between DLS, TEM and AFM. How to read each result, HRTEM lattice fringes and the 1–20 nm DLS figure on a CoA.",
+    "relatedId": "what-are-carbon-quantum-dots",
+    "updated": "2026-12-09"
   },
   {
     "id": "du-lieu-pho-cqds-nen-luu-khi-thu",
@@ -6068,7 +6264,7 @@
       "Khoảng yêu cầu áp dụng cho dung dịch gốc; kết quả đo của từng lô nằm trên CoA gửi kèm hàng. Nguyên liệu cần được đậy kín, bảo quản nơi tối và không để đông đá. Đây là thông số nguyên liệu, không phải hiệu quả của thành phẩm; hiệu quả trong hệ của bạn chỉ xác định được bằng thử nghiệm.",
       "## Đọc CoA: hàm lượng, phát xạ, QY và DLS",
       "Hàm lượng 1.000 ppm của HiDots™ được xác định bằng khối lượng khô, tức lượng chất rắn còn lại sau khi làm bay hơi nước trong một thể tích mẫu. Phép cân tính mọi thành phần không bay hơi, nên khi so hai nhà cung cấp, hãy hỏi cùng một cơ sở: mg chất khô trên mL hay khối lượng chấm carbon sau tinh sạch. Bài “Khối lượng mẫu CQDs khác gì lượng chất rắn trong mẫu?” giải thích khác biệt này.",
-      "Đỉnh phát xạ 430 – 470 nm nằm trong vùng xanh lam. Với carbon dots, đỉnh phát xạ thường dịch về phía bước sóng dài khi tăng bước sóng kích thích (Liu và cộng sự, 2020), nên hãy hỏi bước sóng kích thích đã dùng cho CoA. Nếu hệ của bạn kích thích bằng LED hoặc laser ở bước sóng khác, cần đo lại phổ trong đúng cấu hình đó; bài “Phổ kích thích và phổ phát xạ CQDs khác nhau thế nào?” hướng dẫn cách đọc.",
+      "Đỉnh phát xạ 430 – 470 nm nằm trong vùng xanh lam. Với carbon dots, đỉnh phát xạ thường dịch về phía bước sóng dài khi tăng bước sóng kích thích (Liu và cộng sự, 2020), nên hãy hỏi bước sóng kích thích đã dùng cho CoA. Nếu hệ của bạn kích thích bằng LED hoặc laser ở bước sóng khác, cần đo lại phổ trong đúng cấu hình đó; bài “Phổ kích thích và phổ phát xạ của CQDs khác nhau thế nào? Cách đọc và khi nào dùng EEM” hướng dẫn cách đọc.",
       "QY ≥ 10 % nghĩa là trong điều kiện đo của tiêu chuẩn, ít nhất 10 % số photon được hấp thụ phát ra thành huỳnh quang. Phương pháp so sánh đối chiếu mẫu với một chất chuẩn đã biết QY. Báo cáo kỹ thuật IUPAC của Brouwer (2011) ghi QY của quinine sulfate là 0,546 trong H₂SO₄ 0,5 M ở 25 °C và 0,60 trong HClO₄ 0,1 M, đồng thời cho biết độ hấp thụ tại bước sóng kích thích thường được giữ dưới 0,1 để tránh hiệu ứng lọc trong. Khi đọc CoA, hãy hỏi dung dịch của chất chuẩn, bước sóng kích thích, độ hấp thụ và nhiệt độ đo.",
       "Kích thước 1 – 20 nm theo DLS là kích thước thủy động trung bình của hạt trong chất lỏng; ISO 22412:2025 quy định dùng DLS để đo kích thước thủy động trung bình và phân bố kích thước của các hạt chủ yếu dưới micromet. Con số này thường khác đường kính lõi đo trên ảnh TEM hoặc AFM, vì mỗi kỹ thuật đo một đại lượng khác. Thế zeta và pH mô tả trạng thái bề mặt của dung dịch gốc; sau khi pha vào nền có muối hoặc pH khác, hãy kiểm tra lại độ phân tán như gợi ý trong bài “Sàng lọc CQDs trong môi trường chứa muối”.",
       "## Hỏi về độ tinh sạch và nguồn gốc tín hiệu",
@@ -6131,7 +6327,7 @@
       "The requirement ranges apply to the stock dispersion; measured results for each lot appear on the CoA supplied with the goods. Keep the material tightly closed in the dark and do not freeze it. These are raw-material parameters, not finished-product performance, which can only be established by testing in your own system.",
       "## Reading the CoA: content, emission, QY and DLS size",
       "The 1,000 ppm content of HiDots™ is determined gravimetrically, that is, from the solids left after the water in a known volume is evaporated. Weighing counts every non-volatile component, so when you compare suppliers, ask for the same basis: mg of dry solids per mL, or mass of carbon dots after purification. “Mass basis and total solids in CQD dispersion comparisons” explains the difference.",
-      "An emission peak at 430 – 470 nm lies in the blue region. For carbon dots, the emission peak commonly shifts to longer wavelengths as the excitation wavelength increases (Liu et al., 2020), so ask which excitation wavelength was used for the CoA. If your system excites with an LED or laser at another wavelength, re-measure the spectrum in that configuration; “Excitation versus emission spectra for carbon dots” shows how to read them.",
+      "An emission peak at 430 – 470 nm lies in the blue region. For carbon dots, the emission peak commonly shifts to longer wavelengths as the excitation wavelength increases (Liu et al., 2020), so ask which excitation wavelength was used for the CoA. If your system excites with an LED or laser at another wavelength, re-measure the spectrum in that configuration; “Excitation vs emission spectra of carbon dots: how to read them and when to use an EEM” shows how to read them.",
       "QY ≥ 10 % means that, under the standard's measurement conditions, at least 10 % of absorbed photons are emitted as fluorescence. The relative method compares the sample with a reference of known QY. The IUPAC technical report by Brouwer (2011) lists quinine sulfate at 0.546 in 0.5 M H₂SO₄ at 25 °C and 0.60 in 0.1 M HClO₄, and notes that absorbance at the excitation wavelength is typically kept below 0.1 to avoid inner filter effects. When reading the CoA, ask for the reference solution, excitation wavelength, absorbance and temperature.",
       "The 1 – 20 nm DLS figure is an average hydrodynamic size of particles in liquid; ISO 22412:2025 applies DLS to average hydrodynamic particle size and to the size distribution of mainly sub-micrometre particles. It usually differs from core diameters measured by TEM or AFM, because each technique measures a different quantity. Zeta potential and pH describe the surface state of the stock; after dilution into a medium with salts or a different pH, re-check dispersion as suggested in “Screening carbon quantum dots in a salt-containing medium”.",
       "## Ask about purification and the origin of the signal",
@@ -6260,7 +6456,8 @@
         "url": "https://publications.iupac.org/pac/pdf/2011/pdf/8312x2213.pdf"
       }
     ],
-    "status": "published"
+    "status": "published",
+    "mergedInto": "cqd-colour"
   },
   {
     "id": "camera-settings-for-carbon-dot-uv-images",
@@ -6287,7 +6484,8 @@
         "url": "https://publications.iupac.org/pac/pdf/2011/pdf/8312x2213.pdf"
       }
     ],
-    "status": "published"
+    "status": "published",
+    "mergedInto": "cqd-colour"
   },
   {
     "id": "cqds-chon-bo-loc-quang",
@@ -6368,7 +6566,8 @@
         "url": "https://publications.iupac.org/pac/pdf/2011/pdf/8312x2213.pdf"
       }
     ],
-    "status": "published"
+    "status": "published",
+    "mergedInto": "cqd-excitation"
   },
   {
     "id": "excitation-emission-matrices-for-carbon-dots",
@@ -6395,7 +6594,8 @@
         "url": "https://publications.iupac.org/pac/pdf/2011/pdf/8312x2213.pdf"
       }
     ],
-    "status": "published"
+    "status": "published",
+    "mergedInto": "cqd-excitation"
   },
   {
     "id": "cqds-phon-tan-xa-quang-pho",
@@ -6962,7 +7162,8 @@
         "url": "https://pubmed.ncbi.nlm.nih.gov/42274692/"
       }
     ],
-    "status": "published"
+    "status": "published",
+    "mergedInto": "cqd-size"
   },
   {
     "id": "afm-and-tem-in-carbon-dot-characterization",
@@ -6989,7 +7190,8 @@
         "url": "https://pubmed.ncbi.nlm.nih.gov/42274692/"
       }
     ],
-    "status": "published"
+    "status": "published",
+    "mergedInto": "cqd-size"
   },
   {
     "id": "cqds-anh-hrtem-va-van-mang",
@@ -7016,7 +7218,8 @@
         "url": "https://pubmed.ncbi.nlm.nih.gov/42149025/"
       }
     ],
-    "status": "published"
+    "status": "published",
+    "mergedInto": "cqd-size"
   },
   {
     "id": "interpreting-lattice-fringes-in-carbon-dot-hrtem",
@@ -7043,7 +7246,8 @@
         "url": "https://pubmed.ncbi.nlm.nih.gov/42149025/"
       }
     ],
-    "status": "published"
+    "status": "published",
+    "mergedInto": "cqd-size"
   },
   {
     "id": "cqds-thong-tin-pho-raman-va-cau-truc",
@@ -7664,7 +7868,8 @@
         "url": "https://pubmed.ncbi.nlm.nih.gov/42274692/"
       }
     ],
-    "status": "published"
+    "status": "published",
+    "mergedInto": "cqd-colour"
   },
   {
     "id": "distinguishing-cqd-emission-from-reflected-excitation",
@@ -7691,7 +7896,8 @@
         "url": "https://pubmed.ncbi.nlm.nih.gov/42274692/"
       }
     ],
-    "status": "published"
+    "status": "published",
+    "mergedInto": "cqd-colour"
   },
   {
     "id": "cqds-bao-gia-va-yeu-cau-mau-quoc-te",
