@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 240 180">
+<defs>
+<radialGradient id="dot">
+<stop stop-color="#e0ffee"/>
+<stop offset=".35" stop-color="#79e8b9"/>
+<stop offset="1" stop-color="#1a9d90" stop-opacity="0"/>
+</radialGradient>
+</defs>
+<g fill="url(#dot)">
+<circle cx="122" cy="90" r="65"/>
+<circle cx="62" cy="55" r="30"/>
+<circle cx="178" cy="42" r="25"/>
+<circle cx="188" cy="122" r="30"/>
+<circle cx="61" cy="137" r="22"/>
+</g>
+<g fill="#daf9df" opacity=".8">
+<circle cx="122" cy="90" r="9"/>
+<circle cx="62" cy="55" r="5"/>
+<circle cx="178" cy="42" r="4"/>
+<circle cx="188" cy="122" r="5"/>
+<circle cx="61" cy="137" r="3"/>
+</g>
+</svg>

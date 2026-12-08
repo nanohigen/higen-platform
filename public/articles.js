@@ -1,60 +1,96 @@
-/* HIGEN v1 — public article library. Text is inserted with textContent, not HTML. */
 (() => {
-  const list = document.getElementById('articles');
-  const buttons = [...document.querySelectorAll('[data-filter]')];
-  const labels = {knowledge:'Kiến thức nano',research:'Nghiên cứu & ứng dụng',news:'Tin HIGEN'};
+  const list = document.getElementById("articles");
+  const filters = document.querySelector(".filters");
+  const buttons = [...filters.querySelectorAll("[data-filter]")];
+  const categories = {
+    knowledge: "Kiến thức nano",
+    research: "Nghiên cứu & ứng dụng",
+    news: "Tin HIGEN",
+  };
   let articles = [];
-  let selected = 'all';
-  const el = (tag, text, cls) => {
+  let selected = "all";
+
+  function element(tag, text, className) {
     const node = document.createElement(tag);
     if (text) node.textContent = text;
-    if (cls) node.className = cls;
+    if (className) node.className = className;
     return node;
-  };
+  }
+
+  function noteWithCatalog(message) {
+    const note = element("p", message + " ", "library-note");
+    const link = element("a", "Yêu cầu hồ sơ theo nguyên liệu");
+    link.href = "#san-pham";
+    note.append(link, ".");
+    return note;
+  }
+
+  function articleCard(article) {
+    const card = element("article", "", "news-card");
+    card.id = article.id;
+    const date = article.date.split("-").reverse().join("/");
+    card.append(
+      element("span", categories[article.category] + " · " + date, "category"),
+      element("h3", article.title),
+      element("p", article.summary)
+    );
+    const details = element("details");
+    details.append(element("summary", "Đọc bài viết"));
+    for (const paragraph of article.body) details.append(element("p", paragraph));
+    if (article.sources?.length) {
+      const sources = element("p", "Tài liệu tham khảo");
+      for (const source of article.sources) {
+        let url;
+        try { url = new URL(source.url); } catch { continue; }
+        if (url.protocol !== "https:") continue;
+        const link = element("a", source.title);
+        link.href = url.href;
+        link.target = "_blank";
+        link.rel = "noopener noreferrer";
+        sources.append(document.createElement("br"), link);
+      }
+      details.append(sources);
+    }
+    card.append(details);
+    return card;
+  }
+
   function render() {
-    const items = articles.filter(a => a.status === 'published' && (selected === 'all' || a.category === selected)).sort((a,b) => b.date.localeCompare(a.date) || a.id.localeCompare(b.id));
-    list.replaceChildren();
-    if (!items.length) {
-      const card = el('article','','news-card');
-      card.append(el('span',labels[selected] || 'Thư viện','category'),el('h3','Nội dung đang được cập nhật'),el('p','Các bài viết sẽ xuất hiện tại đây sau khi được biên tập và duyệt.'));
-      list.append(card);
+    if (!articles.length) {
+      list.replaceChildren(noteWithCatalog("Thư viện chưa có bài viết được công bố."));
       return;
     }
-    items.forEach(a => {
-      const card = el('article','','news-card');
-      card.id = a.id;
-      card.append(el('span',(labels[a.category] || 'Thư viện') + ' · ' + a.date.split('-').reverse().join('/'),'category'),el('h3',a.title),el('p',a.summary));
-      if (Array.isArray(a.body) && a.body.length) {
-        const details = el('details');
-        details.append(el('summary','Đọc bài viết →'));
-        a.body.forEach(p => details.append(el('p',p)));
-        if (Array.isArray(a.sources) && a.sources.length) {
-          const sources = el('p','Tài liệu tham khảo:');
-          a.sources.forEach(s => {
-            try {
-              const u = new URL(s.url);
-              if (u.protocol !== 'https:') return;
-              const link = el('a',s.title);
-              link.href = u.href; link.target = '_blank'; link.rel = 'noopener noreferrer';
-              sources.append(document.createElement('br'),link);
-            } catch (_) {}
-          });
-          details.append(sources);
-        }
-        card.append(details);
-      }
-      list.append(card);
+    const visible = selected === "all" ? articles : articles.filter(item => item.category === selected);
+    if (!visible.length) {
+      list.replaceChildren(element("p", "Chưa có bài viết trong mục " + categories[selected] + ".", "library-note"));
+      return;
+    }
+    list.replaceChildren(...visible.map(articleCard));
+  }
+
+  for (const button of buttons) {
+    button.addEventListener("click", () => {
+      selected = button.dataset.filter;
+      for (const item of buttons) item.setAttribute("aria-pressed", String(item === button));
+      render();
     });
   }
-  buttons.forEach(btn => btn.addEventListener('click', () => {
-    selected = btn.dataset.filter;
-    buttons.forEach(b => b.setAttribute('aria-pressed', String(b === btn)));
-    render();
-  }));
-  fetch('/articles.json').then(r => {
-    if (!r.ok) throw new Error('Article data unavailable');
-    return r.json();
-  }).then(data => { if (!Array.isArray(data)) throw new Error('Invalid article data'); articles = data; render(); }).catch(() => {
-    list.replaceChildren(el('p','Thư viện chưa tải được. Vui lòng thử lại sau.'));
-  });
+
+  async function loadArticles() {
+    try {
+      const response = await fetch("/articles.json");
+      if (!response.ok) throw new Error("Article request failed");
+      const data = await response.json();
+      if (!Array.isArray(data)) throw new Error("Invalid article list");
+      articles = data.filter(item => item.status === "published").sort((left, right) =>
+        right.date.localeCompare(left.date) || left.id.localeCompare(right.id)
+      );
+      filters.hidden = articles.length === 0;
+      render();
+    } catch {
+      filters.hidden = true;
+      list.replaceChildren(noteWithCatalog("Chưa tải được danh sách bài viết."));
+    }
+  }
+  loadArticles();
 })();

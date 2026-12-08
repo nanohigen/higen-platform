@@ -1,6 +1,10 @@
 {
   "name": "higen-platform",
   "compatibility_date": "2026-12-08",
+  "workers_dev": true,
+  "routes": [
+    { "pattern": "nanohigen.com", "custom_domain": true }
+  ],
   "assets": {
     "directory": "./public",
     "not_found_handling": "404-page"

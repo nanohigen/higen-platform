@@ -1,14 +1,14 @@
 # higen-platform
 HIGEN Nanomaterials – Website & Enterprise Management System
 
-## Website v1.0
+## Website công khai
 Website công khai B2B của HIGEN. Ngày khởi tạo: 08/12/2026.
 - Nano Silver 15.000 ppm
 - Nano Berberin 10.000 ppm
 - Carbon Quantum Dots (chưa chốt hàm lượng)
 
 ## Cấu trúc
-- public/index.html: trang chủ responsive
+- public/index.html, public/site.css và public/assets/: trang chủ, giao diện và hình minh họa.
 - public/articles.json: danh sách bài đã được phê duyệt (chỉ nội dung công khai)
 - public/articles.js: hiển thị và lọc theo chuyên mục
 - wrangler.jsonc: Cloudflare Workers Static Assets
@@ -17,8 +17,8 @@ Website công khai B2B của HIGEN. Ngày khởi tạo: 08/12/2026.
 Cloudflare Dashboard > Workers & Pages > Create application > kết nối Git repository.
 Chọn nanohigen/higen-platform, nhánh main.
 Root directory: gốc repository. Build command: node scripts/check.mjs. Deploy command: npx wrangler deploy.
-Sau khi triển khai thành công trên workers.dev, vào Settings > Domains & Routes > Add > Custom Domain, nhập nanohigen.com. Kiểm tra HTTPS và điều hướng.
-Chỉ thêm www.nanohigen.com nếu cần. Không lưu token hoặc mật khẩu trong GitHub.
+Miền production nanohigen.com được khai báo trong wrangler.jsonc. Địa chỉ workers.dev vẫn phục vụ để đối chiếu bản triển khai.
+Sau mỗi thay đổi giao diện, kiểm tra trạng thái Ready của đúng commit, HTTPS trên tên miền chính và trang 404.
 
 ## Biên tập
 Ba chuyên mục: knowledge (Kiến thức nano), research (Nghiên cứu & ứng dụng), news (Tin HIGEN).
@@ -35,4 +35,4 @@ Bài nghiên cứu cần nguồn đáng tin cậy và không suy diễn kết qu
 - public/_headers: bộ tiêu đề bảo mật cơ bản.
 
 ## Kiểm thử sau deploy
-Mở trang chủ desktop và mobile; kiểm tra liên kết menu, email, điện thoại, ba thẻ sản phẩm, bộ lọc thư viện, 404 và HTTPS.
+Mở trang chủ ở kích thước máy tính và điện thoại. Kiểm tra các mục điều hướng, liên kết email và điện thoại, ba thẻ sản phẩm, hướng dẫn TDS/SDS/CoA, trang 404 và HTTPS. Bộ lọc thư viện xuất hiện khi có bài đã duyệt.

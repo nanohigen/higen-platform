@@ -1,4 +1,4 @@
-import { readFileSync } from "node:fs";
+import { existsSync, readFileSync } from "node:fs";
 import { Script } from "node:vm";
 import assert from "node:assert/strict";
 
@@ -8,7 +8,17 @@ const config = JSON.parse(read("wrangler.jsonc"));
 const articles = JSON.parse(read("public/articles.json"));
 assert.equal(config.name, "higen-platform");
 assert.equal(config.assets.directory, "./public");
+assert.equal(config.assets.not_found_handling, "404-page");
+assert.ok(config.routes.some(route => route.pattern === "nanohigen.com" && route.custom_domain));
 assert.ok(html.includes('lang="vi"'));
+assert.ok(html.includes('<link rel="canonical" href="https://nanohigen.com/">'));
+assert.equal((html.match(/<article class="product"/g) || []).length, 3, "Expected three product cards");
+const notFound = read("public/404.html");
+for (const page of [html, notFound]) {
+  for (const [, path] of page.matchAll(/(?:href|src)="(\/(?!\/)[^"#?]+)"/g)) {
+    assert.ok(existsSync(new URL("../public" + path, import.meta.url)), "Missing public file: " + path);
+  }
+}
 for (const name of ["Nano Silver", "Nano Berberin", "Carbon Quantum Dots"]) assert.ok(html.includes(name), "Missing product: " + name);
 const ids = new Set([...html.matchAll(/\bid="([^"]+)"/g)].map(m => m[1]));
 for (const [, id] of html.matchAll(/href="#([^"]+)"/g)) assert.ok(ids.has(id), "Broken anchor: " + id);
@@ -18,7 +28,7 @@ assert.ok(read("public/404.html").includes("HIGEN"));
 assert.ok(Array.isArray(articles));
 const seen = new Set();
 for (const a of articles) {
-  assert.ok(a && typeof a.id === "string" && /^[a-z0-9-]+$/.test(a.id) && !seen.has(a.id), "Invalid or duplicate article id");
+  assert.ok(a && typeof a.id === "string" && /^[a-z0-9-]+$/.test(a.id) && !seen.has(a.id) && !ids.has(a.id), "Invalid or duplicate article id");
   seen.add(a.id);
   assert.ok(["knowledge","research","news"].includes(a.category), "Invalid category: " + a.id);
   assert.equal(a.status, "published", "Only approved public content belongs here");

@@ -1,0 +1,40 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 510 480">
+<defs>
+<radialGradient id="sphere" cx="30%" cy="24%" r="75%">
+<stop stop-color="#f6ffe1"/>
+<stop offset=".28" stop-color="#a1d9b4"/>
+<stop offset=".75" stop-color="#337d78"/>
+<stop offset="1" stop-color="#133a43"/>
+</radialGradient>
+<radialGradient id="glow">
+<stop stop-color="#93e4b1" stop-opacity=".23"/>
+<stop offset="1" stop-color="#93e4b1" stop-opacity="0"/>
+</radialGradient>
+</defs>
+<circle cx="260" cy="235" r="230" fill="url(#glow)"/>
+<g fill="none" stroke="#82d1bb" stroke-opacity=".36">
+<ellipse cx="260" cy="235" rx="192" ry="120" transform="rotate(-25 260 235)"/>
+<ellipse cx="260" cy="235" rx="192" ry="120" transform="rotate(55 260 235)"/>
+<circle cx="260" cy="235" r="178" stroke-dasharray="2 8"/>
+<circle cx="260" cy="235" r="112" stroke-opacity=".2"/>
+<path d="M84 160L170 112 260 235 368 124 446 230 341 351 205 389 84 160M170 112L368 124M84 160L341 351M446 230L205 389M260 235L341 351M260 235L205 389"/>
+</g>
+<g fill="url(#sphere)" stroke="#a0d8bd" stroke-opacity=".42">
+<circle cx="260" cy="235" r="81"/>
+<circle cx="170" cy="112" r="43"/>
+<circle cx="368" cy="124" r="35"/>
+<circle cx="84" cy="160" r="23"/>
+<circle cx="446" cy="230" r="29"/>
+<circle cx="341" cy="351" r="47"/>
+<circle cx="205" cy="389" r="25"/>
+<circle cx="122" cy="308" r="14"/>
+<circle cx="305" cy="49" r="12"/>
+<circle cx="421" cy="377" r="9"/>
+</g>
+<g fill="#b8f2c9">
+<circle cx="55" cy="92" r="2"/>
+<circle cx="441" cy="65" r="3"/>
+<circle cx="60" cy="371" r="2"/>
+<circle cx="480" cy="334" r="2"/>
+</g>
+</svg>
