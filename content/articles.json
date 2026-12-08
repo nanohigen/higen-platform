@@ -1318,23 +1318,73 @@
     "series": "cqd",
     "category": "knowledge",
     "date": "2026-12-08",
-    "title": "Chấm lượng tử carbon (CQDs) là gì?",
-    "summary": "Nhận diện nhóm vật liệu carbon qua các thông số quang học và kích thước.",
+    "title": "Chấm lượng tử carbon (CQDs) là gì? Khác carbon dots và GQDs thế nào",
+    "summary": "Định nghĩa chấm lượng tử carbon, lịch sử phát hiện, cách phân biệt CQDs với GQDs, CNDs và CPDs, nguồn gốc huỳnh quang, các ứng dụng đang nghiên cứu và thông số HiDots™.",
     "body": [
-      "Chấm lượng tử carbon thuộc nhóm vật liệu nano carbon được khảo sát rộng rãi về tính chất quang. Tài liệu có thể dùng tên carbon dots cho một nhóm rộng hơn. Khi mua mẫu, hãy đọc định nghĩa sử dụng cùng các phép đặc trưng kèm theo.",
-      "Đối với nghiên cứu quang học, xác định trước bước sóng kích thích, khoảng bước sóng phát xạ cần khảo sát và nền mẫu. Ba thông tin này giúp chọn dữ liệu phù hợp để xem trước khi thử."
+      "Chấm lượng tử carbon (carbon quantum dots, CQDs) là những hạt nano carbon gần hình cầu, kích thước dưới 20 nm, gồm lõi carbon và lớp bề mặt mang nhiều nhóm chức; phát huỳnh quang là tính chất nội tại của chúng. Trong tài liệu khoa học, CQDs là một lớp của họ carbon dots (CDs), bên cạnh graphene quantum dots (GQDs), carbon nanodots (CNDs) và carbonized polymer dots (CPDs); các lớp khác nhau ở cấu trúc lõi và cơ chế phát quang. Bài này tóm tắt định nghĩa, phân loại, nguồn gốc huỳnh quang và ứng dụng.",
+      "## Kích thước, cấu tạo và tính chất quang",
+      "Liu và cộng sự (2020) định nghĩa carbon dots là vật liệu carbon gần như không chiều (quasi-0D) với kích thước dưới 20 nm. Xia và cộng sự (2019) mô tả khung carbon lai hóa sp²/sp³ mang nhiều nhóm chức hoặc chuỗi polymer; các nhóm carboxyl, hydroxyl và amin giúp hạt tan rất tốt trong nước. Tùy mức carbon hóa, lõi có thể có mạng tinh thể graphit hoặc ở dạng vô định hình. Theo Xiong và cộng sự (2026), đường kính hạt thường dưới 10 nm.",
+      "Không có một “kích thước” chung cho mọi phép đo: TEM và AFM ghi hình hạt đã làm khô trên đế, còn tán xạ ánh sáng động (DLS) cho kích thước thủy động trong chất lỏng. Hướng dẫn thử nghiệm số 125 của OECD (2023) cho vật liệu nano 1 – 1.000 nm liệt kê cả AFM, TEM, SEM và DLS; xem bài “Đọc dữ liệu kích thước chấm lượng tử carbon”.",
+      "## Từ phát hiện tình cờ năm 2004 đến QY 80 %",
+      "Năm 2004, khi tinh chế ống nano carbon đơn vách bằng điện di, Xu và cộng sự tách được một tạp chất là các hạt carbon phát huỳnh quang, được xem là lần đầu carbon dots được ghi nhận. Năm 2006, nhóm của Sun đặt tên “carbon dots” cho hạt carbon nano tạo bằng bốc bay laser bia carbon. Sau khi thụ động hóa bề mặt, chúng phát quang mạnh cả trong dung dịch lẫn trạng thái rắn, bền với tẩy quang và không nhấp nháy, nhưng hiệu suất lượng tử (QY) chỉ khoảng 10 % (Liu và cộng sự, 2020).",
+      "Năm 2013, Zhu, Yang và cộng sự thủy nhiệt một bước axit citric với ethylenediamine, thu được carbon dots dạng giống polymer có QY khoảng 80 %. Theo Liu và cộng sự, QY 99 % đã được báo cáo cho CPDs trong dung dịch, và nhìn chung hướng tổng hợp “từ trên xuống” cho QY thấp hơn hướng “từ dưới lên”. Đó là mẫu nghiên cứu; bài “Hiệu suất lượng tử huỳnh quang (QY) của CQDs là gì và đo thế nào?” giải thích vì sao các con số QY khó so trực tiếp.",
+      "## CQDs khác carbon dots, GQDs, CNDs và CPDs thế nào?",
+      "“Carbon dots” là tên gọi chung; các tổng quan phân loại theo cơ chế hình thành, cấu trúc và tính chất (Liu và cộng sự, 2020; Xia và cộng sự, 2019). Graphene quantum dots (GQDs) là mảnh graphene một hoặc vài lớp, có vân mạng graphene rõ; chúng dẹt, kích thước ngang thường dưới khoảng 20 nm, chiều cao thường dưới năm lớp graphene (khoảng 2,5 nm), và thường được tạo “từ trên xuống” bằng cách oxy hóa cắt nhỏ graphit hay graphene oxide.",
+      "Carbon quantum dots (CQDs) có dạng cầu, mạng tinh thể rõ và nhóm chức trên bề mặt; huỳnh quang được giải thích bằng trạng thái nội tại và hiệu ứng giam giữ lượng tử theo kích thước. Carbon nanodots (CNDs) có mức carbon hóa cao nhưng thường không thấy mạng tinh thể, phát quang chủ yếu từ trạng thái khuyết tật hoặc bề mặt, không có hiệu ứng giam giữ lượng tử. Carbonized polymer dots (CPDs) có cấu trúc lai polymer/carbon, gồm lõi carbon bao quanh bởi nhóm chức và chuỗi polymer; huỳnh quang chủ yếu đến từ trạng thái phân tử và hiệu ứng tăng cường phát xạ do liên kết ngang (CEE).",
+      "Ranh giới không cứng nhắc: Liu và cộng sự chỉ dùng ba lớp GQDs, CQDs và CPDs, liên hệ với nhau qua số lớp graphene và mức carbon hóa. Tên trên nhãn, kể cả “Carbon Quantum Dots”, không thay được dữ liệu đặc trưng; khi so hai nguyên liệu, hãy so ảnh TEM, phổ hấp thụ và phát xạ đo cùng điều kiện.",
+      "## Huỳnh quang của CQDs đến từ đâu?",
+      "Cơ chế phát quang vẫn đang được tranh luận. Bốn cơ chế được chấp nhận rộng rãi là phát quang từ lõi carbon có miền liên hợp π với hiệu ứng giam giữ lượng tử, từ trạng thái bề mặt, từ trạng thái phân tử giống chất phát quang hữu cơ, và hiệu ứng tăng cường phát xạ do liên kết ngang (Xia và cộng sự, 2019). Xiong và cộng sự (2026) lưu ý các cơ chế thường cùng tồn tại trong một hệ, và phát xạ thay đổi theo kích thước chưa đủ để chứng minh hiệu ứng giam giữ lượng tử.",
+      "Nhiều carbon dots có phát xạ phụ thuộc bước sóng kích thích: đỉnh phát xạ dịch về phía bước sóng dài khi tăng bước sóng kích thích (Liu và cộng sự, 2020). Theo Xiong và cộng sự, kiểu phát xạ này thường gắn với trạng thái bề mặt, còn phát xạ không phụ thuộc bước sóng kích thích gợi ý chất phát quang phân tử. Vì vậy đỉnh phát xạ chỉ có ý nghĩa khi đi kèm bước sóng kích thích; xem bài “Phổ kích thích và phổ phát xạ CQDs khác nhau thế nào?”.",
+      "Cần thận trọng nhất với tạp chất phát quang. Essner và cộng sự (2018) tổng hợp carbon dots từ axit citric với urê hoặc ethylenediamine, tinh sạch bằng thẩm tích hoặc siêu lọc, và thấy chất phát quang phân tử sinh ra khi tổng hợp đóng góp phần lớn tín hiệu huỳnh quang; nhóm tác giả kết luận phải loại bỏ triệt để các sản phẩm phụ này thì kết quả mới tin cậy. Bài “Tín hiệu huỳnh quang CQDs có thể đến từ đâu?” bàn cách kiểm tra.",
+      "## Ứng dụng đang được nghiên cứu, kể cả nông nghiệp",
+      "Liu và cộng sự (2020) chia ứng dụng thành ba nhóm: quang học (cảm biến, mã hóa thông tin, chống hàng giả), năng lượng (xúc tác, đèn LED, quang điện, lưu trữ năng lượng) và y sinh, chẳng hạn chụp ảnh sinh học. So với chấm lượng tử truyền thống chứa cadmium hoặc chì, các tổng quan mô tả carbon dots bền quang hơn, rẻ hơn và độc tính thấp hơn, nhưng cũng nhấn mạnh cần nghiên cứu thêm về độc tính trên mô hình động vật.",
+      "Trong nông nghiệp, tổng quan của Rishabh và Ghosh (2026) ghi nhận CQDs được thử qua xử lý hạt giống, thủy canh, bón đất và phun lá, nhằm tăng quang hợp, giảm stress phi sinh học và tăng hiệu quả sử dụng dinh dưỡng. Các tác giả nhận định bằng chứng gần như hoàn toàn đến từ phòng thí nghiệm và nhà kính; tác dụng phụ thuộc nồng độ, nồng độ quá cao có thể làm giảm hiệu quả hoặc gây rối loạn sinh lý cây, và kết quả của một hệ CQDs không thể suy ra cho hệ khác nếu chưa thử trực tiếp. Thành phẩm như phân bón hay thuốc bảo vệ thực vật phải được đăng ký, công nhận lưu hành hoặc công bố theo quy định chuyên ngành trước khi lưu hành.",
+      "## HiDots™: thông số công bố và cách bắt đầu đánh giá",
+      "HiDots™ Carbon Quantum Dots của HIGEN là chấm lượng tử carbon phân tán trong nước, làm nguyên liệu cho nghiên cứu quang học, cảm biến huỳnh quang và thử nghiệm ứng dụng trong nông nghiệp. Tiêu chuẩn cơ sở công bố hàm lượng ≥ 1.000 ppm (≥ 1,0 mg/mL, theo khối lượng khô), đỉnh phát xạ 430 – 470 nm, QY ≥ 10 % (so sánh với quinine sulfate), kích thước 1 – 20 nm theo DLS, pH 4,0 – 8,0 và ngoại quan trong, vàng nhạt đến nâu vàng; đỉnh hấp thụ UV-Vis và thế zeta được ghi theo lô trên CoA. Đây là chỉ tiêu của dung dịch gốc, không phải lời hứa về hiệu quả trong một ứng dụng cụ thể.",
+      "Trước khi thử, hãy xác định bước sóng kích thích, khoảng phát xạ và nền mẫu, vì phát xạ, QY và độ bền đều phụ thuộc điều kiện đo. Dung dịch gốc cần pha loãng bằng nước khử ion hoặc nước cất, và nồng độ làm việc phải được tối ưu bằng thử nghiệm. Bài “Mua carbon quantum dots HiDots™ làm nguyên liệu R&D: cần kiểm tra gì?” liệt kê thông tin cần gửi khi hỏi mẫu và cách đọc CoA."
     ],
     "sources": [
       {
-        "title": "Advances in photoluminescence and quenching mechanisms of carbon dots — PubMed",
-        "url": "https://pubmed.ncbi.nlm.nih.gov/42274692/"
+        "title": "Liu J, Li R, Yang B (2020) — Carbon dots: a new type of carbon-based nanomaterial with wide applications. ACS Cent Sci 6:2179–2195",
+        "url": "https://doi.org/10.1021/acscentsci.0c01306"
       },
       {
-        "title": "OECD Test Guideline 125 — Particle size and size distribution",
+        "title": "Xia C et al. (2019) — Evolution and synthesis of carbon dots: from carbon dots to carbonized polymer dots. Adv Sci 6:1901316",
+        "url": "https://doi.org/10.1002/advs.201901316"
+      },
+      {
+        "title": "Xiong Q et al. (2026) — Advances in photoluminescence and quenching mechanism of carbon dots. Nanomaterials 16:686",
+        "url": "https://doi.org/10.3390/nano16110686"
+      },
+      {
+        "title": "Xu X et al. (2004) — Electrophoretic analysis and purification of fluorescent single-walled carbon nanotube fragments. J Am Chem Soc 126:12736–12737",
+        "url": "https://doi.org/10.1021/ja040082h"
+      },
+      {
+        "title": "Sun Y-P et al. (2006) — Quantum-sized carbon dots for bright and colorful photoluminescence. J Am Chem Soc 128:7756–7757",
+        "url": "https://doi.org/10.1021/ja062677d"
+      },
+      {
+        "title": "Zhu S et al. (2013) — Highly photoluminescent carbon dots for multicolor patterning, sensors, and bioimaging. Angew Chem Int Ed 52:3953–3957",
+        "url": "https://doi.org/10.1002/anie.201300519"
+      },
+      {
+        "title": "Essner JB et al. (2018) — Artifacts and errors associated with the ubiquitous presence of fluorescent impurities in carbon nanodots. Chem Mater 30:1878–1887",
+        "url": "https://doi.org/10.1021/acs.chemmater.7b04446"
+      },
+      {
+        "title": "Rishabh, Ghosh M (2026) — Carbon quantum dots in plant photosynthesis: from material design to agricultural performance. RSC Adv 16:49842–49879",
+        "url": "https://doi.org/10.1039/d6ra07036a"
+      },
+      {
+        "title": "OECD (2023) — Test No. 125: Nanomaterial particle size and size distribution of nanomaterials",
         "url": "https://www.oecd.org/en/publications/test-no-125-nanomaterial-particle-size-and-size-distribution-of-nanomaterials_af5f9bda-en.html"
       }
     ],
-    "status": "published"
+    "status": "published",
+    "description": "Chấm lượng tử carbon (carbon quantum dots, CQDs) là hạt nano carbon dưới 20 nm, phát huỳnh quang. Khác carbon dots, GQDs và CPDs thế nào?",
+    "relatedId": "carbon-quantum-dots-nguyen-lieu-rd",
+    "updated": "2026-12-09"
   },
   {
     "id": "what-are-carbon-quantum-dots",
@@ -1343,23 +1393,73 @@
     "series": "cqd",
     "category": "knowledge",
     "date": "2026-12-08",
-    "title": "What are carbon quantum dots?",
-    "summary": "An introduction to a family of carbon-based materials for optical research.",
+    "title": "What are carbon quantum dots (CQDs)? Carbon dots, GQDs and CPDs explained",
+    "summary": "A clear definition of carbon quantum dots, how they were discovered, how CQDs differ from GQDs, CNDs and CPDs, where their fluorescence comes from, the applications under research and what HiDots™ specifies.",
     "body": [
-      "Carbon quantum dots are part of the broader family of carbon-based nanomaterials investigated for optical properties. Authors may use “carbon dots” more broadly, so establish how each source defines its material.",
-      "For a first optical trial, identify the excitation wavelength, the useful emission window and the intended medium. Request results measured under comparable conditions when evaluating a sample."
+      "Carbon quantum dots (CQDs) are quasi-spherical carbon nanoparticles smaller than 20 nm, built from a carbon core and a surface rich in functional groups, and fluorescence is one of their intrinsic properties. In the scientific literature, CQDs are one class within the wider carbon dot (CD) family, alongside graphene quantum dots (GQDs), carbon nanodots (CNDs) and carbonized polymer dots (CPDs); the classes differ in core structure and emission mechanism. This article summarises the definition, the classes, the origin of the fluorescence and the applications under research.",
+      "## Size, structure and optical behaviour",
+      "Liu et al. (2020) define carbon dots as quasi-zero-dimensional carbon-based materials smaller than 20 nm. Xia et al. (2019) describe an sp²/sp³ carbon skeleton carrying abundant functional groups or polymer chains; carboxyl, hydroxyl and amine groups give excellent water solubility. Depending on the degree of carbonisation, the core can be graphitic or amorphous. According to Xiong et al. (2026), diameters are typically below 10 nm.",
+      "No single “size” fits every measurement: TEM and AFM image particles dried on a substrate, whereas dynamic light scattering (DLS) reports the hydrodynamic size in liquid. OECD Test Guideline No. 125 (2023) covers 1 – 1,000 nm and includes AFM, TEM, SEM and DLS; see “Interpreting carbon dot particle size measurements”.",
+      "## From a chance discovery in 2004 to 80 % quantum yield",
+      "In 2004, Xu et al. purified arc-synthesised single-walled carbon nanotubes by electrophoresis and isolated an impurity of fluorescent carbon particles, regarded as the first report of carbon dots. In 2006, Sun's group named laser-ablated nanoscale carbon particles “carbon dots”. After surface passivation they were strongly photoluminescent in solution and in the solid state, resisted photobleaching and did not blink, but their quantum yield (QY) was only about 10 % (Liu et al., 2020).",
+      "In 2013, Zhu, Yang and co-workers heated citric acid with ethylenediamine in a one-step hydrothermal reaction and obtained polymer-like carbon dots with a QY of about 80 %. Liu et al. note that a QY of 99 % has been reported for CPDs in solution and that, broadly, top-down routes give lower QY than bottom-up routes. These are research samples; “Carbon dot quantum yield (PLQY): what it means and how to measure it” explains why QY figures are hard to compare.",
+      "## How CQDs differ from carbon dots, GQDs, CNDs and CPDs",
+      "“Carbon dots” is the umbrella term; reviews classify the family by formation mechanism, structure and properties (Liu et al., 2020; Xia et al., 2019). Graphene quantum dots (GQDs) are graphene fragments of one or a few layers with clear graphene lattices. They are anisotropic, with lateral dimensions usually below about 20 nm and a height usually below five graphene layers (about 2.5 nm), and are typically made top-down by oxidative cutting of graphite or graphene oxide.",
+      "Carbon quantum dots (CQDs) are spherical, with clear crystal lattices and surface groups; their emission is attributed to intrinsic states and size-dependent quantum confinement. Carbon nanodots (CNDs) are highly carbonised but usually show no clear lattice and emit mainly from defect or surface states, without quantum confinement. Carbonized polymer dots (CPDs) have a polymer/carbon hybrid structure, a carbon core surrounded by functional groups and polymer chains, and emit mainly through molecular states and the crosslink-enhanced emission (CEE) effect.",
+      "The boundaries are not rigid: Liu et al. use only three classes (GQDs, CQDs and CPDs), linked through the number of graphene layers and the degree of carbonisation. A label, including “Carbon Quantum Dots”, cannot replace characterisation data; when comparing two materials, compare TEM images and absorption and emission spectra measured under the same conditions.",
+      "## Where does CQD fluorescence come from?",
+      "The emission mechanism is still debated. Four mechanisms are widely accepted: carbon-core emission from conjugated π-domains with quantum confinement, surface-state emission, molecular-state emission from structures resembling organic fluorophores, and crosslink-enhanced emission (Xia et al., 2019). Xiong et al. (2026) stress that these mechanisms often coexist in one system and that size-dependent emission alone does not prove quantum confinement.",
+      "Many carbon dots show excitation-dependent emission: the peak shifts to longer wavelengths as the excitation wavelength increases (Liu et al., 2020). According to Xiong et al., this behaviour is often associated with surface states, while excitation-independent emission suggests molecular fluorophores. An emission peak therefore only means something together with its excitation wavelength; see “Excitation versus emission spectra for carbon dots”.",
+      "The biggest pitfall is fluorescent impurities. Essner et al. (2018) made carbon dots from citric acid with urea or ethylenediamine, purified them by dialysis or ultrafiltration and found that molecular fluorophores formed during synthesis contributed a majority of the emission; they conclude that such by-products must be rigorously removed to obtain reliable results. “Where can fluorescence in a carbon dot sample come from?” discusses how to check.",
+      "## Applications under research, including agriculture",
+      "Liu et al. (2020) group applications into optical uses (sensors, information encryption, anti-counterfeiting), energy (catalysis, light-emitting diodes, photovoltaics, energy storage) and biomedicine, such as bioimaging. Compared with conventional quantum dots containing cadmium or lead, reviews describe carbon dots as more photostable, cheaper and less toxic, while stressing that more toxicity research in animal models is needed.",
+      "In agriculture, Rishabh and Ghosh (2026) review CQDs applied by seed priming, hydroponics, soil application and foliar spraying to enhance photosynthesis, mitigate abiotic stress and improve nutrient-use efficiency. The authors note that the evidence comes almost entirely from laboratories and greenhouses; effects depend on concentration, excessive concentrations can reduce efficacy or disrupt plant physiology, and results from one CQD system cannot be extrapolated to another without direct testing. Finished products such as fertilisers or plant protection products must be registered, authorised or notified under the applicable regulations before they are sold.",
+      "## HiDots™: published specification and how to start an evaluation",
+      "HIGEN's HiDots™ Carbon Quantum Dots are water-dispersed carbon quantum dots supplied as a raw material for optical research, fluorescence sensing and agricultural application trials. The manufacturer standard specifies content ≥ 1,000 ppm (≥ 1.0 mg/mL, gravimetric), an emission peak at 430 – 470 nm, QY ≥ 10 % (relative method against quinine sulfate), DLS size 1 – 20 nm, pH 4.0 – 8.0 and a clear, pale yellow to amber appearance; the UV-Vis absorption peak and zeta potential are reported per lot on the CoA. These describe the stock dispersion and are not a promise of performance in any particular application.",
+      "Before testing, define the excitation wavelength, emission window and medium of your system, because emission, QY and stability all depend on measurement conditions. Dilute the stock with deionised or distilled water and optimise working concentrations by testing. “Sourcing HiDots™ carbon quantum dots for R&D: what to check” lists what to send with a sample request and how to read the CoA."
     ],
     "sources": [
       {
-        "title": "Advances in photoluminescence and quenching mechanisms of carbon dots — PubMed",
-        "url": "https://pubmed.ncbi.nlm.nih.gov/42274692/"
+        "title": "Liu J, Li R, Yang B (2020) — Carbon dots: a new type of carbon-based nanomaterial with wide applications. ACS Cent Sci 6:2179–2195",
+        "url": "https://doi.org/10.1021/acscentsci.0c01306"
       },
       {
-        "title": "OECD Test Guideline 125 — Particle size and size distribution",
+        "title": "Xia C et al. (2019) — Evolution and synthesis of carbon dots: from carbon dots to carbonized polymer dots. Adv Sci 6:1901316",
+        "url": "https://doi.org/10.1002/advs.201901316"
+      },
+      {
+        "title": "Xiong Q et al. (2026) — Advances in photoluminescence and quenching mechanism of carbon dots. Nanomaterials 16:686",
+        "url": "https://doi.org/10.3390/nano16110686"
+      },
+      {
+        "title": "Xu X et al. (2004) — Electrophoretic analysis and purification of fluorescent single-walled carbon nanotube fragments. J Am Chem Soc 126:12736–12737",
+        "url": "https://doi.org/10.1021/ja040082h"
+      },
+      {
+        "title": "Sun Y-P et al. (2006) — Quantum-sized carbon dots for bright and colorful photoluminescence. J Am Chem Soc 128:7756–7757",
+        "url": "https://doi.org/10.1021/ja062677d"
+      },
+      {
+        "title": "Zhu S et al. (2013) — Highly photoluminescent carbon dots for multicolor patterning, sensors, and bioimaging. Angew Chem Int Ed 52:3953–3957",
+        "url": "https://doi.org/10.1002/anie.201300519"
+      },
+      {
+        "title": "Essner JB et al. (2018) — Artifacts and errors associated with the ubiquitous presence of fluorescent impurities in carbon nanodots. Chem Mater 30:1878–1887",
+        "url": "https://doi.org/10.1021/acs.chemmater.7b04446"
+      },
+      {
+        "title": "Rishabh, Ghosh M (2026) — Carbon quantum dots in plant photosynthesis: from material design to agricultural performance. RSC Adv 16:49842–49879",
+        "url": "https://doi.org/10.1039/d6ra07036a"
+      },
+      {
+        "title": "OECD (2023) — Test No. 125: Nanomaterial particle size and size distribution of nanomaterials",
         "url": "https://www.oecd.org/en/publications/test-no-125-nanomaterial-particle-size-and-size-distribution-of-nanomaterials_af5f9bda-en.html"
       }
     ],
-    "status": "published"
+    "status": "published",
+    "description": "Carbon quantum dots (CQDs) are fluorescent carbon nanoparticles under 20 nm. How they differ from GQDs and CPDs, where emission comes from, what to check.",
+    "relatedId": "carbon-quantum-dots-for-rd-sourcing",
+    "updated": "2026-12-09"
   },
   {
     "id": "mau-huynh-quang-cqds-den-uv",
@@ -1468,23 +1568,59 @@
     "series": "cqd",
     "category": "research",
     "date": "2026-12-08",
-    "title": "Hiệu suất lượng tử huỳnh quang của CQDs",
-    "summary": "Diễn giải tỷ lệ photon và những điều kiện cần ghi khi so sánh.",
+    "title": "Hiệu suất lượng tử huỳnh quang (QY) của CQDs là gì và đo thế nào?",
+    "summary": "QY là tỷ lệ photon phát ra trên photon hấp thụ. Cách phân biệt QY với cường độ, đo tương đối với quinine sulfate, đo tuyệt đối bằng quả cầu tích phân và đọc QY trên CoA.",
     "body": [
-      "Hiệu suất lượng tử phát quang biểu thị số photon phát ra trên số photon được hấp thụ trong điều kiện phép đo. Nó khác cường độ trên đồ thị phổ của một mẫu tại một nồng độ cụ thể.",
-      "Khi đối chiếu hai báo cáo, yêu cầu ghi bước sóng kích thích, môi trường và cách xác định. Với phương pháp so sánh, thông tin chất chuẩn giúp người đọc hiểu căn cứ của phép đo."
+      "Hiệu suất lượng tử huỳnh quang (photoluminescence quantum yield, viết tắt QY hoặc PLQY) của chấm lượng tử carbon (CQDs) là tỷ lệ giữa số photon mẫu phát ra dưới dạng huỳnh quang và số photon mẫu hấp thụ. QY 10 % nghĩa là cứ 100 photon được hấp thụ thì có 10 photon phát ra; phần năng lượng còn lại mất đi qua các quá trình không bức xạ. QY được đo theo hai cách: tương đối, so với chất chuẩn đã biết QY trên máy huỳnh quang thông thường, và tuyệt đối, bằng quả cầu tích phân. Bài này giải thích hai cách đo, vì sao QY của carbon dots chênh lệch nhiều giữa các báo cáo và cần ghi gì khi so sánh.",
+      "## QY khác cường độ huỳnh quang thế nào?",
+      "Würth và cộng sự (2013) mô tả QY là thước đo trực tiếp hiệu quả chuyển ánh sáng hấp thụ thành ánh sáng phát ra, và là thông số then chốt để so sánh các chất phát quang. Cường độ đọc trên một phổ thì khác: nó còn phụ thuộc lượng ánh sáng mẫu hấp thụ tại bước sóng kích thích, nồng độ, độ rộng khe, độ nhạy đầu thu và hình học đo. Hai mẫu có cùng QY vẫn có thể cho cường độ rất khác nhau nếu một mẫu hấp thụ mạnh hơn.",
+      "Ngược lại, mẫu đặc có thể cho tín hiệu thấp hơn kỳ vọng do hiệu ứng lọc trong, khi chính mẫu hấp thụ ánh sáng kích thích hoặc ánh sáng phát ra trước khi tới đầu thu. Vì vậy chỉ số QY trên CoA không thay được phép thử độ sáng trong hệ thật; hai bài “So sánh độ sáng CQDs trong cùng điều kiện” và “Hiệu ứng lọc trong khi đo huỳnh quang CQDs” trình bày cách làm.",
+      "## Đo tương đối với chất chuẩn",
+      "Trong phương pháp tương đối, mẫu và chất chuẩn được đo trên cùng máy, cùng điều kiện. Theo báo cáo kỹ thuật IUPAC của Brouwer (2011), QY của mẫu bằng QY của chất chuẩn nhân với tỷ số diện tích phổ phát xạ (tính theo photon) của mẫu và chuẩn, nhân với tỷ số phần ánh sáng được hấp thụ của chuẩn và mẫu (f = 1 − 10^(−A), với A là độ hấp thụ), và hiệu chỉnh theo tỷ số bình phương chiết suất của hai dung dịch. Độ hấp thụ thường được giữ dưới 0,1 để tránh hiệu ứng lọc trong và nên bằng nhau tại bước sóng kích thích; Resch-Genger và Rurack (2013) cũng khuyến nghị độ hấp thụ của mẫu và chuẩn phải khớp nhau.",
+      "Brouwer xếp quinine, fluorescein và rhodamine 6G vào nhóm chất chuẩn được xác lập tốt nhất, với QY được biết trong khoảng ±4 % hoặc tốt hơn khi điều kiện được xác định rõ. Với quinine sulfate, giá trị phụ thuộc dung dịch: 0,546 trong H₂SO₄ 0,5 M ở 25 °C và 0,60 trong HClO₄ 0,1 M; cần tránh ion clorua. Trong bảng tổng hợp của Brouwer, các phép đo quinine có ghi bước sóng kích thích đều dùng vùng UV, từ 347,5 đến 366 nm. Resch-Genger và Rurack lưu ý quinine sulfate có những đặc điểm phức tạp, như vị trí dải phát xạ phụ thuộc bước sóng kích thích, và khuyên chọn chất chuẩn hấp thụ và phát xạ trong vùng phổ gần với mẫu. Khi dùng quinine sulfate làm chuẩn cho CQDs, hãy ghi rõ dung dịch axit, giá trị QY tham chiếu và nguồn của giá trị đó.",
+      "## Đo tuyệt đối bằng quả cầu tích phân",
+      "Phương pháp tuyệt đối không cần chất chuẩn: số photon hấp thụ và số photon phát ra được xác định trực tiếp bằng hệ quả cầu tích phân độc lập đã hiệu chuẩn (Würth và cộng sự, 2013). Kỹ thuật quả cầu tích phân đo được cả mẫu tán xạ. Trong khi đó, báo cáo IUPAC của Resch-Genger và Rurack (2013) tập trung vào phép đo tương đối cho dung dịch loãng, trong suốt trong cuvet với hình học 0°/90°, và để dung dịch tán xạ, mẫu rắn và màng cho các tài liệu khác. Brouwer lưu ý dùng quả cầu tích phân đúng cách đòi hỏi rất nhiều cẩn thận.",
+      "Về độ chính xác, Würth và cộng sự cho biết với quy trình và chất chuẩn của họ có thể đạt độ không đảm bảo 5 – 10 % trong khoảng 2 giờ; Resch-Genger và Rurack nêu mức ±(5 – 10) % cho QY từ trung bình đến cao khi đo đúng cách. Vì vậy chênh lệch vài điểm phần trăm giữa hai báo cáo QY chưa chắc là khác biệt thật giữa hai mẫu. Nếu dung dịch carbon dots tán xạ ánh sáng, nó nằm ngoài phạm vi quy trình đo tương đối mà báo cáo này mô tả; bài “Nhận ra vệt tán xạ trong phổ CQDs” giúp nhận diện vấn đề này.",
+      "## Vì sao QY của carbon dots chênh lệch nhiều giữa các báo cáo?",
+      "QY công bố cho carbon dots trải rộng. Carbon dots thụ động hóa bề mặt năm 2006 có QY khoảng 10 %; năm 2013, carbon dots dạng giống polymer tổng hợp thủy nhiệt từ axit citric và ethylenediamine đạt khoảng 80 %; QY 99 % đã được báo cáo cho CPDs trong dung dịch (Liu và cộng sự, 2020). Nhìn chung, carbon dots tạo theo hướng “từ trên xuống” có QY thấp hơn hướng “từ dưới lên”.",
+      "Ít nhất ba yếu tố khiến các con số này khó so trực tiếp. Thứ nhất, phát xạ của nhiều carbon dots phụ thuộc bước sóng kích thích, nên một giá trị QY chỉ đúng với bước sóng kích thích đã dùng. Thứ hai, Essner và cộng sự (2018) cho thấy chất phát quang phân tử sinh ra khi tổng hợp từ axit citric có thể đóng góp phần lớn tín hiệu nếu không được loại bỏ; khi đó QY phản ánh cả sản phẩm phụ chứ không chỉ hạt carbon. Thứ ba, carbon dots là hệ không đồng nhất gồm nhiều loại phát xạ, và quy trình tinh sạch cùng xử lý sau tổng hợp ảnh hưởng đến cơ chế phát quang chiếm ưu thế (Xiong và cộng sự, 2026).",
+      "## Cần ghi gì khi báo cáo hoặc so sánh QY?",
+      "Resch-Genger và Rurack (2013) đề nghị một giá trị QY phải đi kèm độ không đảm bảo; thông tin mẫu (độ tinh khiết, cách tinh sạch hoặc nhà cung cấp và lô, dung môi); thông tin chất chuẩn (nhà cung cấp, lô, độ tinh khiết, giá trị tham chiếu và nguồn của giá trị đó); thiết bị và cách hiệu chuẩn; điều kiện đo gồm bước sóng kích thích, nhiệt độ, việc dùng kính phân cực, sự có mặt của oxy và cách khử khí.",
+      "Với CQDs, nên ghi thêm độ hấp thụ của mẫu và chuẩn tại bước sóng kích thích, độ pha loãng, vùng phổ được lấy tích phân và cách trừ mẫu trắng. Khi hai báo cáo dùng phương pháp, chất chuẩn hoặc bước sóng kích thích khác nhau, đừng xếp hạng vật liệu chỉ bằng con số QY; hãy đo lại cả hai mẫu trong cùng một lần chạy. Bài “Chọn mẫu trắng khi đo huỳnh quang CQDs” hướng dẫn chọn nền để trừ.",
+      "## Đọc chỉ tiêu QY ≥ 10 % trên CoA HiDots™",
+      "Tiêu chuẩn cơ sở của HiDots™ Carbon Quantum Dots yêu cầu QY ≥ 10 %, đo theo phương pháp so sánh với quinine sulfate, cùng đỉnh phát xạ 430 – 470 nm. Khi nhận CoA, hãy đối chiếu kết quả của lô với khoảng yêu cầu, và nếu cần so với dữ liệu của bạn, hỏi thêm bước sóng kích thích, dung dịch chất chuẩn và độ hấp thụ đã dùng. Con số này mô tả dung dịch gốc trong điều kiện đo của phòng thử nghiệm. Khi phối vào polymer, mực in hay dung dịch có muối, tín hiệu có thể thay đổi do các quá trình dập tắt như dập tắt động, dập tắt tĩnh, FRET hay truyền điện tử cảm ứng quang mà Xiong và cộng sự (2026) đã tổng hợp, nên cần đo lại trong đúng nền đó.",
+      "Nếu một nhà cung cấp khác công bố QY cao hơn, hãy kiểm tra phương pháp (tương đối hay tuyệt đối), chất chuẩn, bước sóng kích thích và mức tinh sạch trước khi kết luận. Bài “Mua carbon quantum dots HiDots™ làm nguyên liệu R&D: cần kiểm tra gì?” liệt kê các câu hỏi khác nên gửi kèm yêu cầu mẫu."
     ],
     "sources": [
       {
-        "title": "IUPAC — Standards for photoluminescence quantum yield in solution",
-        "url": "https://publications.iupac.org/pac/pdf/2011/pdf/8312x2213.pdf"
+        "title": "Brouwer AM (2011) — Standards for photoluminescence quantum yield measurements in solution (IUPAC Technical Report). Pure Appl Chem 83:2213–2228",
+        "url": "https://doi.org/10.1351/PAC-REP-10-09-31"
       },
       {
-        "title": "Advances in photoluminescence and quenching mechanisms of carbon dots — PubMed",
-        "url": "https://pubmed.ncbi.nlm.nih.gov/42274692/"
+        "title": "Resch-Genger U, Rurack K (2013) — Determination of the photoluminescence quantum yield of dilute dye solutions (IUPAC Technical Report). Pure Appl Chem 85:2005–2026",
+        "url": "https://doi.org/10.1351/pac-rep-12-03-03"
+      },
+      {
+        "title": "Würth C et al. (2013) — Relative and absolute determination of fluorescence quantum yields of transparent samples. Nat Protoc 8:1535–1550",
+        "url": "https://doi.org/10.1038/nprot.2013.087"
+      },
+      {
+        "title": "Liu J, Li R, Yang B (2020) — Carbon dots: a new type of carbon-based nanomaterial with wide applications. ACS Cent Sci 6:2179–2195",
+        "url": "https://doi.org/10.1021/acscentsci.0c01306"
+      },
+      {
+        "title": "Essner JB et al. (2018) — Artifacts and errors associated with the ubiquitous presence of fluorescent impurities in carbon nanodots. Chem Mater 30:1878–1887",
+        "url": "https://doi.org/10.1021/acs.chemmater.7b04446"
+      },
+      {
+        "title": "Xiong Q et al. (2026) — Advances in photoluminescence and quenching mechanism of carbon dots. Nanomaterials 16:686",
+        "url": "https://doi.org/10.3390/nano16110686"
       }
     ],
-    "status": "published"
+    "status": "published",
+    "description": "Hiệu suất lượng tử huỳnh quang (QY) của CQDs là tỷ lệ photon phát ra trên photon hấp thụ. Cách đo tương đối, tuyệt đối và đọc QY trên CoA.",
+    "relatedId": "hieu-ung-loc-trong-pho-huynh-quang-cqds",
+    "updated": "2026-12-09"
   },
   {
     "id": "carbon-dot-photoluminescence-quantum-yield",
@@ -1493,23 +1629,59 @@
     "series": "cqd",
     "category": "research",
     "date": "2026-12-08",
-    "title": "Understanding carbon dot photoluminescence quantum yield",
-    "summary": "What the photon ratio means and what to record alongside it.",
+    "title": "Carbon dot quantum yield (PLQY): what it means and how to measure it",
+    "summary": "Quantum yield is the ratio of emitted to absorbed photons. How it differs from intensity, relative measurement against quinine sulfate, absolute measurement with an integrating sphere and reading QY on a CoA.",
     "body": [
-      "Photoluminescence quantum yield expresses emitted photons relative to absorbed photons under specified conditions. It is a different quantity from the signal height of one spectrum acquired at one concentration.",
-      "Compare values with the excitation wavelength, medium and measurement approach in view. A relative determination also needs a defined reference so the result can be interpreted."
+      "The photoluminescence quantum yield (QY or PLQY) of carbon quantum dots (CQDs) is the ratio of photons emitted as fluorescence to photons absorbed. A QY of 10 % means that for every 100 photons absorbed, 10 are emitted; the rest of the energy is lost through non-radiative processes. QY is measured in two ways: relatively, against a reference standard of known QY on a conventional fluorescence spectrometer, or absolutely, with an integrating sphere. This article explains both methods, why reported QY values for carbon dots vary so widely and what to record when comparing them.",
+      "## How does QY differ from fluorescence intensity?",
+      "Würth et al. (2013) describe QY as the direct measure of how efficiently absorbed light is converted into emitted light and as a key parameter for comparing fluorophores. The intensity read from a spectrum is different: it also depends on how much excitation light the sample absorbs, its concentration, slit widths, detector sensitivity and measurement geometry. Two samples with the same QY can give very different intensities if one absorbs more strongly.",
+      "Conversely, a concentrated sample can give less signal than expected because of inner filter effects, when the sample itself absorbs excitation light or emitted light before it reaches the detector. A QY on a CoA therefore cannot replace a brightness test in your actual system; “Comparing carbon dot brightness on a fair basis” and “Inner-filter effects in carbon dot fluorescence” describe how to run one.",
+      "## Relative measurement against a standard",
+      "In the relative method, the sample and a reference standard are measured on the same instrument under the same conditions. In the IUPAC technical report by Brouwer (2011), the sample QY equals the reference QY multiplied by the ratio of the integrated emission spectra (in photons) of sample and reference, by the ratio of the fractions of light absorbed by reference and sample (f = 1 − 10^(−A), where A is absorbance), and by the ratio of the squared refractive indices of the two solutions. Absorbances are typically kept below 0.1 to avoid inner filter effects and should be the same at the excitation wavelength; Resch-Genger and Rurack (2013) likewise recommend matching the absorbances of sample and standard.",
+      "Brouwer names quinine, fluorescein and rhodamine 6G as the best-established standards, with QY values known to within ±4 % or better under well-defined conditions. For quinine sulfate the value depends on the solution: 0.546 in 0.5 M H₂SO₄ at 25 °C and 0.60 in 0.1 M HClO₄, and chloride ions should be avoided. In Brouwer's compilation, the quinine measurements that state an excitation wavelength all used UV excitation between 347.5 and 366 nm. Resch-Genger and Rurack point out problematic features of quinine sulfate, such as an emission band position that depends on excitation wavelength, and recommend a standard that absorbs and emits in spectral regions similar to the sample. When quinine sulfate is used for CQDs, state the acid solution, the reference QY value and its source.",
+      "## Absolute measurement with an integrating sphere",
+      "The absolute method needs no reference standard: the numbers of absorbed and emitted photons are determined directly with a calibrated stand-alone integrating sphere setup (Würth et al., 2013). Integrating-sphere techniques can also handle scattering samples. By contrast, the IUPAC report by Resch-Genger and Rurack (2013) focuses on relative measurements of transparent, dilute solutions in conventional cuvettes with 0°/90° geometry and leaves scattering solutions, solids and films to other documents. Brouwer cautions that proper use of an integrating sphere requires considerable care.",
+      "On accuracy, Würth et al. report that with their protocols and standards, uncertainties of 5 – 10 % can be achieved within 2 hours, and Resch-Genger and Rurack give ±(5 – 10) % for moderate to high QY values when measurements are done properly. A difference of a few percentage points between two QY reports is therefore not necessarily a real difference between two samples. If a carbon dot dispersion scatters light, it falls outside the relative procedure described in that report; “Recognizing scattering features in carbon dot spectra” helps identify the problem.",
+      "## Why do carbon dot QY values vary so much?",
+      "Published QY values for carbon dots span a wide range. Surface-passivated carbon dots reported in 2006 had a QY of about 10 %; polymer-like carbon dots made hydrothermally from citric acid and ethylenediamine in 2013 reached about 80 %; and a QY of 99 % has been reported for CPDs in solution (Liu et al., 2020). Broadly, carbon dots made by top-down routes have lower QY than those from bottom-up routes.",
+      "At least three factors make these figures hard to compare directly. First, the emission of many carbon dots depends on the excitation wavelength, so a QY value holds only for the excitation wavelength used. Second, Essner et al. (2018) showed that molecular fluorophores formed in citric-acid-based syntheses can contribute a majority of the emission if they are not removed, in which case the QY reflects by-products as well as carbon particles. Third, carbon dots are heterogeneous systems with several emissive species, and purification and post-treatment influence which emission mechanism dominates (Xiong et al., 2026).",
+      "## What to record when reporting or comparing QY",
+      "Resch-Genger and Rurack (2013) recommend that a QY value be reported with its uncertainty; sample details (purity, purification or supplier and batch, solvent); reference details (supplier, batch, purity, the reference value and its source); the instrument and its calibration; and the measurement conditions, including excitation wavelength, temperature, use of polarisers, presence of oxygen and the degassing method.",
+      "For CQDs, also record the absorbance of sample and standard at the excitation wavelength, the dilution, the integrated spectral range and how the blank was subtracted. When two reports use different methods, standards or excitation wavelengths, do not rank materials on the QY number alone; measure both samples in the same run. “Choosing a blank for carbon dot fluorescence” explains how to pick the background to subtract.",
+      "## Reading the QY ≥ 10 % line on a HiDots™ CoA",
+      "HIGEN's manufacturer standard for HiDots™ Carbon Quantum Dots requires a QY of at least 10 %, measured by the relative method against quinine sulfate, together with an emission peak at 430 – 470 nm. When you receive a CoA, check the lot result against the requirement and, if you need to compare it with your own data, ask for the excitation wavelength, the reference solution and the absorbances used. The figure describes the stock dispersion under the laboratory's measurement conditions. Once the material is mixed into a polymer, an ink or a salt-containing solution, the signal can change through quenching processes such as dynamic and static quenching, FRET or photoinduced electron transfer, reviewed by Xiong et al. (2026), so measure it again in that medium.",
+      "If another supplier quotes a higher QY, check the method (relative or absolute), the reference standard, the excitation wavelength and the degree of purification before drawing conclusions. “Sourcing HiDots™ carbon quantum dots for R&D: what to check” lists further questions to send with a sample request."
     ],
     "sources": [
       {
-        "title": "IUPAC — Standards for photoluminescence quantum yield in solution",
-        "url": "https://publications.iupac.org/pac/pdf/2011/pdf/8312x2213.pdf"
+        "title": "Brouwer AM (2011) — Standards for photoluminescence quantum yield measurements in solution (IUPAC Technical Report). Pure Appl Chem 83:2213–2228",
+        "url": "https://doi.org/10.1351/PAC-REP-10-09-31"
       },
       {
-        "title": "Advances in photoluminescence and quenching mechanisms of carbon dots — PubMed",
-        "url": "https://pubmed.ncbi.nlm.nih.gov/42274692/"
+        "title": "Resch-Genger U, Rurack K (2013) — Determination of the photoluminescence quantum yield of dilute dye solutions (IUPAC Technical Report). Pure Appl Chem 85:2005–2026",
+        "url": "https://doi.org/10.1351/pac-rep-12-03-03"
+      },
+      {
+        "title": "Würth C et al. (2013) — Relative and absolute determination of fluorescence quantum yields of transparent samples. Nat Protoc 8:1535–1550",
+        "url": "https://doi.org/10.1038/nprot.2013.087"
+      },
+      {
+        "title": "Liu J, Li R, Yang B (2020) — Carbon dots: a new type of carbon-based nanomaterial with wide applications. ACS Cent Sci 6:2179–2195",
+        "url": "https://doi.org/10.1021/acscentsci.0c01306"
+      },
+      {
+        "title": "Essner JB et al. (2018) — Artifacts and errors associated with the ubiquitous presence of fluorescent impurities in carbon nanodots. Chem Mater 30:1878–1887",
+        "url": "https://doi.org/10.1021/acs.chemmater.7b04446"
+      },
+      {
+        "title": "Xiong Q et al. (2026) — Advances in photoluminescence and quenching mechanism of carbon dots. Nanomaterials 16:686",
+        "url": "https://doi.org/10.3390/nano16110686"
       }
     ],
-    "status": "published"
+    "status": "published",
+    "description": "Carbon dot quantum yield (PLQY) is emitted ÷ absorbed photons. How relative and absolute methods work, why values vary and how to read QY on a CoA.",
+    "relatedId": "inner-filter-effects-in-carbon-dot-fluorescence",
+    "updated": "2026-12-09"
   },
   {
     "id": "so-sanh-do-sang-cqds-dung-cach",
@@ -1868,7 +2040,8 @@
         "url": "https://publications.iupac.org/pac/pdf/2011/pdf/8312x2213.pdf"
       }
     ],
-    "status": "published"
+    "status": "published",
+    "mergedInto": "cqd-library-carbon-quantum-dots-nguyen-lieu-rd"
   },
   {
     "id": "request-carbon-quantum-dots-optical-research-sample",
@@ -1893,7 +2066,8 @@
         "url": "https://publications.iupac.org/pac/pdf/2011/pdf/8312x2213.pdf"
       }
     ],
-    "status": "published"
+    "status": "published",
+    "mergedInto": "cqd-library-carbon-quantum-dots-nguyen-lieu-rd"
   },
   {
     "id": "checklist-thu-mua-nguyen-lieu-nano",
@@ -2566,7 +2740,7 @@
       "Khi nhận mẫu, gán mã thử nội bộ và lưu liên kết giữa mã đó, mã lô của nhà cung cấp và hồ sơ thí nghiệm. Bài “Nhận mẫu nano bạc và truy xuất theo lô” liệt kê các mục cần kiểm khi nhận hàng.",
       "## Trách nhiệm với thành phẩm",
       "Nguyên liệu đạt CoA chưa có nghĩa thành phẩm được phép lưu hành. Thành phẩm chứa nano bạc như thuốc bảo vệ thực vật, phân bón, thức ăn chăn nuôi và thủy sản, thuốc thú y hay mỹ phẩm phải được đăng ký, công nhận lưu hành hoặc công bố theo quy định chuyên ngành trước khi đưa ra thị trường. Công dụng ghi trên nhãn thành phẩm phải dựa trên dữ liệu thử của chính thành phẩm đó.",
-      "Các bước kiểm tra trên cũng áp dụng cho nguyên liệu khác của HIGEN, trong đó có HiDots™ Carbon Quantum Dots, chấm lượng tử carbon phân tán trong nước dành cho nghiên cứu quang học và cảm biến huỳnh quang. Bài “Carbon Quantum Dots cho R&D và lựa chọn nguyên liệu” gợi ý những thông tin cần gửi khi hỏi mẫu CQDs."
+      "Các bước kiểm tra trên cũng áp dụng cho nguyên liệu khác của HIGEN, trong đó có HiDots™ Carbon Quantum Dots, chấm lượng tử carbon phân tán trong nước dành cho nghiên cứu quang học và cảm biến huỳnh quang. Bài “Mua carbon quantum dots HiDots™ làm nguyên liệu R&D: cần kiểm tra gì?” gợi ý những thông tin cần gửi khi hỏi mẫu CQDs."
     ],
     "relatedId": "nano-silver-15000-ppm-la-gi",
     "translationKey": "ag-library-nano-bac-15000-ppm-cho-doanh-nghiep",
@@ -2588,7 +2762,7 @@
       }
     ],
     "status": "published",
-    "updated": "2026-12-08"
+    "updated": "2026-12-09"
   },
   {
     "id": "15000-ppm-silver-dispersion-sourcing",
@@ -2617,7 +2791,7 @@
       "On receipt, assign an internal sample ID and keep the link between that ID, the supplier lot and the study record. “Receiving nano silver and keeping lot traceability” lists what to check at delivery.",
       "## Responsibility for the finished product",
       "A raw material that meets its CoA does not make a finished product legal to sell. Products containing nano silver, such as plant protection products, fertilisers, animal and aquaculture feed, veterinary medicines or cosmetics, must be registered, authorised or notified under the regulations of the market where they are sold before they reach that market. Any claim on a finished product's label must rest on data for that product.",
-      "The same checks apply to HIGEN's other materials, including HiDots™ Carbon Quantum Dots, water-dispersed carbon dots for optical research and fluorescence sensing. “Sourcing carbon quantum dots for optical R&D” suggests what to share when requesting a CQD sample."
+      "The same checks apply to HIGEN's other materials, including HiDots™ Carbon Quantum Dots, water-dispersed carbon dots for optical research and fluorescence sensing. “Sourcing HiDots™ carbon quantum dots for R&D: what to check” suggests what to share when requesting a CQD sample."
     ],
     "relatedId": "what-is-15000-ppm-nano-silver",
     "translationKey": "ag-library-nano-bac-15000-ppm-cho-doanh-nghiep",
@@ -2639,7 +2813,7 @@
       }
     ],
     "status": "published",
-    "updated": "2026-12-08"
+    "updated": "2026-12-09"
   },
   {
     "id": "anh-tem-nano-bac-co-thuoc-do",
@@ -5884,56 +6058,128 @@
   {
     "id": "carbon-quantum-dots-nguyen-lieu-rd",
     "lang": "vi",
-    "title": "Carbon Quantum Dots cho R&D và lựa chọn nguyên liệu",
-    "summary": "CQDs của HIGEN là một dòng nguyên liệu. Thông tin tốt nhất để bắt đầu là yêu cầu quang học trong hệ thử cụ thể của khách.",
-    "description": "CQDs của HIGEN là một dòng nguyên liệu. Thông tin tốt nhất để bắt đầu là yêu cầu quang học trong hệ thử cụ thể của khách.",
+    "title": "Mua carbon quantum dots HiDots™ làm nguyên liệu R&D: cần kiểm tra gì?",
+    "summary": "Cách đọc CoA chấm lượng tử carbon (hàm lượng, phát xạ, QY, DLS), những câu hỏi về độ tinh sạch, thông tin cần gửi khi hỏi mẫu, báo giá quốc tế và lưu ý khi thử ứng dụng.",
+    "description": "Mua carbon quantum dots làm nguyên liệu R&D: đọc CoA HiDots™ (hàm lượng, phát xạ, QY, DLS), hỏi về độ tinh sạch, chuẩn bị yêu cầu mẫu và báo giá.",
     "body": [
-      "Khi hỏi mẫu, gửi bước sóng nguồn kích thích, vùng đầu thu, môi trường đo và mục tiêu đánh giá. Một đội dùng LED và camera cần dải thông phù hợp, còn nhóm dùng phổ kế cần biết khả năng lưu phổ và điều kiện quét. Nếu có đối chứng, xác định nó mô phỏng nền hay đại diện nguyên liệu đang dùng.",
-      "Khi so với tài liệu công bố, xem dạng mẫu, thông số thiết bị và cách tính. HIGEN trao đổi riêng về quy cách và dữ liệu theo yêu cầu. Chỉ mô tả hiệu năng bằng phép thử và mẫu đã xác định."
+      "Khi mua carbon quantum dots (chấm lượng tử carbon, CQDs) làm nguyên liệu R&D, doanh nghiệp cần kiểm tra bốn chỉ tiêu cốt lõi trên CoA cùng điều kiện đo của chúng: hàm lượng và cơ sở tính, đỉnh phát xạ kèm bước sóng kích thích, hiệu suất lượng tử (QY) và chất chuẩn, kích thước hạt theo DLS. Tiếp theo là câu hỏi về độ tinh sạch, rồi mới đến thử mẫu trong đúng thiết bị và nền của mình. Bài này lấy HiDots™ Carbon Quantum Dots ≥ 1.000 ppm của HIGEN làm ví dụ, kèm danh sách thông tin cần gửi khi hỏi mẫu và báo giá, kể cả khi gửi mẫu ra nước ngoài.",
+      "## HiDots™ công bố những thông số nào?",
+      "HiDots™ là chấm lượng tử carbon phân tán trong nước với hàm lượng tối thiểu 1.000 ppm, dành cho nghiên cứu quang học, cảm biến huỳnh quang và thử nghiệm ứng dụng trong nông nghiệp; mỗi lô có CoA. Tiêu chuẩn cơ sở gồm tám chỉ tiêu: hàm lượng CQD ≥ 1.000 ppm (≥ 1,0 mg/mL, xác định bằng khối lượng khô); ngoại quan trong, vàng nhạt đến nâu vàng; đỉnh hấp thụ UV-Vis ghi theo lô; đỉnh phát xạ 430 – 470 nm (quang phổ huỳnh quang); QY ≥ 10 % (phương pháp so sánh với quinine sulfate); kích thước 1 – 20 nm (DLS); thế zeta ghi theo lô (ELS, ISO 13099-2); pH 4,0 – 8,0 ở 25 °C.",
+      "Khoảng yêu cầu áp dụng cho dung dịch gốc; kết quả đo của từng lô nằm trên CoA gửi kèm hàng. Nguyên liệu cần được đậy kín, bảo quản nơi tối và không để đông đá. Đây là thông số nguyên liệu, không phải hiệu quả của thành phẩm; hiệu quả trong hệ của bạn chỉ xác định được bằng thử nghiệm.",
+      "## Đọc CoA: hàm lượng, phát xạ, QY và DLS",
+      "Hàm lượng 1.000 ppm của HiDots™ được xác định bằng khối lượng khô, tức lượng chất rắn còn lại sau khi làm bay hơi nước trong một thể tích mẫu. Phép cân tính mọi thành phần không bay hơi, nên khi so hai nhà cung cấp, hãy hỏi cùng một cơ sở: mg chất khô trên mL hay khối lượng chấm carbon sau tinh sạch. Bài “Khối lượng mẫu CQDs khác gì lượng chất rắn trong mẫu?” giải thích khác biệt này.",
+      "Đỉnh phát xạ 430 – 470 nm nằm trong vùng xanh lam. Với carbon dots, đỉnh phát xạ thường dịch về phía bước sóng dài khi tăng bước sóng kích thích (Liu và cộng sự, 2020), nên hãy hỏi bước sóng kích thích đã dùng cho CoA. Nếu hệ của bạn kích thích bằng LED hoặc laser ở bước sóng khác, cần đo lại phổ trong đúng cấu hình đó; bài “Phổ kích thích và phổ phát xạ CQDs khác nhau thế nào?” hướng dẫn cách đọc.",
+      "QY ≥ 10 % nghĩa là trong điều kiện đo của tiêu chuẩn, ít nhất 10 % số photon được hấp thụ phát ra thành huỳnh quang. Phương pháp so sánh đối chiếu mẫu với một chất chuẩn đã biết QY. Báo cáo kỹ thuật IUPAC của Brouwer (2011) ghi QY của quinine sulfate là 0,546 trong H₂SO₄ 0,5 M ở 25 °C và 0,60 trong HClO₄ 0,1 M, đồng thời cho biết độ hấp thụ tại bước sóng kích thích thường được giữ dưới 0,1 để tránh hiệu ứng lọc trong. Khi đọc CoA, hãy hỏi dung dịch của chất chuẩn, bước sóng kích thích, độ hấp thụ và nhiệt độ đo.",
+      "Kích thước 1 – 20 nm theo DLS là kích thước thủy động trung bình của hạt trong chất lỏng; ISO 22412:2025 quy định dùng DLS để đo kích thước thủy động trung bình và phân bố kích thước của các hạt chủ yếu dưới micromet. Con số này thường khác đường kính lõi đo trên ảnh TEM hoặc AFM, vì mỗi kỹ thuật đo một đại lượng khác. Thế zeta và pH mô tả trạng thái bề mặt của dung dịch gốc; sau khi pha vào nền có muối hoặc pH khác, hãy kiểm tra lại độ phân tán như gợi ý trong bài “Sàng lọc CQDs trong môi trường chứa muối”.",
+      "## Hỏi về độ tinh sạch và nguồn gốc tín hiệu",
+      "Carbon dots là hệ không đồng nhất, chứa nhiều loại phát xạ như lõi carbon, trạng thái bề mặt, chất phát quang phân tử và cấu trúc oligomer. Theo Xiong và cộng sự (2026), tính không đồng nhất này gây khác biệt giữa các lô, nên các bước tinh sạch như thẩm tích, sắc ký và điện di rất quan trọng để tách các thành phần. Essner và cộng sự (2018) cho thấy với tổng hợp từ axit citric, chất phát quang phân tử sinh ra trong phản ứng có thể đóng góp phần lớn tín hiệu của mẫu nếu không được loại bỏ.",
+      "Những câu hỏi thực tế cho bất kỳ nhà cung cấp nào: nguyên liệu đã qua bước tinh sạch nào, phổ trên CoA được đo ở độ pha loãng bao nhiêu, và tính chất quang có giữ nguyên sau khi pha loãng hoặc lọc qua màng hay không. Nếu ứng dụng nhạy với phân tử nhỏ, bạn có thể thẩm tích một phần mẫu rồi so phổ của hai phần. Hai bài “Tín hiệu huỳnh quang CQDs có thể đến từ đâu?” và “Đọc hồ sơ phân đoạn CQDs sau thẩm tích” hướng dẫn cách đọc kết quả.",
+      "## Chuẩn bị yêu cầu mẫu: thiết bị, nền và tiêu chí",
+      "Một yêu cầu rõ ràng giúp nhà cung cấp gửi đúng tài liệu cho lần sàng lọc đầu tiên. Hãy nêu nguồn kích thích (LED, laser hay đèn của máy quang phổ) và bước sóng; vùng phổ của đầu thu hoặc bộ lọc; nền đo (nước, dung dịch đệm, polymer, mực in, dung dịch dinh dưỡng…); mục tiêu đánh giá và tiêu chí đạt; thể tích hoặc khối lượng tối thiểu. Nhóm dùng LED và camera cần bộ lọc có dải thông phù hợp, còn nhóm dùng phổ kế cần lưu phổ dạng số và ghi điều kiện quét.",
+      "Nếu định so nhiều mẫu, hãy thống nhất một cấu hình đo chung và đo các mẫu trong cùng lần chạy. Nếu có đối chứng, ghi rõ nó mô phỏng nền hay đại diện cho nguyên liệu đang dùng. Khi so với số liệu trong bài báo, đối chiếu dạng mẫu, thông số thiết bị và cách tính; không gắn một giá trị đã công bố cho một lô chưa được đo. Bài “Khách B2B cần gì trong gói dữ liệu đánh giá CQDs?” gợi ý cách lưu phổ gắn với mã lô.",
+      "## Hỏi báo giá và gửi mẫu quốc tế",
+      "Với báo giá, hãy ghi khối lượng hoặc thể tích cần, giai đoạn (mẫu đánh giá, pilot hay sản xuất), thời điểm cần hàng và nơi nhận. Khi so các báo giá, quy về cùng cơ sở là hàm lượng tối thiểu 1.000 ppm tính theo khối lượng khô trên thể tích, và cùng điều kiện giao hàng. Liệt kê tài liệu cần (TDS, SDS, CoA theo lô) và ngôn ngữ, thay vì chỉ hỏi “hồ sơ đầy đủ”.",
+      "Khách quốc tế nên nêu nước nhận để chứng từ vận chuyển và SDS được chuẩn bị theo yêu cầu của nơi nhận. HIGEN phản hồi qua email admin.higen@gmail.com, WhatsApp hoặc Zalo và gửi TDS, SDS, CoA trực tiếp cho doanh nghiệp; công thức và hồ sơ sản xuất là thông tin nội bộ.",
+      "## Thử cho ứng dụng nông nghiệp hoặc sản phẩm thương mại",
+      "Nếu mục tiêu là thử trên cây trồng, hãy coi kết quả đã công bố chỉ là định hướng. Tổng quan của Rishabh và Ghosh (2026) cho biết bằng chứng về CQDs và quang hợp gần như hoàn toàn đến từ phòng thí nghiệm và nhà kính, tác dụng phụ thuộc nồng độ, và kết quả của một hệ CQDs không thể suy ra cho hệ khác nếu chưa thử trực tiếp. Vì vậy cần thiết kế thử nghiệm riêng, có đối chứng và nhiều mức nồng độ.",
+      "HiDots™ là nguyên liệu, không dùng trực tiếp cho cây trồng, vật nuôi hay người. Thành phẩm chứa CQDs như phân bón, thuốc bảo vệ thực vật hay sản phẩm thương mại khác phải được đăng ký, công nhận lưu hành hoặc công bố theo quy định chuyên ngành trước khi lưu hành. Bài “Chấm lượng tử carbon (CQDs) là gì? Khác carbon dots và GQDs thế nào” tóm tắt nền tảng khoa học của vật liệu."
     ],
-    "relatedId": "carbon-quantum-dots-la-gi",
+    "relatedId": "hieu-suat-luong-tu-huynh-quang-cqds",
     "translationKey": "cqd-library-carbon-quantum-dots-nguyen-lieu-rd",
     "series": "cqd",
     "category": "knowledge",
     "date": "2026-12-08",
     "sources": [
       {
-        "title": "Nanomaterials — Photoluminescence and quenching of carbon dots",
-        "url": "https://pubmed.ncbi.nlm.nih.gov/42274692/"
+        "title": "Brouwer AM (2011) — Standards for photoluminescence quantum yield measurements in solution (IUPAC Technical Report). Pure Appl Chem 83:2213–2228",
+        "url": "https://doi.org/10.1351/PAC-REP-10-09-31"
       },
       {
-        "title": "IUPAC — Photoluminescence quantum yield standards",
-        "url": "https://publications.iupac.org/pac/pdf/2011/pdf/8312x2213.pdf"
+        "title": "Essner JB et al. (2018) — Artifacts and errors associated with the ubiquitous presence of fluorescent impurities in carbon nanodots. Chem Mater 30:1878–1887",
+        "url": "https://doi.org/10.1021/acs.chemmater.7b04446"
+      },
+      {
+        "title": "Xiong Q et al. (2026) — Advances in photoluminescence and quenching mechanism of carbon dots. Nanomaterials 16:686",
+        "url": "https://doi.org/10.3390/nano16110686"
+      },
+      {
+        "title": "Liu J, Li R, Yang B (2020) — Carbon dots: a new type of carbon-based nanomaterial with wide applications. ACS Cent Sci 6:2179–2195",
+        "url": "https://doi.org/10.1021/acscentsci.0c01306"
+      },
+      {
+        "title": "ISO 22412:2025 — Particle size analysis: Dynamic light scattering (DLS)",
+        "url": "https://www.iso.org/standard/85505.html"
+      },
+      {
+        "title": "Rishabh, Ghosh M (2026) — Carbon quantum dots in plant photosynthesis: from material design to agricultural performance. RSC Adv 16:49842–49879",
+        "url": "https://doi.org/10.1039/d6ra07036a"
       }
     ],
-    "status": "published"
+    "status": "published",
+    "updated": "2026-12-09"
   },
   {
     "id": "carbon-quantum-dots-for-rd-sourcing",
     "lang": "en",
-    "title": "Sourcing carbon quantum dots for optical R&D",
-    "summary": "HIGEN offers CQDs as a raw material for evaluation. Start by describing the optical requirements in the actual trial.",
-    "description": "HIGEN offers CQDs as a raw material for evaluation. Start by describing the optical requirements in the actual trial.",
+    "title": "Sourcing HiDots™ carbon quantum dots for R&D: what to check",
+    "summary": "How to read a carbon quantum dot CoA (content, emission, quantum yield, DLS size), what to ask about purification and what to include in sample, quotation and international shipping requests.",
+    "description": "Sourcing carbon quantum dots for R&D: read the HiDots™ CoA (content, emission, QY, DLS size), ask about purification and prepare sample or quote requests.",
     "body": [
-      "Share the excitation source, detector window, medium and acceptance endpoint. An LED and camera system needs suitable optical filters, whereas spectroscopy benefits from a clearly defined scan and data export. Explain what the control represents.",
-      "When reviewing published data, compare the sample definition, acquisition conditions and calculation basis. Ask HIGEN privately about suitable sample packaging or data relevant to your study."
+      "When you source carbon quantum dots (CQDs) as an R&D raw material, check four core CoA parameters together with the conditions behind them: content and its basis, the emission peak with its excitation wavelength, quantum yield (QY) and its reference standard, and DLS particle size. Then ask about purification, and only then test a sample in your own instrument and medium. This article uses HIGEN's HiDots™ Carbon Quantum Dots ≥ 1,000 ppm as the example and lists what to include in sample and quotation requests, including international shipments.",
+      "## What does the HiDots™ specification include?",
+      "HiDots™ are carbon quantum dots dispersed in water at a minimum of 1,000 ppm, intended for optical research, fluorescence sensing and agricultural application trials; every lot ships with a CoA. The manufacturer standard covers eight parameters: CQD content ≥ 1,000 ppm (≥ 1.0 mg/mL, gravimetric); a clear, pale yellow to amber appearance; UV-Vis absorption peak reported per lot; emission peak 430 – 470 nm (PL spectroscopy); QY ≥ 10 % (relative method against quinine sulfate); particle size 1 – 20 nm (DLS); zeta potential reported per lot (ELS, ISO 13099-2); and pH 4.0 – 8.0 at 25 °C.",
+      "The requirement ranges apply to the stock dispersion; measured results for each lot appear on the CoA supplied with the goods. Keep the material tightly closed in the dark and do not freeze it. These are raw-material parameters, not finished-product performance, which can only be established by testing in your own system.",
+      "## Reading the CoA: content, emission, QY and DLS size",
+      "The 1,000 ppm content of HiDots™ is determined gravimetrically, that is, from the solids left after the water in a known volume is evaporated. Weighing counts every non-volatile component, so when you compare suppliers, ask for the same basis: mg of dry solids per mL, or mass of carbon dots after purification. “Mass basis and total solids in CQD dispersion comparisons” explains the difference.",
+      "An emission peak at 430 – 470 nm lies in the blue region. For carbon dots, the emission peak commonly shifts to longer wavelengths as the excitation wavelength increases (Liu et al., 2020), so ask which excitation wavelength was used for the CoA. If your system excites with an LED or laser at another wavelength, re-measure the spectrum in that configuration; “Excitation versus emission spectra for carbon dots” shows how to read them.",
+      "QY ≥ 10 % means that, under the standard's measurement conditions, at least 10 % of absorbed photons are emitted as fluorescence. The relative method compares the sample with a reference of known QY. The IUPAC technical report by Brouwer (2011) lists quinine sulfate at 0.546 in 0.5 M H₂SO₄ at 25 °C and 0.60 in 0.1 M HClO₄, and notes that absorbance at the excitation wavelength is typically kept below 0.1 to avoid inner filter effects. When reading the CoA, ask for the reference solution, excitation wavelength, absorbance and temperature.",
+      "The 1 – 20 nm DLS figure is an average hydrodynamic size of particles in liquid; ISO 22412:2025 applies DLS to average hydrodynamic particle size and to the size distribution of mainly sub-micrometre particles. It usually differs from core diameters measured by TEM or AFM, because each technique measures a different quantity. Zeta potential and pH describe the surface state of the stock; after dilution into a medium with salts or a different pH, re-check dispersion as suggested in “Screening carbon quantum dots in a salt-containing medium”.",
+      "## Ask about purification and the origin of the signal",
+      "Carbon dots are heterogeneous systems containing several emissive species, including carbon cores, surface states, molecular fluorophores and oligomeric structures. According to Xiong et al. (2026), this heterogeneity leads to batch-to-batch variability, which makes purification by dialysis, chromatography or electrophoresis critical for isolating distinct components. Essner et al. (2018) showed that in citric-acid-based syntheses, molecular fluorophores formed during the reaction can contribute a majority of a sample's emission if they are not removed.",
+      "Practical questions for any supplier: which purification steps the material has undergone, at what dilution the CoA spectra were measured, and whether optical properties hold after dilution or membrane filtration. If your application is sensitive to small molecules, you can dialyse part of the sample and compare the spectra of both portions. “Where can fluorescence in a carbon dot sample come from?” and “Reading a dialysis fractionation record for carbon dots” explain how to interpret the results.",
+      "## Preparing a sample request: instrument, medium and endpoint",
+      "A precise request helps the supplier send the right documents for initial screening. State the excitation source (LED, laser or spectrometer lamp) and wavelength; the spectral window of your detector or filters; the medium (water, buffer, polymer, printing ink, nutrient solution and so on); the evaluation endpoint and acceptance criterion; and the minimum volume or mass. An LED-and-camera setup needs filters with suitable bandpasses, whereas spectroscopy benefits from numerical spectra and recorded scan settings.",
+      "If you will compare several samples, agree on one acquisition configuration and measure them in the same run. If you use a control, state whether it mimics the medium or represents the material you currently use. When comparing with published data, check the sample form, instrument settings and calculation basis; a literature value does not transfer to an unmeasured lot. “What B2B buyers need in a CQD evaluation data package” suggests how to keep spectra linked to lot codes.",
+      "## Quotations and international samples",
+      "For a quotation, state the mass or volume needed, the stage (evaluation sample, pilot or production), the timeline and the delivery destination. Compare offers on the same basis, a minimum content of 1,000 ppm by dry mass per volume, and on the same shipping terms. List the documents you need (TDS, SDS, lot CoA) and the language, rather than asking for a “full dossier”.",
+      "International buyers should name the destination country so that shipping documents and the SDS can be prepared for local requirements. HIGEN replies by email at admin.higen@gmail.com, WhatsApp or Zalo and sends the TDS, SDS and CoA directly to companies; formulations and production records remain internal.",
+      "## Trials for agriculture or commercial products",
+      "If your goal is a crop trial, treat published results as orientation only. Rishabh and Ghosh (2026) note that the evidence on CQDs and photosynthesis comes almost entirely from laboratories and greenhouses, that effects depend on concentration and that results from one CQD system cannot be extrapolated to another without direct testing. Design your own trial with controls and several concentration levels.",
+      "HiDots™ is a raw material and is not for direct use on crops, animals or people. Finished products containing CQDs, such as fertilisers, plant protection products or other commercial goods, must be registered, authorised or notified under the regulations of the market where they are sold. “What are carbon quantum dots (CQDs)? Carbon dots, GQDs and CPDs explained” summarises the science behind the material."
     ],
-    "relatedId": "what-are-carbon-quantum-dots",
+    "relatedId": "carbon-dot-photoluminescence-quantum-yield",
     "translationKey": "cqd-library-carbon-quantum-dots-nguyen-lieu-rd",
     "series": "cqd",
     "category": "knowledge",
     "date": "2026-12-08",
     "sources": [
       {
-        "title": "Nanomaterials — Photoluminescence and quenching of carbon dots",
-        "url": "https://pubmed.ncbi.nlm.nih.gov/42274692/"
+        "title": "Brouwer AM (2011) — Standards for photoluminescence quantum yield measurements in solution (IUPAC Technical Report). Pure Appl Chem 83:2213–2228",
+        "url": "https://doi.org/10.1351/PAC-REP-10-09-31"
       },
       {
-        "title": "IUPAC — Photoluminescence quantum yield standards",
-        "url": "https://publications.iupac.org/pac/pdf/2011/pdf/8312x2213.pdf"
+        "title": "Essner JB et al. (2018) — Artifacts and errors associated with the ubiquitous presence of fluorescent impurities in carbon nanodots. Chem Mater 30:1878–1887",
+        "url": "https://doi.org/10.1021/acs.chemmater.7b04446"
+      },
+      {
+        "title": "Xiong Q et al. (2026) — Advances in photoluminescence and quenching mechanism of carbon dots. Nanomaterials 16:686",
+        "url": "https://doi.org/10.3390/nano16110686"
+      },
+      {
+        "title": "Liu J, Li R, Yang B (2020) — Carbon dots: a new type of carbon-based nanomaterial with wide applications. ACS Cent Sci 6:2179–2195",
+        "url": "https://doi.org/10.1021/acscentsci.0c01306"
+      },
+      {
+        "title": "ISO 22412:2025 — Particle size analysis: Dynamic light scattering (DLS)",
+        "url": "https://www.iso.org/standard/85505.html"
+      },
+      {
+        "title": "Rishabh, Ghosh M (2026) — Carbon quantum dots in plant photosynthesis: from material design to agricultural performance. RSC Adv 16:49842–49879",
+        "url": "https://doi.org/10.1039/d6ra07036a"
       }
     ],
-    "status": "published"
+    "status": "published",
+    "updated": "2026-12-09"
   },
   {
     "id": "cqds-led-va-pho-ke",
@@ -6282,7 +6528,8 @@
         "url": "https://pubmed.ncbi.nlm.nih.gov/42274692/"
       }
     ],
-    "status": "published"
+    "status": "published",
+    "mergedInto": "cqd-qy"
   },
   {
     "id": "relative-vs-absolute-quantum-yield-for-cqds",
@@ -6309,7 +6556,8 @@
         "url": "https://pubmed.ncbi.nlm.nih.gov/42274692/"
       }
     ],
-    "status": "published"
+    "status": "published",
+    "mergedInto": "cqd-qy"
   },
   {
     "id": "cqds-thoi-gian-song-phat-quang",
@@ -7470,7 +7718,8 @@
         "url": "https://echa.europa.eu/-/guidance-on-the-compilation-of-safety-data-sheets"
       }
     ],
-    "status": "published"
+    "status": "published",
+    "mergedInto": "cqd-library-carbon-quantum-dots-nguyen-lieu-rd"
   },
   {
     "id": "international-cqd-sample-and-quote-request",
@@ -7497,6 +7746,7 @@
         "url": "https://echa.europa.eu/-/guidance-on-the-compilation-of-safety-data-sheets"
       }
     ],
-    "status": "published"
+    "status": "published",
+    "mergedInto": "cqd-library-carbon-quantum-dots-nguyen-lieu-rd"
   }
 ]

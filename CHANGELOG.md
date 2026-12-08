@@ -1,5 +1,11 @@
 # Changelog
 
+## 2026-12-09 — tối ưu ba bài CQDs, gộp ba chủ đề mỏng
+
+- Viết lại song ngữ "Chấm lượng tử carbon (CQDs) là gì? Khác carbon dots và GQDs thế nào", "Mua carbon quantum dots HiDots™ làm nguyên liệu R&D: cần kiểm tra gì?" (trước là "Carbon Quantum Dots cho R&D và lựa chọn nguyên liệu") và "Hiệu suất lượng tử huỳnh quang (QY) của CQDs là gì và đo thế nào?". Mỗi bản 1.110–1.490 chữ, 6 mục, nguồn là hai báo cáo kỹ thuật IUPAC, OECD TG 125, ISO 22412:2025 và bài báo có DOI; thông số HiDots™ lấy từ `content/products.json`.
+- Gộp "Yêu cầu mẫu CQDs cho thử nghiệm quang học" và "Hỏi mẫu và báo giá CQDs cho khách quốc tế" vào bài mua CQDs, "Hiệu suất lượng tử CQDs đo tương đối và tuyệt đối" vào bài QY. Bài mua nano bạc 15.000 ppm cập nhật tên bài CQDs mà nó nhắc tới.
+- Bốn chủ đề mới (carbon dots là gì và khác graphene quantum dots; carbon quantum dots là gì; HiDots™ cho doanh nghiệp; đọc CoA carbon quantum dots) được đánh dấu đã có bài để tránh viết trùng.
+
 ## 2026-12-08 — bỏ kết quả đo theo lô khỏi bài ppm, tự đăng không chờ duyệt
 
 - Bài "Nano Silver 15.000 ppm nghĩa là gì? Cách đọc và quy đổi" (vi, en) không còn nêu khối lượng riêng đo được của một lô. Ví dụ quy đổi dùng khoảng yêu cầu công khai 1,05 – 1,15 g/mL: 15.750 – 17.250 mg/L hoặc 13.040 – 14.290 mg/kg, chênh 5 – 15 %.
