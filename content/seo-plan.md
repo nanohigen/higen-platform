@@ -46,7 +46,7 @@
 | [ ] | nano bạc trong mỹ phẩm | ag | Ứng dụng, quy định |
 | [ ] | nano bạc trong sơn, dệt may, bao bì | ag | Ứng dụng vật liệu |
 | [ ] | cách pha loãng nano bạc 15000 ppm | ag | Hướng dẫn kỹ thuật |
-| [ ] | mua nano bạc nguyên liệu cần kiểm tra gì | buy | Thương mại |
+| [x] gộp vào ag-library-nano-bac-15000-ppm-cho-doanh-nghiep | mua nano bạc nguyên liệu cần kiểm tra gì | buy | Thương mại |
 | [ ] | berberin là gì, nguồn gốc | bbr | Tìm hiểu tổng quan |
 | [ ] | vì sao cần berberin dạng nano | bbr | Kiến thức khoa học |
 | [ ] | berberin trong thức ăn thủy sản | bbr | Ứng dụng, nghiên cứu |
@@ -60,7 +60,7 @@
 | [ ] | bảo quản nguyên liệu nano dạng lỏng | buy | Hướng dẫn kỹ thuật |
 | [ ] | đăng ký thuốc bảo vệ thực vật chứa nano | buy | Quy định |
 | [ ] | nguyên liệu nano cho thuốc thú y thủy sản: quy định | buy | Quy định |
-| [ ] | so sánh nano bạc và ion bạc | ag | Kiến thức khoa học |
+| [x] gộp vào ag-forms | so sánh nano bạc và ion bạc | ag | Kiến thức khoa học |
 | [ ] | thử tương thích nguyên liệu nano trong công thức | buy | Kỹ thuật R&D |
 
 ## Hàng đợi tối ưu bài cũ
@@ -74,9 +74,9 @@ Gộp: trước khi viết, xem cả bảng để tìm chủ đề cùng ý đ�
 | Trạng thái | translationKey | Tiêu đề hiện tại |
 | --- | --- | --- |
 | [x] | ag-ppm | Nano Silver 15.000 ppm nghĩa là gì? Cách đọc và quy đổi |
-| [~] | ag-library-nano-bac-15000-ppm-cho-doanh-nghiep | Nano bạc 15.000 ppm cho doanh nghiệp sản xuất |
-| [~] | ag-forms | Nano bạc và ion bạc Ag⁺ khác nhau thế nào? |
-| [~] | ag-colour | Màu và phổ UV-Vis nói gì về nano bạc? |
+| [x] | ag-library-nano-bac-15000-ppm-cho-doanh-nghiep | Mua nano bạc 15.000 ppm làm nguyên liệu: doanh nghiệp cần kiểm tra gì? |
+| [x] | ag-forms | Nano bạc và ion bạc Ag⁺ khác nhau thế nào? Cách phân biệt và đo |
+| [x] | ag-colour | Màu và phổ UV-Vis nói gì về nano bạc? Cách đọc đỉnh hấp thụ |
 | [ ] | cqd-intro | Chấm lượng tử carbon (CQDs) là gì? |
 | [ ] | cqd-library-carbon-quantum-dots-nguyen-lieu-rd | Carbon Quantum Dots cho R&D và lựa chọn nguyên liệu |
 | [ ] | cqd-qy | Hiệu suất lượng tử huỳnh quang của CQDs |
@@ -143,7 +143,7 @@ Gộp: trước khi viết, xem cả bảng để tìm chủ đề cùng ý đ�
 | [ ] | bbr-salt | Berberin và berberin clorid khác nhau thế nào trên giấy tờ? |
 | [ ] | bbr-hplc | Định lượng berberin bằng HPLC trong mẫu phân tán |
 | [ ] | bbr-light | Theo dõi mẫu berberin khi điều kiện ánh sáng khác nhau |
-| [~] | ag-filtration | Đọc kết quả bạc hòa tan sau tách lọc |
+| [x] gộp vào ag-forms | ag-filtration | Đọc kết quả bạc hòa tan sau tách lọc |
 | [ ] | ag-library-anh-tem-nano-bac-co-thuoc-do | Đọc thước tỷ lệ trên ảnh TEM của nano bạc |
 | [ ] | ag-library-mau-nano-bac-kho-va-long | Mẫu nano bạc đã làm khô và mẫu đang phân tán |
 | [ ] | ag-library-nano-bac-anh-tem-2d-hinh-dang | Ảnh TEM hai chiều cho biết gì về hình dạng nano bạc? |
@@ -159,12 +159,12 @@ Gộp: trước khi viết, xem cả bảng để tìm chủ đề cùng ý đ�
 | [ ] | ag-library-nano-bac-loi-tuong-thich-hoi-dap-rd | Gửi báo cáo bất tương thích nano bạc sao cho dễ xử lý |
 | [ ] | ag-library-nano-bac-lop-phu-do-bam-va-di-chuyen | Độ bám lớp phủ và lượng bạc di chuyển là hai chỉ tiêu riêng |
 | [ ] | ag-library-nano-bac-ly-tam-va-do-ben-thuc | Ly tâm sàng lọc và độ bền thực của nano bạc |
-| [~] | ag-library-nano-bac-mang-loc-va-can-bang-khoi-luong | Cân bằng lượng bạc trước và sau màng lọc |
+| [x] gộp vào ag-forms | ag-library-nano-bac-mang-loc-va-can-bang-khoi-luong | Cân bằng lượng bạc trước và sau màng lọc |
 | [ ] | ag-library-nano-bac-nen-bien-doi-gia-toc-va-thuc | Dùng thử gia tốc cho nano bạc mà không suy quá hạn |
 | [ ] | ag-library-nano-bac-nen-chua-clorua | Nano bạc trong nền chứa clorua cần đánh giá gì? |
 | [ ] | ag-library-nano-bac-nen-chua-luu-huynh | Nano bạc trong nền có hợp chất chứa lưu huỳnh |
-| [~] | ag-library-nano-bac-pho-va-den-nen | Khi ánh sáng nền làm sai lệch ảnh nano bạc |
-| [~] | ag-library-nano-bac-quy-cach-giai-doan-mau-va-pilot | Hỏi quy cách nano bạc theo từng giai đoạn thử |
+| [x] gộp vào ag-colour | ag-library-nano-bac-pho-va-den-nen | Khi ánh sáng nền làm sai lệch ảnh nano bạc |
+| [x] gộp vào ag-library-nano-bac-15000-ppm-cho-doanh-nghiep | ag-library-nano-bac-quy-cach-giai-doan-mau-va-pilot | Hỏi quy cách nano bạc theo từng giai đoạn thử |
 | [ ] | ag-library-nano-bac-tam-quan-trong-cua-nen-icp | Nền mẫu và thử độ thu hồi khi đặt ICP cho nano bạc |
 | [ ] | ag-library-nano-bac-tang-kich-thuoc-giam-ham-luong | Kích thước nano bạc tăng có làm bạc tổng giảm không? |
 | [ ] | ag-library-nano-bac-thoi-gian-dau-va-sau-pha | Nano bạc trước và sau thời gian chờ sử dụng |
@@ -175,7 +175,7 @@ Gộp: trước khi viết, xem cả bảng để tìm chủ đề cùng ý đ�
 | [ ] | ag-library-nano-bac-yeu-cau-du-lieu-xuat-khau | Hỏi thông tin xuất khẩu nguyên liệu nano bạc |
 | [ ] | ag-pilot | Sàng lọc tương thích nano bạc trước thử quy mô lớn |
 | [ ] | ag-receiving | Nhận mẫu nano bạc và truy xuất theo lô |
-| [~] | ag-sample | Yêu cầu mẫu Nano Silver cho R&D cần ghi gì? |
+| [x] gộp vào ag-library-nano-bac-15000-ppm-cho-doanh-nghiep | ag-sample | Yêu cầu mẫu Nano Silver cho R&D cần ghi gì? |
 | [ ] | ag-transport | Theo dõi điều kiện vận chuyển mẫu nano bạc |
 | [ ] | bbr-compare | So sánh hai mẫu nano berberin cùng cơ sở |
 | [ ] | bbr-dry | Hàm lượng berberin khác gì tổng chất khô? |

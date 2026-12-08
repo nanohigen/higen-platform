@@ -94,23 +94,63 @@
     "series": "ag",
     "category": "knowledge",
     "date": "2026-12-08",
-    "title": "Nano bạc và ion bạc Ag⁺ khác nhau thế nào?",
-    "summary": "Phân biệt bạc ở dạng hạt với bạc ở dạng ion khi trao đổi chỉ tiêu.",
+    "title": "Nano bạc và ion bạc Ag⁺ khác nhau thế nào? Cách phân biệt và đo",
+    "summary": "Hạt bạc kim loại và ion Ag⁺ cùng có trong dung dịch keo nano bạc. Cơ chế giải phóng ion, vai trò của ion trong hoạt tính kháng khuẩn và cách đo từng phần.",
     "body": [
-      "Trong hệ phân tán nano bạc có thể tồn tại hạt chứa bạc và các dạng bạc trong pha liên tục. Tỷ lệ giữa các dạng có thể thay đổi theo môi trường và thời gian. Phép đo bạc tổng trả lời lượng nguyên tố bạc có mặt trên mẫu theo quy trình đo đã dùng.",
-      "Nếu mục tiêu thử nghiệm cần phân biệt các dạng, hãy yêu cầu phòng thử nghiệm ghi rõ cách tách phân đoạn, thời gian lấy mẫu và giới hạn phương pháp. Phần bạc hòa tan theo định nghĩa thao tác có thể gồm các dạng khác ngoài ion bạc tự do."
+      "Nano bạc và ion bạc Ag⁺ khác nhau ở trạng thái tồn tại: nano bạc là các hạt bạc kim loại (Ag⁰) kích thước nanomet, còn ion bạc là bạc đã bị oxy hóa và hòa tan trong nước. Trong một dung dịch keo nano bạc, hai dạng này thường cùng có mặt vì bề mặt hạt bị oxy hóa dần và giải phóng Ag⁺. Phép đo bạc tổng bằng ICP-OES hoặc AAS cộng cả hai; muốn biết từng phần phải tách mẫu hoặc dùng kỹ thuật chuyên biệt. Bài này giải thích khác biệt, cơ chế giải phóng ion, điều xảy ra trong nền chứa clorua hay lưu huỳnh và cách đọc kết quả bạc hòa tan.",
+      "## Ba dạng bạc trong cùng một chai",
+      "Nghiên cứu của Liu và Hurt (2010) trên keo nano bạc bọc citrate cho thấy ngay cả một hệ đơn giản cũng chứa ba dạng: bạc kim loại ở dạng hạt rắn, ion Ag⁺ tự do hoặc ở dạng phức, và Ag⁺ hấp phụ trên bề mặt hạt. Hạt nano bạc nhỏ có màu vàng đậm do cộng hưởng plasmon bề mặt, điều mà dung dịch ion bạc hay bạc khối không có (Mulfinger và cộng sự, 2007). Ở nồng độ đặc, keo trông nâu đen; đó cũng là ngoại quan yêu cầu của Nano Silver 15.000 ppm do HIGEN sản xuất.",
+      "Tỷ lệ giữa các dạng thay đổi theo vật liệu và điều kiện. Với vật liệu tham chiếu NIST RM 8017 (hạt bọc PVP, danh định 75 nm), phần bạc hòa tan sau khi hoàn nguyên là 3,0 % theo phép pha loãng đồng vị sau siêu lọc ly tâm và 4,2 % theo spICP-MS; con số spICP-MS gồm cả dạng ion và các hạt nhỏ hơn 20 nm.",
+      "## Vì sao hạt nano bạc giải phóng ion",
+      "Theo Liu và Hurt, giải phóng ion là quá trình oxy hóa cần đồng thời oxy hòa tan và proton (H⁺), tạo các chất trung gian peroxide và trong một số điều kiện có thể tiến tới hòa tan hoàn toàn hạt. Tốc độ tăng khi nhiệt độ tăng trong khoảng 0 – 37 °C, giảm khi pH tăng hoặc khi có axit humic, fulvic, còn muối biển chỉ ảnh hưởng nhỏ. Nhóm tác giả kết luận hạt bạc kim loại sẽ không tồn tại bền trong môi trường có oxy hòa tan.",
+      "Zook và cộng sự (2011) bổ sung rằng tốc độ hòa tan phụ thuộc nồng độ, lớp bọc và môi trường: thấp hơn khi nồng độ hạt cao, cao hơn với lớp bọc PEG-thiol 5 kDa và cao hơn nhiều trong môi trường nuôi cấy tế bào so với nước pha chuẩn có độ cứng trung bình. Với người phối công thức, hệ quả thực tế là tỷ lệ ion có thể thay đổi sau khi pha loãng, theo pH, nhiệt độ của nền và theo thời gian chờ. Một kết quả đo chỉ có nghĩa khi đi kèm thời điểm lấy mẫu, nền và nhiệt độ.",
+      "## Clorua và lưu huỳnh làm dạng bạc thay đổi",
+      "Bạc hòa tan hiếm khi ở dạng Ag⁺ tự do lâu trong nền thực. Trong nhiều dung dịch sinh học và môi trường, nó tạo hạt bạc clorua (AgCl); mô phỏng của Zook và cộng sự dự đoán AgCl rắn hình thành khi bạc vượt khoảng 0,18 µg/mL trong môi trường nuôi cấy tế bào và 0,58 µg/mL trong nước pha chuẩn có độ cứng trung bình. Hạt AgCl khó tách khỏi hạt nano bạc, nên phép tách theo kích thước có thể xếp chúng vào phần bạc dạng hạt.",
+      "Bạc cũng liên kết mạnh với lưu huỳnh hữu cơ và vô cơ. Tổng quan của Levard và cộng sự (2012) cho biết quá trình sulfua hóa tạo Ag₂S kém tan hơn, làm độc tính giảm đáng kể. Vì vậy khi công thức có muối clorua hoặc nguyên liệu chứa lưu huỳnh, cần thử trong đúng nền đó; hai bài “Nano bạc trong nền chứa clorua cần đánh giá gì?” và “Nano bạc trong nền có hợp chất chứa lưu huỳnh” gợi ý cách thiết kế phép thử.",
+      "## Hạt hay ion tạo ra hoạt tính kháng khuẩn?",
+      "Câu hỏi này được tranh luận trong nhiều năm. Xiu và cộng sự (2012) tổng hợp và thử nano bạc trong điều kiện kỵ khí nghiêm ngặt, nơi bạc không bị oxy hóa và không giải phóng Ag⁺, và không thấy độc tính với vi khuẩn E. coli. Trong điều kiện thường, độc tính của các loại hạt bọc PEG hoặc PVP, mỗi loại ba kích thước, đi theo cùng đường liều – đáp ứng với Ag⁺ thêm vào dưới dạng bạc nitrat. Nhóm tác giả kết luận Ag⁺ là tác nhân phân tử quyết định, còn kích thước, hình dạng và lớp bọc của hạt chủ yếu tác động gián tiếp qua tốc độ giải phóng ion.",
+      "Cùng nghiên cứu ghi nhận ở nồng độ thấp dưới ngưỡng gây chết, 3 – 8 µg/L Ag⁺ (12 – 31 % nồng độ gây chết tối thiểu), vi khuẩn E. coli lại sống sót tốt hơn. Đây là kết quả phòng thí nghiệm trên một loài vi khuẩn, không phải bằng chứng hiệu quả của một sản phẩm thương mại. Hiệu quả của thành phẩm phải được chứng minh bằng thử nghiệm riêng, và thành phẩm phải được đăng ký hoặc công bố theo quy định chuyên ngành trước khi lưu hành.",
+      "## Đo bạc tổng, bạc hòa tan và bạc dạng hạt",
+      "ICP-OES, ICP-MS và AAS phá mẫu rồi đo toàn bộ nguyên tố bạc, nên không phân biệt được trạng thái oxy hóa. Để tách phần hòa tan, phòng thử nghiệm thường dùng siêu lọc hoặc siêu lọc ly tâm rồi đo dịch lọc, như Liu và Hurt và NIST đã làm. Khi đó “bạc hòa tan” là đại lượng định nghĩa theo thao tác: kết quả phụ thuộc kích thước lỗ màng, thời gian tiếp xúc, nền mẫu và lượng bạc bám lên màng hay dụng cụ. Hướng dẫn số 318 của OECD về thử độ hòa tan và độ bền phân tán của vật liệu nano cũng trình bày ảnh hưởng của điều kiện thí nghiệm đến kết quả.",
+      "Cách kiểm tra đơn giản là cân bằng khối lượng. Ghi lượng mẫu đưa vào, lượng dịch lọc thu được và mọi dòng có thể giữ bạc; quy nồng độ của từng dòng thành lượng bạc trước khi so, thay vì so trực tiếp các giá trị mg/L khi thể tích khác nhau. Phần thiếu hụt là tín hiệu cần rà lại độ thu hồi, sự bám giữ trên màng hoặc một dòng bị bỏ sót.",
+      "Hai kỹ thuật bổ sung không cần bước tách. spICP-MS ghi tín hiệu của từng hạt riêng lẻ bên cạnh nền bạc hòa tan. Độ hấp thụ plasmon trên phổ UV-Vis đo lượng bạc còn ở dạng hạt, kể cả trong nền chứa clorua vì AgCl không có đỉnh plasmon, với điều kiện trạng thái kết tụ không đổi (Zook và cộng sự, 2011). Hai bài “Khi nào spICP-MS hữu ích cho mẫu nano bạc?” và “Màu và phổ UV-Vis nói gì về nano bạc? Cách đọc đỉnh hấp thụ” trình bày thêm.",
+      "## Đọc CoA và đặt yêu cầu thử",
+      "CoA của Nano Silver 15.000 ppm do HIGEN cung cấp ghi cho từng lô hàm lượng bạc tổng (yêu cầu 14.500 – 16.500 ppm, đo bằng ICP-OES hoặc AAS), đỉnh hấp thụ UV-Vis, kích thước hạt theo DLS, thế zeta và pH. Đây là chỉ tiêu của nguyên liệu gốc. Nếu ứng dụng cần biết phần bạc hòa tan, hãy nêu rõ trong yêu cầu thử: phương pháp tách và kích thước lỗ màng, nồng độ sau pha loãng, nền pha, nhiệt độ, thời điểm đo sau khi pha và phép kiểm tra độ thu hồi. Bài “Đo bạc tổng bằng ICP cho mẫu nano bạc” liệt kê các thông tin cần thống nhất với phòng thử nghiệm."
     ],
     "sources": [
       {
-        "title": "OECD Guidance 318 — Dissolution and dispersion stability",
-        "url": "https://doi.org/10.1787/f0539ec5-en"
+        "title": "Liu J, Hurt RH (2010) — Ion release kinetics and particle persistence in aqueous nano-silver colloids. Environ Sci Technol 44:2169–2175",
+        "url": "https://doi.org/10.1021/es9035557"
       },
       {
-        "title": "NIST RM 8017 — Reference material for silver nanoparticles",
+        "title": "Xiu Z-M et al. (2012) — Negligible particle-specific antibacterial activity of silver nanoparticles. Nano Lett 12:4271–4275",
+        "url": "https://doi.org/10.1021/nl301934w"
+      },
+      {
+        "title": "Zook JM et al. (2011) — Measuring silver nanoparticle dissolution in complex biological and environmental matrices using UV-visible absorbance. Anal Bioanal Chem 401:1993–2002",
+        "url": "https://doi.org/10.1007/s00216-011-5266-y"
+      },
+      {
+        "title": "Levard C et al. (2012) — Environmental transformations of silver nanoparticles: impact on stability and toxicity. Environ Sci Technol 46:6900–6914",
+        "url": "https://doi.org/10.1021/es2037405"
+      },
+      {
+        "title": "Mulfinger L et al. (2007) — Synthesis and study of silver nanoparticles. J Chem Educ 84:322",
+        "url": "https://doi.org/10.1021/ed084p322"
+      },
+      {
+        "title": "NIST RM 8017 — Polyvinylpyrrolidone coated silver nanoparticles (nominal diameter 75 nm)",
         "url": "https://tsapps.nist.gov/srmext/certificates/8017.pdf"
+      },
+      {
+        "title": "OECD (2020) — Guidance Document for the Testing of Dissolution and Dispersion Stability of Nanomaterials, No. 318",
+        "url": "https://doi.org/10.1787/f0539ec5-en"
       }
     ],
-    "status": "published"
+    "status": "published",
+    "description": "Nano bạc và ion bạc Ag⁺ khác nhau ở trạng thái: hạt kim loại và bạc hòa tan. Vì sao chúng cùng tồn tại, ion giải phóng ra sao và cách đo từng phần.",
+    "relatedId": "do-ham-luong-bac-tong-icp",
+    "updated": "2026-12-08"
   },
   {
     "id": "silver-nanoparticles-vs-silver-ions",
@@ -119,23 +159,63 @@
     "series": "ag",
     "category": "knowledge",
     "date": "2026-12-08",
-    "title": "Silver nanoparticles vs silver ions in a dispersion",
-    "summary": "Separate silver speciation from the total silver concentration on a label.",
+    "title": "Silver nanoparticles vs silver ions: how they differ and how to measure them",
+    "summary": "Metallic silver particles and dissolved Ag⁺ coexist in nano silver dispersions. How ions are released, what research says about their antibacterial role and how each fraction is measured.",
     "body": [
-      "A silver dispersion can contain particles and dissolved forms of silver. Speciation can change with medium composition and time. Total silver testing reports the element recovered by the method under the stated preparation conditions.",
-      "If the distinction matters for your study, define the separation procedure and sampling time. An operationally defined dissolved fraction and free silver ions are different measurement targets."
+      "Silver nanoparticles and silver ions differ in their state: silver nanoparticles are nanometre-sized particles of metallic silver (Ag⁰), whereas silver ions (Ag⁺) are silver that has been oxidised and dissolved in water. In a nano silver dispersion the two usually coexist, because particle surfaces slowly oxidise and release Ag⁺. A total silver test by ICP-OES or AAS counts both; telling them apart needs a separation step or a dedicated technique. This article explains how they differ, how ions are released, what happens in chloride- or sulfur-rich media and how to read a dissolved silver result.",
+      "## Three forms of silver in one bottle",
+      "Working with citrate-stabilised nano silver, Liu and Hurt (2010) showed that even a simple colloid contains three forms: solid metallic particles, free Ag⁺ or its complexes, and Ag⁺ adsorbed on particle surfaces. Small silver nanoparticles have an intense yellow colour from surface plasmon resonance, which ionic or bulk silver does not show (Mulfinger et al., 2007). At high concentration the colloid looks dark brown, which is the appearance specified for HIGEN's Nano Silver 15,000 ppm.",
+      "The balance between the forms depends on the material and conditions. For the reference material NIST RM 8017 (PVP-coated particles, nominal 75 nm), the dissolved fraction after reconstitution is 3.0 % by isotope dilution after centrifugal ultrafiltration and 4.2 % by single-particle ICP-MS (spICP-MS); the spICP-MS figure includes ionic silver plus particles smaller than 20 nm.",
+      "## Why silver nanoparticles release ions",
+      "According to Liu and Hurt, ion release is an oxidation that needs both dissolved oxygen and protons (H⁺); it produces peroxide intermediates and, under some conditions, runs to complete dissolution. The rate rises with temperature across 0 – 37 °C and falls with higher pH or added humic or fulvic acids, while sea salts have only a minor effect. The authors conclude that metallic silver nanoparticles will not persist in environments that contain dissolved oxygen.",
+      "Zook et al. (2011) add that the dissolution rate depends on concentration, coating and medium: it was lower at high particle concentrations, higher with a 5 kDa PEG-thiol coating and much higher in cell culture medium than in moderately hard reconstituted water. For a formulator, the practical consequence is that the ion fraction can change after dilution, with the pH and temperature of the medium and with hold time. A result is only meaningful alongside the sampling time, medium and temperature.",
+      "## Chloride and sulfur change the silver species",
+      "Dissolved silver rarely stays as free Ag⁺ for long in real media. In many biological and environmental solutions it forms silver chloride (AgCl) particles; Zook et al. predicted by simulation that solid AgCl forms above about 0.18 µg/mL silver in cell culture medium and 0.58 µg/mL in moderately hard reconstituted water. AgCl particles are hard to separate from silver nanoparticles, so a size-based separation can count them as particulate silver.",
+      "Silver also binds strongly to organic and inorganic sulfur. The review by Levard et al. (2012) explains that sulfidation forms less soluble Ag₂S, which significantly lowers toxicity. If your formulation contains chloride salts or sulfur-bearing ingredients, test in that exact medium; “Evaluating silver nanomaterials in chloride-containing matrices” and “Silver nanomaterials and sulfur-bearing matrices” suggest study designs.",
+      "## Particles or ions: what drives antibacterial activity?",
+      "This question was debated for years. Xiu et al. (2012) synthesised and tested silver nanoparticles under strictly anaerobic conditions, where silver cannot oxidise and release Ag⁺, and found no toxicity to E. coli. Under normal conditions, the toxicity of PEG- and PVP-coated particles, three sizes of each, followed the same dose–response curve as Ag⁺ added as silver nitrate. The authors concluded that Ag⁺ is the definitive molecular toxicant and that particle size, shape and coating act indirectly, mainly by controlling ion release.",
+      "The same study found that low, sublethal concentrations of 3 – 8 µg/L Ag⁺ (12 – 31 % of the minimum lethal concentration) stimulated E. coli survival. These are laboratory results for one bacterial species, not evidence that any commercial product works. A finished product's performance must be shown by its own testing, and the product must be registered or notified under the applicable regulations before it is sold.",
+      "## Measuring total, dissolved and particulate silver",
+      "ICP-OES, ICP-MS and AAS digest the sample and measure all silver, so they cannot distinguish oxidation states. To isolate the dissolved fraction, laboratories usually apply ultrafiltration or centrifugal ultrafiltration and analyse the filtrate, as Liu and Hurt and NIST did. Dissolved silver is then operationally defined: the result depends on the membrane cut-off, contact time, sample medium and how much silver adsorbs onto the membrane or labware. OECD Guidance Document No. 318 on dissolution and dispersion stability testing of nanomaterials likewise sets out how experimental conditions influence results.",
+      "A simple check is a mass balance. Record the amount fed, the filtrate recovered and every stream that could hold silver, and convert each stream's concentration into an amount of silver before comparing, rather than comparing mg/L values across different volumes. Missing mass is a signal to review recovery, retention on the membrane or an omitted stream.",
+      "Two complementary techniques avoid a separation step. spICP-MS records signals from individual particles alongside the dissolved silver background. Plasmon absorbance in the UV-Vis spectrum measures silver that remains in particle form, even in chloride-containing media because AgCl has no plasmon band, provided the agglomeration state stays constant (Zook et al., 2011). See “When single-particle ICP-MS is useful for nano silver” and “Nano silver UV-Vis spectrum: what colour and the absorption peak tell you”.",
+      "## Reading the CoA and specifying a test",
+      "The CoA for HIGEN's Nano Silver 15,000 ppm reports, for each lot, the total silver content (requirement 14,500 – 16,500 ppm by ICP-OES or AAS), the UV-Vis absorption peak, DLS particle size, zeta potential and pH. These describe the stock material. If your application needs the dissolved fraction, state it in the test request: separation method and membrane cut-off, concentration after dilution, medium, temperature, time between dilution and measurement, and a recovery check. “Total silver testing by ICP for nano silver dispersions” lists what to agree with the laboratory."
     ],
     "sources": [
       {
-        "title": "OECD Guidance 318 — Dissolution and dispersion stability",
-        "url": "https://doi.org/10.1787/f0539ec5-en"
+        "title": "Liu J, Hurt RH (2010) — Ion release kinetics and particle persistence in aqueous nano-silver colloids. Environ Sci Technol 44:2169–2175",
+        "url": "https://doi.org/10.1021/es9035557"
       },
       {
-        "title": "NIST RM 8017 — Reference material for silver nanoparticles",
+        "title": "Xiu Z-M et al. (2012) — Negligible particle-specific antibacterial activity of silver nanoparticles. Nano Lett 12:4271–4275",
+        "url": "https://doi.org/10.1021/nl301934w"
+      },
+      {
+        "title": "Zook JM et al. (2011) — Measuring silver nanoparticle dissolution in complex biological and environmental matrices using UV-visible absorbance. Anal Bioanal Chem 401:1993–2002",
+        "url": "https://doi.org/10.1007/s00216-011-5266-y"
+      },
+      {
+        "title": "Levard C et al. (2012) — Environmental transformations of silver nanoparticles: impact on stability and toxicity. Environ Sci Technol 46:6900–6914",
+        "url": "https://doi.org/10.1021/es2037405"
+      },
+      {
+        "title": "Mulfinger L et al. (2007) — Synthesis and study of silver nanoparticles. J Chem Educ 84:322",
+        "url": "https://doi.org/10.1021/ed084p322"
+      },
+      {
+        "title": "NIST RM 8017 — Polyvinylpyrrolidone coated silver nanoparticles (nominal diameter 75 nm)",
         "url": "https://tsapps.nist.gov/srmext/certificates/8017.pdf"
+      },
+      {
+        "title": "OECD (2020) — Guidance Document for the Testing of Dissolution and Dispersion Stability of Nanomaterials, No. 318",
+        "url": "https://doi.org/10.1787/f0539ec5-en"
       }
     ],
-    "status": "published"
+    "status": "published",
+    "description": "Silver nanoparticles vs silver ions: metallic particles versus dissolved Ag⁺. Why both coexist, how ions are released and how each fraction is measured.",
+    "relatedId": "total-silver-assay-icp",
+    "updated": "2026-12-08"
   },
   {
     "id": "do-ham-luong-bac-tong-icp",
@@ -286,23 +366,62 @@
     "series": "ag",
     "category": "research",
     "date": "2026-12-08",
-    "title": "Màu và phổ UV-Vis nói gì về nano bạc?",
-    "summary": "Dùng phổ làm dấu hiệu so sánh và xác định lúc cần phép đo bổ sung.",
+    "title": "Màu và phổ UV-Vis nói gì về nano bạc? Cách đọc đỉnh hấp thụ",
+    "summary": "Màu vàng nâu và đỉnh hấp thụ quanh 400 nm của nano bạc đến từ cộng hưởng plasmon. Cách đọc vị trí, độ cao, hình dạng đỉnh và đo phổ để so lô.",
     "body": [
-      "Màu quan sát phụ thuộc vào ánh sáng, đường đi quang và nền mẫu. Với hệ nano bạc, phổ hấp thụ có thể dùng như dấu hiệu so sánh giữa các mẫu xử lý giống nhau, nhưng nền và độ đục cũng có thể làm tín hiệu thay đổi.",
-      "Khi cần theo dõi giữa các lô, lưu dữ liệu phổ, mẫu trắng và quy trình pha mẫu. Nếu câu hỏi là bạc tổng hoặc kích thước hạt, chọn phép đo được thiết kế để trả lời trực tiếp chỉ tiêu đó."
+      "Màu vàng đến nâu của nano bạc và đỉnh hấp thụ quanh 400 nm trên phổ UV-Vis cùng đến từ cộng hưởng plasmon bề mặt của các hạt bạc kim loại. Vị trí đỉnh gợi ý kích thước hạt, độ cao đỉnh phản ánh lượng bạc còn ở dạng hạt, còn hình dạng phổ cho biết mức đồng đều và kết tụ. Phổ UV-Vis vì vậy là công cụ nhanh để so lô và theo dõi độ ổn định của nano bạc, nhưng không thay thế phép đo bạc tổng hay phép đo kích thước hạt.",
+      "## Vì sao nano bạc có màu",
+      "Khi ánh sáng chiếu vào hạt bạc kim loại kích thước nanomet, các electron tự do ở bề mặt dao động tập thể và hấp thụ mạnh ở một dải bước sóng. Với hạt nhỏ, dải này nằm quanh 400 nm nên keo loãng có màu vàng đậm. Trong bài thí nghiệm của Mulfinger và cộng sự (2007), hạt 12 ± 2 nm tạo bằng cách khử bạc nitrat bằng borohydride cho đỉnh plasmon gần 400 nm, và nhóm tác giả dùng màu vàng này để minh họa điểm khác giữa hạt nano với ion bạc hay bạc khối.",
+      "Ion Ag⁺ và hạt bạc clorua không có đỉnh plasmon (Zook và cộng sự, 2011). Vì vậy màu và đỉnh hấp thụ chỉ phản ánh phần bạc ở dạng hạt kim loại, không phản ánh bạc tổng. Ở nồng độ đặc, hấp thụ mạnh đến mức keo trông nâu đen: ngoại quan yêu cầu của Nano Silver 15.000 ppm do HIGEN sản xuất là keo màu nâu đen, đồng nhất, và mẫu phải được pha loãng trước khi đo phổ.",
+      "## Vị trí đỉnh và kích thước hạt",
+      "Đỉnh plasmon dịch về bước sóng dài khi hạt lớn lên. Bảng tham chiếu của Paramelle và cộng sự (2014) cho hạt bạc hình cầu bọc citrate trong nước, tính theo lý thuyết Mie và đối chiếu với dữ liệu thực nghiệm, cho các đỉnh khoảng 392 nm với hạt 10 nm, 401 nm với 20 nm, 412 nm với 40 nm, 421 nm với 50 nm, 432 nm với 60 nm, 458 nm với 80 nm và 493 nm với 100 nm. Vật liệu tham chiếu NIST RM 8017, hạt bọc PVP có kích thước TEM 74,6 nm, có đỉnh trung bình ở 457 nm, phù hợp với xu hướng này.",
+      "Bảng trên dùng tốt nhất cho hạt cầu, đơn phân tán, bọc citrate. Nhóm tác giả lưu ý độ phân tán kích thước của mẫu thực có thể làm λmax lệch về bước sóng dài, hạt nhỏ hơn 20 nm có đỉnh thấp hơn mô phỏng, và thay lớp bọc sẽ làm đặc tính hấp thụ thay đổi. Kelly và cộng sự (2003) cũng chỉ ra tính chất quang của hạt kim loại phụ thuộc đồng thời vào kích thước, hình dạng và môi trường xung quanh. Vì vậy không nên suy ra kích thước chỉ từ một giá trị λmax.",
+      "Trong tiêu chuẩn cơ sở TCCS 01:2026/HIGEN, đỉnh hấp thụ 395 – 420 nm là một chỉ tiêu theo lô, đi cùng kích thước hạt theo DLS ≤ 100 nm đo theo ISO 22412. Hai chỉ tiêu bổ sung cho nhau: UV-Vis nhạy với thay đổi của quần thể hạt, còn DLS cho kích thước thủy động học. Bài “Đọc kích thước hạt nano bạc qua DLS và TEM” giải thích vì sao các phương pháp đo kích thước cho giá trị khác nhau.",
+      "## Độ cao và hình dạng đỉnh: hòa tan và kết tụ",
+      "Độ hấp thụ tăng theo lượng hạt trong đường đi của ánh sáng, nên khi hạt hòa tan thành ion, đỉnh thấp xuống. Zook và cộng sự đã dùng diện tích dưới dải hấp thụ plasmon để đo lượng bạc còn ở dạng hạt, đối chiếu với ICP-MS, mà không cần bước tách. Điều kiện quan trọng là trạng thái kết tụ không đổi, vì kết tụ cũng làm phổ thay đổi.",
+      "Khi so hai mẫu, đỉnh thấp hơn có thể do hòa tan, do hạt lắng hoặc bám vào thành chai, hoặc do hệ số pha loãng khác nhau. Đỉnh rộng ra hoặc có vai ở bước sóng dài gợi ý phân bố kích thước rộng hơn hay kết tụ. Tejamaya và cộng sự (2012) theo dõi đồng thời cộng hưởng plasmon, kích thước, kết tụ và hình dạng của nano bạc trong môi trường thử độc sinh thái suốt 21 ngày và thấy hạt ổn định bằng điện tích (citrate) kém bền hơn hạt ổn định không gian (PVP, PEG). Một thay đổi trên phổ là tín hiệu cần kiểm tra thêm, chưa phải kết luận.",
+      "## Đo UV-Vis để so lô",
+      "Để hai phổ so được với nhau, giữ cố định nước pha (nước khử ion hoặc nước cất), hệ số pha loãng, loại cuvet và chiều dài đường quang, thời gian từ lúc pha đến lúc đo, nhiệt độ và mẫu trắng là chính nước pha đó. Pha loãng đến khi đỉnh nằm trong vùng đo tin cậy của máy; trong nghiên cứu của Paramelle và cộng sự, nhóm tác giả chọn độ hấp thụ đỉnh 0,3 – 0,4 cho hạt đến 50 nm và dưới 0,3 cho hạt lớn hơn. Lưu toàn bộ phổ chứ không chỉ λmax, kèm mã lô, hệ số pha và thời điểm đo.",
+      "Khi nền mẫu có màu hoặc đục, mẫu trắng phải là chính nền đó và tín hiệu nền có thể che một phần dải plasmon; bài “Đánh giá nano bạc trong nền đậm màu hoặc đục” bàn về trường hợp này.",
+      "## Ảnh chụp và quan sát bằng mắt",
+      "Màu nhìn bằng mắt hay trên ảnh phụ thuộc ánh sáng, độ dày lớp dung dịch, nền phía sau và chế độ cân bằng trắng tự động của máy ảnh. Một mẫu có thể trông đậm hơn chỉ vì đựng trong chai rộng hơn. Nếu dùng ảnh để theo dõi thay đổi, giữ cùng loại chai, cùng khoảng cách đèn, cùng phơi sáng và nền ảnh cho mọi mẫu, thêm một thẻ xám trung tính để nhận ra sai lệch màu của máy, và lưu ảnh gốc kèm mã mẫu, thời điểm chụp. Ảnh là bằng chứng quan sát; quyết định chấp nhận lô vẫn dựa vào phép đo.",
+      "## Khi nào cần phép đo khác",
+      "Câu hỏi về bạc tổng cần phép đo nguyên tố như ICP. Câu hỏi về kích thước cần phương pháp đo kích thước như DLS, TEM hoặc các phương pháp khác trong Hướng dẫn thử nghiệm số 125 của OECD. Câu hỏi về phần bạc hòa tan cần bước tách hoặc kỹ thuật chuyên biệt, như trình bày trong bài “Nano bạc và ion bạc Ag⁺ khác nhau thế nào? Cách phân biệt và đo”. Với chấm lượng tử carbon HiDots™, tính chất cần quan sát là huỳnh quang dưới đèn UV chứ không phải màu hấp thụ; bài “Màu huỳnh quang của CQDs dưới đèn UV” trình bày cách đọc."
     ],
     "sources": [
       {
-        "title": "NIST RM 8017 — Reference material for silver nanoparticles",
+        "title": "Paramelle D et al. (2014) — A rapid method to estimate the concentration of citrate capped silver nanoparticles from UV-visible light spectra. Analyst 139:4855–4861",
+        "url": "https://doi.org/10.1039/c4an00978a"
+      },
+      {
+        "title": "Mulfinger L et al. (2007) — Synthesis and study of silver nanoparticles. J Chem Educ 84:322",
+        "url": "https://doi.org/10.1021/ed084p322"
+      },
+      {
+        "title": "Zook JM et al. (2011) — Measuring silver nanoparticle dissolution in complex biological and environmental matrices using UV-visible absorbance. Anal Bioanal Chem 401:1993–2002",
+        "url": "https://doi.org/10.1007/s00216-011-5266-y"
+      },
+      {
+        "title": "Kelly KL et al. (2003) — The optical properties of metal nanoparticles: the influence of size, shape, and dielectric environment. J Phys Chem B 107:668–677",
+        "url": "https://doi.org/10.1021/jp026731y"
+      },
+      {
+        "title": "Tejamaya M et al. (2012) — Stability of citrate, PVP, and PEG coated silver nanoparticles in ecotoxicology media. Environ Sci Technol 46:7011–7017",
+        "url": "https://doi.org/10.1021/es2038596"
+      },
+      {
+        "title": "NIST RM 8017 — Polyvinylpyrrolidone coated silver nanoparticles (nominal diameter 75 nm)",
         "url": "https://tsapps.nist.gov/srmext/certificates/8017.pdf"
       },
       {
-        "title": "OECD Test Guideline 125 — Particle size and size distribution",
+        "title": "OECD (2023) — Test No. 125: Nanomaterial particle size and size distribution of nanomaterials",
         "url": "https://www.oecd.org/en/publications/test-no-125-nanomaterial-particle-size-and-size-distribution-of-nanomaterials_af5f9bda-en.html"
       }
     ],
-    "status": "published"
+    "status": "published",
+    "description": "Phổ UV-Vis của nano bạc có đỉnh plasmon quanh 400 nm. Vị trí, độ cao và độ rộng đỉnh nói gì về kích thước, kết tụ, hòa tan và cách đo để so lô.",
+    "relatedId": "kich-thuoc-hat-nano-bac-dls-tem",
+    "updated": "2026-12-08"
   },
   {
     "id": "nano-silver-colour-and-uv-vis",
@@ -311,23 +430,62 @@
     "series": "ag",
     "category": "research",
     "date": "2026-12-08",
-    "title": "What colour and UV–Vis can tell you about nano silver",
-    "summary": "Use spectral trends for comparison and identify when independent measurements are needed.",
+    "title": "Nano silver UV-Vis spectrum: what colour and the absorption peak tell you",
+    "summary": "The yellow-to-brown colour of nano silver and its absorption peak near 400 nm come from surface plasmon resonance. How to read peak position, height and shape, and how to compare lots.",
     "body": [
-      "Visual colour depends on lighting, optical path and the sample matrix. A UV–Vis spectrum can be a useful comparison signal for silver dispersions under a matched protocol. Turbidity and matrix contributions can also change the observed trace.",
-      "Retain full spectra, blanks and preparation details for lot comparisons. Use elemental analysis or an appropriate particle sizing method when the decision depends on total silver or particle size."
+      "The yellow-to-brown colour of nano silver and the absorption peak near 400 nm in its UV-Vis spectrum both come from the surface plasmon resonance of metallic silver particles. Peak position hints at particle size, peak height reflects how much silver remains in particle form, and peak shape reflects size uniformity and aggregation. A UV-Vis spectrum is therefore a fast tool for comparing nano silver lots and tracking stability, but it does not replace a total silver assay or a particle size measurement.",
+      "## Why nano silver is coloured",
+      "When light falls on nanometre-sized particles of metallic silver, the free electrons at the surface oscillate collectively and absorb strongly in one band of wavelengths. For small particles that band sits near 400 nm, so a dilute colloid looks intensely yellow. In the teaching experiment by Mulfinger et al. (2007), 12 ± 2 nm particles made by borohydride reduction of silver nitrate gave a plasmon absorbance near 400 nm, and the authors used this yellow colour to show how nanoparticles differ from ionic or bulk silver.",
+      "Silver ions and silver chloride particles have no plasmon absorbance (Zook et al., 2011), so colour and the absorption peak reflect only the silver present as metallic particles, not total silver. At high concentration the absorbance is so strong that the colloid looks dark brown: the appearance requirement for HIGEN's Nano Silver 15,000 ppm is a dark brown, homogeneous colloid, and samples must be diluted before a spectrum is recorded.",
+      "## Peak position and particle size",
+      "The plasmon peak moves to longer wavelengths as particles grow. The reference table of Paramelle et al. (2014) for citrate-capped spherical silver particles in water, calculated with Mie theory and checked against experimental data, gives peaks of about 392 nm for 10 nm particles, 401 nm for 20 nm, 412 nm for 40 nm, 421 nm for 50 nm, 432 nm for 60 nm, 458 nm for 80 nm and 493 nm for 100 nm. The reference material NIST RM 8017, PVP-coated particles measuring 74.6 nm by TEM, has an average peak at 457 nm, in line with that trend.",
+      "The table works best for monodisperse, spherical, citrate-capped particles. The authors note that the size spread of real samples can bias λmax towards longer wavelengths, that particles below 20 nm show lower peaks than simulated, and that changing the capping layer changes the absorbance. Kelly et al. (2003) likewise show that the optical response of metal nanoparticles depends on size, shape and the surrounding medium together. Do not infer size from a single λmax value.",
+      "In the manufacturer standard TCCS 01:2026/HIGEN, an absorption peak of 395 – 420 nm is a lot parameter that sits alongside a DLS particle size of ≤ 100 nm measured to ISO 22412. The two complement each other: UV-Vis is sensitive to changes in the particle population, while DLS reports a hydrodynamic size. “Reading nano silver particle size from DLS and TEM” explains why sizing methods give different values.",
+      "## Peak height and shape: dissolution and aggregation",
+      "Absorbance rises with the amount of particles in the light path, so the peak falls when particles dissolve into ions. Zook et al. used the area under the plasmon band to measure silver remaining in particle form, validated against ICP-MS, without any separation step. The key condition is a constant agglomeration state, because agglomeration also changes the spectrum.",
+      "When comparing two samples, a lower peak can mean dissolution, particles settling or sticking to the container, or a different dilution. A broader peak or a shoulder at longer wavelengths suggests a wider size distribution or aggregation. Tejamaya et al. (2012) tracked plasmon resonance, size, aggregation and shape of silver nanoparticles in ecotoxicology media for 21 days and found charge-stabilised (citrate) particles less stable than sterically stabilised (PVP, PEG) ones. A spectral change is a prompt for further checks, not a conclusion.",
+      "## Measuring UV-Vis to compare lots",
+      "For two spectra to be comparable, fix the diluent (deionized or distilled water), dilution factor, cuvette type and path length, time from dilution to measurement, temperature and a blank of the same diluent. Dilute until the peak sits in the instrument's reliable range; Paramelle et al. chose peak absorbances of 0.3 – 0.4 for particles up to 50 nm and below 0.3 for larger ones. Keep the full spectrum, not just λmax, together with the lot number, dilution factor and time of measurement.",
+      "If the sample matrix is coloured or turbid, use that matrix as the blank and expect its signal to mask part of the plasmon band; “Evaluating nano silver in an opaque formulation” covers that case.",
+      "## Photographs and visual checks",
+      "Colour seen by eye or in a photograph depends on lighting, the thickness of liquid, the background and the camera's automatic white balance. One sample can look darker simply because it sits in a wider bottle. If you use photographs to track change, keep the same container, lamp distance, exposure and background for every sample, add a neutral grey card to reveal camera colour shifts, and save the original image with the sample ID and time. Photographs are observations; lot acceptance still rests on measurements.",
+      "## When you need another measurement",
+      "Questions about total silver need an elemental assay such as ICP. Questions about size need a sizing method such as DLS, TEM or the other methods in OECD Test Guideline No. 125. Questions about the dissolved fraction need a separation step or a dedicated technique, as described in “Silver nanoparticles vs silver ions: how they differ and how to measure them”. For HiDots™ carbon quantum dots, the property to observe is fluorescence under UV rather than absorption colour; “Interpreting carbon dot fluorescence colour under UV” explains how to read it."
     ],
     "sources": [
       {
-        "title": "NIST RM 8017 — Reference material for silver nanoparticles",
+        "title": "Paramelle D et al. (2014) — A rapid method to estimate the concentration of citrate capped silver nanoparticles from UV-visible light spectra. Analyst 139:4855–4861",
+        "url": "https://doi.org/10.1039/c4an00978a"
+      },
+      {
+        "title": "Mulfinger L et al. (2007) — Synthesis and study of silver nanoparticles. J Chem Educ 84:322",
+        "url": "https://doi.org/10.1021/ed084p322"
+      },
+      {
+        "title": "Zook JM et al. (2011) — Measuring silver nanoparticle dissolution in complex biological and environmental matrices using UV-visible absorbance. Anal Bioanal Chem 401:1993–2002",
+        "url": "https://doi.org/10.1007/s00216-011-5266-y"
+      },
+      {
+        "title": "Kelly KL et al. (2003) — The optical properties of metal nanoparticles: the influence of size, shape, and dielectric environment. J Phys Chem B 107:668–677",
+        "url": "https://doi.org/10.1021/jp026731y"
+      },
+      {
+        "title": "Tejamaya M et al. (2012) — Stability of citrate, PVP, and PEG coated silver nanoparticles in ecotoxicology media. Environ Sci Technol 46:7011–7017",
+        "url": "https://doi.org/10.1021/es2038596"
+      },
+      {
+        "title": "NIST RM 8017 — Polyvinylpyrrolidone coated silver nanoparticles (nominal diameter 75 nm)",
         "url": "https://tsapps.nist.gov/srmext/certificates/8017.pdf"
       },
       {
-        "title": "OECD Test Guideline 125 — Particle size and size distribution",
+        "title": "OECD (2023) — Test No. 125: Nanomaterial particle size and size distribution of nanomaterials",
         "url": "https://www.oecd.org/en/publications/test-no-125-nanomaterial-particle-size-and-size-distribution-of-nanomaterials_af5f9bda-en.html"
       }
     ],
-    "status": "published"
+    "status": "published",
+    "description": "A nano silver UV-Vis spectrum peaks near 400 nm. What peak position, height and width say about size, aggregation and dissolution, and how to compare lots.",
+    "relatedId": "nano-silver-particle-size-dls-tem",
+    "updated": "2026-12-08"
   },
   {
     "id": "yeu-cau-mau-nano-bac-cho-rd",
@@ -348,7 +506,8 @@
         "url": "https://doi.org/10.1787/f0539ec5-en"
       }
     ],
-    "status": "published"
+    "status": "published",
+    "mergedInto": "ag-library-nano-bac-15000-ppm-cho-doanh-nghiep"
   },
   {
     "id": "request-nano-silver-sample-for-rd",
@@ -369,7 +528,8 @@
         "url": "https://doi.org/10.1787/f0539ec5-en"
       }
     ],
-    "status": "published"
+    "status": "published",
+    "mergedInto": "ag-library-nano-bac-15000-ppm-cho-doanh-nghiep"
   },
   {
     "id": "bac-hoa-tan-sau-loc-doc-ket-qua",
@@ -390,7 +550,8 @@
         "url": "https://doi.org/10.1787/f0539ec5-en"
       }
     ],
-    "status": "published"
+    "status": "published",
+    "mergedInto": "ag-forms"
   },
   {
     "id": "interpreting-dissolved-silver-after-filtration",
@@ -411,7 +572,8 @@
         "url": "https://doi.org/10.1787/f0539ec5-en"
       }
     ],
-    "status": "published"
+    "status": "published",
+    "mergedInto": "ag-forms"
   },
   {
     "id": "nhan-mau-nano-bac-va-truy-xuat-lo",
@@ -2380,12 +2542,31 @@
   {
     "id": "nano-bac-15000-ppm-cho-doanh-nghiep",
     "lang": "vi",
-    "title": "Nano bạc 15.000 ppm cho doanh nghiệp sản xuất",
-    "summary": "Nano Silver 15.000 ppm của HIGEN là nguyên liệu phân tán dạng lỏng dành cho doanh nghiệp cần đánh giá nano bạc trước khi đưa vào công thức hoặc quy trình.",
-    "description": "Nano Silver 15.000 ppm của HIGEN là nguyên liệu phân tán dạng lỏng dành cho doanh nghiệp cần đánh giá nano bạc trước khi đưa vào công thức hoặc quy trình.",
+    "title": "Mua nano bạc 15.000 ppm làm nguyên liệu: doanh nghiệp cần kiểm tra gì?",
+    "summary": "Năm nhóm thông tin cần kiểm tra trước khi mua nano bạc 15.000 ppm cho sản xuất: CoA theo lô, dữ liệu kích thước, hồ sơ, thử trong nền thật và nghĩa vụ với thành phẩm.",
+    "description": "Mua nano bạc 15.000 ppm làm nguyên liệu: kiểm tra CoA theo lô, cơ sở ppm, dữ liệu kích thước, thử trong nền thật, kế hoạch mẫu và đăng ký thành phẩm.",
     "body": [
-      "Bắt đầu bằng ba câu hỏi. Chỉ tiêu nào quyết định chọn mẫu? Nền sử dụng có thành phần nào dễ làm thay đổi hệ phân tán? Đơn vị nào chịu trách nhiệm xác nhận kết quả? Hai thông số cùng ghi ppm chỉ so được khi thống nhất chất được đo và cơ sở tính. Với bài toán lớp phủ, yêu cầu thử trên đúng nền và vật liệu mang. Với bài toán kiểm nghiệm đầu vào, hỏi phương pháp và cách đối chiếu lô.",
-      "Khi gửi yêu cầu, nêu địa điểm giao, lượng mẫu, lịch thử và hồ sơ cần đối chiếu. HIGEN trao đổi riêng về quy cách và hồ sơ theo yêu cầu. Mỗi kết luận về tương thích hay hiệu năng cần dựa vào mẫu thực tế và điều kiện thử của khách."
+      "Trước khi mua nano bạc 15.000 ppm làm nguyên liệu, doanh nghiệp nên kiểm tra năm nhóm thông tin: hàm lượng bạc tổng và cơ sở tính ppm trên phiếu kiểm nghiệm (CoA) của từng lô; dữ liệu kích thước và độ ổn định của hạt; bộ hồ sơ TDS, SDS và CoA; kết quả thử trong chính nền công thức của mình; và nghĩa vụ đăng ký hoặc công bố đối với thành phẩm. Bài này đi qua từng nhóm, kèm cách lập yêu cầu mẫu và tính lượng mẫu từ giai đoạn sàng lọc đến pilot.",
+      "## Bắt đầu từ mục đích sử dụng",
+      "Ba câu hỏi nên được trả lời trước khi hỏi giá. Chỉ tiêu nào quyết định việc chọn hay loại một mẫu? Nền sử dụng có thành phần nào dễ làm thay đổi hệ phân tán, như muối, chất hoạt động bề mặt hay hợp chất chứa lưu huỳnh? Ai trong doanh nghiệp chịu trách nhiệm xác nhận kết quả? Câu trả lời quyết định phép thử. Với lớp phủ hay vật liệu sợi, cần thử trên đúng chất nền và chất kết dính. Với kiểm tra đầu vào, cần thống nhất phương pháp đo và cách đối chiếu mã lô ngay từ đầu.",
+      "Nano Silver 15.000 ppm là nguyên liệu cho doanh nghiệp sản xuất và đơn vị nghiên cứu, không dùng trực tiếp cho người, cây trồng hay vật nuôi. Kết luận về tương thích hay hiệu năng chỉ có giá trị trong điều kiện thử cụ thể đã tạo ra nó.",
+      "## Những thông số cần có trên CoA",
+      "Với Nano Silver 15.000 ppm của HIGEN, tiêu chuẩn cơ sở TCCS 01:2026/HIGEN quy định các khoảng yêu cầu sau, và kết quả đo của từng lô được ghi trên CoA gửi kèm hàng: hàm lượng bạc 14.500 – 16.500 ppm (ICP-OES hoặc AAS); ngoại quan keo màu nâu đen, đồng nhất; đỉnh hấp thụ UV-Vis 395 – 420 nm; kích thước hạt theo DLS ≤ 100 nm (ISO 22412); thế zeta ghi nhận theo lô (ISO 13099-2); pH 6,0 – 9,0 và khối lượng riêng 1,05 – 1,15 g/mL ở 25 °C. Hạn dùng là 24 tháng kể từ ngày sản xuất.",
+      "Khi so với nhà cung cấp khác, đặt các chỉ tiêu cạnh nhau theo cùng phương pháp và cùng đơn vị. Hàm lượng ppm cần ghi rõ tính theo mg/kg hay mg/L; bài “Nano Silver 15.000 ppm nghĩa là gì? Cách đọc và quy đổi” hướng dẫn quy đổi bằng khối lượng riêng, còn bài “So sánh báo giá nano bạc theo hàm lượng” hướng dẫn quy giá về cùng một lượng bạc. Ngoài CoA, hãy yêu cầu bảng dữ liệu kỹ thuật (TDS) và phiếu an toàn hóa chất (SDS); HIGEN gửi các tài liệu này trực tiếp cho doanh nghiệp theo yêu cầu.",
+      "## Dữ liệu nào chứng minh “nano”",
+      "Chữ “nano” trên nhãn chưa phải bằng chứng. Khuyến nghị ngày 10/06/2022 của Ủy ban châu Âu định nghĩa vật liệu nano là vật liệu gồm các hạt rắn, trong đó từ 50 % số hạt trở lên trong phân bố kích thước theo số lượng có ít nhất một kích thước ngoài nằm trong khoảng 1 – 100 nm; hạt dạng que, sợi và dạng tấm có điều kiện riêng. Định nghĩa này dựa trên phân bố theo số lượng hạt, thường lấy từ ảnh hiển vi điện tử, trong khi DLS cho đường kính thủy động học tính theo cường độ tán xạ.",
+      "Hai cách đo có thể chênh nhau đáng kể trên cùng một vật liệu. Với vật liệu tham chiếu NIST RM 8017 (hạt nano bạc bọc PVP, danh định 75 nm), TEM cho 74,6 nm còn DLS cho 105,6 nm. Vì vậy chỉ so kích thước giữa hai nguồn khi cùng phương pháp. Nếu thành phẩm sẽ bán ở thị trường có quy định riêng cho vật liệu nano, hãy hỏi sớm về dữ liệu phân bố theo số lượng hạt. Bài “Đọc kích thước hạt nano bạc qua DLS và TEM” giải thích chi tiết hơn.",
+      "Bạc tổng cũng không đồng nghĩa với bạc ở dạng hạt. Ngay cả RM 8017 có phần bạc hòa tan 3,0 % theo phép pha loãng đồng vị sau siêu lọc ly tâm và 4,2 % theo spICP-MS. Nếu ứng dụng cần biết tỷ lệ này, đọc thêm bài “Nano bạc và ion bạc Ag⁺ khác nhau thế nào? Cách phân biệt và đo”.",
+      "## Thử trong nền công thức thật",
+      "Độ ổn định đo trong nước tinh khiết không tự dự đoán độ ổn định trong công thức. Hướng dẫn số 318 của OECD về thử tốc độ hòa tan và độ bền phân tán của vật liệu nano trong môi trường nước trình bày cách các điều kiện thí nghiệm ảnh hưởng đến kết quả, nên mỗi phép thử cần ghi rõ môi trường, nồng độ và thời gian. Pha loãng bằng nước khử ion hoặc nước cất theo khuyến cáo của nhà sản xuất, sau đó mới đưa vào nền thật theo đúng trình tự phối trộn dự kiến.",
+      "Một kế hoạch sàng lọc gọn gồm mẫu trong nền thật, mẫu đối chứng cùng nền nhưng không có nano bạc, mẫu trong nước tham chiếu và các mốc quan sát định trước, chẳng hạn ngay sau khi pha và sau thời gian chờ dài nhất của quy trình. Ghi ngoại quan, độ đục và chỉ tiêu đo phù hợp với câu hỏi. Các bài “Nước pha ảnh hưởng thế nào đến nano bạc?” và “Sàng lọc tương thích nano bạc trước thử quy mô lớn” hướng dẫn thiết kế chi tiết.",
+      "## Yêu cầu mẫu và tính lượng cho từng giai đoạn",
+      "Một yêu cầu mẫu tốt ghi rõ tên nguyên liệu Nano Silver 15.000 ppm, đơn vị và địa chỉ nhận, lượng mẫu dự kiến, các nền sẽ thử và mục tiêu cụ thể, ví dụ so tương thích trong nền công thức với một mẫu đối chứng. Nếu đặt lại, ghi mã lô đã dùng để hai bên đối chiếu. Nêu thêm lịch thử và các hồ sơ cần kèm theo.",
+      "Lượng mẫu nên tính từ kế hoạch thử thay vì ước chừng: số nền × số lần lặp × lượng dùng cho mỗi phép thử, cộng phần gửi phòng thử nghiệm và một phần mẫu lưu để xác minh khi có bất thường. Sau bước sàng lọc, tính lại lượng cho pilot theo quy trình thực, gồm cả hao hụt thao tác đã biết. Hỏi HIGEN về quy cách đóng gói và khả năng giữ cùng mã lô giữa các giai đoạn; chỉ chốt bao bì và thời gian giao khi đã có xác nhận cụ thể.",
+      "Khi nhận mẫu, gán mã thử nội bộ và lưu liên kết giữa mã đó, mã lô của nhà cung cấp và hồ sơ thí nghiệm. Bài “Nhận mẫu nano bạc và truy xuất theo lô” liệt kê các mục cần kiểm khi nhận hàng.",
+      "## Trách nhiệm với thành phẩm",
+      "Nguyên liệu đạt CoA chưa có nghĩa thành phẩm được phép lưu hành. Thành phẩm chứa nano bạc như thuốc bảo vệ thực vật, phân bón, thức ăn chăn nuôi và thủy sản, thuốc thú y hay mỹ phẩm phải được đăng ký, công nhận lưu hành hoặc công bố theo quy định chuyên ngành trước khi đưa ra thị trường. Công dụng ghi trên nhãn thành phẩm phải dựa trên dữ liệu thử của chính thành phẩm đó.",
+      "Các bước kiểm tra trên cũng áp dụng cho nguyên liệu khác của HIGEN, trong đó có HiDots™ Carbon Quantum Dots, chấm lượng tử carbon phân tán trong nước dành cho nghiên cứu quang học và cảm biến huỳnh quang. Bài “Carbon Quantum Dots cho R&D và lựa chọn nguyên liệu” gợi ý những thông tin cần gửi khi hỏi mẫu CQDs."
     ],
     "relatedId": "nano-silver-15000-ppm-la-gi",
     "translationKey": "ag-library-nano-bac-15000-ppm-cho-doanh-nghiep",
@@ -2394,25 +2575,49 @@
     "date": "2026-12-08",
     "sources": [
       {
-        "title": "NIST RM 8017 — hồ sơ vật liệu tham chiếu nano bạc / silver nanoparticle reference material",
+        "title": "European Commission (2022) — Recommendation of 10 June 2022 on the definition of nanomaterial (2022/C 229/01)",
+        "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:32022H0614(01)"
+      },
+      {
+        "title": "NIST RM 8017 — Polyvinylpyrrolidone coated silver nanoparticles (nominal diameter 75 nm)",
         "url": "https://tsapps.nist.gov/srmext/certificates/8017.pdf"
       },
       {
-        "title": "OECD GD 318 — độ hòa tan và độ ổn định phân tán / dissolution and dispersion stability",
+        "title": "OECD (2020) — Guidance Document for the Testing of Dissolution and Dispersion Stability of Nanomaterials, No. 318",
         "url": "https://doi.org/10.1787/f0539ec5-en"
       }
     ],
-    "status": "published"
+    "status": "published",
+    "updated": "2026-12-08"
   },
   {
     "id": "15000-ppm-silver-dispersion-sourcing",
     "lang": "en",
-    "title": "Nano Silver 15,000 ppm for industrial sourcing",
-    "summary": "HIGEN Nano Silver 15,000 ppm is a liquid dispersion for businesses evaluating nano silver as a raw material for a formulation or process.",
-    "description": "HIGEN Nano Silver 15,000 ppm is a liquid dispersion for businesses evaluating nano silver as a raw material for a formulation or process.",
+    "title": "Buying 15,000 ppm nano silver as a raw material: what to check",
+    "summary": "Five things to verify before buying 15,000 ppm nano silver for manufacturing: the lot CoA, size data, documents, trials in your own matrix and duties for the finished product.",
+    "description": "Buying 15,000 ppm nano silver as a raw material? Check the lot CoA and ppm basis, size data, trials in your own matrix, sample planning and registration.",
     "body": [
-      "Start with the decision you need to make, the composition of the intended medium and the evidence required for acceptance. Confirm the analyte and concentration basis before comparing quotations. For a coating study, test the actual substrate and binder. For incoming QC, ask how the method and lot identifier will be recorded.",
-      "A useful enquiry names the destination, sample quantity, timeline and documents needed. HIGEN discusses packaging and lot documents on request. Performance and compatibility should be established in your own trial conditions."
+      "Before buying 15,000 ppm nano silver as a raw material, check five things: the total silver content and its ppm basis on each lot's certificate of analysis (CoA); evidence of particle size and stability; the TDS, SDS and CoA document set; results from trials in your own formulation; and the registration or notification duties for the finished product. This guide covers each one, plus how to write a sample request and size sample quantities from screening to pilot.",
+      "## Start from the intended use",
+      "Answer three questions before asking for a quote. Which parameter will decide whether a sample passes? Which components of your medium could disturb a dispersion, such as salts, surfactants or sulfur-containing ingredients? Who in your company signs off the result? The answers determine the test plan. For coatings or textiles, test on the actual substrate and binder. For incoming quality control, agree on the test method and on how lot numbers will be reconciled from the start.",
+      "Nano Silver 15,000 ppm is a raw material for manufacturers and research groups, not for direct use on people, crops or animals. Conclusions about compatibility or performance hold only for the trial conditions that produced them.",
+      "## What the CoA should show",
+      "For HIGEN's Nano Silver 15,000 ppm, the manufacturer standard TCCS 01:2026/HIGEN sets the following requirement ranges, and each lot's measured results appear on the CoA supplied with the goods: silver content 14,500 – 16,500 ppm (ICP-OES or AAS); a dark brown, homogeneous colloid; UV-Vis absorption peak 395 – 420 nm; DLS particle size ≤ 100 nm (ISO 22412); zeta potential reported per lot (ISO 13099-2); pH 6.0 – 9.0 and density 1.05 – 1.15 g/mL at 25 °C. Shelf life is 24 months from the manufacturing date.",
+      "When comparing suppliers, line the parameters up by the same method and unit. The ppm value should state whether it means mg/kg or mg/L; “What does 15,000 ppm nano silver mean? Reading and converting it” explains the density conversion, and “Compare nano silver quotes on a consistent basis” shows how to normalise price to the same amount of silver. Besides the CoA, ask for the technical data sheet (TDS) and safety data sheet (SDS); HIGEN sends these directly to companies on request.",
+      "## What evidence supports “nano”",
+      "The word nano on a label is not evidence. The European Commission Recommendation of 10 June 2022 defines a nanomaterial as a material of solid particles in which 50 % or more of the particles in the number-based size distribution have at least one external dimension between 1 nm and 100 nm, with separate conditions for rod, fibre and plate shapes. That definition rests on a number-based distribution, typically obtained from electron microscopy, whereas DLS reports an intensity-weighted hydrodynamic diameter.",
+      "The two can differ substantially on the same material. For the reference material NIST RM 8017 (PVP-coated silver nanoparticles, nominal 75 nm), TEM gives 74.6 nm and DLS gives 105.6 nm. Compare sizes between suppliers only when the method is the same. If the finished product will be sold in a market with nanomaterial-specific rules, ask early for number-based size data. “Reading nano silver particle size from DLS and TEM” goes further.",
+      "Total silver is also not the same as particulate silver. Even RM 8017 carries a dissolved silver fraction of 3.0 % by isotope dilution after centrifugal ultrafiltration and 4.2 % by single-particle ICP-MS. If that split matters to you, see “Silver nanoparticles vs silver ions: how they differ and how to measure them”.",
+      "## Test in your real formulation",
+      "Stability measured in pure water does not predict stability in a formulation. OECD Guidance Document No. 318 on testing the dissolution rate and dispersion stability of nanomaterials in aqueous media sets out how experimental conditions influence the results, so every trial should record the medium, concentration and timing. Dilute with deionized or distilled water as the manufacturer recommends, then add the dilution to the real medium in the intended order of addition.",
+      "A compact screening plan includes the sample in the real medium, a control of the same medium without nano silver, a sample in reference water and predefined observation points, such as immediately after mixing and after the longest hold time in your process. Record appearance, turbidity and the measurements relevant to your question. “How dilution water affects a nano silver dispersion” and “Screen nano silver compatibility before a larger pilot” give detailed designs.",
+      "## Sample requests and quantities at each stage",
+      "A good sample request names the material (Nano Silver 15,000 ppm), the receiving unit and address, the expected quantity, the matrices to be tested and a concrete objective, for example comparing compatibility in a formulation against a control. For a repeat request, quote the lot number already used so both sides can trace it. Add the test timeline and the documents you need.",
+      "Size the order from the test plan rather than guessing: number of matrices × replicates × amount per test, plus any laboratory submissions and a retained portion for checking anomalies. After screening, recalculate the pilot quantity from the actual process, including known handling losses. Ask HIGEN about packaging and about keeping the same lot across stages, and confirm package size and lead time for your specific enquiry.",
+      "On receipt, assign an internal sample ID and keep the link between that ID, the supplier lot and the study record. “Receiving nano silver and keeping lot traceability” lists what to check at delivery.",
+      "## Responsibility for the finished product",
+      "A raw material that meets its CoA does not make a finished product legal to sell. Products containing nano silver, such as plant protection products, fertilisers, animal and aquaculture feed, veterinary medicines or cosmetics, must be registered, authorised or notified under the regulations of the market where they are sold before they reach that market. Any claim on a finished product's label must rest on data for that product.",
+      "The same checks apply to HIGEN's other materials, including HiDots™ Carbon Quantum Dots, water-dispersed carbon dots for optical research and fluorescence sensing. “Sourcing carbon quantum dots for optical R&D” suggests what to share when requesting a CQD sample."
     ],
     "relatedId": "what-is-15000-ppm-nano-silver",
     "translationKey": "ag-library-nano-bac-15000-ppm-cho-doanh-nghiep",
@@ -2421,15 +2626,20 @@
     "date": "2026-12-08",
     "sources": [
       {
-        "title": "NIST RM 8017 — hồ sơ vật liệu tham chiếu nano bạc / silver nanoparticle reference material",
+        "title": "European Commission (2022) — Recommendation of 10 June 2022 on the definition of nanomaterial (2022/C 229/01)",
+        "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:32022H0614(01)"
+      },
+      {
+        "title": "NIST RM 8017 — Polyvinylpyrrolidone coated silver nanoparticles (nominal diameter 75 nm)",
         "url": "https://tsapps.nist.gov/srmext/certificates/8017.pdf"
       },
       {
-        "title": "OECD GD 318 — độ hòa tan và độ ổn định phân tán / dissolution and dispersion stability",
+        "title": "OECD (2020) — Guidance Document for the Testing of Dissolution and Dispersion Stability of Nanomaterials, No. 318",
         "url": "https://doi.org/10.1787/f0539ec5-en"
       }
     ],
-    "status": "published"
+    "status": "published",
+    "updated": "2026-12-08"
   },
   {
     "id": "anh-tem-nano-bac-co-thuoc-do",
@@ -2618,7 +2828,8 @@
         "url": "https://doi.org/10.1787/f0539ec5-en"
       }
     ],
-    "status": "published"
+    "status": "published",
+    "mergedInto": "ag-colour"
   },
   {
     "id": "optical-background-in-silver-dispersion-tests",
@@ -2645,7 +2856,8 @@
         "url": "https://doi.org/10.1787/f0539ec5-en"
       }
     ],
-    "status": "published"
+    "status": "published",
+    "mergedInto": "ag-colour"
   },
   {
     "id": "nano-bac-nen-chua-clorua",
@@ -2711,7 +2923,7 @@
       "Tài liệu về biến đổi nano bạc cho thấy phản ứng với các dạng lưu huỳnh đáng được xem xét. Khi rà công thức, nhận diện nguồn lưu huỳnh ở mức nhóm nguyên liệu và hỏi có thay đổi trong nền theo thời gian hay không. Ghi nhận điều kiện thực tế thay vì suy ra từ tên thương mại.",
       "Với hiện tượng mới, giữ cả mẫu nền ban đầu và mẫu đã phối để phòng thử nghiệm có thể đối chiếu. Chọn phép đo theo câu hỏi về dạng tồn tại, hình thái hay chỉ tiêu của thành phẩm."
     ],
-    "relatedId": "bac-hoa-tan-sau-loc-doc-ket-qua",
+    "relatedId": "nano-bac-va-ion-bac-ag",
     "translationKey": "ag-library-nano-bac-nen-chua-luu-huynh",
     "series": "ag",
     "category": "research",
@@ -2738,7 +2950,7 @@
       "Research on silver nanomaterial transformations identifies interactions with sulfur species as relevant. Note where sulfur-bearing materials enter the process and whether the matrix changes over time.",
       "Retain both the starting matrix and the combined sample when investigating an unexpected change. Choose a measurement based on whether the decision concerns speciation, morphology or a finished-material property."
     ],
-    "relatedId": "interpreting-dissolved-silver-after-filtration",
+    "relatedId": "silver-nanoparticles-vs-silver-ions",
     "translationKey": "ag-library-nano-bac-nen-chua-luu-huynh",
     "series": "ag",
     "category": "research",
@@ -3050,7 +3262,8 @@
         "url": "https://tsapps.nist.gov/srmext/certificates/8017.pdf"
       }
     ],
-    "status": "published"
+    "status": "published",
+    "mergedInto": "ag-forms"
   },
   {
     "id": "silver-mass-balance-around-filters",
@@ -3077,7 +3290,8 @@
         "url": "https://tsapps.nist.gov/srmext/certificates/8017.pdf"
       }
     ],
-    "status": "published"
+    "status": "published",
+    "mergedInto": "ag-forms"
   },
   {
     "id": "nano-bac-tam-quan-trong-cua-nen-icp",
@@ -3752,7 +3966,8 @@
         "url": "https://ich.org/guidelines/q2/"
       }
     ],
-    "status": "published"
+    "status": "published",
+    "mergedInto": "ag-library-nano-bac-15000-ppm-cho-doanh-nghiep"
   },
   {
     "id": "silver-sample-and-pilot-packaging-planning",
@@ -3779,7 +3994,8 @@
         "url": "https://ich.org/guidelines/q2/"
       }
     ],
-    "status": "published"
+    "status": "published",
+    "mergedInto": "ag-library-nano-bac-15000-ppm-cho-doanh-nghiep"
   },
   {
     "id": "nano-bac-change-control-nha-cung-cap",

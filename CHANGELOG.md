@@ -1,5 +1,11 @@
 # Changelog
 
+## 2026-12-08 — tối ưu ba bài nano bạc, gộp năm chủ đề mỏng
+
+- Viết lại song ngữ "Mua nano bạc 15.000 ppm làm nguyên liệu: doanh nghiệp cần kiểm tra gì?" (trước là "Nano bạc 15.000 ppm cho doanh nghiệp sản xuất"), "Nano bạc và ion bạc Ag⁺ khác nhau thế nào? Cách phân biệt và đo" và "Màu và phổ UV-Vis nói gì về nano bạc? Cách đọc đỉnh hấp thụ". Mỗi bản 950–1.340 chữ, 6 mục, nguồn NIST RM 8017, OECD, EUR-Lex và bài báo có DOI; thông số sản phẩm lấy từ `content/products.json`.
+- Gộp "Yêu cầu mẫu Nano Silver cho R&D cần ghi gì?" và "Hỏi quy cách nano bạc theo từng giai đoạn thử" vào bài mua nano bạc; "Đọc kết quả bạc hòa tan sau tách lọc" và "Cân bằng lượng bạc trước và sau màng lọc" vào bài nano bạc và ion bạc; "Khi ánh sáng nền làm sai lệch ảnh nano bạc" vào bài phổ UV-Vis. Bài về nền chứa lưu huỳnh đổi liên kết liên quan sang bài nano bạc và ion bạc.
+- Hai chủ đề mới "so sánh nano bạc và ion bạc" và "mua nano bạc nguyên liệu cần kiểm tra gì" được đánh dấu đã có bài để tránh viết trùng.
+
 ## 2026-12-08 — CQDs là sản phẩm chủ lực
 
 - Xếp chủ đề CQDs lên đầu hàng đợi tối ưu, thêm 17 chủ đề CQDs mới vào đầu hàng đợi viết bài, đưa HiDots™ lên đầu danh mục sản phẩm.
