@@ -1,5 +1,9 @@
 # Changelog
 
+## 2026-12-08 — địa chỉ email liên hệ
+
+- Dùng `admin.higen@gmail.com` cho yêu cầu báo giá, mẫu thử, hồ sơ theo sản phẩm và email từ cả hai thư viện bài viết.
+
 ## 2026-12-08 — liên hệ qua WhatsApp
 
 - Thêm kênh liên hệ WhatsApp HIGEN trên trang chủ và thư viện bài viết tiếng Việt, tiếng Anh.

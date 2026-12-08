@@ -108,7 +108,7 @@ ${alternates}
     ${intro}
     <div class="wrap editorial-main">${body}</div>
   </main>
-  <footer class="footer"><div class="wrap"><span>© HIGEN Nano Materials</span><a href="mailto:nanogiaiphap@gmail.com">${t.contact}</a><a href="https://wa.me/84934660397" aria-label="${t.whatsapp}">WhatsApp</a></div></footer>
+  <footer class="footer"><div class="wrap"><span>© HIGEN Nano Materials</span><a href="mailto:admin.higen@gmail.com">${t.contact}</a><a href="https://wa.me/84934660397" aria-label="${t.whatsapp}">WhatsApp</a></div></footer>
 </body>
 </html>
 `;
