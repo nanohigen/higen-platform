@@ -1,0 +1,141 @@
+[
+  {
+    "key": "ag",
+    "anchor": "nano-silver",
+    "updated": "2026-12-08",
+    "vi": {
+      "id": "nano-bac",
+      "name": "Nano Silver 15.000 ppm",
+      "short": "Nano bạc",
+      "description": "Dung dịch keo nano bạc 15.000 ppm: hàm lượng Ag 14.500–16.500 ppm, λmax 395–420 nm, kích thước hạt ≤ 100 nm (DLS), theo TCCS 01:2026/HIGEN.",
+      "lead": "Dung dịch keo nano bạc nền nước, dùng làm nguyên liệu cho doanh nghiệp sản xuất và đơn vị nghiên cứu. Mỗi lô có phiếu kiểm nghiệm (CoA) theo tiêu chuẩn cơ sở TCCS 01:2026/HIGEN.",
+      "specTitle": "Thông số theo tiêu chuẩn cơ sở",
+      "specHead": ["Chỉ tiêu", "Yêu cầu", "Phương pháp"],
+      "specs": [
+        ["Hàm lượng bạc (Ag)", "14.500 – 16.500 ppm", "ICP-OES / AAS"],
+        ["Ngoại quan", "Keo màu nâu đen, đồng nhất", "Cảm quan"],
+        ["Đỉnh hấp thụ (λmax)", "395 – 420 nm", "UV-Vis"],
+        ["Kích thước hạt (DLS)", "≤ 100 nm", "ISO 22412"],
+        ["Thế zeta (ζ)", "Ghi nhận theo lô (mV)", "ELS, ISO 13099-2"],
+        ["pH (25 °C)", "6,0 – 9,0", "Máy đo pH"],
+        ["Khối lượng riêng (25 °C)", "1,05 – 1,15 g/mL", "Picnomet"]
+      ],
+      "specNote": "Khoảng yêu cầu theo TCCS 01:2026/HIGEN. Kết quả đo của từng lô ghi trên CoA gửi kèm hàng.",
+      "handling": [
+        "Hạn dùng 24 tháng kể từ ngày sản xuất. Xuất xứ Việt Nam.",
+        "Đậy kín, để nơi khô mát, tránh ánh nắng trực tiếp, không để đông đá.",
+        "Chỉ pha loãng bằng nước khử ion hoặc nước cất."
+      ]
+    },
+    "en": {
+      "id": "nano-silver",
+      "name": "Nano Silver 15,000 ppm",
+      "short": "Nano silver",
+      "description": "Colloidal nano silver 15,000 ppm: Ag 14,500–16,500 ppm, λmax 395–420 nm, particle size ≤ 100 nm (DLS), to manufacturer standard TCCS 01:2026/HIGEN.",
+      "lead": "A water-based colloidal nano silver supplied as a raw material for manufacturers and research groups. Every lot ships with a certificate of analysis to the manufacturer's standard TCCS 01:2026/HIGEN.",
+      "specTitle": "Specification",
+      "specHead": ["Parameter", "Requirement", "Method"],
+      "specs": [
+        ["Silver content (Ag)", "14,500 – 16,500 ppm", "ICP-OES / AAS"],
+        ["Appearance", "Dark brown, homogeneous colloid", "Visual"],
+        ["Absorption peak (λmax)", "395 – 420 nm", "UV-Vis"],
+        ["Particle size (DLS)", "≤ 100 nm", "ISO 22412"],
+        ["Zeta potential (ζ)", "Reported per lot (mV)", "ELS, ISO 13099-2"],
+        ["pH (25 °C)", "6.0 – 9.0", "pH meter"],
+        ["Density (25 °C)", "1.05 – 1.15 g/mL", "Pycnometer"]
+      ],
+      "specNote": "Requirement ranges from TCCS 01:2026/HIGEN. Measured results for each lot appear on the CoA supplied with the goods.",
+      "handling": [
+        "Shelf life 24 months from the manufacturing date. Made in Vietnam.",
+        "Keep tightly closed in a cool, dry place away from direct sunlight. Do not freeze.",
+        "Dilute only with deionized or distilled water."
+      ]
+    }
+  },
+  {
+    "key": "bbr",
+    "anchor": "nano-berberin",
+    "updated": "2026-12-08",
+    "vi": {
+      "id": "nano-berberin",
+      "name": "Nano Berberin 10.000 ppm",
+      "short": "Nano berberin",
+      "description": "Nano Berberin 10.000 ppm: berberin dạng nano phân tán trong nước, nguyên liệu cho doanh nghiệp đánh giá trong công thức. Hồ sơ kỹ thuật gửi theo yêu cầu.",
+      "lead": "Berberin dạng nano phân tán trong nước với hàm lượng danh định 10.000 ppm. Berberin thường tan chậm trong nước; dạng phân tán nano giúp đưa hoạt chất vào nền nước thuận tiện hơn khi phối trộn.",
+      "specTitle": "Thông tin nguyên liệu",
+      "specHead": ["Mục", "Thông tin", ""],
+      "specs": [
+        ["Hàm lượng danh định", "10.000 ppm", ""],
+        ["Dạng", "Hệ phân tán nano, nền nước", ""],
+        ["Thông số chi tiết", "Gửi kèm hồ sơ kỹ thuật theo yêu cầu", ""]
+      ],
+      "specNote": "HIGEN gửi TDS, SDS và CoA theo lô khi doanh nghiệp yêu cầu.",
+      "handling": [
+        "Đậy kín, để nơi khô mát, tránh ánh sáng.",
+        "Thử tương thích trong đúng nền pha của công thức trước khi mở rộng quy mô."
+      ]
+    },
+    "en": {
+      "id": "nano-berberine",
+      "name": "Nano Berberine 10,000 ppm",
+      "short": "Nano berberine",
+      "description": "Nano Berberine 10,000 ppm: berberine dispersed at nano scale in water, a raw material for formulation evaluation. Technical dossier on request.",
+      "lead": "Berberine dispersed at nano scale in water at a nominal 10,000 ppm. Conventional berberine dissolves slowly in water; a nano dispersion makes it easier to bring the active into water-based formulations.",
+      "specTitle": "Material information",
+      "specHead": ["Item", "Information", ""],
+      "specs": [
+        ["Nominal content", "10,000 ppm", ""],
+        ["Form", "Nano dispersion, water-based", ""],
+        ["Detailed specification", "Supplied with the technical dossier on request", ""]
+      ],
+      "specNote": "HIGEN supplies the TDS, SDS and lot CoA on request.",
+      "handling": [
+        "Keep tightly closed in a cool, dry place away from light.",
+        "Screen compatibility in the actual formulation medium before scaling up."
+      ]
+    }
+  },
+  {
+    "key": "cqd",
+    "anchor": "cqds",
+    "updated": "2026-12-08",
+    "vi": {
+      "id": "carbon-quantum-dots",
+      "name": "Carbon Quantum Dots 1.000 ppm",
+      "short": "Chấm lượng tử carbon",
+      "description": "Carbon Quantum Dots (CQDs) 1.000 ppm: chấm lượng tử carbon phân tán trong nước cho nghiên cứu quang học, cảm biến và nông nghiệp. Hồ sơ theo yêu cầu.",
+      "lead": "Chấm lượng tử carbon phân tán trong nước với hàm lượng danh định 1.000 ppm, dành cho nghiên cứu quang học, cảm biến huỳnh quang và thử nghiệm ứng dụng trong nông nghiệp.",
+      "specTitle": "Thông tin nguyên liệu",
+      "specHead": ["Mục", "Thông tin", ""],
+      "specs": [
+        ["Hàm lượng danh định", "1.000 ppm", ""],
+        ["Dạng", "Dung dịch phân tán, nền nước", ""],
+        ["Thông số chi tiết", "Gửi kèm hồ sơ kỹ thuật theo yêu cầu", ""]
+      ],
+      "specNote": "HIGEN gửi TDS, SDS và CoA theo lô khi doanh nghiệp yêu cầu.",
+      "handling": [
+        "Đậy kín, để nơi khô mát, tránh ánh sáng.",
+        "Dung dịch gốc cần pha loãng; nồng độ sử dụng phải được tối ưu bằng thử nghiệm."
+      ]
+    },
+    "en": {
+      "id": "carbon-quantum-dots",
+      "name": "Carbon Quantum Dots 1,000 ppm",
+      "short": "Carbon quantum dots",
+      "description": "Carbon Quantum Dots (CQDs) 1,000 ppm: water-dispersed carbon dots for optical research, fluorescence sensing and agricultural trials. Dossier on request.",
+      "lead": "Carbon quantum dots dispersed in water at a nominal 1,000 ppm, for optical research, fluorescence sensing and application trials in agriculture.",
+      "specTitle": "Material information",
+      "specHead": ["Item", "Information", ""],
+      "specs": [
+        ["Nominal content", "1,000 ppm", ""],
+        ["Form", "Water-based dispersion", ""],
+        ["Detailed specification", "Supplied with the technical dossier on request", ""]
+      ],
+      "specNote": "HIGEN supplies the TDS, SDS and lot CoA on request.",
+      "handling": [
+        "Keep tightly closed in a cool, dry place away from light.",
+        "The stock must be diluted; working concentrations should be optimised by testing."
+      ]
+    }
+  }
+]

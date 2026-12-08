@@ -1,5 +1,12 @@
 # Changelog
 
+## 2026-12-08 — trang sản phẩm, thông số công khai và dữ liệu cấu trúc
+
+- Thêm trang danh mục và trang riêng cho ba nguyên liệu bằng hai ngôn ngữ: `/san-pham/` và `/en/materials/`. Nano Silver công khai khoảng yêu cầu theo TCCS 01:2026/HIGEN (chủ sở hữu duyệt ngày 08/12/2026). Nano Berberin và CQDs chỉ công khai hàm lượng danh định; thông số chi tiết gửi theo yêu cầu.
+- Mỗi trang sản phẩm có tuyên bố mục đích sử dụng, hướng dẫn bảo quản, liên kết yêu cầu hồ sơ và danh sách bài viết liên quan. Liên kết "xem danh mục" trong bài viết dẫn tới trang sản phẩm tương ứng.
+- Thêm dữ liệu cấu trúc JSON-LD: Organization và WebSite ở trang chủ; Product, Article, ItemList, CollectionPage và BreadcrumbList ở các trang tương ứng.
+- Sitemap có `lastmod`. Trường tùy chọn `updated` trong bài viết dùng cho ngày cập nhật. Logo có alt "HIGEN". Nhãn CQDs trên trang chủ đổi thành 1.000 ppm.
+
 ## 2026-12-08 — đăng thêm 90 chủ đề theo ba nguyên liệu
 
 - Phát hành 30 chủ đề cho mỗi nguyên liệu Nano Silver 15.000 ppm, Nano Berberin 10.000 ppm và CQDs. Mỗi chủ đề có bản tiếng Việt và tiếng Anh. Tổng thư viện có 140 chủ đề và 280 trang bài viết.

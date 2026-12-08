@@ -2,13 +2,15 @@ import assert from "node:assert/strict";
 import { existsSync, lstatSync, mkdirSync, readFileSync, rmSync, writeFileSync } from "node:fs";
 import { dirname, join } from "node:path";
 import { fileURLToPath } from "node:url";
-import { hubs, origin, renderPublications } from "./editorial.mjs";
+import { hubs, origin, productHubs, renderPublications } from "./editorial.mjs";
 
 const root = fileURLToPath(new URL("../", import.meta.url));
 const read = path => readFileSync(join(root, path), "utf8");
 const config = JSON.parse(read("wrangler.jsonc"));
 const records = JSON.parse(read("content/articles.json"));
-const { pages, sitemap } = renderPublications(records);
+const products = JSON.parse(read("content/products.json"));
+assert.equal(products.length, 3, "Expected exactly three public products");
+const { pages, sitemap } = renderPublications(records, products);
 const html = read("public/index.html");
 const notFound = read("public/404.html");
 
@@ -25,10 +27,12 @@ assert.ok(html.includes('lang="vi"') && html.includes('<link rel="canonical" hre
 assert.ok(notFound.includes('name="robots" content="noindex"'));
 assert.ok(html.includes('src="/assets/higen-logo.png"') && html.includes("HIGEN gửi hồ sơ riêng"));
 for (const hub of Object.values(hubs)) assert.ok(html.includes('href="' + hub + '"'));
+assert.ok(html.includes('href="' + productHubs.vi + '"'), "Homepage must link to the product catalogue");
+for (const product of products) assert.ok(html.includes('href="' + productHubs.vi + product.vi.id + '/"'), "Homepage must link to " + product.vi.id);
 const catalog = new Map([
   ["nano-silver", ["Nano Silver", "15.000 ppm"]],
   ["nano-berberin", ["Nano Berberin", "10.000 ppm"]],
-  ["cqds", ["Carbon Quantum Dots", "CQDs"]],
+  ["cqds", ["Carbon Quantum Dots", "1.000 ppm"]],
 ]);
 const productCards = [...html.matchAll(/<article class="product" id="([^"]+)">([\s\S]*?)<\/article>/g)];
 assert.equal(productCards.length, catalog.size, "Expected three public product cards");
