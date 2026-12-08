@@ -89,12 +89,12 @@ Gộp: trước khi viết, xem cả bảng để tìm chủ đề cùng ý đ�
 | [ ] | cqd-fractions | Tín hiệu huỳnh quang CQDs có thể đến từ đâu? |
 | [ ] | cqd-blank | Chọn mẫu trắng khi đo huỳnh quang CQDs |
 | [ ] | cqd-export | Nên lưu dữ liệu phổ nào khi thử CQDs? |
-| [ ] | cqd-request | Yêu cầu mẫu CQDs cho thử nghiệm quang học |
+| [~] | cqd-request | Yêu cầu mẫu CQDs cho thử nghiệm quang học |
 | [ ] | cqd-library-cqds-anh-hrtem-va-van-mang | Đọc vân mạng trong ảnh HRTEM của chấm carbon |
 | [ ] | cqd-library-cqds-anh-huong-nong-do-den-do-thuan | Kiểm tra độ tuyến tính của tín hiệu CQDs theo nồng độ |
 | [ ] | cqd-library-cqds-anh-uv-may-anh-va-camera | Chụp ảnh mẫu CQDs dưới UV sao cho so sánh được |
 | [ ] | cqd-library-cqds-ban-do-kich-thich-phat-xa-eem | Bản đồ kích thích–phát xạ EEM dùng khi nào với CQDs? |
-| [ ] | cqd-library-cqds-bao-gia-va-yeu-cau-mau-quoc-te | Hỏi mẫu và báo giá CQDs cho khách quốc tế |
+| [~] | cqd-library-cqds-bao-gia-va-yeu-cau-mau-quoc-te | Hỏi mẫu và báo giá CQDs cho khách quốc tế |
 | [ ] | cqd-library-cqds-chon-bo-loc-quang | Chọn bộ lọc quang khi làm việc với CQDs |
 | [ ] | cqd-library-cqds-chon-cuvet-nhua-thuy-tinh-thach-anh | Chọn cuvet cho phép đo quang CQDs |
 | [ ] | cqd-library-cqds-co-so-can-khoi-luong-va-chat-ran | Khối lượng mẫu CQDs khác gì lượng chất rắn trong mẫu? |
@@ -106,7 +106,7 @@ Gộp: trước khi viết, xem cả bảng để tìm chủ đề cùng ý đ�
 | [ ] | cqd-library-cqds-do-pho-trong-nen-mau-phuc-tap | Đo CQDs trong nền có màu hoặc huỳnh quang riêng |
 | [ ] | cqd-library-cqds-duong-stern-volmer-quanh-nguyen-lieu | Đọc đồ thị Stern–Volmer khi nghiên cứu CQDs |
 | [ ] | cqd-library-cqds-ftir-va-xps-doc-tin-hieu-be-mat | Đọc FTIR và XPS khi trao đổi bề mặt CQDs |
-| [ ] | cqd-library-cqds-hieu-suat-tuong-doi-va-tuyet-doi | Hiệu suất lượng tử CQDs đo tương đối và tuyệt đối |
+| [~] | cqd-library-cqds-hieu-suat-tuong-doi-va-tuyet-doi | Hiệu suất lượng tử CQDs đo tương đối và tuyệt đối |
 | [ ] | cqd-library-cqds-ho-so-ben-quang-trong-nen-polymer | Đánh giá độ bền quang của CQDs trong nền polymer |
 | [ ] | cqd-library-cqds-kiem-tra-tinh-on-dinh-trong-nen-muoi | Sàng lọc CQDs trong môi trường chứa muối |
 | [ ] | cqd-library-cqds-led-va-pho-ke | Chọn LED hay phổ kế khi thử CQDs lần đầu? |
