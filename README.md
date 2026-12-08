@@ -25,6 +25,17 @@ Website B2B của Công ty TNHH CNSH HIGEN tại [nanohigen.com](https://nanohig
 | `title`, `summary`, `body` | Tiêu đề, tóm tắt riêng cho ngôn ngữ đang đăng và nội dung dưới dạng mảng đoạn văn. |
 | `sources` | Mảng đối tượng với `title` và `url` HTTPS. Bài nghiên cứu cần ít nhất một nguồn công khai. |
 | `status` | `published` cho phiên bản đã duyệt. |
+| `updated` | Tùy chọn. Ngày cập nhật nội dung `YYYY-MM-DD`, không sớm hơn `date`. Dùng cho `lastmod` trong sitemap và `dateModified`. |
+
+Trong `body`, đoạn bắt đầu bằng `## ` được dựng thành tiêu đề mục (H2) của bài.
+
+## Trang sản phẩm
+
+`content/products.json` chứa nội dung công khai đã duyệt của ba nguyên liệu, gồm bản Việt và Anh. Bản dựng tạo `/san-pham/`, `/en/materials/` và một trang cho mỗi nguyên liệu. Chỉ đưa vào tệp này thông số chủ sở hữu đã duyệt công khai.
+
+## Lịch SEO hằng ngày
+
+[content/seo-plan.md](content/seo-plan.md) là hàng đợi chủ đề theo từ khóa. Mỗi ngày một chủ đề được viết thành cặp Việt–Anh, hoặc một chủ đề cũ ngắn được viết lại sâu hơn và ghi ngày `updated`.
 
 Mỗi chủ đề xuất bản đồng thời bằng tiếng Việt và tiếng Anh, tạo hai URL. Bộ kiểm tra yêu cầu đủ hai bản cùng `translationKey`. Website tự liên kết chúng và khai báo `hreflang` hai chiều. Có thể gom nhiều cặp bài vào cùng một lần triển khai.
 

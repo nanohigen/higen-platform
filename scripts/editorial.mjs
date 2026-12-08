@@ -193,7 +193,8 @@ function articlePage(a, translation, related) {
   const contact = material.product === "san-pham" ? "" : vi
     ? '<p><a class="text-link" href="https://zalo.me/0934660397">Nhắn Zalo hỏi mẫu hoặc hồ sơ</a></p>'
     : '<p><a class="text-link" href="https://wa.me/84934660397">Ask HIGEN about a sample on WhatsApp</a> · <a href="mailto:admin.higen@gmail.com">Email HIGEN</a></p>';
-  const body = `<div class="reading">${a.body.map(p => `<p>${escape(p)}</p>`).join("\n")}
+  const paragraph = p => p.startsWith("## ") ? `<h2>${escape(p.slice(3))}</h2>` : `<p>${escape(p)}</p>`;
+  const body = `<div class="reading">${a.body.map(paragraph).join("\n")}
     ${references}${contact}${catalog}${relatedLinks}<br><a class="text-link" href="${hubs[a.lang]}#${a.series}">← ${t.name}</a></div>`;
   const schema = [{
     "@type": "Article", headline: a.title, description: a.description ?? a.summary, inLanguage: a.lang,
