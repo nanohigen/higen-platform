@@ -80,11 +80,12 @@ function dateTag(a) {
   return `<time datetime="${a.date}">${display}</time>`;
 }
 
-function contactLinks(lang) {
+function contactLinks(lang, mobile = false) {
   const vi = lang === "vi";
-  const zalo = `<a href="https://zalo.me/0934660397"${vi ? ' class="quick-primary"' : ''}>Zalo</a>`;
+  const zalo = `<a href="https://zalo.me/0934660397"${vi ? ' class="quick-primary"' : ''}>${mobile ? "Nhắn Zalo" : "Zalo"}</a>`;
   const phone = `<a href="tel:+84934660397" aria-label="${vi ? 'Gọi HIGEN' : 'Call HIGEN'}">${vi ? "Gọi" : "Call"}</a>`;
   const whatsApp = `<a href="https://wa.me/84934660397"${vi ? '' : ' class="quick-primary"'}>WhatsApp</a>`;
+  if (mobile) return `<nav class="quick-contact contact-bar" aria-label="Liên hệ nhanh trên điện thoại">${zalo + phone + whatsApp}</nav>`;
   return `<div class="quick-contact" aria-label="${vi ? 'Liên hệ nhanh' : 'Contact options'}">
     ${vi ? zalo + phone + whatsApp : whatsApp + phone + zalo}</div>`;
 }
@@ -118,7 +119,7 @@ ${article ? `<meta property="article:published_time" content="${article.date}">`
   <link rel="icon" type="image/png" href="/assets/higen-logo.png">
   <link rel="stylesheet" href="/site.css">
 </head>
-<body class="editorial">
+<body class="editorial${lang === "vi" ? " has-contact-bar" : ""}">
   <a class="skip" href="#main">${t.skip}</a>
   <header class="site-header"><nav class="wrap main-nav" aria-label="${t.nav}">
     <a class="brand" href="/" aria-label="${t.home}"><img src="/assets/higen-logo.png" width="68" height="68" alt=""><span class="brand-line">Nano Materials</span></a>
@@ -129,6 +130,7 @@ ${article ? `<meta property="article:published_time" content="${article.date}">`
     <div class="wrap editorial-main">${body}</div>
   </main>
   <footer class="footer"><div class="wrap"><span>© HIGEN Nano Materials</span><a href="mailto:admin.higen@gmail.com">${t.contact}</a>${contactLinks(lang)}</div></footer>
+  ${lang === "vi" ? contactLinks(lang, true) : ""}
 </body>
 </html>
 `;

@@ -1,5 +1,9 @@
 # Changelog
 
+## 2026-12-08 — thanh liên hệ trên điện thoại
+
+- Ghim Zalo, Gọi và WhatsApp ở chân màn hình trên trang chủ và các trang bài viết tiếng Việt. Nút Nhắn Zalo đứng đầu.
+
 ## 2026-12-08 — mở thư viện với 100 trang bài viết và liên hệ nhanh
 
 - Xuất bản 50 chủ đề với đầy đủ hai phiên bản tiếng Việt và tiếng Anh. Thư viện sắp bài theo ba nguyên liệu và nhóm thu mua, kiểm tra vật liệu.

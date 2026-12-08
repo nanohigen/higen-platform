@@ -109,6 +109,7 @@ h1 em { color: var(--lime); font-family: Cambria, "Times New Roman", serif; font
 .quick-contact a:hover { text-decoration: underline; }
 .quick-contact .quick-primary { background: #174eb5; border-color: #85aeff; color: white; }
 .editorial .quick-contact { margin: 0; }
+.contact-bar { display: none; }
 .editorial .footer .wrap { flex-wrap: wrap; }
 .article-more { margin-top: 34px; }
 .article-more a { color: var(--teal); }
@@ -231,5 +232,26 @@ h2 { margin-top: 10px; font-size: clamp(2rem, 3.2vw, 3.1rem); font-weight: 640; 
   .product { display: flex; }
   .product-image { height: 165px; }
   .footer .wrap { flex-wrap: wrap; }
+}
+@media (max-width: 640px) {
+  body.has-contact-bar { padding-bottom: calc(64px + env(safe-area-inset-bottom, 0px)); }
+  html:has(.has-contact-bar) { scroll-padding-bottom: calc(76px + env(safe-area-inset-bottom, 0px)); }
+  .has-contact-bar .quick-contact:not(.contact-bar) { display: none; }
+  .has-contact-bar .contact-bar {
+    position: fixed;
+    z-index: 6;
+    inset: auto 0 0;
+    display: grid;
+    grid-template-columns: 1.35fr .7fr 1fr;
+    gap: 8px;
+    margin: 0;
+    padding: 8px max(12px, env(safe-area-inset-right, 0px))
+      calc(8px + env(safe-area-inset-bottom, 0px)) max(12px, env(safe-area-inset-left, 0px));
+    border-top: 1px solid var(--line);
+    background: var(--paper);
+    color: var(--pine);
+    box-shadow: 0 -4px 18px #182e2b14;
+  }
+  .contact-bar a { padding-inline: 4px; white-space: nowrap; }
 }
 @media (prefers-reduced-motion: reduce) { html { scroll-behavior: auto; } }
