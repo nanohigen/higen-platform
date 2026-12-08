@@ -224,12 +224,12 @@ h2 { margin-top: 10px; font-size: clamp(2rem, 3.2vw, 3.1rem); font-weight: 640; 
   .hero-visual img { width: min(68%, 244px); }
   .hero-actions { margin-top: 21px; }
   .split { grid-template-columns: 1fr; gap: 30px; }
+  .product { display: flex; }
+  .product-image { height: clamp(165px, 45vw, 238px); }
   .contact-details { padding: 20px 0 0; border: 0; border-top: 1px solid #4f7369; }
 }
 @media (max-width: 510px) {
   .language-cards { grid-template-columns: 1fr; }
-  .product { display: flex; }
-  .product-image { height: 165px; }
   .footer .wrap { flex-wrap: wrap; }
 }
 @media (max-width: 640px) {
