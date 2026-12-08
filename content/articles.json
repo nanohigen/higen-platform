@@ -1482,7 +1482,7 @@
       "## Chụp ảnh mẫu CQDs dưới UV sao cho so sánh được",
       "Máy ảnh và điện thoại thường tự chỉnh phơi sáng và cân bằng trắng theo từng khung hình. Khi khung hình gần như chỉ có ánh sáng xanh lam, chế độ tự động có thể kéo màu về trung tính hoặc làm sáng mẫu yếu, nên hai ảnh chụp liên tiếp khó so với nhau. Để ảnh có giá trị so sánh, hãy cố định: phơi sáng, ISO và khẩu độ ở chế độ chỉnh tay; cân bằng trắng đặt cố định thay vì tự động; khoảng cách và góc giữa đèn, mẫu và máy ảnh; cùng loại chai hoặc cuvet và cùng thể tích mẫu; phòng tối hoặc cùng điều kiện ánh sáng nền.",
       "Đặt các mẫu cần so trong cùng một khung hình, kèm một lọ mẫu trắng chứa nước hoặc dung môi pha. Lọ mẫu trắng cho thấy phần sáng đến từ đèn, chai hay nền chứ không phải từ CQDs. Lưu ảnh gốc chưa xử lý, dạng RAW nếu có, cùng ghi chú loại đèn, bước sóng danh định, bộ lọc nếu dùng, nồng độ và hệ số pha loãng. Nếu chỉnh sửa ảnh, áp cùng một thao tác cho cả bộ và giữ bản gốc.",
-      "Ảnh là kết quả quan sát trong điều kiện chụp, không phải phép đo. Độ sáng trên ảnh không tỉ lệ tuyến tính với nồng độ hay hiệu suất lượng tử, và màu trên màn hình còn phụ thuộc thiết bị hiển thị. Khi cần đỉnh phát xạ hoặc so độ sáng, hãy dùng máy huỳnh quang; bài “So sánh độ sáng CQDs trong cùng điều kiện” hướng dẫn cách làm.",
+      "Ảnh là kết quả quan sát trong điều kiện chụp, không phải phép đo. Độ sáng trên ảnh không tỉ lệ tuyến tính với nồng độ hay hiệu suất lượng tử, và màu trên màn hình còn phụ thuộc thiết bị hiển thị. Khi cần đỉnh phát xạ hoặc so độ sáng, hãy dùng máy huỳnh quang; bài “So sánh độ sáng CQDs: hấp thụ, hiệu suất lượng tử và điều kiện đo” hướng dẫn cách làm.",
       "## Phân biệt huỳnh quang thật với ánh sáng đèn phản xạ",
       "Đèn UV cầm tay thường phát kèm một phần ánh sáng tím nhìn thấy. Ánh sáng này phản xạ trên thành chai, mặt bàn hay nhãn giấy và dễ bị nhầm là mẫu đang phát sáng; một số loại giấy, nhựa và nhãn cũng tự phát huỳnh quang. Ba phép thử đơn giản giúp phân biệt. Thứ nhất, đặt lọ mẫu trắng cùng loại chai, cùng vị trí: nếu lọ trắng cũng sáng tương tự, tín hiệu chủ yếu là phản xạ hoặc huỳnh quang nền. Thứ hai, đổi góc nhìn hoặc góc chiếu: ánh sáng phản xạ thay đổi mạnh theo góc, còn huỳnh quang phát ra mọi hướng nên ổn định hơn. Thứ ba, đặt bộ lọc thông dài chặn bước sóng đèn trước ống kính: phần còn lại sau bộ lọc mới là ánh sáng có bước sóng dài hơn đèn.",
       "Trên máy huỳnh quang, vấn đề tương tự xuất hiện dưới dạng tán xạ. Đỉnh tại đúng bước sóng kích thích là ánh sáng tán xạ chứ không phải phát xạ của mẫu, và vạch Raman của nước nằm gần đó. Báo cáo kỹ thuật IUPAC của Resch-Genger và Rurack (2013) mô tả quy trình đo cho dung dịch loãng, trong suốt trong cuvet với hình học 0°/90°, và để dung dịch tán xạ ra ngoài phạm vi; với mẫu đục, kết quả cần đọc thận trọng. Bài “Nhận ra vệt tán xạ trong phổ CQDs” và “Chọn bộ lọc quang khi làm việc với CQDs” trình bày chi tiết.",
@@ -1534,7 +1534,7 @@
       "## Taking comparable photographs of CQD samples under UV",
       "Cameras and phones usually adjust exposure and white balance frame by frame. When a frame contains almost nothing but blue light, automatic modes may pull the colour towards neutral or brighten a weak sample, so two consecutive shots are hard to compare. To make photographs comparable, fix: exposure, ISO and aperture in manual mode; a set white balance rather than auto; the distance and angle between lamp, sample and camera; the same vial or cuvette type and sample volume; and a dark room or the same background lighting.",
       "Put all samples to be compared in the same frame together with a blank vial of water or the dilution solvent. The blank shows which light comes from the lamp, the vial or the background rather than from the CQDs. Keep the unprocessed original, RAW if available, with notes on lamp type, nominal wavelength, any filter, concentration and dilution factor. If you edit images, apply the same operation to the whole set and keep the originals.",
-      "A photograph is an observation under the capture conditions, not a measurement. Image brightness is not linear with concentration or quantum yield, and the colour on screen also depends on the display. When you need the emission peak or a brightness comparison, use a fluorometer; “Comparing carbon dot brightness on a fair basis” explains how.",
+      "A photograph is an observation under the capture conditions, not a measurement. Image brightness is not linear with concentration or quantum yield, and the colour on screen also depends on the display. When you need the emission peak or a brightness comparison, use a fluorometer; “Comparing carbon dot brightness: absorbance, quantum yield and matched conditions” explains how.",
       "## Telling real fluorescence from reflected lamp light",
       "Handheld UV lamps often emit some visible violet light as well. That light reflects off vial walls, benches and paper labels and is easily mistaken for sample emission; some papers, plastics and labels also fluoresce on their own. Three simple checks help. First, place a blank in the same type of vial at the same position: if the blank glows similarly, the signal is mostly reflection or background fluorescence. Second, change the viewing or illumination angle: reflected light changes strongly with angle, whereas fluorescence is emitted in all directions and is steadier. Third, put a long-pass filter that blocks the lamp wavelength in front of the lens: what remains behind the filter is light at longer wavelengths than the lamp.",
       "On a fluorometer the same problem appears as scatter. A peak exactly at the excitation wavelength is scattered light, not sample emission, and the water Raman line sits nearby. The IUPAC technical report by Resch-Genger and Rurack (2013) describes measurement procedures for dilute, transparent solutions in cuvettes with 0°/90° geometry and leaves scattering solutions outside its scope; results for turbid samples need careful reading. “Recognizing scattering features in carbon dot spectra” and “Selecting optical filters for a carbon quantum dot trial” go into detail.",
@@ -1590,7 +1590,7 @@
       "EEM có những vùng nhiễu dễ nhầm với tín hiệu. Tán xạ Rayleigh nằm dọc đường chéo nơi bước sóng phát bằng bước sóng kích thích, kèm tán xạ bậc hai ở bước sóng gấp đôi. Với mẫu trong nước, đỉnh Raman của nước tạo một dải chạy song song với đường chéo và dịch theo bước sóng kích thích. Lawaetz và Stedmon (2009) dùng chính diện tích đỉnh Raman của nước để chuẩn hóa cường độ, đưa dữ liệu của ba máy khác nhau về một thang chung gọi là đơn vị Raman. Đo nền nước hoặc dung môi trong cùng cuvet rồi trừ đi là bước tối thiểu; bài “Chọn mẫu trắng khi đo huỳnh quang CQDs” và “Nhận ra vệt tán xạ trong phổ CQDs” hướng dẫn chi tiết.",
       "## Nồng độ và hiệu ứng lọc trong",
       "Khi mẫu đặc, chính mẫu hấp thụ bớt ánh sáng kích thích trước khi tới vùng quan sát và hấp thụ lại một phần ánh sáng phát ra. Hiệu ứng lọc trong này làm méo cả phổ kích thích lẫn phổ phát xạ, rõ nhất ở vùng mẫu hấp thụ mạnh. Brouwer (2011) khuyến nghị giữ độ hấp thụ dưới 0,1 khi đo hiệu suất lượng tử để tránh hiệu ứng này. Xiong và cộng sự (2026) nêu cách hiệu chỉnh cường độ bằng phương trình dựa trên độ hấp thụ và gợi ý hình học đo mặt trước (front-face) cho hệ hấp thụ mạnh.",
-      "Với dung dịch gốc như HiDots™ ≥ 1.000 ppm, hãy pha loãng trước khi quét phổ, đo UV-Vis của chính dung dịch đã pha và ghi độ hấp thụ tại bước sóng kích thích. Nếu đỉnh phát xạ dịch đi khi chỉ thay đổi nồng độ, hãy nghĩ tới hiệu ứng lọc trong trước khi kết luận vật liệu đã thay đổi. Bài “Hiệu ứng lọc trong khi đo huỳnh quang CQDs” trình bày cách kiểm tra.",
+      "Với dung dịch gốc như HiDots™ ≥ 1.000 ppm, hãy pha loãng trước khi quét phổ, đo UV-Vis của chính dung dịch đã pha và ghi độ hấp thụ tại bước sóng kích thích. Nếu đỉnh phát xạ dịch đi khi chỉ thay đổi nồng độ, hãy nghĩ tới hiệu ứng lọc trong trước khi kết luận vật liệu đã thay đổi. Bài “Hiệu ứng lọc trong (inner filter) khi đo huỳnh quang CQDs: nhận biết, pha loãng và hiệu chỉnh” trình bày cách kiểm tra.",
       "## Cần ghi gì để phổ CQDs so sánh được?",
       "Một bộ phổ dùng lại được khi đi kèm các thông tin sau: bước sóng kích thích (với phổ phát xạ) hoặc bước sóng phát được theo dõi (với phổ kích thích); độ rộng khe kích thích và khe phát; bước quét và thời gian tích lũy; phổ đã hiệu chỉnh theo thiết bị hay chưa; nồng độ, hệ số pha loãng và độ hấp thụ tại bước sóng kích thích; dung môi, pH và nhiệt độ; loại cuvet và hình học đo; mẫu trắng đã trừ. Với EEM, ghi thêm dãy bước sóng, cách xử lý vùng tán xạ và đơn vị cường độ, ví dụ đơn vị Raman.",
       "Tiêu chuẩn cơ sở HiDots™ Carbon Quantum Dots quy định đỉnh phát xạ 430 – 470 nm, đo bằng quang phổ huỳnh quang; đỉnh hấp thụ UV-Vis được ghi theo từng lô trên CoA. Khi đối chiếu với dữ liệu của mình, hãy hỏi bước sóng kích thích đã dùng cho CoA và đo lại trong đúng cấu hình thiết bị của bạn. Các số liệu này mô tả nguyên liệu, không phải hiệu quả của một ứng dụng; nếu CQDs được đưa vào thành phẩm như phân bón hay chế phẩm nông nghiệp, thành phẩm phải được đăng ký hoặc công bố theo quy định chuyên ngành. Xem thêm “Hiệu suất lượng tử huỳnh quang (QY) của CQDs là gì và đo thế nào?” và “Màu huỳnh quang CQDs dưới đèn UV: đọc màu, chụp ảnh và tránh nhầm phản xạ”."
@@ -1651,7 +1651,7 @@
       "EEMs contain features that are easily mistaken for signal. Rayleigh scatter runs along the diagonal where emission equals excitation wavelength, with second-order scatter at twice the excitation wavelength. In water, the Raman band of water forms a stripe parallel to the diagonal that moves with the excitation wavelength. Lawaetz and Stedmon (2009) used the integrated area of the water Raman peak to calibrate intensity, bringing data from three instruments onto a common scale of Raman units. Measuring water or solvent in the same cuvette and subtracting it is the minimum step; “Choosing a blank for carbon dot fluorescence” and “Recognizing scattering features in carbon dot spectra” give details.",
       "## Concentration and inner-filter effects",
       "In a concentrated sample, the sample itself absorbs part of the excitation light before it reaches the observed volume and reabsorbs part of the emitted light. This inner-filter effect distorts both excitation and emission spectra, most strongly where the sample absorbs strongly. Brouwer (2011) recommends keeping absorbance below 0.1 in quantum yield measurements to avoid it. Xiong et al. (2026) describe absorbance-based correction equations for intensity and suggest front-face geometry for strongly absorbing systems.",
-      "With a stock dispersion such as HiDots™ ≥ 1,000 ppm, dilute before scanning, record the UV-Vis spectrum of the diluted solution itself, and note the absorbance at the excitation wavelength. If the emission peak moves when only the concentration changes, consider inner-filter effects before concluding that the material has changed. “Inner-filter effects in carbon dot fluorescence” explains how to check.",
+      "With a stock dispersion such as HiDots™ ≥ 1,000 ppm, dilute before scanning, record the UV-Vis spectrum of the diluted solution itself, and note the absorbance at the excitation wavelength. If the emission peak moves when only the concentration changes, consider inner-filter effects before concluding that the material has changed. “Inner filter effect in carbon dot fluorescence: how to spot it, dilute and correct” explains how to check.",
       "## What to record so carbon dot spectra can be compared",
       "A spectrum can be reused when it comes with: the excitation wavelength (for emission spectra) or the monitored emission wavelength (for excitation spectra); excitation and emission slit widths; step size and integration time; whether the spectrum is instrument-corrected; concentration, dilution factor and absorbance at the excitation wavelength; solvent, pH and temperature; cuvette type and geometry; and the blank subtracted. For an EEM, also record the wavelength ranges, how scatter regions were handled and the intensity unit, for example Raman units.",
       "The HiDots™ Carbon Quantum Dots specification sets an emission peak of 430 – 470 nm, measured by photoluminescence spectroscopy; the UV-Vis absorption peak is reported per lot on the certificate of analysis. When comparing with your own data, ask which excitation wavelength was used for the CoA and remeasure in your own instrument configuration. These figures describe the raw material, not the performance of any application; if CQDs go into a finished product such as a fertiliser or agricultural preparation, that product must be registered or notified under the relevant sector rules. See also “Carbon dot quantum yield (PLQY): what it means and how to measure it” and “Carbon dot fluorescence colour under UV: reading it, photographing it and ruling out reflection”."
@@ -1700,7 +1700,7 @@
       "Hiệu suất lượng tử huỳnh quang (photoluminescence quantum yield, viết tắt QY hoặc PLQY) của chấm lượng tử carbon (CQDs) là tỷ lệ giữa số photon mẫu phát ra dưới dạng huỳnh quang và số photon mẫu hấp thụ. QY 10 % nghĩa là cứ 100 photon được hấp thụ thì có 10 photon phát ra; phần năng lượng còn lại mất đi qua các quá trình không bức xạ. QY được đo theo hai cách: tương đối, so với chất chuẩn đã biết QY trên máy huỳnh quang thông thường, và tuyệt đối, bằng quả cầu tích phân. Bài này giải thích hai cách đo, vì sao QY của carbon dots chênh lệch nhiều giữa các báo cáo và cần ghi gì khi so sánh.",
       "## QY khác cường độ huỳnh quang thế nào?",
       "Würth và cộng sự (2013) mô tả QY là thước đo trực tiếp hiệu quả chuyển ánh sáng hấp thụ thành ánh sáng phát ra, và là thông số then chốt để so sánh các chất phát quang. Cường độ đọc trên một phổ thì khác: nó còn phụ thuộc lượng ánh sáng mẫu hấp thụ tại bước sóng kích thích, nồng độ, độ rộng khe, độ nhạy đầu thu và hình học đo. Hai mẫu có cùng QY vẫn có thể cho cường độ rất khác nhau nếu một mẫu hấp thụ mạnh hơn.",
-      "Ngược lại, mẫu đặc có thể cho tín hiệu thấp hơn kỳ vọng do hiệu ứng lọc trong, khi chính mẫu hấp thụ ánh sáng kích thích hoặc ánh sáng phát ra trước khi tới đầu thu. Vì vậy chỉ số QY trên CoA không thay được phép thử độ sáng trong hệ thật; hai bài “So sánh độ sáng CQDs trong cùng điều kiện” và “Hiệu ứng lọc trong khi đo huỳnh quang CQDs” trình bày cách làm.",
+      "Ngược lại, mẫu đặc có thể cho tín hiệu thấp hơn kỳ vọng do hiệu ứng lọc trong, khi chính mẫu hấp thụ ánh sáng kích thích hoặc ánh sáng phát ra trước khi tới đầu thu. Vì vậy chỉ số QY trên CoA không thay được phép thử độ sáng trong hệ thật; hai bài “So sánh độ sáng CQDs: hấp thụ, hiệu suất lượng tử và điều kiện đo” và “Hiệu ứng lọc trong (inner filter) khi đo huỳnh quang CQDs: nhận biết, pha loãng và hiệu chỉnh” trình bày cách làm.",
       "## Đo tương đối với chất chuẩn",
       "Trong phương pháp tương đối, mẫu và chất chuẩn được đo trên cùng máy, cùng điều kiện. Theo báo cáo kỹ thuật IUPAC của Brouwer (2011), QY của mẫu bằng QY của chất chuẩn nhân với tỷ số diện tích phổ phát xạ (tính theo photon) của mẫu và chuẩn, nhân với tỷ số phần ánh sáng được hấp thụ của chuẩn và mẫu (f = 1 − 10^(−A), với A là độ hấp thụ), và hiệu chỉnh theo tỷ số bình phương chiết suất của hai dung dịch. Độ hấp thụ thường được giữ dưới 0,1 để tránh hiệu ứng lọc trong và nên bằng nhau tại bước sóng kích thích; Resch-Genger và Rurack (2013) cũng khuyến nghị độ hấp thụ của mẫu và chuẩn phải khớp nhau.",
       "Brouwer xếp quinine, fluorescein và rhodamine 6G vào nhóm chất chuẩn được xác lập tốt nhất, với QY được biết trong khoảng ±4 % hoặc tốt hơn khi điều kiện được xác định rõ. Với quinine sulfate, giá trị phụ thuộc dung dịch: 0,546 trong H₂SO₄ 0,5 M ở 25 °C và 0,60 trong HClO₄ 0,1 M; cần tránh ion clorua. Trong bảng tổng hợp của Brouwer, các phép đo quinine có ghi bước sóng kích thích đều dùng vùng UV, từ 347,5 đến 366 nm. Resch-Genger và Rurack lưu ý quinine sulfate có những đặc điểm phức tạp, như vị trí dải phát xạ phụ thuộc bước sóng kích thích, và khuyên chọn chất chuẩn hấp thụ và phát xạ trong vùng phổ gần với mẫu. Khi dùng quinine sulfate làm chuẩn cho CQDs, hãy ghi rõ dung dịch axit, giá trị QY tham chiếu và nguồn của giá trị đó.",
@@ -1761,7 +1761,7 @@
       "The photoluminescence quantum yield (QY or PLQY) of carbon quantum dots (CQDs) is the ratio of photons emitted as fluorescence to photons absorbed. A QY of 10 % means that for every 100 photons absorbed, 10 are emitted; the rest of the energy is lost through non-radiative processes. QY is measured in two ways: relatively, against a reference standard of known QY on a conventional fluorescence spectrometer, or absolutely, with an integrating sphere. This article explains both methods, why reported QY values for carbon dots vary so widely and what to record when comparing them.",
       "## How does QY differ from fluorescence intensity?",
       "Würth et al. (2013) describe QY as the direct measure of how efficiently absorbed light is converted into emitted light and as a key parameter for comparing fluorophores. The intensity read from a spectrum is different: it also depends on how much excitation light the sample absorbs, its concentration, slit widths, detector sensitivity and measurement geometry. Two samples with the same QY can give very different intensities if one absorbs more strongly.",
-      "Conversely, a concentrated sample can give less signal than expected because of inner filter effects, when the sample itself absorbs excitation light or emitted light before it reaches the detector. A QY on a CoA therefore cannot replace a brightness test in your actual system; “Comparing carbon dot brightness on a fair basis” and “Inner-filter effects in carbon dot fluorescence” describe how to run one.",
+      "Conversely, a concentrated sample can give less signal than expected because of inner filter effects, when the sample itself absorbs excitation light or emitted light before it reaches the detector. A QY on a CoA therefore cannot replace a brightness test in your actual system; “Comparing carbon dot brightness: absorbance, quantum yield and matched conditions” and “Inner filter effect in carbon dot fluorescence: how to spot it, dilute and correct” describe how to run one.",
       "## Relative measurement against a standard",
       "In the relative method, the sample and a reference standard are measured on the same instrument under the same conditions. In the IUPAC technical report by Brouwer (2011), the sample QY equals the reference QY multiplied by the ratio of the integrated emission spectra (in photons) of sample and reference, by the ratio of the fractions of light absorbed by reference and sample (f = 1 − 10^(−A), where A is absorbance), and by the ratio of the squared refractive indices of the two solutions. Absorbances are typically kept below 0.1 to avoid inner filter effects and should be the same at the excitation wavelength; Resch-Genger and Rurack (2013) likewise recommend matching the absorbances of sample and standard.",
       "Brouwer names quinine, fluorescein and rhodamine 6G as the best-established standards, with QY values known to within ±4 % or better under well-defined conditions. For quinine sulfate the value depends on the solution: 0.546 in 0.5 M H₂SO₄ at 25 °C and 0.60 in 0.1 M HClO₄, and chloride ions should be avoided. In Brouwer's compilation, the quinine measurements that state an excitation wavelength all used UV excitation between 347.5 and 366 nm. Resch-Genger and Rurack point out problematic features of quinine sulfate, such as an emission band position that depends on excitation wavelength, and recommend a standard that absorbs and emits in spectral regions similar to the sample. When quinine sulfate is used for CQDs, state the acid solution, the reference QY value and its source.",
@@ -1816,19 +1816,53 @@
     "series": "cqd",
     "category": "research",
     "date": "2026-12-08",
-    "title": "So sánh độ sáng CQDs trong cùng điều kiện",
-    "summary": "Các biến cần giữ cố định khi so tín hiệu đọc trên máy huỳnh quang.",
+    "title": "So sánh độ sáng CQDs: hấp thụ, hiệu suất lượng tử và điều kiện đo",
+    "summary": "Độ sáng huỳnh quang của chấm lượng tử carbon phụ thuộc lượng ánh sáng hấp thụ và hiệu suất lượng tử. Cách chọn cơ sở so sánh, đo cùng điều kiện và chuẩn hóa giữa các máy.",
     "body": [
-      "Hai giá trị cường độ lấy trên hai cấu hình máy có thể khác nhau do cách thu tín hiệu. Hãy ghi nồng độ, bước sóng, độ rộng khe và chế độ đo, hoặc đưa hai mẫu vào cùng một lần chạy khi điều kiện cho phép.",
-      "Nếu mẫu hấp thụ khác nhau đáng kể ở bước sóng kích thích, so cường độ đơn thuần có thể bỏ qua lượng ánh sáng thực sự đi vào mẫu. Xác định trước đang so tín hiệu theo khối lượng, theo độ hấp thụ hay theo cách khác."
+      "Độ sáng huỳnh quang của chấm lượng tử carbon (CQDs) cho biết một lượng vật liệu phát ra bao nhiêu ánh sáng trong một điều kiện đo nhất định. Nó tỷ lệ với tích của khả năng hấp thụ ánh sáng kích thích và hiệu suất lượng tử (QY), nên một mẫu QY cao chưa chắc sáng hơn nếu nó hấp thụ ít hơn. Để so độ sáng hai mẫu một cách công bằng, cần thống nhất trước cơ sở so sánh (theo khối lượng, theo độ hấp thụ hay theo nồng độ dùng thực tế) và đo cả hai trong cùng một lần chạy, cùng máy, cùng cài đặt.",
+      "## Độ sáng khác hiệu suất lượng tử thế nào?",
+      "Sổ tay Molecular Probes của Thermo Fisher nêu rằng cường độ huỳnh quang trên mỗi phân tử chất màu tỷ lệ với tích của hệ số hấp thụ (extinction coefficient) và hiệu suất lượng tử. Hiệu suất lượng tử chỉ cho biết trong số photon đã hấp thụ, bao nhiêu được phát lại; độ sáng còn phụ thuộc mẫu hấp thụ được bao nhiêu photon ngay từ đầu.",
+      "Với thuốc nhuộm phân tử, hệ số hấp thụ được tính theo mol. Với CQDs, khối lượng mol không xác định rõ vì vật liệu gồm các hạt có kích thước và thành phần khác nhau, nên trong thực tế người ta thường so theo khối lượng (ví dụ cùng mg/L) hoặc theo độ hấp thụ ở bước sóng kích thích. Hai cách này trả lời hai câu hỏi khác nhau: so theo khối lượng cho biết mỗi gam nguyên liệu cho bao nhiêu tín hiệu, hữu ích cho thu mua; so theo độ hấp thụ cho biết vật liệu chuyển ánh sáng đã hấp thụ thành huỳnh quang hiệu quả đến đâu, gần với QY.",
+      "Bài \"Hiệu suất lượng tử huỳnh quang (QY) của CQDs là gì và đo thế nào?\" trình bày chi tiết cách đo QY. Bài này tập trung vào câu hỏi thực tế hơn: trong điều kiện của tôi, mẫu nào cho tín hiệu mạnh hơn?",
+      "## Chọn cơ sở so sánh trước khi đo",
+      "Trước khi đo, ghi rõ mục tiêu. Nếu muốn biết lô nào cho nhiều tín hiệu hơn trên cùng lượng nguyên liệu, pha hai mẫu về cùng nồng độ khối lượng, từ cùng thể tích dung dịch gốc đã lắc đều, rồi đo. Khi đó cần biết hàm lượng chất rắn thực của từng lô; HiDots™ có hàm lượng CQD tối thiểu 1.000 ppm theo phương pháp khối lượng khô, và kết quả từng lô ghi trên CoA. Nếu muốn so hiệu quả phát xạ, pha hai mẫu sao cho độ hấp thụ ở bước sóng kích thích bằng nhau. Nếu muốn biết mẫu nào phù hợp hơn cho một ứng dụng, so ở đúng nồng độ và nền sẽ dùng.",
+      "Theo Brouwer (2011), phần ánh sáng được hấp thụ là f = 1 − 10^(−A), với A là độ hấp thụ. Khi A nhỏ, f gần như tỷ lệ với A; khi A lớn, quan hệ này bão hòa. Vì vậy chuẩn hóa cường độ theo độ hấp thụ chỉ đáng tin ở vùng độ hấp thụ thấp. Báo cáo IUPAC của Brouwer khuyên giữ độ hấp thụ dưới 0,1 khi đo QY, còn Sổ tay Molecular Probes ghi nhận quan hệ cường độ – nồng độ trở nên phi tuyến khi độ hấp thụ vượt khoảng 0,05 ở quang trình 1 cm.",
+      "## Đo trong cùng điều kiện: những gì cần giữ cố định",
+      "Cường độ huỳnh quang là đơn vị tùy ý của từng máy. Nó thay đổi theo độ rộng khe kích thích và phát xạ, điện áp hoặc độ nhạy đầu thu, thời gian tích phân, bước sóng kích thích, loại cuvet và vị trí cuvet. Sổ tay Molecular Probes nhấn mạnh định lượng huỳnh quang phụ thuộc thiết bị, nên chất chuẩn tham chiếu là cần thiết. Hai con số cường độ đo trên hai cấu hình khác nhau không so sánh trực tiếp được.",
+      "Cách làm gợi ý: đưa hai mẫu vào cùng một lần chạy, đo xen kẽ, cùng cuvet đã rửa hoặc hai cuvet cùng loại; dùng cùng bước sóng kích thích, cùng khe, cùng thời gian tích phân; trừ mẫu trắng; và so diện tích tích phân dưới phổ phát xạ chứ không chỉ chiều cao đỉnh, vì hai mẫu có thể có độ rộng hoặc vị trí đỉnh khác nhau. Lặp lại mỗi phép đo ít nhất ba lần để biết độ lặp lại trước khi kết luận về khác biệt nhỏ. Bài \"Chọn mẫu trắng khi đo huỳnh quang CQDs\" giải thích cách chọn nền để trừ.",
+      "Nhiều CQDs có phát xạ phụ thuộc bước sóng kích thích, nên mẫu A sáng hơn ở 360 nm có thể không sáng hơn ở 400 nm. Nếu ứng dụng dùng một nguồn sáng cụ thể, như đèn LED UV, hãy so ở bước sóng gần với nguồn đó. Bài \"Phổ kích thích và phổ phát xạ của CQDs khác nhau thế nào? Cách đọc và khi nào dùng EEM\" giúp chọn bước sóng.",
+      "## So sánh giữa hai máy hoặc hai phòng thí nghiệm",
+      "Khi không thể đo cùng máy, cần một thang chung. Lawaetz và Stedmon (2009) đề xuất dùng diện tích đỉnh tán xạ Raman của nước làm chuẩn để quy cường độ huỳnh quang về đơn vị Raman, giúp so dữ liệu giữa các máy và theo thời gian. Một cách khác là gửi kèm một mẫu tham chiếu chung, ví dụ một chất chuẩn huỳnh quang đã biết, để hai bên đo cùng với mẫu CQDs và báo cáo tỷ số. Ngay cả khi đã chuẩn hóa, sai khác vài phần trăm có thể nằm trong độ không đảm bảo đo: Würth và cộng sự (2013) cho biết phép đo QY làm đúng quy trình đạt độ không đảm bảo khoảng 5 – 10 %.",
+      "## Những bẫy thường gặp khi so độ sáng",
+      "Bẫy thứ nhất là so mẫu quá đặc: hiệu ứng lọc trong làm mẫu đặc hơn trông tối hơn, đảo ngược thứ hạng thực. Bài \"Hiệu ứng lọc trong (inner filter) khi đo huỳnh quang CQDs: nhận biết, pha loãng và hiệu chỉnh\" mô tả cách nhận biết. Bẫy thứ hai là tạp chất phân tử phát huỳnh quang: Essner và cộng sự (2018) cho thấy các chất phát huỳnh quang phân tử sinh ra trong tổng hợp từ acid citric có thể đóng góp phần lớn tín hiệu nếu không được loại bỏ, nên một mẫu \"sáng hơn\" có thể chỉ chứa nhiều sản phẩm phụ hơn. Bẫy thứ ba là tán xạ: mẫu đục hoặc kết tụ tạo đỉnh tán xạ có thể bị tính nhầm vào diện tích phát xạ.",
+      "Bẫy cuối cùng là so trong nước rồi suy ra hiệu năng trong nền khác. Trong polymer, mực, dung dịch muối hay nền công thức, tín hiệu có thể bị dập tắt hoặc thay đổi. Kết quả so sánh độ sáng phục vụ R&D và nghiệm thu nguyên liệu, không phải cam kết hiệu quả sản phẩm; nếu CQDs được dùng trong thành phẩm nông nghiệp, mỹ phẩm hay vật liệu, thành phẩm phải đăng ký hoặc công bố theo quy định chuyên ngành. Khi cần so lô HiDots™ với mẫu khác, bài \"Mua carbon quantum dots HiDots™ làm nguyên liệu R&D: cần kiểm tra gì?\" liệt kê thông tin nên yêu cầu kèm mẫu, còn bài \"Độ bền quang của CQDs: đánh giá photobleaching thế nào cho so sánh được\" giúp đánh giá tín hiệu sau khi chiếu sáng."
     ],
     "sources": [
       {
-        "title": "IUPAC — Standards for photoluminescence quantum yield in solution",
-        "url": "https://publications.iupac.org/pac/pdf/2011/pdf/8312x2213.pdf"
+        "title": "Thermo Fisher Scientific — Molecular Probes Handbook: Introduction to fluorescence techniques",
+        "url": "https://www.thermofisher.com/us/en/home/references/molecular-probes-the-handbook/introduction-to-fluorescence-techniques"
+      },
+      {
+        "title": "Brouwer AM (2011) — Standards for photoluminescence quantum yield measurements in solution (IUPAC Technical Report). Pure Appl Chem 83:2213–2228",
+        "url": "https://doi.org/10.1351/PAC-REP-10-09-31"
+      },
+      {
+        "title": "Würth C et al. (2013) — Relative and absolute determination of fluorescence quantum yields of transparent samples. Nat Protoc 8:1535–1550",
+        "url": "https://doi.org/10.1038/nprot.2013.087"
+      },
+      {
+        "title": "Lawaetz AJ, Stedmon CA (2009) — Fluorescence intensity calibration using the Raman scatter peak of water. Appl Spectrosc 63",
+        "url": "https://doi.org/10.1366/000370209788964548"
+      },
+      {
+        "title": "Essner JB et al. (2018) — Artifacts and errors associated with the ubiquitous presence of fluorescent impurities in carbon nanodots. Chem Mater 30:1878–1887",
+        "url": "https://doi.org/10.1021/acs.chemmater.7b04446"
       }
     ],
-    "status": "published"
+    "status": "published",
+    "description": "Độ sáng CQDs tỷ lệ với độ hấp thụ nhân hiệu suất lượng tử. Cách so độ sáng hai mẫu theo khối lượng hoặc độ hấp thụ, cùng máy và cùng điều kiện đo.",
+    "relatedId": "hieu-suat-luong-tu-huynh-quang-cqds",
+    "updated": "2026-12-09"
   },
   {
     "id": "compare-carbon-dot-brightness-fairly",
@@ -1837,19 +1871,53 @@
     "series": "cqd",
     "category": "research",
     "date": "2026-12-08",
-    "title": "Comparing carbon dot brightness on a fair basis",
-    "summary": "Control the measurement variables before ranking fluorescence readings.",
+    "title": "Comparing carbon dot brightness: absorbance, quantum yield and matched conditions",
+    "summary": "Carbon dot brightness depends on how much light is absorbed and on quantum yield. How to choose a comparison basis, measure under matched conditions and normalise between instruments.",
     "body": [
-      "Signals acquired under different settings cannot be ranked on detector counts alone. Record concentration, wavelength, slit widths and acquisition mode or compare samples in the same run.",
-      "Declare the intended normalization, such as response per unit mass or response at matched absorbance. Different normalizations answer different selection questions."
+      "The fluorescence brightness of carbon quantum dots (CQDs) tells you how much light a given amount of material emits under defined measurement conditions. It is proportional to the product of how strongly the material absorbs the excitation light and its quantum yield (QY), so a sample with a higher QY is not necessarily brighter if it absorbs less. To compare two samples fairly, agree on the basis of comparison first (by mass, by absorbance or at the concentration actually used) and measure both in the same run, on the same instrument, with the same settings.",
+      "## How does brightness differ from quantum yield?",
+      "The Thermo Fisher Molecular Probes Handbook states that fluorescence intensity per dye molecule is proportional to the product of the extinction coefficient and the quantum yield. Quantum yield only says what fraction of absorbed photons is re-emitted; brightness also depends on how many photons the sample absorbs in the first place.",
+      "For molecular dyes the absorption coefficient is expressed per mole. For CQDs the molar mass is not well defined, because the material consists of particles of varying size and composition, so in practice comparisons are made by mass (for example at the same mg/L) or by absorbance at the excitation wavelength. The two answer different questions: comparing by mass tells you how much signal each gram of material delivers, which matters for purchasing; comparing by absorbance tells you how efficiently absorbed light is converted to fluorescence, which is close to QY.",
+      "“Carbon dot quantum yield (PLQY): what it means and how to measure it” covers QY measurement in detail. This article addresses the more practical question: under my conditions, which sample gives the stronger signal?",
+      "## Choose the comparison basis before measuring",
+      "Write down the goal before measuring. If you want to know which lot gives more signal for the same amount of material, dilute both to the same mass concentration from the same volume of well-mixed stock and measure. You then need each lot's actual solids content; HiDots™ has a minimum CQD content of 1,000 ppm by dry mass, and each lot's result is on its CoA. If you want to compare emission efficiency, dilute the samples to equal absorbance at the excitation wavelength. If you want to know which sample suits an application better, compare at the concentration and in the matrix you will use.",
+      "According to Brouwer (2011), the fraction of light absorbed is f = 1 − 10^(−A), where A is absorbance. At low A, f is roughly proportional to A; at high A the relationship saturates. Normalising intensity by absorbance is therefore reliable only at low absorbance. Brouwer's IUPAC report advises keeping absorbance below 0.1 for QY measurements, and the Molecular Probes Handbook notes that the intensity–concentration relationship becomes nonlinear above an absorbance of about 0.05 in a 1 cm pathlength.",
+      "## Measuring under matched conditions: what to hold constant",
+      "Fluorescence intensity is in arbitrary, instrument-specific units. It varies with excitation and emission slit widths, detector voltage or gain, integration time, excitation wavelength, cuvette type and cuvette position. The Molecular Probes Handbook stresses that fluorescence quantitation depends on the instrument, which is why reference standards are essential. Two intensity values recorded on two different configurations cannot be compared directly.",
+      "A suggested approach: measure both samples in the same run, alternating between them, in the same cleaned cuvette or two cuvettes of the same type; use the same excitation wavelength, slits and integration time; subtract the blank; and compare the integrated area under the emission spectrum rather than peak height alone, since the two samples may differ in peak width or position. Repeat each measurement at least three times to know your repeatability before drawing conclusions about small differences. “Choosing a blank for carbon dot fluorescence” explains how to choose the background to subtract.",
+      "Many CQDs show excitation-dependent emission, so a sample that is brighter at 360 nm may not be brighter at 400 nm. If your application uses a particular light source, such as a UV LED, compare at a wavelength close to that source. “Excitation vs emission spectra of carbon dots: how to read them and when to use an EEM” helps with wavelength selection.",
+      "## Comparing across two instruments or laboratories",
+      "When the same instrument cannot be used, a common scale is needed. Lawaetz and Stedmon (2009) proposed using the area of the water Raman scatter peak to calibrate fluorescence intensity into Raman units, making data comparable across instruments and over time. Another approach is to ship a shared reference sample, such as a known fluorescence standard, so that both parties measure it alongside the CQDs and report the ratio. Even after normalisation, differences of a few percent may lie within measurement uncertainty: Würth et al. (2013) report that properly performed QY measurements achieve uncertainties of about 5 – 10 %.",
+      "## Common traps when comparing brightness",
+      "The first trap is comparing samples that are too concentrated: the inner filter effect makes the more concentrated sample look dimmer and can reverse the true ranking. “Inner filter effect in carbon dot fluorescence: how to spot it, dilute and correct” describes how to recognise it. The second is molecular fluorescent impurities: Essner et al. (2018) showed that molecular fluorophores formed in citric-acid-based syntheses can contribute a majority of the emission if they are not removed, so a “brighter” sample may simply contain more by-products. The third is scattering: turbid or aggregated samples produce scatter peaks that can be counted as emission area by mistake.",
+      "The last trap is comparing in water and inferring performance in another matrix. In polymers, inks, salt solutions or formulations, the signal may be quenched or shifted. Brightness comparisons support R&D and raw-material acceptance, not product performance claims; if CQDs are used in a finished agricultural, cosmetic or material product, that product must be registered or notified under the applicable sector regulations. When comparing a HiDots™ lot with another sample, “Sourcing HiDots™ carbon quantum dots for R&D: what to check” lists the information to request with the sample, and “Carbon dot photostability: how to test photobleaching so results compare” helps evaluate the signal after light exposure."
     ],
     "sources": [
       {
-        "title": "IUPAC — Standards for photoluminescence quantum yield in solution",
-        "url": "https://publications.iupac.org/pac/pdf/2011/pdf/8312x2213.pdf"
+        "title": "Thermo Fisher Scientific — Molecular Probes Handbook: Introduction to fluorescence techniques",
+        "url": "https://www.thermofisher.com/us/en/home/references/molecular-probes-the-handbook/introduction-to-fluorescence-techniques"
+      },
+      {
+        "title": "Brouwer AM (2011) — Standards for photoluminescence quantum yield measurements in solution (IUPAC Technical Report). Pure Appl Chem 83:2213–2228",
+        "url": "https://doi.org/10.1351/PAC-REP-10-09-31"
+      },
+      {
+        "title": "Würth C et al. (2013) — Relative and absolute determination of fluorescence quantum yields of transparent samples. Nat Protoc 8:1535–1550",
+        "url": "https://doi.org/10.1038/nprot.2013.087"
+      },
+      {
+        "title": "Lawaetz AJ, Stedmon CA (2009) — Fluorescence intensity calibration using the Raman scatter peak of water. Appl Spectrosc 63",
+        "url": "https://doi.org/10.1366/000370209788964548"
+      },
+      {
+        "title": "Essner JB et al. (2018) — Artifacts and errors associated with the ubiquitous presence of fluorescent impurities in carbon nanodots. Chem Mater 30:1878–1887",
+        "url": "https://doi.org/10.1021/acs.chemmater.7b04446"
       }
     ],
-    "status": "published"
+    "status": "published",
+    "description": "Carbon dot brightness scales with absorbance times quantum yield. How to compare two samples by mass or absorbance on one instrument with matched settings.",
+    "relatedId": "carbon-dot-photoluminescence-quantum-yield",
+    "updated": "2026-12-09"
   },
   {
     "id": "hieu-ung-loc-trong-pho-huynh-quang-cqds",
@@ -1858,23 +1926,56 @@
     "series": "cqd",
     "category": "research",
     "date": "2026-12-08",
-    "title": "Hiệu ứng lọc trong khi đo huỳnh quang CQDs",
-    "summary": "Dấu hiệu giúp phát hiện tín hiệu bị ảnh hưởng bởi độ hấp thụ của mẫu.",
+    "title": "Hiệu ứng lọc trong (inner filter) khi đo huỳnh quang CQDs: nhận biết, pha loãng và hiệu chỉnh",
+    "summary": "Vì sao cường độ huỳnh quang CQDs ngừng tăng theo nồng độ, cách nhận biết hiệu ứng lọc trong sơ cấp và thứ cấp, kiểm tra độ tuyến tính và đo trong nền có màu.",
     "body": [
-      "Mẫu hấp thụ mạnh có thể làm giảm ánh sáng kích thích tới vùng đo hoặc làm tín hiệu phát đi yếu hơn trước khi đến đầu thu. Khi đó, cường độ có thể không còn tăng đều với nồng độ.",
-      "Dùng một dãy pha loãng phù hợp và ghi độ hấp thụ tại bước sóng liên quan để nhận diện vùng so sánh. Không xem mọi trường hợp phổ giảm cường độ là bằng chứng của một cơ chế dập tắt riêng."
+      "Hiệu ứng lọc trong (inner filter effect) là hiện tượng chính mẫu hấp thụ ánh sáng kích thích trước khi nó tới vùng mà máy quan sát, hoặc hấp thụ lại ánh sáng huỳnh quang trước khi nó ra tới đầu thu. Với chấm lượng tử carbon (CQDs), hệ quả dễ thấy nhất là cường độ huỳnh quang không còn tăng tỷ lệ với nồng độ, thậm chí giảm khi mẫu đặc hơn. Cách phòng tránh đơn giản nhất là đo ở độ hấp thụ thấp, ghi độ hấp thụ tại bước sóng kích thích và phát xạ, và kiểm tra độ tuyến tính bằng một dãy pha loãng trước khi so sánh hay định lượng.",
+      "## Hiệu ứng lọc trong sơ cấp và thứ cấp là gì?",
+      "Fonin và cộng sự (2014) phân biệt hai dạng. Hiệu ứng sơ cấp xảy ra khi ánh sáng kích thích bị hấp thụ dần qua từng lớp dung dịch, nên phần giữa cuvet, nơi máy đo huỳnh quang thu tín hiệu theo góc 90°, nhận được ít ánh sáng hơn lớp sát thành. Hiệu ứng thứ cấp xảy ra khi ánh sáng huỳnh quang bị chính mẫu hấp thụ lại trên đường ra. Dạng thứ cấp quan trọng khi phổ hấp thụ và phổ phát xạ chồng lên nhau.",
+      "Nhiều mẫu CQDs hấp thụ mạnh ở vùng UV và có đuôi hấp thụ kéo dài sang vùng khả kiến. Với HiDots™, đỉnh phát xạ theo tiêu chuẩn cơ sở nằm trong khoảng 430 – 470 nm, còn đỉnh hấp thụ UV-Vis được ghi nhận theo từng lô. Vì vậy khi kích thích ở vùng UV, hiệu ứng sơ cấp thường là mối lo chính; hiệu ứng thứ cấp cần xem xét nếu phần đầu của dải phát xạ còn nằm trong vùng mẫu hấp thụ.",
+      "## Khi nào tín hiệu bắt đầu lệch khỏi đường thẳng?",
+      "Sổ tay Molecular Probes của Thermo Fisher nêu rằng khi độ hấp thụ của mẫu vượt khoảng 0,05 với quang trình 1 cm, quan hệ giữa cường độ huỳnh quang và nồng độ trở nên phi tuyến. Báo cáo kỹ thuật IUPAC của Brouwer (2011) cũng khuyên giữ độ hấp thụ dưới 0,1 khi đo hiệu suất lượng tử để tránh hiệu ứng lọc trong. Fonin và cộng sự tính rằng trong cấu hình cuvet 10 mm họ khảo sát, ngay ở độ hấp thụ 0,1 tín hiệu đã thấp hơn đường tuyến tính lý tưởng khoảng 12 %, và ở 0,3 là khoảng 38 %.",
+      "Các ngưỡng này phụ thuộc hình học đo, độ rộng khe và vị trí chùm sáng trong cuvet, nên không nên xem là con số cố định cho mọi máy. Điểm thực tế cần nhớ là dung dịch gốc CQDs ≥ 1.000 ppm hầu như luôn quá đặc để đo huỳnh quang trực tiếp; cần pha loãng rồi đo độ hấp thụ của chính dung dịch đã pha.",
+      "Dấu hiệu nghi ngờ hiệu ứng lọc trong gồm: cường độ tăng chậm dần rồi đi ngang khi tăng nồng độ; hình dạng phổ phát xạ thay đổi theo nồng độ, đặc biệt phần sóng ngắn bị cắt; và kết quả thay đổi khi đổi sang cuvet có quang trình ngắn hơn. Một cường độ giảm chưa đủ để kết luận có cơ chế dập tắt huỳnh quang. Xiong và cộng sự (2026) tổng quan các cơ chế dập tắt thật sự của carbon dots như dập tắt động, dập tắt tĩnh, FRET và truyền điện tử cảm ứng quang; cần loại trừ hiệu ứng lọc trong trước khi gán thay đổi tín hiệu cho các cơ chế này. Bài \"Đọc đồ thị Stern–Volmer khi nghiên cứu CQDs\" bàn tiếp về điểm này.",
+      "## Kiểm tra độ tuyến tính bằng dãy pha loãng",
+      "Một dãy pha loãng là cách trực tiếp nhất để biết vùng nồng độ nào dùng được. Hướng dẫn ICH Q2(R2) về thẩm định quy trình phân tích khuyến nghị đánh giá đáp ứng tuyến tính bằng tối thiểu năm mức nồng độ phân bố hợp lý trên khoảng làm việc, và cho rằng phân tích độ lệch của điểm thực nghiệm so với đường hồi quy giúp đánh giá tuyến tính. Hướng dẫn này cũng chấp nhận đáp ứng phi tuyến nếu có mô hình mô tả phù hợp. Dù viết cho dược phẩm, các nguyên tắc này hữu ích khi xây dựng quy trình đo CQDs nội bộ.",
+      "Cách làm gợi ý: pha ít nhất năm mức, đo độ hấp thụ của từng mức tại bước sóng kích thích, đo huỳnh quang với cùng khe, cùng bước sóng và cùng cuvet, trừ mẫu trắng, rồi vẽ cường độ theo nồng độ và theo độ hấp thụ. Xem đồ thị phần dư thay vì chỉ nhìn hệ số R²: phần dư âm dần ở đầu nồng độ cao là dấu hiệu điển hình của hiệu ứng lọc trong. Chỉ báo khả năng định lượng trong vùng đã kiểm tra và ghi bước sóng, thiết bị kèm đường chuẩn khi chuyển quy trình cho người khác. Bài \"Chọn mẫu trắng khi đo huỳnh quang CQDs\" giải thích cách chọn nền để trừ.",
+      "## Hiệu chỉnh khi không thể pha loãng",
+      "Có trường hợp phải đo mẫu đặc, ví dụ khi CQDs đã nằm trong màng, mực hoặc nền công thức. Khi đó có ba hướng. Thứ nhất, dùng cuvet quang trình ngắn hoặc vi cuvet để giảm quãng đường ánh sáng đi qua mẫu; Fonin và cộng sự ghi nhận cuvet tiết diện 5 × 5 mm và cuvet đo mặt trước mở rộng vùng độ hấp thụ đo được. Thứ hai, dùng hệ số hiệu chỉnh dựa trên độ hấp thụ; nhóm tác giả này đề xuất xác định một lần hệ số hiệu chỉnh riêng cho từng máy bằng chất chuẩn đã biết hiệu suất lượng tử, rồi áp dụng cho mẫu, và nhấn mạnh rằng hiệu chỉnh luôn cần thực hiện với mẫu hấp thụ cao. Thứ ba, chuyển sang chỉ tiêu không phụ thuộc cường độ tuyệt đối, như vị trí đỉnh phát xạ hoặc tỷ số giữa hai bước sóng, khi mục đích chỉ là so sánh.",
+      "Bất kể chọn cách nào, cần ghi lại phương pháp hiệu chỉnh và giữ dữ liệu thô để người đọc có thể truy từ phổ gốc tới số liệu báo cáo.",
+      "## Đo CQDs trong nền có màu hoặc có huỳnh quang riêng",
+      "Nền công thức có màu, đục hoặc tự phát huỳnh quang làm bài toán phức tạp hơn: nền vừa hấp thụ ánh sáng như một bộ lọc trong, vừa đóng góp tín hiệu riêng. Trước tiên, đo phổ hấp thụ và phổ huỳnh quang của nền có cùng thành phần nhưng không chứa CQDs. So vùng kích thích và vùng thu tín hiệu của CQDs với phổ nền để chọn cửa sổ đo ít chồng lấp nhất. Nếu nền hấp thụ mạnh ở bước sóng kích thích, cường độ đo được sẽ thấp hơn so với cùng lượng CQDs trong nước, dù bản thân chấm carbon không thay đổi.",
+      "Khi trừ nền không giải quyết được tán xạ hay chồng lấp phổ, hãy cân nhắc chọn bước sóng kích thích khác, pha loãng nền, hoặc tách CQDs ra trước khi đo. Bài \"Nhận ra vệt tán xạ trong phổ CQDs\" giúp phân biệt đỉnh tán xạ với phát xạ thật. Trường hợp CQDs được thử trong sản phẩm nông nghiệp, mỹ phẩm hay vật liệu tiếp xúc người dùng, kết quả đo quang chỉ phục vụ R&D; thành phẩm vẫn phải đăng ký hoặc công bố theo quy định chuyên ngành.",
+      "## Ghi gì trong báo cáo để kết quả so sánh được",
+      "Một báo cáo huỳnh quang CQDs nên kèm: hệ số pha loãng và nồng độ cuối; độ hấp thụ tại bước sóng kích thích và trong dải phát xạ; quang trình và loại cuvet; bước sóng kích thích, độ rộng khe và thời gian tích phân; mẫu trắng đã trừ; và nếu có, cách hiệu chỉnh hiệu ứng lọc trong. Với những thông tin này, bên mua và nhà cung cấp có thể đối chiếu số liệu thay vì tranh luận về hai con số cường độ đo trong hai điều kiện khác nhau.",
+      "Hiệu ứng lọc trong cũng ảnh hưởng trực tiếp tới phép đo hiệu suất lượng tử. Bài \"Hiệu suất lượng tử huỳnh quang (QY) của CQDs là gì và đo thế nào?\" giải thích vì sao phép đo tương đối giữ độ hấp thụ thấp và bằng nhau giữa mẫu và chất chuẩn, còn bài \"So sánh độ sáng CQDs: hấp thụ, hiệu suất lượng tử và điều kiện đo\" trình bày cách so hai mẫu mà không bị hiệu ứng này đánh lừa."
     ],
     "sources": [
       {
-        "title": "IUPAC — Standards for photoluminescence quantum yield in solution",
-        "url": "https://publications.iupac.org/pac/pdf/2011/pdf/8312x2213.pdf"
+        "title": "Fonin AV et al. (2014) — Fluorescence of dyes in solutions with high absorbance. Inner filter effect correction. PLoS ONE 9:e103878",
+        "url": "https://doi.org/10.1371/journal.pone.0103878"
       },
       {
-        "title": "Advances in photoluminescence and quenching mechanisms of carbon dots — PubMed",
-        "url": "https://pubmed.ncbi.nlm.nih.gov/42274692/"
+        "title": "Brouwer AM (2011) — Standards for photoluminescence quantum yield measurements in solution (IUPAC Technical Report). Pure Appl Chem 83:2213–2228",
+        "url": "https://doi.org/10.1351/PAC-REP-10-09-31"
+      },
+      {
+        "title": "Thermo Fisher Scientific — Molecular Probes Handbook: Introduction to fluorescence techniques",
+        "url": "https://www.thermofisher.com/us/en/home/references/molecular-probes-the-handbook/introduction-to-fluorescence-techniques"
+      },
+      {
+        "title": "ICH Q2(R2) — Validation of analytical procedures (EMA, Step 5)",
+        "url": "https://www.ema.europa.eu/en/documents/scientific-guideline/ich-q2r2-guideline-validation-analytical-procedures-step-5-revision-1_en.pdf"
+      },
+      {
+        "title": "Xiong Q et al. (2026) — Advances in photoluminescence and quenching mechanism of carbon dots. Nanomaterials 16:686",
+        "url": "https://doi.org/10.3390/nano16110686"
       }
     ],
-    "status": "published"
+    "status": "published",
+    "description": "Hiệu ứng lọc trong làm huỳnh quang CQDs không còn tăng theo nồng độ. Cách nhận biết, giữ độ hấp thụ thấp, kiểm tra tuyến tính và đo trong nền màu.",
+    "relatedId": "cqds-duong-stern-volmer-quanh-nguyen-lieu",
+    "updated": "2026-12-09"
   },
   {
     "id": "inner-filter-effects-in-carbon-dot-fluorescence",
@@ -1883,23 +1984,56 @@
     "series": "cqd",
     "category": "research",
     "date": "2026-12-08",
-    "title": "Inner-filter effects in carbon dot fluorescence",
-    "summary": "Recognize when absorption can distort concentration-dependent fluorescence.",
+    "title": "Inner filter effect in carbon dot fluorescence: how to spot it, dilute and correct",
+    "summary": "Why carbon dot fluorescence stops rising with concentration, how to recognise primary and secondary inner filter effects, test linearity and measure in coloured matrices.",
     "body": [
-      "Strong absorption can attenuate excitation before it reaches the observed volume, or diminish emitted light before detection. A concentration series may then depart from a proportional instrument response.",
-      "Inspect absorbance and fluorescence across a dilution series before interpreting the effect. A lower trace alone is insufficient to assign an independent quenching mechanism."
+      "The inner filter effect occurs when a sample absorbs the excitation light before it reaches the region the instrument observes, or reabsorbs its own fluorescence before it reaches the detector. With carbon quantum dots (CQDs), the most visible consequence is that fluorescence intensity no longer rises in proportion to concentration and may even fall as the sample gets more concentrated. The simplest protection is to measure at low absorbance, record absorbance at the excitation and emission wavelengths, and check linearity with a dilution series before comparing or quantifying anything.",
+      "## What are primary and secondary inner filter effects?",
+      "Fonin et al. (2014) distinguish two forms. The primary effect arises when excitation light is absorbed progressively by each layer of solution, so the centre of the cuvette, where a fluorometer collects signal at 90°, receives less light than the layer near the wall. The secondary effect arises when emitted fluorescence is reabsorbed by the sample on its way out. The secondary effect matters when the absorption and emission spectra overlap.",
+      "Many CQD samples absorb strongly in the UV and have an absorption tail extending into the visible. For HiDots™, the manufacturer standard places the emission peak at 430 – 470 nm, while the UV-Vis absorption peak is recorded lot by lot. With UV excitation, the primary effect is therefore usually the main concern; the secondary effect needs attention if the short-wavelength part of the emission band still lies where the sample absorbs.",
+      "## When does the signal start to depart from linearity?",
+      "The Thermo Fisher Molecular Probes Handbook states that when sample absorbance exceeds about 0.05 in a 1 cm pathlength, the relationship between fluorescence intensity and concentration becomes nonlinear. The IUPAC technical report by Brouwer (2011) likewise advises keeping absorbance below 0.1 in quantum yield measurements to avoid inner filter effects. Fonin et al. calculated that in the 10 mm cuvette geometry they studied, the signal was already about 12 % below the ideal linear line at an absorbance of 0.1, and about 38 % below it at 0.3.",
+      "These thresholds depend on measurement geometry, slit width and beam position in the cuvette, so they should not be treated as fixed numbers for every instrument. The practical point is that a CQD stock of at least 1,000 ppm is almost always too concentrated to measure directly; dilute it and measure the absorbance of the diluted solution itself.",
+      "Signs that suggest an inner filter effect include intensity that rises ever more slowly and then levels off as concentration increases; an emission spectrum whose shape changes with concentration, especially a clipped short-wavelength side; and results that change when you switch to a shorter-pathlength cuvette. A drop in intensity is not, by itself, evidence of a quenching mechanism. Xiong et al. (2026) review genuine quenching mechanisms of carbon dots, including dynamic and static quenching, FRET and photoinduced electron transfer; inner filter effects need to be ruled out before signal changes are attributed to them. “Reading a Stern–Volmer plot in a carbon dot experiment” takes this point further.",
+      "## Testing linearity with a dilution series",
+      "A dilution series is the most direct way to find which concentration range is usable. The ICH Q2(R2) guideline on validation of analytical procedures recommends evaluating linear response with a minimum of five concentrations appropriately distributed across the range, and notes that analysing the deviation of data points from the regression line helps evaluate linearity. It also accepts non-linear responses when a suitable model describes them. Although written for pharmaceuticals, these principles are useful when setting up an in-house CQD method.",
+      "A suggested approach: prepare at least five levels, measure the absorbance of each at the excitation wavelength, record fluorescence with the same slits, wavelengths and cuvette, subtract the blank, and plot intensity against both concentration and absorbance. Look at the residual plot rather than R² alone: residuals turning increasingly negative at the high end are a typical sign of an inner filter effect. Report quantitative capability only within the range you actually tested, and keep the wavelengths and instrument with the calibration curve when you hand the method to someone else. “Choosing a blank for carbon dot fluorescence” explains how to choose the background to subtract.",
+      "## Correcting when you cannot dilute",
+      "Sometimes a concentrated sample has to be measured, for example when CQDs are already in a film, an ink or a formulation. There are three routes. First, use a short-pathlength cuvette or microcell to shorten the light path through the sample; Fonin et al. note that 5 × 5 mm cells and front-face cells extend the measurable absorbance range. Second, apply an absorbance-based correction factor; these authors propose determining an instrument-specific correction once with a standard of known quantum yield and then applying it to samples, and they stress that correction should always be performed for highly absorbing samples. Third, switch to a readout that does not depend on absolute intensity, such as emission peak position or the ratio of two wavelengths, when the goal is only comparison.",
+      "Whichever route you take, record the correction method and keep the raw data so that a reader can trace reported figures back to the original spectra.",
+      "## Measuring CQDs in a coloured or fluorescent matrix",
+      "A coloured, turbid or self-fluorescent formulation makes the problem harder: the matrix acts as an inner filter and contributes its own signal. First measure the absorption and fluorescence spectra of a matrix of the same composition without CQDs. Compare the CQD excitation and detection windows with the matrix spectra and choose the window with least overlap. If the matrix absorbs strongly at the excitation wavelength, the measured intensity will be lower than for the same amount of CQDs in water, even though the carbon dots themselves have not changed.",
+      "When background subtraction cannot deal with scattering or spectral overlap, consider another excitation wavelength, diluting the matrix, or separating the CQDs before measurement. “Recognizing scattering features in carbon dot spectra” helps tell scattering peaks from real emission. Where CQDs are trialled in agricultural products, cosmetics or materials in contact with users, optical measurements serve R&D only; the finished product still has to be registered or notified under the applicable sector regulations.",
+      "## What to record so results can be compared",
+      "A CQD fluorescence report should include the dilution factor and final concentration; absorbance at the excitation wavelength and across the emission band; pathlength and cuvette type; excitation wavelength, slit widths and integration time; the blank subtracted; and, where used, the inner filter correction. With this information, buyer and supplier can reconcile data instead of debating two intensity values measured under different conditions.",
+      "The inner filter effect also bears directly on quantum yield. “Carbon dot quantum yield (PLQY): what it means and how to measure it” explains why the relative method keeps sample and standard absorbance low and matched, and “Comparing carbon dot brightness: absorbance, quantum yield and matched conditions” describes how to compare two samples without being misled by this effect."
     ],
     "sources": [
       {
-        "title": "IUPAC — Standards for photoluminescence quantum yield in solution",
-        "url": "https://publications.iupac.org/pac/pdf/2011/pdf/8312x2213.pdf"
+        "title": "Fonin AV et al. (2014) — Fluorescence of dyes in solutions with high absorbance. Inner filter effect correction. PLoS ONE 9:e103878",
+        "url": "https://doi.org/10.1371/journal.pone.0103878"
       },
       {
-        "title": "Advances in photoluminescence and quenching mechanisms of carbon dots — PubMed",
-        "url": "https://pubmed.ncbi.nlm.nih.gov/42274692/"
+        "title": "Brouwer AM (2011) — Standards for photoluminescence quantum yield measurements in solution (IUPAC Technical Report). Pure Appl Chem 83:2213–2228",
+        "url": "https://doi.org/10.1351/PAC-REP-10-09-31"
+      },
+      {
+        "title": "Thermo Fisher Scientific — Molecular Probes Handbook: Introduction to fluorescence techniques",
+        "url": "https://www.thermofisher.com/us/en/home/references/molecular-probes-the-handbook/introduction-to-fluorescence-techniques"
+      },
+      {
+        "title": "ICH Q2(R2) — Validation of analytical procedures (EMA, Step 5)",
+        "url": "https://www.ema.europa.eu/en/documents/scientific-guideline/ich-q2r2-guideline-validation-analytical-procedures-step-5-revision-1_en.pdf"
+      },
+      {
+        "title": "Xiong Q et al. (2026) — Advances in photoluminescence and quenching mechanism of carbon dots. Nanomaterials 16:686",
+        "url": "https://doi.org/10.3390/nano16110686"
       }
     ],
-    "status": "published"
+    "status": "published",
+    "description": "The inner filter effect stops carbon dot fluorescence scaling with concentration. How to spot it, keep absorbance low, test linearity and correct it.",
+    "relatedId": "reading-stern-volmer-plots-for-carbon-dots",
+    "updated": "2026-12-09"
   },
   {
     "id": "mau-trang-pho-huynh-quang-cqds",
@@ -2000,23 +2134,49 @@
     "series": "cqd",
     "category": "research",
     "date": "2026-12-08",
-    "title": "Độ bền quang của CQDs nên đánh giá ra sao?",
-    "summary": "Mô tả phơi sáng và mẫu đối chứng để kết quả có thể lặp lại.",
+    "title": "Độ bền quang của CQDs: đánh giá photobleaching thế nào cho so sánh được",
+    "summary": "Độ bền quang (photostability) của chấm lượng tử carbon là gì, vì sao số liệu công bố khó so sánh, cách thiết kế phép chiếu sáng có đối chứng tối và đánh giá trong nền polymer.",
     "body": [
-      "Một nhận xét về độ bền quang cần đi kèm điều kiện chiếu như nguồn sáng, bước sóng, khoảng thời gian và cách giữ mẫu. Để so mẫu, dùng cùng điều kiện đo đầu và cuối, đồng thời theo dõi một mẫu đối chứng phù hợp.",
-      "Báo cáo mức giữ tín hiệu cùng khoảng thời gian và dữ liệu đối chứng. Khi cường độ thay đổi, xem lại tác động của nền, thiết bị và điều kiện lưu mẫu trước khi quy kết nguyên nhân."
+      "Độ bền quang (photostability) của chấm lượng tử carbon (CQDs) là khả năng giữ cường độ huỳnh quang khi mẫu bị chiếu sáng liên tục hoặc lặp lại. Mức suy giảm tín hiệu do ánh sáng, gọi là photobleaching, phụ thuộc mạnh vào nguồn sáng, cường độ, thời gian chiếu, nhiệt độ và nền chứa mẫu. Vì vậy một nhận định như \"CQDs bền quang\" chỉ có ý nghĩa khi đi kèm điều kiện chiếu và một mẫu đối chứng được bảo vệ khỏi ánh sáng. Bài này trình bày cách thiết kế phép thử để kết quả so sánh được giữa các mẫu và các lần đo.",
+      "## Photobleaching là gì và phụ thuộc vào điều gì?",
+      "Sổ tay Molecular Probes của Thermo Fisher mô tả photobleaching là sự phá hủy chất phát huỳnh quang ở trạng thái kích thích, thường do các dạng oxy hoạt động được tạo ra trong quá trình chiếu sáng, và nêu rằng mức photobleaching phụ thuộc vào thời gian và cường độ chiếu ánh sáng kích thích. Nói cách khác, cùng một mẫu có thể giữ gần như toàn bộ tín hiệu dưới đèn yếu trong vài phút nhưng suy giảm rõ dưới chùm sáng mạnh của kính hiển vi hay đèn UV công suất cao trong nhiều giờ.",
+      "Với carbon dots, tín hiệu còn có thể thay đổi vì lý do khác ngoài phá hủy quang học: thay đổi pH, kết tụ, phản ứng với thành phần nền hoặc bay hơi dung môi khi chiếu lâu. Xiong và cộng sự (2026) tổng quan rằng carbon dots là hệ không đồng nhất với nhiều tâm phát xạ, và tín hiệu của chúng nhạy với bề mặt và môi trường xung quanh. Do đó cần thiết kế phép thử sao cho tách được ảnh hưởng của ánh sáng khỏi ảnh hưởng của nhiệt và thời gian.",
+      "## Vì sao số liệu độ bền quang công bố khó so sánh?",
+      "Nhiều bài tổng quan mô tả carbon dots là vật liệu \"chống photobleaching\", nhưng con số cụ thể luôn gắn với một cấu hình. Ví dụ, Liu và cộng sự (2023) báo cáo một loại carbon dots tổng hợp có spermine, hiệu suất lượng tử 66,46 %, giữ được khoảng 70 % tín hiệu sau 3 giờ chiếu sáng. Con số này áp dụng cho vật liệu, nguồn sáng và cách đo của nhóm tác giả; không thể dùng để suy ra độ bền quang của một lô CQDs khác, kể cả HiDots™.",
+      "Khi đọc một tuyên bố về độ bền quang, hãy tìm: loại nguồn sáng và dải bước sóng; cường độ hoặc liều chiếu; thời gian chiếu; nhiệt độ; nền và nồng độ mẫu; mẫu được đo liên tục trong máy hay chiếu ở nơi khác rồi mang đi đo; và có mẫu đối chứng tối hay không. Thiếu những thông tin này, hai con số \"giữ 90 % tín hiệu\" từ hai nguồn khác nhau không thể xếp hạng.",
+      "## Thiết kế phép thử: nguồn sáng, liều chiếu và đối chứng tối",
+      "Hướng dẫn ICH Q1B về thử độ ổn định quang của dược chất và dược phẩm, dù không viết cho nguyên liệu nano, cho một khung tham khảo hữu ích. Hướng dẫn đưa ra hai lựa chọn nguồn sáng: nguồn có phổ tương tự chuẩn D65/ID65, hoặc kết hợp đèn huỳnh quang trắng lạnh với đèn huỳnh quang cận UV có phân bố phổ 320 – 400 nm. Phép thử khẳng định yêu cầu chiếu tổng độ rọi không dưới 1,2 triệu lux·giờ và năng lượng cận UV tích phân không dưới 200 W·h/m². Hướng dẫn dùng mẫu được bảo vệ, ví dụ bọc giấy nhôm, đặt cạnh mẫu chiếu để đánh giá phần thay đổi do nhiệt, và yêu cầu kiểm soát nhiệt độ để hạn chế ảnh hưởng của thay đổi nhiệt cục bộ.",
+      "Áp dụng cho CQDs, một thiết kế tối thiểu gồm: chia cùng một dung dịch đã pha vào các vật chứa giống nhau; đặt một phần trong bóng tối cùng nhiệt độ làm đối chứng tối; chiếu phần còn lại bằng nguồn sáng đã ghi rõ; đo huỳnh quang của cả hai nhóm ở các mốc định trước với cùng cài đặt máy. Mức giữ tín hiệu nên tính theo tỷ lệ so với đối chứng tối ở cùng mốc, không chỉ so với giá trị ban đầu. Nếu cần so nhiều mẫu, chiếu chúng cùng lúc, cạnh nhau, trong cùng một lần thử.",
+      "Có hai cách chiếu thường gặp. Chiếu ngay trong máy đo huỳnh quang bằng chùm kích thích cho biết mẫu chịu được phép đo kéo dài đến đâu. Chiếu trong buồng hoặc dưới đèn bên ngoài rồi mang mẫu đi đo cho biết mẫu chịu điều kiện bảo quản hoặc sử dụng có ánh sáng ra sao. Hai cách trả lời hai câu hỏi khác nhau, nên cần ghi rõ đã dùng cách nào.",
+      "## Đánh giá độ bền quang trong nền polymer, màng và mực",
+      "Khi CQDs được đưa vào màng polymer, lớp phủ hoặc mực in, phép thử cần thêm vài kiểm soát. Giữ độ dày màng hoặc lượng nền, nguồn chiếu và điều kiện ghi ảnh hoặc ghi phổ giống nhau giữa các mẫu. Thử cả nền polymer không chứa CQDs để nhận diện tín hiệu riêng của nền, vì nhiều polymer và phụ gia tự phát huỳnh quang hoặc ngả vàng khi bị chiếu. Theo dõi cùng một vùng quan sát qua các mốc thời gian, hoặc đo nhiều điểm rồi lấy trung bình để giảm ảnh hưởng của độ dày không đều.",
+      "Kết quả trong nền rắn có thể khác hẳn trong dung dịch nước, vì môi trường quanh chấm carbon, mức tiếp xúc với oxy và nhiệt độ cục bộ đều thay đổi. Khi dữ liệu dùng để chọn quy trình, ghi cách chế mẫu, lịch sử phơi sáng và điều kiện bảo quản kèm số liệu đọc; kết quả chỉ áp dụng cho cấu hình đã khảo sát. Bài \"Thử CQDs trên nền in và bề mặt vật liệu\" bàn thêm về khác biệt giữa các nền.",
+      "## Ghi nhận và bảo quản mẫu để tránh nhầm với lão hóa",
+      "Một mẫu CQDs suy giảm tín hiệu chưa chắc vì ánh sáng. Mẫu bị mở nắp nhiều lần, để ở nhiệt độ thay đổi hoặc bị đông đá có thể thay đổi theo cách khác. Theo hướng dẫn xử lý trong thông số công khai của HiDots™, cần đậy kín, bảo quản nơi tối và không để đông đá; dung dịch gốc cần pha loãng trước khi dùng. Khi so độ bền quang giữa hai lô, hãy đảm bảo cả hai được bảo quản như nhau trước thử nghiệm. Bài \"Mẫu lưu kín và mẫu CQDs đã mở nhiều lần\" và bài \"Đối chiếu tín hiệu quang CQDs ở các nhiệt độ khác nhau\" giúp tách các yếu tố này.",
+      "Báo cáo độ bền quang nên ghi: nguồn sáng, dải bước sóng và cường độ hoặc liều chiếu; thời gian và các mốc đo; nhiệt độ; nền, nồng độ và vật chứa; kết quả của mẫu chiếu và đối chứng tối; và cài đặt máy đo. Độ bền quang là đặc tính đo được trong điều kiện thử, không phải cam kết hiệu quả của sản phẩm. Nếu CQDs được dùng trong thành phẩm nông nghiệp, mỹ phẩm hay vật liệu, thành phẩm phải được đăng ký hoặc công bố theo quy định chuyên ngành. Để so độ sáng ban đầu giữa các mẫu trước khi chiếu, xem bài \"So sánh độ sáng CQDs: hấp thụ, hiệu suất lượng tử và điều kiện đo\"."
     ],
     "sources": [
       {
-        "title": "Advances in photoluminescence and quenching mechanisms of carbon dots — PubMed",
-        "url": "https://pubmed.ncbi.nlm.nih.gov/42274692/"
+        "title": "ICH Q1B — Photostability testing of new active substances and medicinal products (EMA, Step 5)",
+        "url": "https://www.ema.europa.eu/en/documents/scientific-guideline/ich-q-1-b-photostability-testing-new-active-substances-and-medicinal-products-step-5_en.pdf"
       },
       {
-        "title": "IUPAC — Standards for photoluminescence quantum yield in solution",
-        "url": "https://publications.iupac.org/pac/pdf/2011/pdf/8312x2213.pdf"
+        "title": "Thermo Fisher Scientific — Molecular Probes Handbook: Introduction to fluorescence techniques",
+        "url": "https://www.thermofisher.com/us/en/home/references/molecular-probes-the-handbook/introduction-to-fluorescence-techniques"
+      },
+      {
+        "title": "Liu Y et al. (2023) — Primary amine functionalized carbon dots for dead and alive bacterial imaging. Nanomaterials 13:437",
+        "url": "https://doi.org/10.3390/nano13030437"
+      },
+      {
+        "title": "Xiong Q et al. (2026) — Advances in photoluminescence and quenching mechanism of carbon dots. Nanomaterials 16:686",
+        "url": "https://doi.org/10.3390/nano16110686"
       }
     ],
-    "status": "published"
+    "status": "published",
+    "description": "Độ bền quang của CQDs là khả năng giữ huỳnh quang khi bị chiếu sáng. Cách thiết kế phép thử photobleaching có đối chứng tối, kể cả trong nền polymer.",
+    "relatedId": "so-sanh-do-sang-cqds-dung-cach",
+    "updated": "2026-12-09"
   },
   {
     "id": "how-to-compare-carbon-dot-photostability",
@@ -2025,23 +2185,49 @@
     "series": "cqd",
     "category": "research",
     "date": "2026-12-08",
-    "title": "How to compare carbon dot photostability",
-    "summary": "Characterize exposure and controls so a photostability comparison can be repeated.",
+    "title": "Carbon dot photostability: how to test photobleaching so results compare",
+    "summary": "What photostability means for carbon quantum dots, why published figures are hard to compare, and how to design an irradiation test with dark controls, including in polymer matrices.",
     "body": [
-      "Specify the light source, wavelength, exposure window and sample handling. Use a matched measurement procedure at baseline and after exposure and include an appropriate companion control.",
-      "Report signal retention together with the exposure conditions and control result. Instrument or matrix changes should be examined before assigning the loss to the material."
+      "Photostability of carbon quantum dots (CQDs) is their ability to retain fluorescence intensity under continuous or repeated illumination. The light-induced loss of signal, called photobleaching, depends strongly on the light source, irradiance, exposure time, temperature and the matrix holding the sample. A statement such as “CQDs are photostable” is therefore meaningful only alongside the exposure conditions and a control sample protected from light. This article explains how to design a test whose results can be compared between samples and between runs.",
+      "## What is photobleaching and what does it depend on?",
+      "The Thermo Fisher Molecular Probes Handbook describes photobleaching as destruction of the excited fluorophore, typically through photosensitised generation of reactive oxygen species, and states that the extent of photobleaching depends on the duration and intensity of exposure to excitation light. In other words, the same sample may keep nearly all its signal under a weak lamp for a few minutes yet decline clearly under the intense beam of a microscope or a high-power UV lamp over several hours.",
+      "With carbon dots, the signal can also change for reasons other than photodestruction: pH shifts, aggregation, reaction with matrix components or solvent evaporation during long exposure. Xiong et al. (2026) review carbon dots as heterogeneous systems with several emissive centres whose signal is sensitive to the surface and surrounding environment. The test therefore needs to separate the effect of light from the effects of heat and time.",
+      "## Why are published photostability figures hard to compare?",
+      "Many reviews describe carbon dots as resistant to photobleaching, but any specific figure belongs to one configuration. For example, Liu et al. (2023) reported spermine-derived carbon dots with a quantum yield of 66.46 % that retained about 70 % of their signal after 3 hours of irradiation. That figure applies to the authors' material, light source and measurement; it cannot be used to infer the photostability of another CQD lot, HiDots™ included.",
+      "When reading a photostability claim, look for the light source and wavelength band; the irradiance or dose; exposure time; temperature; the matrix and sample concentration; whether the sample was measured continuously in the instrument or irradiated elsewhere and then measured; and whether there was a dark control. Without this information, two claims of “90 % signal retained” from different sources cannot be ranked.",
+      "## Designing the test: light source, dose and dark controls",
+      "The ICH Q1B guideline on photostability testing of drug substances and products is not written for nanomaterials, but it offers a useful framework. It gives two light-source options: a source designed to produce output similar to the D65/ID65 standard, or a combination of a cool white fluorescent lamp and a near-UV fluorescent lamp with a spectral distribution from 320 to 400 nm. Confirmatory testing calls for an overall illumination of not less than 1.2 million lux hours and an integrated near-UV energy of not less than 200 watt hours per square metre. The guideline uses protected samples, for example wrapped in aluminium foil, placed alongside the exposed samples to evaluate thermally induced change, and asks for temperature control to minimise the effect of localised temperature changes.",
+      "Applied to CQDs, a minimal design is: split one diluted solution into identical containers; keep one portion in the dark at the same temperature as a dark control; expose the rest to a documented light source; and measure fluorescence of both groups at predefined time points with the same instrument settings. Express signal retention relative to the dark control at the same time point, not only relative to the starting value. When several samples are compared, expose them side by side in the same run.",
+      "There are two common ways to irradiate. Exposing the sample in the fluorometer with the excitation beam shows how well it tolerates extended measurement. Exposing it in a chamber or under an external lamp and then measuring shows how it tolerates storage or use conditions involving light. The two answer different questions, so record which one was used.",
+      "## Testing photostability in polymers, films and inks",
+      "When CQDs are incorporated into a polymer film, coating or printing ink, the test needs a few more controls. Keep film thickness or matrix amount, light source and imaging or spectral settings the same across samples. Test the polymer matrix without CQDs as well, to identify the matrix's own signal, since many polymers and additives fluoresce or yellow under irradiation. Follow the same observation area through each time point, or measure several spots and average them to reduce the effect of uneven thickness.",
+      "Results in a solid matrix can differ markedly from those in aqueous solution because the environment around the carbon dots, oxygen access and local temperature all change. When the data will guide a process choice, record sample preparation, exposure history and storage conditions with the readings; the results apply only to the configuration tested. “Evaluating CQDs on printed substrates” discusses differences between substrates further.",
+      "## Recording and storage so ageing is not mistaken for photobleaching",
+      "A CQD sample whose signal declines has not necessarily been damaged by light. A sample opened many times, kept at fluctuating temperatures or frozen can change in other ways. The public handling guidance for HiDots™ is to keep the container closed, store it in the dark and avoid freezing; the stock needs dilution before use. When comparing photostability between two lots, make sure both were stored the same way before testing. “Comparing sealed and repeatedly opened CQD samples” and “Comparing CQD fluorescence across temperatures” help separate these factors.",
+      "A photostability report should state the light source, wavelength band and irradiance or dose; exposure time and measurement points; temperature; matrix, concentration and container; results for exposed samples and dark controls; and instrument settings. Photostability is a property measured under test conditions, not a promise of product performance. If CQDs are used in a finished agricultural, cosmetic or material product, that product must be registered or notified under the applicable sector regulations. To compare initial brightness between samples before exposure, see “Comparing carbon dot brightness: absorbance, quantum yield and matched conditions”."
     ],
     "sources": [
       {
-        "title": "Advances in photoluminescence and quenching mechanisms of carbon dots — PubMed",
-        "url": "https://pubmed.ncbi.nlm.nih.gov/42274692/"
+        "title": "ICH Q1B — Photostability testing of new active substances and medicinal products (EMA, Step 5)",
+        "url": "https://www.ema.europa.eu/en/documents/scientific-guideline/ich-q-1-b-photostability-testing-new-active-substances-and-medicinal-products-step-5_en.pdf"
       },
       {
-        "title": "IUPAC — Standards for photoluminescence quantum yield in solution",
-        "url": "https://publications.iupac.org/pac/pdf/2011/pdf/8312x2213.pdf"
+        "title": "Thermo Fisher Scientific — Molecular Probes Handbook: Introduction to fluorescence techniques",
+        "url": "https://www.thermofisher.com/us/en/home/references/molecular-probes-the-handbook/introduction-to-fluorescence-techniques"
+      },
+      {
+        "title": "Liu Y et al. (2023) — Primary amine functionalized carbon dots for dead and alive bacterial imaging. Nanomaterials 13:437",
+        "url": "https://doi.org/10.3390/nano13030437"
+      },
+      {
+        "title": "Xiong Q et al. (2026) — Advances in photoluminescence and quenching mechanism of carbon dots. Nanomaterials 16:686",
+        "url": "https://doi.org/10.3390/nano16110686"
       }
     ],
-    "status": "published"
+    "status": "published",
+    "description": "Carbon dot photostability is how well fluorescence survives light exposure. How to design a photobleaching test with dark controls, including in polymers.",
+    "relatedId": "compare-carbon-dot-brightness-fairly",
+    "updated": "2026-12-09"
   },
   {
     "id": "doc-kich-thuoc-cham-luong-tu-carbon",
@@ -6946,7 +7132,8 @@
         "url": "https://publications.iupac.org/pac/pdf/2011/pdf/8312x2213.pdf"
       }
     ],
-    "status": "published"
+    "status": "published",
+    "mergedInto": "cqd-inner"
   },
   {
     "id": "testing-linearity-in-carbon-dot-concentration-series",
@@ -6973,7 +7160,8 @@
         "url": "https://publications.iupac.org/pac/pdf/2011/pdf/8312x2213.pdf"
       }
     ],
-    "status": "published"
+    "status": "published",
+    "mergedInto": "cqd-inner"
   },
   {
     "id": "cqds-co-so-can-khoi-luong-va-chat-ran",
@@ -7054,7 +7242,8 @@
         "url": "https://pubmed.ncbi.nlm.nih.gov/42274692/"
       }
     ],
-    "status": "published"
+    "status": "published",
+    "mergedInto": "cqd-inner"
   },
   {
     "id": "cqd-spectroscopy-in-complex-coloured-matrices",
@@ -7081,7 +7270,8 @@
         "url": "https://pubmed.ncbi.nlm.nih.gov/42274692/"
       }
     ],
-    "status": "published"
+    "status": "published",
+    "mergedInto": "cqd-inner"
   },
   {
     "id": "cqds-pho-o-nhiet-do-khac-nhau",
@@ -7544,7 +7734,8 @@
         "url": "https://publications.iupac.org/pac/pdf/2011/pdf/8312x2213.pdf"
       }
     ],
-    "status": "published"
+    "status": "published",
+    "mergedInto": "cqd-photo"
   },
   {
     "id": "photostability-of-carbon-dots-in-polymer-trials",
@@ -7571,7 +7762,8 @@
         "url": "https://publications.iupac.org/pac/pdf/2011/pdf/8312x2213.pdf"
       }
     ],
-    "status": "published"
+    "status": "published",
+    "mergedInto": "cqd-photo"
   },
   {
     "id": "cqds-mang-in-va-su-khac-biet-giua-nen",

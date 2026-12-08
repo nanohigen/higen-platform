@@ -1,5 +1,10 @@
 # Changelog
 
+## 2026-12-09 — tối ưu ba bài đo huỳnh quang CQDs, gộp ba chủ đề mỏng
+
+- Viết lại song ngữ "Hiệu ứng lọc trong (inner filter) khi đo huỳnh quang CQDs: nhận biết, pha loãng và hiệu chỉnh", "Độ bền quang của CQDs: đánh giá photobleaching thế nào cho so sánh được" và "So sánh độ sáng CQDs: hấp thụ, hiệu suất lượng tử và điều kiện đo". Mỗi bản 1.000–1.470 chữ, 5–6 mục, nguồn gồm báo cáo IUPAC, ICH Q2(R2), ICH Q1B, sổ tay Molecular Probes và bài báo có DOI (Fonin 2014, Würth 2013, Lawaetz & Stedmon 2009, Essner 2018, Liu 2023, Xiong 2026); thông số HiDots™ lấy từ `content/products.json`.
+- Gộp "Kiểm tra độ tuyến tính của tín hiệu CQDs theo nồng độ" và "Đo CQDs trong nền có màu hoặc huỳnh quang riêng" vào bài hiệu ứng lọc trong; "Đánh giá độ bền quang của CQDs trong nền polymer" vào bài độ bền quang. Các bài QY, phổ kích thích – phát xạ và màu dưới đèn UV cập nhật tên bài mà chúng nhắc tới.
+
 ## 2026-12-09 — tối ưu ba bài đo quang và kích thước CQDs, gộp năm chủ đề mỏng
 
 - Viết lại song ngữ "Phổ kích thích và phổ phát xạ của CQDs khác nhau thế nào? Cách đọc và khi nào dùng EEM", "Màu huỳnh quang CQDs dưới đèn UV: đọc màu, chụp ảnh và tránh nhầm phản xạ" và "Kích thước chấm lượng tử carbon: đọc DLS, TEM, AFM và HRTEM thế nào?". Mỗi bản 1.130–1.500 chữ, 5 mục, nguồn gồm báo cáo IUPAC, OECD TG 125, ISO 22412:2025, NIST RM 8017 và bài báo có DOI (Liu 2020, Xiong 2026, Essner 2018, Murphy 2010, Lawaetz & Stedmon 2009); thông số HiDots™ lấy từ `content/products.json`.
