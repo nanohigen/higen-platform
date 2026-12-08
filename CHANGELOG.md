@@ -1,5 +1,9 @@
 # Changelog
 
+## 2026-12-08 — CQDs là sản phẩm chủ lực
+
+- Xếp chủ đề CQDs lên đầu hàng đợi tối ưu, thêm 17 chủ đề CQDs mới vào đầu hàng đợi viết bài, đưa HiDots™ lên đầu danh mục sản phẩm.
+
 ## 2026-12-08 — biểu tượng tab trình duyệt
 
 - Thay favicon bằng biểu tượng giọt nước và lá của logo trên nền tròn trắng, rõ trên tab sáng và tối. Thêm favicon.ico, icon 32/192 px và apple-touch-icon.

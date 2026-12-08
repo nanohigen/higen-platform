@@ -11,3 +11,4 @@
 - Every article topic is released as one Vietnamese and one English version in the same deployment after editorial approval of both. Each pair shares a translation key.
 - 2026-12-08. Owner approved publishing the Nano Silver 15,000 ppm requirement ranges from TCCS 01:2026/HIGEN (Ag, appearance, λmax, DLS size, zeta reporting, pH, density, shelf life, handling) on public product pages. Lot results, CoA files and the TCCS document itself stay private. Packaging sizes and storage temperature are not published until confirmed.
 - 2026-12-08. Product pages live at `/san-pham/{id}/` and `/en/materials/{id}/`, generated from `content/products.json`. Articles may carry an optional `updated` date used in sitemap `lastmod` and Article `dateModified`.
+- 2026-12-08. Owner direction: Carbon Quantum Dots (HiDots™) is the flagship product for the next five years. CQD topics go first in the SEO queues and CQD is listed first in the product catalogue.

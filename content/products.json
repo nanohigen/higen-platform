@@ -1,5 +1,132 @@
 [
   {
+    "key": "cqd",
+    "anchor": "cqds",
+    "updated": "2026-12-08",
+    "vi": {
+      "id": "carbon-quantum-dots",
+      "name": "Carbon Quantum Dots 1.000 ppm",
+      "short": "Chấm lượng tử carbon",
+      "description": "HiDots™ Carbon Quantum Dots ≥ 1.000 ppm: chấm lượng tử carbon phân tán trong nước, phát xạ 430–470 nm, kích thước 1–20 nm (DLS), QY ≥ 10 %.",
+      "lead": "HiDots™ là chấm lượng tử carbon phân tán trong nước với hàm lượng tối thiểu 1.000 ppm, dành cho nghiên cứu quang học, cảm biến huỳnh quang và thử nghiệm ứng dụng trong nông nghiệp. Mỗi lô có phiếu kiểm nghiệm (CoA).",
+      "specTitle": "Thông số theo tiêu chuẩn cơ sở",
+      "specHead": [
+        "Chỉ tiêu",
+        "Yêu cầu",
+        "Phương pháp"
+      ],
+      "specs": [
+        [
+          "Hàm lượng CQD",
+          "≥ 1.000 ppm (≥ 1,0 mg/mL)",
+          "Khối lượng khô"
+        ],
+        [
+          "Ngoại quan",
+          "Trong, vàng nhạt đến nâu vàng",
+          "Cảm quan"
+        ],
+        [
+          "Đỉnh hấp thụ UV-Vis",
+          "Ghi nhận theo lô (nm)",
+          "UV-Vis"
+        ],
+        [
+          "Đỉnh phát xạ",
+          "430 – 470 nm",
+          "Quang phổ huỳnh quang (PL)"
+        ],
+        [
+          "Hiệu suất lượng tử (QY)",
+          "≥ 10 %",
+          "Phương pháp so sánh với quinine sulfate"
+        ],
+        [
+          "Kích thước hạt (DLS)",
+          "1 – 20 nm",
+          "DLS"
+        ],
+        [
+          "Thế zeta (ζ)",
+          "Ghi nhận theo lô (mV)",
+          "ELS, ISO 13099-2"
+        ],
+        [
+          "pH (25 °C)",
+          "4,0 – 8,0",
+          "Máy đo pH"
+        ]
+      ],
+      "specNote": "Khoảng yêu cầu theo tiêu chuẩn cơ sở của HIGEN. Kết quả đo của từng lô ghi trên CoA gửi kèm hàng.",
+      "handling": [
+        "Đậy kín, bảo quản nơi tối, không để đông đá.",
+        "Pha loãng bằng nước khử ion hoặc nước cất.",
+        "Dung dịch gốc cần pha loãng; nồng độ sử dụng phải được tối ưu bằng thử nghiệm."
+      ]
+    },
+    "en": {
+      "id": "carbon-quantum-dots",
+      "name": "Carbon Quantum Dots 1,000 ppm",
+      "short": "Carbon quantum dots",
+      "description": "HiDots™ Carbon Quantum Dots ≥ 1,000 ppm: water-dispersed carbon dots, emission 430–470 nm, size 1–20 nm (DLS), quantum yield ≥ 10 %.",
+      "lead": "HiDots™ are carbon quantum dots dispersed in water at a minimum of 1,000 ppm, for optical research, fluorescence sensing and application trials in agriculture. Every lot ships with a certificate of analysis.",
+      "specTitle": "Specification",
+      "specHead": [
+        "Parameter",
+        "Requirement",
+        "Method"
+      ],
+      "specs": [
+        [
+          "CQD content",
+          "≥ 1,000 ppm (≥ 1.0 mg/mL)",
+          "Gravimetric"
+        ],
+        [
+          "Appearance",
+          "Clear, pale yellow to amber",
+          "Visual"
+        ],
+        [
+          "UV-Vis absorption peak",
+          "Reported per lot (nm)",
+          "UV-Vis"
+        ],
+        [
+          "Emission peak",
+          "430 – 470 nm",
+          "PL spectroscopy"
+        ],
+        [
+          "Quantum yield (QY)",
+          "≥ 10 %",
+          "Relative method, quinine sulfate"
+        ],
+        [
+          "Particle size (DLS)",
+          "1 – 20 nm",
+          "DLS"
+        ],
+        [
+          "Zeta potential (ζ)",
+          "Reported per lot (mV)",
+          "ELS, ISO 13099-2"
+        ],
+        [
+          "pH (25 °C)",
+          "4.0 – 8.0",
+          "pH meter"
+        ]
+      ],
+      "specNote": "Requirement ranges from HIGEN's manufacturer standard. Measured results for each lot appear on the CoA supplied with the goods.",
+      "handling": [
+        "Keep tightly closed in the dark. Do not freeze.",
+        "Dilute with deionized or distilled water.",
+        "The stock must be diluted; working concentrations should be optimised by testing."
+      ]
+    }
+  },
+  {
     "key": "ag",
     "anchor": "nano-silver",
     "updated": "2026-12-08",
@@ -230,133 +357,6 @@
         "Keep tightly closed, protected from light. Do not freeze. Shake well before sampling.",
         "Dilute with deionized or distilled water.",
         "Screen compatibility in the actual formulation medium before scaling up."
-      ]
-    }
-  },
-  {
-    "key": "cqd",
-    "anchor": "cqds",
-    "updated": "2026-12-08",
-    "vi": {
-      "id": "carbon-quantum-dots",
-      "name": "Carbon Quantum Dots 1.000 ppm",
-      "short": "Chấm lượng tử carbon",
-      "description": "HiDots™ Carbon Quantum Dots ≥ 1.000 ppm: chấm lượng tử carbon phân tán trong nước, phát xạ 430–470 nm, kích thước 1–20 nm (DLS), QY ≥ 10 %.",
-      "lead": "HiDots™ là chấm lượng tử carbon phân tán trong nước với hàm lượng tối thiểu 1.000 ppm, dành cho nghiên cứu quang học, cảm biến huỳnh quang và thử nghiệm ứng dụng trong nông nghiệp. Mỗi lô có phiếu kiểm nghiệm (CoA).",
-      "specTitle": "Thông số theo tiêu chuẩn cơ sở",
-      "specHead": [
-        "Chỉ tiêu",
-        "Yêu cầu",
-        "Phương pháp"
-      ],
-      "specs": [
-        [
-          "Hàm lượng CQD",
-          "≥ 1.000 ppm (≥ 1,0 mg/mL)",
-          "Khối lượng khô"
-        ],
-        [
-          "Ngoại quan",
-          "Trong, vàng nhạt đến nâu vàng",
-          "Cảm quan"
-        ],
-        [
-          "Đỉnh hấp thụ UV-Vis",
-          "Ghi nhận theo lô (nm)",
-          "UV-Vis"
-        ],
-        [
-          "Đỉnh phát xạ",
-          "430 – 470 nm",
-          "Quang phổ huỳnh quang (PL)"
-        ],
-        [
-          "Hiệu suất lượng tử (QY)",
-          "≥ 10 %",
-          "Phương pháp so sánh với quinine sulfate"
-        ],
-        [
-          "Kích thước hạt (DLS)",
-          "1 – 20 nm",
-          "DLS"
-        ],
-        [
-          "Thế zeta (ζ)",
-          "Ghi nhận theo lô (mV)",
-          "ELS, ISO 13099-2"
-        ],
-        [
-          "pH (25 °C)",
-          "4,0 – 8,0",
-          "Máy đo pH"
-        ]
-      ],
-      "specNote": "Khoảng yêu cầu theo tiêu chuẩn cơ sở của HIGEN. Kết quả đo của từng lô ghi trên CoA gửi kèm hàng.",
-      "handling": [
-        "Đậy kín, bảo quản nơi tối, không để đông đá.",
-        "Pha loãng bằng nước khử ion hoặc nước cất.",
-        "Dung dịch gốc cần pha loãng; nồng độ sử dụng phải được tối ưu bằng thử nghiệm."
-      ]
-    },
-    "en": {
-      "id": "carbon-quantum-dots",
-      "name": "Carbon Quantum Dots 1,000 ppm",
-      "short": "Carbon quantum dots",
-      "description": "HiDots™ Carbon Quantum Dots ≥ 1,000 ppm: water-dispersed carbon dots, emission 430–470 nm, size 1–20 nm (DLS), quantum yield ≥ 10 %.",
-      "lead": "HiDots™ are carbon quantum dots dispersed in water at a minimum of 1,000 ppm, for optical research, fluorescence sensing and application trials in agriculture. Every lot ships with a certificate of analysis.",
-      "specTitle": "Specification",
-      "specHead": [
-        "Parameter",
-        "Requirement",
-        "Method"
-      ],
-      "specs": [
-        [
-          "CQD content",
-          "≥ 1,000 ppm (≥ 1.0 mg/mL)",
-          "Gravimetric"
-        ],
-        [
-          "Appearance",
-          "Clear, pale yellow to amber",
-          "Visual"
-        ],
-        [
-          "UV-Vis absorption peak",
-          "Reported per lot (nm)",
-          "UV-Vis"
-        ],
-        [
-          "Emission peak",
-          "430 – 470 nm",
-          "PL spectroscopy"
-        ],
-        [
-          "Quantum yield (QY)",
-          "≥ 10 %",
-          "Relative method, quinine sulfate"
-        ],
-        [
-          "Particle size (DLS)",
-          "1 – 20 nm",
-          "DLS"
-        ],
-        [
-          "Zeta potential (ζ)",
-          "Reported per lot (mV)",
-          "ELS, ISO 13099-2"
-        ],
-        [
-          "pH (25 °C)",
-          "4.0 – 8.0",
-          "pH meter"
-        ]
-      ],
-      "specNote": "Requirement ranges from HIGEN's manufacturer standard. Measured results for each lot appear on the CoA supplied with the goods.",
-      "handling": [
-        "Keep tightly closed in the dark. Do not freeze.",
-        "Dilute with deionized or distilled water.",
-        "The stock must be diluted; working concentrations should be optimised by testing."
       ]
     }
   }

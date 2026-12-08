@@ -15,6 +15,29 @@
 
 | Trạng thái | Từ khóa chính | Chuỗi | Ý định tìm kiếm |
 | --- | --- | --- | --- |
+| [ ] | carbon dots là gì, khác graphene quantum dots thế nào | cqd | Tìm hiểu tổng quan |
+| [ ] | HiDots™ carbon quantum dots cho doanh nghiệp | cqd | Thương mại, thương hiệu |
+| [ ] | carbon quantum dots tăng quang hợp cây trồng | cqd | Ứng dụng nông nghiệp |
+| [ ] | carbon dots giúp cây chống chịu hạn, mặn, nhiệt | cqd | Ứng dụng nông nghiệp |
+| [ ] | carbon dots và phân bón lá, xử lý hạt giống | cqd | Ứng dụng nông nghiệp |
+| [ ] | cảm biến huỳnh quang carbon dots phát hiện kim loại nặng | cqd | Ứng dụng phân tích |
+| [ ] | carbon dots phát hiện dư lượng thuốc bảo vệ thực vật | cqd | Ứng dụng phân tích |
+| [ ] | mực huỳnh quang chống hàng giả từ carbon dots | cqd | Ứng dụng vật liệu |
+| [ ] | carbon dots trong LED và vật liệu phát quang | cqd | Ứng dụng vật liệu |
+| [ ] | carbon dots làm xúc tác quang xử lý nước | cqd | Ứng dụng môi trường |
+| [ ] | hoạt tính kháng khuẩn của carbon dots | cqd | Kiến thức khoa học |
+| [ ] | carbon dots trong hình ảnh sinh học (bioimaging) | cqd | Ứng dụng nghiên cứu |
+| [ ] | độc tính và an toàn của carbon dots | cqd | Rủi ro, quản lý |
+| [ ] | carbon dots và quy định phân bón, chế phẩm sinh học tại Việt Nam | cqd | Quy định |
+| [ ] | thị trường carbon quantum dots toàn cầu | cqd | Thương mại |
+| [ ] | so sánh carbon dots với chấm lượng tử bán dẫn (CdSe) | cqd | Kiến thức khoa học |
+| [ ] | đọc CoA carbon quantum dots: QY, phát xạ, DLS | cqd | Kỹ thuật thu mua |
+| [ ] | carbon quantum dots là gì | cqd | Tìm hiểu tổng quan |
+| [ ] | carbon dots tăng quang hợp cây trồng | cqd | Ứng dụng, nghiên cứu |
+| [ ] | carbon dots giúp cây chống chịu hạn mặn | cqd | Ứng dụng, nghiên cứu |
+| [ ] | cảm biến huỳnh quang carbon dots | cqd | Ứng dụng phân tích |
+| [ ] | mực huỳnh quang chống hàng giả carbon dots | cqd | Ứng dụng vật liệu |
+| [ ] | độc tính và liều dùng carbon dots trên cây | cqd | Rủi ro, liều |
 | [ ] | nano bạc là gì, ứng dụng | ag | Tìm hiểu tổng quan |
 | [ ] | nano bạc trong nông nghiệp | ag | Ứng dụng, nghiên cứu cây trồng |
 | [ ] | nano bạc trong nuôi trồng thủy sản | ag | Ứng dụng, quy định |
@@ -30,12 +53,6 @@
 | [ ] | berberin trong chăn nuôi | bbr | Ứng dụng, nghiên cứu |
 | [ ] | hoạt tính kháng khuẩn của berberin | bbr | Kiến thức khoa học |
 | [ ] | độ tan và sinh khả dụng berberin | bbr | Kiến thức khoa học |
-| [ ] | carbon quantum dots là gì | cqd | Tìm hiểu tổng quan |
-| [ ] | carbon dots tăng quang hợp cây trồng | cqd | Ứng dụng, nghiên cứu |
-| [ ] | carbon dots giúp cây chống chịu hạn mặn | cqd | Ứng dụng, nghiên cứu |
-| [ ] | cảm biến huỳnh quang carbon dots | cqd | Ứng dụng phân tích |
-| [ ] | mực huỳnh quang chống hàng giả carbon dots | cqd | Ứng dụng vật liệu |
-| [ ] | độc tính và liều dùng carbon dots trên cây | cqd | Rủi ro, liều |
 | [ ] | đọc CoA nguyên liệu nano | buy | Kỹ thuật thu mua |
 | [ ] | ppm là gì, đổi ppm sang mg/L và % | buy | Kiến thức cơ bản |
 | [ ] | DLS và TEM khác nhau thế nào | buy | Kỹ thuật phân tích |
@@ -48,7 +65,7 @@
 
 ## Hàng đợi tối ưu bài cũ
 
-Tác vụ chạy **mỗi giờ**. Mỗi lần tối ưu **3 chủ đề** đầu tiên còn `[ ]`, theo thứ tự.
+Tác vụ chạy **mỗi giờ**. Từ 08/12/2026 chủ sở hữu chọn **Carbon Quantum Dots (HiDots™) là sản phẩm chủ lực 5 năm tới**: chủ đề CQDs được xếp đầu hàng đợi; khi viết bài thuộc chuỗi khác, nếu phù hợp hãy liên kết sang bài và trang sản phẩm CQDs. Mỗi lần tối ưu **3 chủ đề** đầu tiên còn `[ ]`, theo thứ tự.
 
 Quy trình nhận việc để các lần chạy không đụng nhau: ngay sau khi clone, đổi 3 chủ đề đã chọn thành `[~]`, commit "Claim topics …" và đẩy lên `main` trước khi viết. Bỏ qua chủ đề đang `[~]`. Khi đăng xong đổi thành `[x]`; nếu một `[~]` đã quá 3 giờ chưa xong, coi như bị bỏ dở và được nhận lại. Trước khi đẩy kết quả, chạy `git pull --rebase` lên `main` mới nhất.
 
@@ -60,6 +77,62 @@ Gộp: trước khi viết, xem cả bảng để tìm chủ đề cùng ý đ�
 | [~] | ag-library-nano-bac-15000-ppm-cho-doanh-nghiep | Nano bạc 15.000 ppm cho doanh nghiệp sản xuất |
 | [~] | ag-forms | Nano bạc và ion bạc Ag⁺ khác nhau thế nào? |
 | [~] | ag-colour | Màu và phổ UV-Vis nói gì về nano bạc? |
+| [ ] | cqd-intro | Chấm lượng tử carbon (CQDs) là gì? |
+| [ ] | cqd-library-carbon-quantum-dots-nguyen-lieu-rd | Carbon Quantum Dots cho R&D và lựa chọn nguyên liệu |
+| [ ] | cqd-qy | Hiệu suất lượng tử huỳnh quang của CQDs |
+| [ ] | cqd-excitation | Phổ kích thích và phổ phát xạ CQDs khác nhau thế nào? |
+| [ ] | cqd-colour | Màu huỳnh quang của CQDs dưới đèn UV |
+| [ ] | cqd-size | Đọc dữ liệu kích thước chấm lượng tử carbon |
+| [ ] | cqd-inner | Hiệu ứng lọc trong khi đo huỳnh quang CQDs |
+| [ ] | cqd-photo | Độ bền quang của CQDs nên đánh giá ra sao? |
+| [ ] | cqd-bright | So sánh độ sáng CQDs trong cùng điều kiện |
+| [ ] | cqd-fractions | Tín hiệu huỳnh quang CQDs có thể đến từ đâu? |
+| [ ] | cqd-blank | Chọn mẫu trắng khi đo huỳnh quang CQDs |
+| [ ] | cqd-export | Nên lưu dữ liệu phổ nào khi thử CQDs? |
+| [ ] | cqd-request | Yêu cầu mẫu CQDs cho thử nghiệm quang học |
+| [ ] | cqd-library-cqds-anh-hrtem-va-van-mang | Đọc vân mạng trong ảnh HRTEM của chấm carbon |
+| [ ] | cqd-library-cqds-anh-huong-nong-do-den-do-thuan | Kiểm tra độ tuyến tính của tín hiệu CQDs theo nồng độ |
+| [ ] | cqd-library-cqds-anh-uv-may-anh-va-camera | Chụp ảnh mẫu CQDs dưới UV sao cho so sánh được |
+| [ ] | cqd-library-cqds-ban-do-kich-thich-phat-xa-eem | Bản đồ kích thích–phát xạ EEM dùng khi nào với CQDs? |
+| [ ] | cqd-library-cqds-bao-gia-va-yeu-cau-mau-quoc-te | Hỏi mẫu và báo giá CQDs cho khách quốc tế |
+| [ ] | cqd-library-cqds-chon-bo-loc-quang | Chọn bộ lọc quang khi làm việc với CQDs |
+| [ ] | cqd-library-cqds-chon-cuvet-nhua-thuy-tinh-thach-anh | Chọn cuvet cho phép đo quang CQDs |
+| [ ] | cqd-library-cqds-co-so-can-khoi-luong-va-chat-ran | Khối lượng mẫu CQDs khác gì lượng chất rắn trong mẫu? |
+| [ ] | cqd-library-cqds-co-so-nghiem-thu-pho-lap-lai | Đặt tiêu chí đọc phổ khi nghiệm thu mẫu CQDs |
+| [ ] | cqd-library-cqds-danh-gia-hieu-ung-nang-luong-quang | Kiểm tra giả thuyết truyền năng lượng trong bài nghiên cứu CQDs |
+| [ ] | cqd-library-cqds-danh-muc-du-lieu-giao-doi | Khách B2B cần gì trong gói dữ liệu đánh giá CQDs? |
+| [ ] | cqd-library-cqds-dialysis-va-phan-tu-nho | Đọc hồ sơ phân đoạn CQDs sau thẩm tích |
+| [ ] | cqd-library-cqds-do-kich-thuoc-afm-tem | AFM và TEM bổ sung gì khi đặc trưng CQDs? |
+| [ ] | cqd-library-cqds-do-pho-trong-nen-mau-phuc-tap | Đo CQDs trong nền có màu hoặc huỳnh quang riêng |
+| [ ] | cqd-library-cqds-duong-stern-volmer-quanh-nguyen-lieu | Đọc đồ thị Stern–Volmer khi nghiên cứu CQDs |
+| [ ] | cqd-library-cqds-ftir-va-xps-doc-tin-hieu-be-mat | Đọc FTIR và XPS khi trao đổi bề mặt CQDs |
+| [ ] | cqd-library-cqds-hieu-suat-tuong-doi-va-tuyet-doi | Hiệu suất lượng tử CQDs đo tương đối và tuyệt đối |
+| [ ] | cqd-library-cqds-ho-so-ben-quang-trong-nen-polymer | Đánh giá độ bền quang của CQDs trong nền polymer |
+| [ ] | cqd-library-cqds-kiem-tra-tinh-on-dinh-trong-nen-muoi | Sàng lọc CQDs trong môi trường chứa muối |
+| [ ] | cqd-library-cqds-led-va-pho-ke | Chọn LED hay phổ kế khi thử CQDs lần đầu? |
+| [ ] | cqd-library-cqds-mang-in-va-su-khac-biet-giua-nen | Thử CQDs trên nền in và bề mặt vật liệu |
+| [ ] | cqd-library-cqds-mau-luu-kin-va-da-mo | Mẫu lưu kín và mẫu CQDs đã mở nhiều lần |
+| [ ] | cqd-library-cqds-noi-suy-ngoai-suy-pho | Nội suy và ngoại suy dữ liệu quang CQDs |
+| [ ] | cqd-library-cqds-phan-biet-phat-quang-va-phan-xa | Phân biệt huỳnh quang CQDs với ánh sáng phản xạ |
+| [ ] | cqd-library-cqds-pho-o-nhiet-do-khac-nhau | Đối chiếu tín hiệu quang CQDs ở các nhiệt độ khác nhau |
+| [ ] | cqd-library-cqds-phon-tan-xa-quang-pho | Nhận ra vệt tán xạ trong phổ CQDs |
+| [ ] | cqd-library-cqds-sac-ky-phan-doan-va-pho | Đối chiếu phổ của các phân đoạn CQDs sau sắc ký |
+| [ ] | cqd-library-cqds-thoi-gian-song-phat-quang | Thời gian sống huỳnh quang giúp đọc gì về CQDs? |
+| [ ] | cqd-library-cqds-thong-tin-pho-raman-va-cau-truc | Raman bổ sung gì cho hồ sơ đặc trưng chấm carbon? |
+| [ ] | buy-coa | Đọc CoA nguyên liệu nano theo mã lô |
+| [ ] | buy-ppm | Đổi ppm, mg/kg và mg/L cho nguyên liệu dạng lỏng |
+| [ ] | buy-tds | TDS, SDS và CoA khác nhau thế nào khi mua nguyên liệu? |
+| [ ] | buy-pdi | Chỉ số PDI trong báo cáo DLS là gì? |
+| [ ] | buy-zeta | Đọc điện thế zeta trong báo cáo nguyên liệu phân tán |
+| [ ] | buy-range | D10, D50 và D90 nói gì về phân bố kích thước? |
+| [ ] | buy-brief | Checklist thu mua nguyên liệu nano cho doanh nghiệp |
+| [ ] | buy-rfq | Mẫu email hỏi báo giá nguyên liệu nano B2B |
+| [ ] | buy-blank | Chọn mẫu trắng và đối chứng khi thử nguyên liệu nano |
+| [ ] | buy-drift | Nhận biết trôi tín hiệu thiết bị khi đo mẫu nano |
+| [ ] | buy-lot-compare | Đối chiếu mẫu thử và lô giao hàng sau khi đặt mua |
+| [ ] | buy-method | Chọn phòng thử nghiệm cho mẫu nguyên liệu nano |
+| [ ] | buy-pilot | Đặt tiêu chí đạt trước khi thử nguyên liệu nano |
+| [ ] | buy-repeat | Phân biệt độ lặp lại phép đo với khác biệt giữa các lô |
 | [ ] | ag-size | Đọc kích thước hạt nano bạc qua DLS và TEM |
 | [ ] | ag-water | Nước pha ảnh hưởng thế nào đến nano bạc? |
 | [ ] | ag-total | Đo bạc tổng bằng ICP cho mẫu nano bạc |
@@ -70,21 +143,6 @@ Gộp: trước khi viết, xem cả bảng để tìm chủ đề cùng ý đ�
 | [ ] | bbr-salt | Berberin và berberin clorid khác nhau thế nào trên giấy tờ? |
 | [ ] | bbr-hplc | Định lượng berberin bằng HPLC trong mẫu phân tán |
 | [ ] | bbr-light | Theo dõi mẫu berberin khi điều kiện ánh sáng khác nhau |
-| [ ] | cqd-intro | Chấm lượng tử carbon (CQDs) là gì? |
-| [ ] | cqd-library-carbon-quantum-dots-nguyen-lieu-rd | Carbon Quantum Dots cho R&D và lựa chọn nguyên liệu |
-| [ ] | cqd-qy | Hiệu suất lượng tử huỳnh quang của CQDs |
-| [ ] | cqd-excitation | Phổ kích thích và phổ phát xạ CQDs khác nhau thế nào? |
-| [ ] | cqd-colour | Màu huỳnh quang của CQDs dưới đèn UV |
-| [ ] | cqd-size | Đọc dữ liệu kích thước chấm lượng tử carbon |
-| [ ] | cqd-inner | Hiệu ứng lọc trong khi đo huỳnh quang CQDs |
-| [ ] | buy-coa | Đọc CoA nguyên liệu nano theo mã lô |
-| [ ] | buy-ppm | Đổi ppm, mg/kg và mg/L cho nguyên liệu dạng lỏng |
-| [ ] | buy-tds | TDS, SDS và CoA khác nhau thế nào khi mua nguyên liệu? |
-| [ ] | buy-pdi | Chỉ số PDI trong báo cáo DLS là gì? |
-| [ ] | buy-zeta | Đọc điện thế zeta trong báo cáo nguyên liệu phân tán |
-| [ ] | buy-range | D10, D50 và D90 nói gì về phân bố kích thước? |
-| [ ] | buy-brief | Checklist thu mua nguyên liệu nano cho doanh nghiệp |
-| [ ] | buy-rfq | Mẫu email hỏi báo giá nguyên liệu nano B2B |
 | [ ] | ag-filtration | Đọc kết quả bạc hòa tan sau tách lọc |
 | [ ] | ag-library-anh-tem-nano-bac-co-thuoc-do | Đọc thước tỷ lệ trên ảnh TEM của nano bạc |
 | [ ] | ag-library-mau-nano-bac-kho-va-long | Mẫu nano bạc đã làm khô và mẫu đang phân tán |
@@ -155,44 +213,3 @@ Gộp: trước khi viết, xem cả bảng để tìm chủ đề cùng ý đ�
 | [ ] | bbr-sampling | Lấy mẫu nano berberin sao cho đại diện |
 | [ ] | bbr-uv | Đọc UV–Vis của berberin khi nền cũng có màu |
 | [ ] | bbr-water | Sàng lọc nano berberin trong nước hoặc nền pha thực tế |
-| [ ] | buy-blank | Chọn mẫu trắng và đối chứng khi thử nguyên liệu nano |
-| [ ] | buy-drift | Nhận biết trôi tín hiệu thiết bị khi đo mẫu nano |
-| [ ] | buy-lot-compare | Đối chiếu mẫu thử và lô giao hàng sau khi đặt mua |
-| [ ] | buy-method | Chọn phòng thử nghiệm cho mẫu nguyên liệu nano |
-| [ ] | buy-pilot | Đặt tiêu chí đạt trước khi thử nguyên liệu nano |
-| [ ] | buy-repeat | Phân biệt độ lặp lại phép đo với khác biệt giữa các lô |
-| [ ] | cqd-blank | Chọn mẫu trắng khi đo huỳnh quang CQDs |
-| [ ] | cqd-bright | So sánh độ sáng CQDs trong cùng điều kiện |
-| [ ] | cqd-export | Nên lưu dữ liệu phổ nào khi thử CQDs? |
-| [ ] | cqd-fractions | Tín hiệu huỳnh quang CQDs có thể đến từ đâu? |
-| [ ] | cqd-library-cqds-anh-hrtem-va-van-mang | Đọc vân mạng trong ảnh HRTEM của chấm carbon |
-| [ ] | cqd-library-cqds-anh-huong-nong-do-den-do-thuan | Kiểm tra độ tuyến tính của tín hiệu CQDs theo nồng độ |
-| [ ] | cqd-library-cqds-anh-uv-may-anh-va-camera | Chụp ảnh mẫu CQDs dưới UV sao cho so sánh được |
-| [ ] | cqd-library-cqds-ban-do-kich-thich-phat-xa-eem | Bản đồ kích thích–phát xạ EEM dùng khi nào với CQDs? |
-| [ ] | cqd-library-cqds-bao-gia-va-yeu-cau-mau-quoc-te | Hỏi mẫu và báo giá CQDs cho khách quốc tế |
-| [ ] | cqd-library-cqds-chon-bo-loc-quang | Chọn bộ lọc quang khi làm việc với CQDs |
-| [ ] | cqd-library-cqds-chon-cuvet-nhua-thuy-tinh-thach-anh | Chọn cuvet cho phép đo quang CQDs |
-| [ ] | cqd-library-cqds-co-so-can-khoi-luong-va-chat-ran | Khối lượng mẫu CQDs khác gì lượng chất rắn trong mẫu? |
-| [ ] | cqd-library-cqds-co-so-nghiem-thu-pho-lap-lai | Đặt tiêu chí đọc phổ khi nghiệm thu mẫu CQDs |
-| [ ] | cqd-library-cqds-danh-gia-hieu-ung-nang-luong-quang | Kiểm tra giả thuyết truyền năng lượng trong bài nghiên cứu CQDs |
-| [ ] | cqd-library-cqds-danh-muc-du-lieu-giao-doi | Khách B2B cần gì trong gói dữ liệu đánh giá CQDs? |
-| [ ] | cqd-library-cqds-dialysis-va-phan-tu-nho | Đọc hồ sơ phân đoạn CQDs sau thẩm tích |
-| [ ] | cqd-library-cqds-do-kich-thuoc-afm-tem | AFM và TEM bổ sung gì khi đặc trưng CQDs? |
-| [ ] | cqd-library-cqds-do-pho-trong-nen-mau-phuc-tap | Đo CQDs trong nền có màu hoặc huỳnh quang riêng |
-| [ ] | cqd-library-cqds-duong-stern-volmer-quanh-nguyen-lieu | Đọc đồ thị Stern–Volmer khi nghiên cứu CQDs |
-| [ ] | cqd-library-cqds-ftir-va-xps-doc-tin-hieu-be-mat | Đọc FTIR và XPS khi trao đổi bề mặt CQDs |
-| [ ] | cqd-library-cqds-hieu-suat-tuong-doi-va-tuyet-doi | Hiệu suất lượng tử CQDs đo tương đối và tuyệt đối |
-| [ ] | cqd-library-cqds-ho-so-ben-quang-trong-nen-polymer | Đánh giá độ bền quang của CQDs trong nền polymer |
-| [ ] | cqd-library-cqds-kiem-tra-tinh-on-dinh-trong-nen-muoi | Sàng lọc CQDs trong môi trường chứa muối |
-| [ ] | cqd-library-cqds-led-va-pho-ke | Chọn LED hay phổ kế khi thử CQDs lần đầu? |
-| [ ] | cqd-library-cqds-mang-in-va-su-khac-biet-giua-nen | Thử CQDs trên nền in và bề mặt vật liệu |
-| [ ] | cqd-library-cqds-mau-luu-kin-va-da-mo | Mẫu lưu kín và mẫu CQDs đã mở nhiều lần |
-| [ ] | cqd-library-cqds-noi-suy-ngoai-suy-pho | Nội suy và ngoại suy dữ liệu quang CQDs |
-| [ ] | cqd-library-cqds-phan-biet-phat-quang-va-phan-xa | Phân biệt huỳnh quang CQDs với ánh sáng phản xạ |
-| [ ] | cqd-library-cqds-pho-o-nhiet-do-khac-nhau | Đối chiếu tín hiệu quang CQDs ở các nhiệt độ khác nhau |
-| [ ] | cqd-library-cqds-phon-tan-xa-quang-pho | Nhận ra vệt tán xạ trong phổ CQDs |
-| [ ] | cqd-library-cqds-sac-ky-phan-doan-va-pho | Đối chiếu phổ của các phân đoạn CQDs sau sắc ký |
-| [ ] | cqd-library-cqds-thoi-gian-song-phat-quang | Thời gian sống huỳnh quang giúp đọc gì về CQDs? |
-| [ ] | cqd-library-cqds-thong-tin-pho-raman-va-cau-truc | Raman bổ sung gì cho hồ sơ đặc trưng chấm carbon? |
-| [ ] | cqd-photo | Độ bền quang của CQDs nên đánh giá ra sao? |
-| [ ] | cqd-request | Yêu cầu mẫu CQDs cho thử nghiệm quang học |
