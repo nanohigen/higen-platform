@@ -86,9 +86,9 @@ Gộp: trước khi viết, xem cả bảng để tìm chủ đề cùng ý đ�
 | [x] | cqd-inner | Hiệu ứng lọc trong (inner filter) khi đo huỳnh quang CQDs: nhận biết, pha loãng và hiệu chỉnh |
 | [x] | cqd-photo | Độ bền quang của CQDs: đánh giá photobleaching thế nào cho so sánh được |
 | [x] | cqd-bright | So sánh độ sáng CQDs: hấp thụ, hiệu suất lượng tử và điều kiện đo |
-| [~] | cqd-fractions | Tín hiệu huỳnh quang CQDs có thể đến từ đâu? |
-| [~] | cqd-blank | Chọn mẫu trắng khi đo huỳnh quang CQDs |
-| [~] | cqd-export | Nên lưu dữ liệu phổ nào khi thử CQDs? |
+| [x] | cqd-fractions | Tín hiệu huỳnh quang CQDs có thể đến từ đâu? |
+| [x] | cqd-blank | Chọn mẫu trắng khi đo huỳnh quang CQDs |
+| [x] | cqd-export | Nên lưu dữ liệu phổ nào khi thử CQDs? |
 | [x] gộp vào cqd-library-carbon-quantum-dots-nguyen-lieu-rd | cqd-request | Yêu cầu mẫu CQDs cho thử nghiệm quang học |
 | [x] gộp vào cqd-size | cqd-library-cqds-anh-hrtem-va-van-mang | Đọc vân mạng trong ảnh HRTEM của chấm carbon |
 | [x] gộp vào cqd-inner | cqd-library-cqds-anh-huong-nong-do-den-do-thuan | Kiểm tra độ tuyến tính của tín hiệu CQDs theo nồng độ |
@@ -100,8 +100,8 @@ Gộp: trước khi viết, xem cả bảng để tìm chủ đề cùng ý đ�
 | [ ] | cqd-library-cqds-co-so-can-khoi-luong-va-chat-ran | Khối lượng mẫu CQDs khác gì lượng chất rắn trong mẫu? |
 | [ ] | cqd-library-cqds-co-so-nghiem-thu-pho-lap-lai | Đặt tiêu chí đọc phổ khi nghiệm thu mẫu CQDs |
 | [ ] | cqd-library-cqds-danh-gia-hieu-ung-nang-luong-quang | Kiểm tra giả thuyết truyền năng lượng trong bài nghiên cứu CQDs |
-| [ ] | cqd-library-cqds-danh-muc-du-lieu-giao-doi | Khách B2B cần gì trong gói dữ liệu đánh giá CQDs? |
-| [ ] | cqd-library-cqds-dialysis-va-phan-tu-nho | Đọc hồ sơ phân đoạn CQDs sau thẩm tích |
+| [x] gộp vào cqd-export | cqd-library-cqds-danh-muc-du-lieu-giao-doi | Khách B2B cần gì trong gói dữ liệu đánh giá CQDs? |
+| [x] gộp vào cqd-fractions | cqd-library-cqds-dialysis-va-phan-tu-nho | Đọc hồ sơ phân đoạn CQDs sau thẩm tích |
 | [x] gộp vào cqd-size | cqd-library-cqds-do-kich-thuoc-afm-tem | AFM và TEM bổ sung gì khi đặc trưng CQDs? |
 | [x] gộp vào cqd-inner | cqd-library-cqds-do-pho-trong-nen-mau-phuc-tap | Đo CQDs trong nền có màu hoặc huỳnh quang riêng |
 | [ ] | cqd-library-cqds-duong-stern-volmer-quanh-nguyen-lieu | Đọc đồ thị Stern–Volmer khi nghiên cứu CQDs |
@@ -112,11 +112,11 @@ Gộp: trước khi viết, xem cả bảng để tìm chủ đề cùng ý đ�
 | [ ] | cqd-library-cqds-led-va-pho-ke | Chọn LED hay phổ kế khi thử CQDs lần đầu? |
 | [ ] | cqd-library-cqds-mang-in-va-su-khac-biet-giua-nen | Thử CQDs trên nền in và bề mặt vật liệu |
 | [ ] | cqd-library-cqds-mau-luu-kin-va-da-mo | Mẫu lưu kín và mẫu CQDs đã mở nhiều lần |
-| [ ] | cqd-library-cqds-noi-suy-ngoai-suy-pho | Nội suy và ngoại suy dữ liệu quang CQDs |
+| [x] gộp vào cqd-export | cqd-library-cqds-noi-suy-ngoai-suy-pho | Nội suy và ngoại suy dữ liệu quang CQDs |
 | [x] gộp vào cqd-colour | cqd-library-cqds-phan-biet-phat-quang-va-phan-xa | Phân biệt huỳnh quang CQDs với ánh sáng phản xạ |
 | [ ] | cqd-library-cqds-pho-o-nhiet-do-khac-nhau | Đối chiếu tín hiệu quang CQDs ở các nhiệt độ khác nhau |
-| [ ] | cqd-library-cqds-phon-tan-xa-quang-pho | Nhận ra vệt tán xạ trong phổ CQDs |
-| [ ] | cqd-library-cqds-sac-ky-phan-doan-va-pho | Đối chiếu phổ của các phân đoạn CQDs sau sắc ký |
+| [x] gộp vào cqd-blank | cqd-library-cqds-phon-tan-xa-quang-pho | Nhận ra vệt tán xạ trong phổ CQDs |
+| [x] gộp vào cqd-fractions | cqd-library-cqds-sac-ky-phan-doan-va-pho | Đối chiếu phổ của các phân đoạn CQDs sau sắc ký |
 | [ ] | cqd-library-cqds-thoi-gian-song-phat-quang | Thời gian sống huỳnh quang giúp đọc gì về CQDs? |
 | [ ] | cqd-library-cqds-thong-tin-pho-raman-va-cau-truc | Raman bổ sung gì cho hồ sơ đặc trưng chấm carbon? |
 | [ ] | buy-coa | Đọc CoA nguyên liệu nano theo mã lô |

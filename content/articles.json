@@ -1335,7 +1335,7 @@
       "## Huỳnh quang của CQDs đến từ đâu?",
       "Cơ chế phát quang vẫn đang được tranh luận. Bốn cơ chế được chấp nhận rộng rãi là phát quang từ lõi carbon có miền liên hợp π với hiệu ứng giam giữ lượng tử, từ trạng thái bề mặt, từ trạng thái phân tử giống chất phát quang hữu cơ, và hiệu ứng tăng cường phát xạ do liên kết ngang (Xia và cộng sự, 2019). Xiong và cộng sự (2026) lưu ý các cơ chế thường cùng tồn tại trong một hệ, và phát xạ thay đổi theo kích thước chưa đủ để chứng minh hiệu ứng giam giữ lượng tử.",
       "Nhiều carbon dots có phát xạ phụ thuộc bước sóng kích thích: đỉnh phát xạ dịch về phía bước sóng dài khi tăng bước sóng kích thích (Liu và cộng sự, 2020). Theo Xiong và cộng sự, kiểu phát xạ này thường gắn với trạng thái bề mặt, còn phát xạ không phụ thuộc bước sóng kích thích gợi ý chất phát quang phân tử. Vì vậy đỉnh phát xạ chỉ có ý nghĩa khi đi kèm bước sóng kích thích; xem bài “Phổ kích thích và phổ phát xạ của CQDs khác nhau thế nào? Cách đọc và khi nào dùng EEM”.",
-      "Cần thận trọng nhất với tạp chất phát quang. Essner và cộng sự (2018) tổng hợp carbon dots từ axit citric với urê hoặc ethylenediamine, tinh sạch bằng thẩm tích hoặc siêu lọc, và thấy chất phát quang phân tử sinh ra khi tổng hợp đóng góp phần lớn tín hiệu huỳnh quang; nhóm tác giả kết luận phải loại bỏ triệt để các sản phẩm phụ này thì kết quả mới tin cậy. Bài “Tín hiệu huỳnh quang CQDs có thể đến từ đâu?” bàn cách kiểm tra.",
+      "Cần thận trọng nhất với tạp chất phát quang. Essner và cộng sự (2018) tổng hợp carbon dots từ axit citric với urê hoặc ethylenediamine, tinh sạch bằng thẩm tích hoặc siêu lọc, và thấy chất phát quang phân tử sinh ra khi tổng hợp đóng góp phần lớn tín hiệu huỳnh quang; nhóm tác giả kết luận phải loại bỏ triệt để các sản phẩm phụ này thì kết quả mới tin cậy. Bài “Huỳnh quang CQDs đến từ đâu? Lõi carbon, trạng thái bề mặt, phân tử phát quang và cách tách phân đoạn” bàn cách kiểm tra.",
       "## Ứng dụng đang được nghiên cứu, kể cả nông nghiệp",
       "Liu và cộng sự (2020) chia ứng dụng thành ba nhóm: quang học (cảm biến, mã hóa thông tin, chống hàng giả), năng lượng (xúc tác, đèn LED, quang điện, lưu trữ năng lượng) và y sinh, chẳng hạn chụp ảnh sinh học. So với chấm lượng tử truyền thống chứa cadmium hoặc chì, các tổng quan mô tả carbon dots bền quang hơn, rẻ hơn và độc tính thấp hơn, nhưng cũng nhấn mạnh cần nghiên cứu thêm về độc tính trên mô hình động vật.",
       "Trong nông nghiệp, tổng quan của Rishabh và Ghosh (2026) ghi nhận CQDs được thử qua xử lý hạt giống, thủy canh, bón đất và phun lá, nhằm tăng quang hợp, giảm stress phi sinh học và tăng hiệu quả sử dụng dinh dưỡng. Các tác giả nhận định bằng chứng gần như hoàn toàn đến từ phòng thí nghiệm và nhà kính; tác dụng phụ thuộc nồng độ, nồng độ quá cao có thể làm giảm hiệu quả hoặc gây rối loạn sinh lý cây, và kết quả của một hệ CQDs không thể suy ra cho hệ khác nếu chưa thử trực tiếp. Thành phẩm như phân bón hay thuốc bảo vệ thực vật phải được đăng ký, công nhận lưu hành hoặc công bố theo quy định chuyên ngành trước khi lưu hành.",
@@ -1410,7 +1410,7 @@
       "## Where does CQD fluorescence come from?",
       "The emission mechanism is still debated. Four mechanisms are widely accepted: carbon-core emission from conjugated π-domains with quantum confinement, surface-state emission, molecular-state emission from structures resembling organic fluorophores, and crosslink-enhanced emission (Xia et al., 2019). Xiong et al. (2026) stress that these mechanisms often coexist in one system and that size-dependent emission alone does not prove quantum confinement.",
       "Many carbon dots show excitation-dependent emission: the peak shifts to longer wavelengths as the excitation wavelength increases (Liu et al., 2020). According to Xiong et al., this behaviour is often associated with surface states, while excitation-independent emission suggests molecular fluorophores. An emission peak therefore only means something together with its excitation wavelength; see “Excitation vs emission spectra of carbon dots: how to read them and when to use an EEM”.",
-      "The biggest pitfall is fluorescent impurities. Essner et al. (2018) made carbon dots from citric acid with urea or ethylenediamine, purified them by dialysis or ultrafiltration and found that molecular fluorophores formed during synthesis contributed a majority of the emission; they conclude that such by-products must be rigorously removed to obtain reliable results. “Where can fluorescence in a carbon dot sample come from?” discusses how to check.",
+      "The biggest pitfall is fluorescent impurities. Essner et al. (2018) made carbon dots from citric acid with urea or ethylenediamine, purified them by dialysis or ultrafiltration and found that molecular fluorophores formed during synthesis contributed a majority of the emission; they conclude that such by-products must be rigorously removed to obtain reliable results. “Where does carbon dot fluorescence come from? Core, surface states, molecular fluorophores and fractionation” discusses how to check.",
       "## Applications under research, including agriculture",
       "Liu et al. (2020) group applications into optical uses (sensors, information encryption, anti-counterfeiting), energy (catalysis, light-emitting diodes, photovoltaics, energy storage) and biomedicine, such as bioimaging. Compared with conventional quantum dots containing cadmium or lead, reviews describe carbon dots as more photostable, cheaper and less toxic, while stressing that more toxicity research in animal models is needed.",
       "In agriculture, Rishabh and Ghosh (2026) review CQDs applied by seed priming, hydroponics, soil application and foliar spraying to enhance photosynthesis, mitigate abiotic stress and improve nutrient-use efficiency. The authors note that the evidence comes almost entirely from laboratories and greenhouses; effects depend on concentration, excessive concentrations can reduce efficacy or disrupt plant physiology, and results from one CQD system cannot be extrapolated to another without direct testing. Finished products such as fertilisers or plant protection products must be registered, authorised or notified under the applicable regulations before they are sold.",
@@ -1478,14 +1478,14 @@
       "## Vì sao cùng một mẫu lại có màu khác nhau?",
       "Nhiều carbon dots có phát xạ phụ thuộc kích thích: đỉnh huỳnh quang thường dịch về phía bước sóng dài khi tăng bước sóng kích thích (Liu và cộng sự, 2020). Liu và cộng sự lưu ý nhờ đặc tính này, màu phát quang có thể thay đổi theo bước sóng kích thích mà không cần thay đổi cấu trúc hóa học hay kích thước hạt. Do đó hai chiếc đèn có bước sóng danh định khác nhau có thể làm cùng một mẫu hiện màu hơi khác; khi ghi nhận màu, luôn ghi loại đèn và bước sóng danh định.",
       "Nồng độ cũng ảnh hưởng. Ở dung dịch đặc, ánh sáng đèn bị hấp thụ gần thành chai và một phần ánh sáng phát ra bị hấp thụ lại trên đường đi qua mẫu. Xiong và cộng sự (2026) mô tả hiệu ứng lọc trong như vậy là một nguồn sai lệch khi đọc cường độ huỳnh quang. Kết quả là mẫu đặc có thể trông tối hơn hoặc lệch màu so với mẫu loãng hơn. Môi trường quanh hạt cũng quan trọng: Liu và cộng sự cho biết carbon dots nhạy với nhiệt độ, lực ion và dung môi, còn Xiong và cộng sự nêu phát xạ từ trạng thái phân tử đặc biệt nhạy với dung môi.",
-      "Màu phát quang cũng có thể đến từ thành phần không phải hạt. Essner và cộng sự (2018) cho thấy chất phát quang phân tử sinh ra khi tổng hợp carbon dots từ axit citric có thể đóng góp phần lớn tín hiệu nếu mẫu không được tinh sạch đủ. Hai mẫu sáng giống nhau dưới đèn UV vì thế chưa chắc có cùng thành phần; bài “Tín hiệu huỳnh quang CQDs có thể đến từ đâu?” bàn thêm về điểm này.",
+      "Màu phát quang cũng có thể đến từ thành phần không phải hạt. Essner và cộng sự (2018) cho thấy chất phát quang phân tử sinh ra khi tổng hợp carbon dots từ axit citric có thể đóng góp phần lớn tín hiệu nếu mẫu không được tinh sạch đủ. Hai mẫu sáng giống nhau dưới đèn UV vì thế chưa chắc có cùng thành phần; bài “Huỳnh quang CQDs đến từ đâu? Lõi carbon, trạng thái bề mặt, phân tử phát quang và cách tách phân đoạn” bàn thêm về điểm này.",
       "## Chụp ảnh mẫu CQDs dưới UV sao cho so sánh được",
       "Máy ảnh và điện thoại thường tự chỉnh phơi sáng và cân bằng trắng theo từng khung hình. Khi khung hình gần như chỉ có ánh sáng xanh lam, chế độ tự động có thể kéo màu về trung tính hoặc làm sáng mẫu yếu, nên hai ảnh chụp liên tiếp khó so với nhau. Để ảnh có giá trị so sánh, hãy cố định: phơi sáng, ISO và khẩu độ ở chế độ chỉnh tay; cân bằng trắng đặt cố định thay vì tự động; khoảng cách và góc giữa đèn, mẫu và máy ảnh; cùng loại chai hoặc cuvet và cùng thể tích mẫu; phòng tối hoặc cùng điều kiện ánh sáng nền.",
       "Đặt các mẫu cần so trong cùng một khung hình, kèm một lọ mẫu trắng chứa nước hoặc dung môi pha. Lọ mẫu trắng cho thấy phần sáng đến từ đèn, chai hay nền chứ không phải từ CQDs. Lưu ảnh gốc chưa xử lý, dạng RAW nếu có, cùng ghi chú loại đèn, bước sóng danh định, bộ lọc nếu dùng, nồng độ và hệ số pha loãng. Nếu chỉnh sửa ảnh, áp cùng một thao tác cho cả bộ và giữ bản gốc.",
       "Ảnh là kết quả quan sát trong điều kiện chụp, không phải phép đo. Độ sáng trên ảnh không tỉ lệ tuyến tính với nồng độ hay hiệu suất lượng tử, và màu trên màn hình còn phụ thuộc thiết bị hiển thị. Khi cần đỉnh phát xạ hoặc so độ sáng, hãy dùng máy huỳnh quang; bài “So sánh độ sáng CQDs: hấp thụ, hiệu suất lượng tử và điều kiện đo” hướng dẫn cách làm.",
       "## Phân biệt huỳnh quang thật với ánh sáng đèn phản xạ",
       "Đèn UV cầm tay thường phát kèm một phần ánh sáng tím nhìn thấy. Ánh sáng này phản xạ trên thành chai, mặt bàn hay nhãn giấy và dễ bị nhầm là mẫu đang phát sáng; một số loại giấy, nhựa và nhãn cũng tự phát huỳnh quang. Ba phép thử đơn giản giúp phân biệt. Thứ nhất, đặt lọ mẫu trắng cùng loại chai, cùng vị trí: nếu lọ trắng cũng sáng tương tự, tín hiệu chủ yếu là phản xạ hoặc huỳnh quang nền. Thứ hai, đổi góc nhìn hoặc góc chiếu: ánh sáng phản xạ thay đổi mạnh theo góc, còn huỳnh quang phát ra mọi hướng nên ổn định hơn. Thứ ba, đặt bộ lọc thông dài chặn bước sóng đèn trước ống kính: phần còn lại sau bộ lọc mới là ánh sáng có bước sóng dài hơn đèn.",
-      "Trên máy huỳnh quang, vấn đề tương tự xuất hiện dưới dạng tán xạ. Đỉnh tại đúng bước sóng kích thích là ánh sáng tán xạ chứ không phải phát xạ của mẫu, và vạch Raman của nước nằm gần đó. Báo cáo kỹ thuật IUPAC của Resch-Genger và Rurack (2013) mô tả quy trình đo cho dung dịch loãng, trong suốt trong cuvet với hình học 0°/90°, và để dung dịch tán xạ ra ngoài phạm vi; với mẫu đục, kết quả cần đọc thận trọng. Bài “Nhận ra vệt tán xạ trong phổ CQDs” và “Chọn bộ lọc quang khi làm việc với CQDs” trình bày chi tiết.",
+      "Trên máy huỳnh quang, vấn đề tương tự xuất hiện dưới dạng tán xạ. Đỉnh tại đúng bước sóng kích thích là ánh sáng tán xạ chứ không phải phát xạ của mẫu, và vạch Raman của nước nằm gần đó. Báo cáo kỹ thuật IUPAC của Resch-Genger và Rurack (2013) mô tả quy trình đo cho dung dịch loãng, trong suốt trong cuvet với hình học 0°/90°, và để dung dịch tán xạ ra ngoài phạm vi; với mẫu đục, kết quả cần đọc thận trọng. Bài “Chọn mẫu trắng khi đo huỳnh quang CQDs: trừ nền, tán xạ Rayleigh và đỉnh Raman của nước” và “Chọn bộ lọc quang khi làm việc với CQDs” trình bày chi tiết.",
       "## Từ ảnh sàng lọc đến dữ liệu phổ",
       "Cách làm hợp lý là dùng đèn UV để sàng lọc nhanh, ví dụ kiểm tra mẫu còn phát sáng sau khi pha vào nền thử hay không, rồi xác nhận bằng phổ. Khi chuyển sang đo phổ, chọn bước sóng kích thích gần với đèn đã dùng để hai loại dữ liệu đối chiếu được; bài “Phổ kích thích và phổ phát xạ của CQDs khác nhau thế nào? Cách đọc và khi nào dùng EEM” giải thích cách đọc. CoA của HiDots™ ghi đỉnh phát xạ của từng lô so với khoảng yêu cầu 430 – 470 nm; nếu màu bạn quan sát khác kỳ vọng, hãy kiểm tra đèn, nồng độ và mẫu trắng trước khi kết luận về nguyên liệu.",
       "Nếu thử CQDs trên nền in, màng polymer hay bề mặt vật liệu, chính nền đó có thể tự phát huỳnh quang hoặc phản xạ ánh sáng đèn; bài “Thử CQDs trên nền in và bề mặt vật liệu” liệt kê các đối chứng nên có. Màu huỳnh quang là đặc tính quang học của nguyên liệu, không phải bằng chứng về hiệu quả trong một ứng dụng. Khi CQDs được dùng trong thành phẩm nông nghiệp hay sản phẩm thương mại khác, thành phẩm phải được đăng ký hoặc công bố theo quy định chuyên ngành."
@@ -1530,14 +1530,14 @@
       "## Why can the same sample look different?",
       "Many carbon dots show excitation-dependent emission: the fluorescence peak commonly shifts to longer wavelengths as the excitation wavelength increases (Liu et al., 2020). Liu et al. note that because of this, emission colour can change with excitation wavelength without any change in chemical structure or particle size. Two lamps with different nominal wavelengths can therefore make the same sample look slightly different; always record the lamp type and nominal wavelength with any colour observation.",
       "Concentration matters too. In a concentrated dispersion, lamp light is absorbed close to the container wall and part of the emitted light is reabsorbed on its way through the sample. Xiong et al. (2026) describe this inner-filter effect as a source of error when reading fluorescence intensity. A concentrated sample may therefore look darker or shifted in colour compared with a more dilute one. The surroundings matter as well: Liu et al. report that carbon dots are sensitive to temperature, ionic strength and solvent, and Xiong et al. note that molecular-state emission is particularly solvent-sensitive.",
-      "Emission colour may also come from components that are not particles. Essner et al. (2018) showed that molecular fluorophores formed during citric-acid-based carbon dot synthesis can contribute the majority of the emission if the sample is not purified adequately. Two samples that glow alike under UV do not necessarily have the same composition; “Where can fluorescence in a carbon dot sample come from?” discusses this point.",
+      "Emission colour may also come from components that are not particles. Essner et al. (2018) showed that molecular fluorophores formed during citric-acid-based carbon dot synthesis can contribute the majority of the emission if the sample is not purified adequately. Two samples that glow alike under UV do not necessarily have the same composition; “Where does carbon dot fluorescence come from? Core, surface states, molecular fluorophores and fractionation” discusses this point.",
       "## Taking comparable photographs of CQD samples under UV",
       "Cameras and phones usually adjust exposure and white balance frame by frame. When a frame contains almost nothing but blue light, automatic modes may pull the colour towards neutral or brighten a weak sample, so two consecutive shots are hard to compare. To make photographs comparable, fix: exposure, ISO and aperture in manual mode; a set white balance rather than auto; the distance and angle between lamp, sample and camera; the same vial or cuvette type and sample volume; and a dark room or the same background lighting.",
       "Put all samples to be compared in the same frame together with a blank vial of water or the dilution solvent. The blank shows which light comes from the lamp, the vial or the background rather than from the CQDs. Keep the unprocessed original, RAW if available, with notes on lamp type, nominal wavelength, any filter, concentration and dilution factor. If you edit images, apply the same operation to the whole set and keep the originals.",
       "A photograph is an observation under the capture conditions, not a measurement. Image brightness is not linear with concentration or quantum yield, and the colour on screen also depends on the display. When you need the emission peak or a brightness comparison, use a fluorometer; “Comparing carbon dot brightness: absorbance, quantum yield and matched conditions” explains how.",
       "## Telling real fluorescence from reflected lamp light",
       "Handheld UV lamps often emit some visible violet light as well. That light reflects off vial walls, benches and paper labels and is easily mistaken for sample emission; some papers, plastics and labels also fluoresce on their own. Three simple checks help. First, place a blank in the same type of vial at the same position: if the blank glows similarly, the signal is mostly reflection or background fluorescence. Second, change the viewing or illumination angle: reflected light changes strongly with angle, whereas fluorescence is emitted in all directions and is steadier. Third, put a long-pass filter that blocks the lamp wavelength in front of the lens: what remains behind the filter is light at longer wavelengths than the lamp.",
-      "On a fluorometer the same problem appears as scatter. A peak exactly at the excitation wavelength is scattered light, not sample emission, and the water Raman line sits nearby. The IUPAC technical report by Resch-Genger and Rurack (2013) describes measurement procedures for dilute, transparent solutions in cuvettes with 0°/90° geometry and leaves scattering solutions outside its scope; results for turbid samples need careful reading. “Recognizing scattering features in carbon dot spectra” and “Selecting optical filters for a carbon quantum dot trial” go into detail.",
+      "On a fluorometer the same problem appears as scatter. A peak exactly at the excitation wavelength is scattered light, not sample emission, and the water Raman line sits nearby. The IUPAC technical report by Resch-Genger and Rurack (2013) describes measurement procedures for dilute, transparent solutions in cuvettes with 0°/90° geometry and leaves scattering solutions outside its scope; results for turbid samples need careful reading. “Choosing a blank for carbon dot fluorescence: background subtraction, Rayleigh scatter and the water Raman peak” and “Selecting optical filters for a carbon quantum dot trial” go into detail.",
       "## From screening photos to spectral data",
       "A sensible workflow is to use a UV lamp for quick screening, for example to check whether a sample still glows after it is mixed into a test matrix, and then confirm with spectra. When you move to spectra, choose an excitation wavelength close to the lamp you used so the two kinds of data can be related; “Excitation vs emission spectra of carbon dots: how to read them and when to use an EEM” explains how to read them. The HiDots™ CoA reports each lot's emission peak against the 430 – 470 nm requirement; if the colour you see differs from what you expect, check the lamp, concentration and blank before drawing conclusions about the material.",
       "If you test CQDs on printed substrates, polymer films or material surfaces, the substrate itself may fluoresce or reflect lamp light; “Evaluating CQDs on printed substrates” lists the controls to include. Fluorescence colour is an optical property of the raw material, not evidence of performance in any application. When CQDs are used in a finished agricultural or other commercial product, that product must be registered or notified under the relevant sector rules."
@@ -1583,11 +1583,11 @@
       "## Vì sao phát xạ của carbon dots phụ thuộc bước sóng kích thích?",
       "Liu và cộng sự (2020) tổng kết rằng phần lớn carbon dots, dù là CPDs, CQDs hay GQDs, có phát xạ phụ thuộc kích thích: đỉnh huỳnh quang thường dịch về phía bước sóng dài khi tăng bước sóng kích thích. Nhóm tác giả cho rằng hành vi này và dải phát xạ rộng có thể đến từ nhiều tâm phát quang và sự phân bố rộng của các mức năng lượng. Ngoại lệ cũng có: tổng quan này nêu ví dụ CQDs phát xạ không phụ thuộc kích thích với độ bán rộng khoảng 30 nm.",
       "Xiong và cộng sự (2026) chia cơ chế phát quang thành trạng thái lõi carbon, trạng thái bề mặt, trạng thái phân tử và phát xạ tăng cường do liên kết ngang, và lưu ý các cơ chế này thường cùng tồn tại trong một hệ. Theo tổng quan này, phát xạ phụ thuộc kích thích thường gắn với trạng thái bề mặt, phát xạ không phụ thuộc kích thích gợi ý chất phát quang phân tử, còn độ nhạy với dung môi là dấu hiệu của đóng góp trạng thái phân tử.",
-      "Điều này có hệ quả thực tế. Essner và cộng sự (2018) cho thấy trong tổng hợp carbon dots từ axit citric, các chất phát quang phân tử sinh ra cùng lúc có thể đóng góp phần lớn tín hiệu nếu không được loại bỏ bằng thẩm tích hoặc siêu lọc. Một phổ kích thích hay phổ phát xạ đẹp vì thế chưa đủ để kết luận tín hiệu đến từ hạt; cần biết mẫu đã được tinh sạch thế nào. Bài “Tín hiệu huỳnh quang CQDs có thể đến từ đâu?” bàn thêm về câu hỏi này.",
+      "Điều này có hệ quả thực tế. Essner và cộng sự (2018) cho thấy trong tổng hợp carbon dots từ axit citric, các chất phát quang phân tử sinh ra cùng lúc có thể đóng góp phần lớn tín hiệu nếu không được loại bỏ bằng thẩm tích hoặc siêu lọc. Một phổ kích thích hay phổ phát xạ đẹp vì thế chưa đủ để kết luận tín hiệu đến từ hạt; cần biết mẫu đã được tinh sạch thế nào. Bài “Huỳnh quang CQDs đến từ đâu? Lõi carbon, trạng thái bề mặt, phân tử phát quang và cách tách phân đoạn” bàn thêm về câu hỏi này.",
       "## Bản đồ kích thích–phát xạ (EEM) là gì và khi nào cần?",
       "Bản đồ kích thích–phát xạ (excitation–emission matrix, EEM) là tập hợp nhiều phổ phát xạ đo ở một dãy bước sóng kích thích, trình bày dạng bản đồ đường đồng mức. Từ một EEM có thể cắt ra phổ phát xạ ở bất kỳ bước sóng kích thích nào trong dãy, hoặc phổ kích thích ở bất kỳ bước sóng phát nào. Với vật liệu có phát xạ phụ thuộc kích thích như nhiều carbon dots, EEM cho thấy đỉnh dịch chuyển ra sao và mẫu có mấy vùng phát sáng tách biệt.",
       "EEM hữu ích khi chọn cặp bước sóng cho thiết bị đích như đèn LED, bộ lọc hay cảm biến; khi so hai lô hoặc hai nhà cung cấp; và khi nghi mẫu có nhiều thành phần phát quang. Nếu bạn chỉ kiểm tra lô theo một điều kiện đo đã thống nhất, một phổ phát xạ ở bước sóng kích thích quy định thường là đủ.",
-      "EEM có những vùng nhiễu dễ nhầm với tín hiệu. Tán xạ Rayleigh nằm dọc đường chéo nơi bước sóng phát bằng bước sóng kích thích, kèm tán xạ bậc hai ở bước sóng gấp đôi. Với mẫu trong nước, đỉnh Raman của nước tạo một dải chạy song song với đường chéo và dịch theo bước sóng kích thích. Lawaetz và Stedmon (2009) dùng chính diện tích đỉnh Raman của nước để chuẩn hóa cường độ, đưa dữ liệu của ba máy khác nhau về một thang chung gọi là đơn vị Raman. Đo nền nước hoặc dung môi trong cùng cuvet rồi trừ đi là bước tối thiểu; bài “Chọn mẫu trắng khi đo huỳnh quang CQDs” và “Nhận ra vệt tán xạ trong phổ CQDs” hướng dẫn chi tiết.",
+      "EEM có những vùng nhiễu dễ nhầm với tín hiệu. Tán xạ Rayleigh nằm dọc đường chéo nơi bước sóng phát bằng bước sóng kích thích, kèm tán xạ bậc hai ở bước sóng gấp đôi. Với mẫu trong nước, đỉnh Raman của nước tạo một dải chạy song song với đường chéo và dịch theo bước sóng kích thích. Lawaetz và Stedmon (2009) dùng chính diện tích đỉnh Raman của nước để chuẩn hóa cường độ, đưa dữ liệu của ba máy khác nhau về một thang chung gọi là đơn vị Raman. Đo nền nước hoặc dung môi trong cùng cuvet rồi trừ đi là bước tối thiểu; bài “Chọn mẫu trắng khi đo huỳnh quang CQDs: trừ nền, tán xạ Rayleigh và đỉnh Raman của nước” hướng dẫn chi tiết.",
       "## Nồng độ và hiệu ứng lọc trong",
       "Khi mẫu đặc, chính mẫu hấp thụ bớt ánh sáng kích thích trước khi tới vùng quan sát và hấp thụ lại một phần ánh sáng phát ra. Hiệu ứng lọc trong này làm méo cả phổ kích thích lẫn phổ phát xạ, rõ nhất ở vùng mẫu hấp thụ mạnh. Brouwer (2011) khuyến nghị giữ độ hấp thụ dưới 0,1 khi đo hiệu suất lượng tử để tránh hiệu ứng này. Xiong và cộng sự (2026) nêu cách hiệu chỉnh cường độ bằng phương trình dựa trên độ hấp thụ và gợi ý hình học đo mặt trước (front-face) cho hệ hấp thụ mạnh.",
       "Với dung dịch gốc như HiDots™ ≥ 1.000 ppm, hãy pha loãng trước khi quét phổ, đo UV-Vis của chính dung dịch đã pha và ghi độ hấp thụ tại bước sóng kích thích. Nếu đỉnh phát xạ dịch đi khi chỉ thay đổi nồng độ, hãy nghĩ tới hiệu ứng lọc trong trước khi kết luận vật liệu đã thay đổi. Bài “Hiệu ứng lọc trong (inner filter) khi đo huỳnh quang CQDs: nhận biết, pha loãng và hiệu chỉnh” trình bày cách kiểm tra.",
@@ -1644,11 +1644,11 @@
       "## Why does carbon dot emission depend on excitation wavelength?",
       "Liu et al. (2020) summarise that most carbon dots, whether CPDs, CQDs or GQDs, show excitation-dependent emission: the fluorescence peak commonly shifts to longer wavelengths as the excitation wavelength increases. The authors attribute this behaviour and the broad emission band to multiple emissive centres and a wide distribution of energy levels. There are exceptions; the same review cites CQDs with excitation-independent emission and a full width at half maximum of about 30 nm.",
       "Xiong et al. (2026) group the emission mechanisms into carbon-core states, surface states, molecular states and crosslink-enhanced emission, and note that these often coexist in one system. In their review, excitation-dependent emission is often associated with surface states, excitation-independent emission suggests molecular fluorophores, and solvent sensitivity points to molecular-state contributions.",
-      "This matters in practice. Essner et al. (2018) showed that in carbon dot syntheses from citric acid, molecular fluorophores formed alongside the dots can contribute the majority of the emission unless they are removed by dialysis or ultrafiltration. A clean-looking excitation or emission spectrum is therefore not proof that the signal comes from particles; you need to know how the sample was purified. “Where can fluorescence in a carbon dot sample come from?” discusses this further.",
+      "This matters in practice. Essner et al. (2018) showed that in carbon dot syntheses from citric acid, molecular fluorophores formed alongside the dots can contribute the majority of the emission unless they are removed by dialysis or ultrafiltration. A clean-looking excitation or emission spectrum is therefore not proof that the signal comes from particles; you need to know how the sample was purified. “Where does carbon dot fluorescence come from? Core, surface states, molecular fluorophores and fractionation” discusses this further.",
       "## What is an excitation–emission matrix (EEM) and when do you need one?",
       "An excitation–emission matrix is a set of emission spectra recorded across a range of excitation wavelengths and shown as a contour map. From one EEM you can extract the emission spectrum at any excitation wavelength in the range, or the excitation spectrum at any emission wavelength. For materials with excitation-dependent emission, as many carbon dots are, an EEM shows how the peak moves and how many separate emissive regions the sample has.",
       "An EEM is useful when choosing wavelength pairs for a target device such as an LED, filter set or sensor; when comparing two lots or two suppliers; and when you suspect more than one emitting component. If you only check lots under one agreed condition, a single emission spectrum at the specified excitation wavelength is usually enough. When you take a slice of an EEM to compare with another report, cut it at the excitation coordinate that report used.",
-      "EEMs contain features that are easily mistaken for signal. Rayleigh scatter runs along the diagonal where emission equals excitation wavelength, with second-order scatter at twice the excitation wavelength. In water, the Raman band of water forms a stripe parallel to the diagonal that moves with the excitation wavelength. Lawaetz and Stedmon (2009) used the integrated area of the water Raman peak to calibrate intensity, bringing data from three instruments onto a common scale of Raman units. Measuring water or solvent in the same cuvette and subtracting it is the minimum step; “Choosing a blank for carbon dot fluorescence” and “Recognizing scattering features in carbon dot spectra” give details.",
+      "EEMs contain features that are easily mistaken for signal. Rayleigh scatter runs along the diagonal where emission equals excitation wavelength, with second-order scatter at twice the excitation wavelength. In water, the Raman band of water forms a stripe parallel to the diagonal that moves with the excitation wavelength. Lawaetz and Stedmon (2009) used the integrated area of the water Raman peak to calibrate intensity, bringing data from three instruments onto a common scale of Raman units. Measuring water or solvent in the same cuvette and subtracting it is the minimum step; “Choosing a blank for carbon dot fluorescence: background subtraction, Rayleigh scatter and the water Raman peak” gives details.",
       "## Concentration and inner-filter effects",
       "In a concentrated sample, the sample itself absorbs part of the excitation light before it reaches the observed volume and reabsorbs part of the emitted light. This inner-filter effect distorts both excitation and emission spectra, most strongly where the sample absorbs strongly. Brouwer (2011) recommends keeping absorbance below 0.1 in quantum yield measurements to avoid it. Xiong et al. (2026) describe absorbance-based correction equations for intensity and suggest front-face geometry for strongly absorbing systems.",
       "With a stock dispersion such as HiDots™ ≥ 1,000 ppm, dilute before scanning, record the UV-Vis spectrum of the diluted solution itself, and note the absorbance at the excitation wavelength. If the emission peak moves when only the concentration changes, consider inner-filter effects before concluding that the material has changed. “Inner filter effect in carbon dot fluorescence: how to spot it, dilute and correct” explains how to check.",
@@ -1706,13 +1706,13 @@
       "Brouwer xếp quinine, fluorescein và rhodamine 6G vào nhóm chất chuẩn được xác lập tốt nhất, với QY được biết trong khoảng ±4 % hoặc tốt hơn khi điều kiện được xác định rõ. Với quinine sulfate, giá trị phụ thuộc dung dịch: 0,546 trong H₂SO₄ 0,5 M ở 25 °C và 0,60 trong HClO₄ 0,1 M; cần tránh ion clorua. Trong bảng tổng hợp của Brouwer, các phép đo quinine có ghi bước sóng kích thích đều dùng vùng UV, từ 347,5 đến 366 nm. Resch-Genger và Rurack lưu ý quinine sulfate có những đặc điểm phức tạp, như vị trí dải phát xạ phụ thuộc bước sóng kích thích, và khuyên chọn chất chuẩn hấp thụ và phát xạ trong vùng phổ gần với mẫu. Khi dùng quinine sulfate làm chuẩn cho CQDs, hãy ghi rõ dung dịch axit, giá trị QY tham chiếu và nguồn của giá trị đó.",
       "## Đo tuyệt đối bằng quả cầu tích phân",
       "Phương pháp tuyệt đối không cần chất chuẩn: số photon hấp thụ và số photon phát ra được xác định trực tiếp bằng hệ quả cầu tích phân độc lập đã hiệu chuẩn (Würth và cộng sự, 2013). Kỹ thuật quả cầu tích phân đo được cả mẫu tán xạ. Trong khi đó, báo cáo IUPAC của Resch-Genger và Rurack (2013) tập trung vào phép đo tương đối cho dung dịch loãng, trong suốt trong cuvet với hình học 0°/90°, và để dung dịch tán xạ, mẫu rắn và màng cho các tài liệu khác. Brouwer lưu ý dùng quả cầu tích phân đúng cách đòi hỏi rất nhiều cẩn thận.",
-      "Về độ chính xác, Würth và cộng sự cho biết với quy trình và chất chuẩn của họ có thể đạt độ không đảm bảo 5 – 10 % trong khoảng 2 giờ; Resch-Genger và Rurack nêu mức ±(5 – 10) % cho QY từ trung bình đến cao khi đo đúng cách. Vì vậy chênh lệch vài điểm phần trăm giữa hai báo cáo QY chưa chắc là khác biệt thật giữa hai mẫu. Nếu dung dịch carbon dots tán xạ ánh sáng, nó nằm ngoài phạm vi quy trình đo tương đối mà báo cáo này mô tả; bài “Nhận ra vệt tán xạ trong phổ CQDs” giúp nhận diện vấn đề này.",
+      "Về độ chính xác, Würth và cộng sự cho biết với quy trình và chất chuẩn của họ có thể đạt độ không đảm bảo 5 – 10 % trong khoảng 2 giờ; Resch-Genger và Rurack nêu mức ±(5 – 10) % cho QY từ trung bình đến cao khi đo đúng cách. Vì vậy chênh lệch vài điểm phần trăm giữa hai báo cáo QY chưa chắc là khác biệt thật giữa hai mẫu. Nếu dung dịch carbon dots tán xạ ánh sáng, nó nằm ngoài phạm vi quy trình đo tương đối mà báo cáo này mô tả; bài “Chọn mẫu trắng khi đo huỳnh quang CQDs: trừ nền, tán xạ Rayleigh và đỉnh Raman của nước” giúp nhận diện vấn đề này.",
       "## Vì sao QY của carbon dots chênh lệch nhiều giữa các báo cáo?",
       "QY công bố cho carbon dots trải rộng. Carbon dots thụ động hóa bề mặt năm 2006 có QY khoảng 10 %; năm 2013, carbon dots dạng giống polymer tổng hợp thủy nhiệt từ axit citric và ethylenediamine đạt khoảng 80 %; QY 99 % đã được báo cáo cho CPDs trong dung dịch (Liu và cộng sự, 2020). Nhìn chung, carbon dots tạo theo hướng “từ trên xuống” có QY thấp hơn hướng “từ dưới lên”.",
       "Ít nhất ba yếu tố khiến các con số này khó so trực tiếp. Thứ nhất, phát xạ của nhiều carbon dots phụ thuộc bước sóng kích thích, nên một giá trị QY chỉ đúng với bước sóng kích thích đã dùng. Thứ hai, Essner và cộng sự (2018) cho thấy chất phát quang phân tử sinh ra khi tổng hợp từ axit citric có thể đóng góp phần lớn tín hiệu nếu không được loại bỏ; khi đó QY phản ánh cả sản phẩm phụ chứ không chỉ hạt carbon. Thứ ba, carbon dots là hệ không đồng nhất gồm nhiều loại phát xạ, và quy trình tinh sạch cùng xử lý sau tổng hợp ảnh hưởng đến cơ chế phát quang chiếm ưu thế (Xiong và cộng sự, 2026).",
       "## Cần ghi gì khi báo cáo hoặc so sánh QY?",
       "Resch-Genger và Rurack (2013) đề nghị một giá trị QY phải đi kèm độ không đảm bảo; thông tin mẫu (độ tinh khiết, cách tinh sạch hoặc nhà cung cấp và lô, dung môi); thông tin chất chuẩn (nhà cung cấp, lô, độ tinh khiết, giá trị tham chiếu và nguồn của giá trị đó); thiết bị và cách hiệu chuẩn; điều kiện đo gồm bước sóng kích thích, nhiệt độ, việc dùng kính phân cực, sự có mặt của oxy và cách khử khí.",
-      "Với CQDs, nên ghi thêm độ hấp thụ của mẫu và chuẩn tại bước sóng kích thích, độ pha loãng, vùng phổ được lấy tích phân và cách trừ mẫu trắng. Khi hai báo cáo dùng phương pháp, chất chuẩn hoặc bước sóng kích thích khác nhau, đừng xếp hạng vật liệu chỉ bằng con số QY; hãy đo lại cả hai mẫu trong cùng một lần chạy. Bài “Chọn mẫu trắng khi đo huỳnh quang CQDs” hướng dẫn chọn nền để trừ.",
+      "Với CQDs, nên ghi thêm độ hấp thụ của mẫu và chuẩn tại bước sóng kích thích, độ pha loãng, vùng phổ được lấy tích phân và cách trừ mẫu trắng. Khi hai báo cáo dùng phương pháp, chất chuẩn hoặc bước sóng kích thích khác nhau, đừng xếp hạng vật liệu chỉ bằng con số QY; hãy đo lại cả hai mẫu trong cùng một lần chạy. Bài “Chọn mẫu trắng khi đo huỳnh quang CQDs: trừ nền, tán xạ Rayleigh và đỉnh Raman của nước” hướng dẫn chọn nền để trừ.",
       "## Đọc chỉ tiêu QY ≥ 10 % trên CoA HiDots™",
       "Tiêu chuẩn cơ sở của HiDots™ Carbon Quantum Dots yêu cầu QY ≥ 10 %, đo theo phương pháp so sánh với quinine sulfate, cùng đỉnh phát xạ 430 – 470 nm. Khi nhận CoA, hãy đối chiếu kết quả của lô với khoảng yêu cầu, và nếu cần so với dữ liệu của bạn, hỏi thêm bước sóng kích thích, dung dịch chất chuẩn và độ hấp thụ đã dùng. Con số này mô tả dung dịch gốc trong điều kiện đo của phòng thử nghiệm. Khi phối vào polymer, mực in hay dung dịch có muối, tín hiệu có thể thay đổi do các quá trình dập tắt như dập tắt động, dập tắt tĩnh, FRET hay truyền điện tử cảm ứng quang mà Xiong và cộng sự (2026) đã tổng hợp, nên cần đo lại trong đúng nền đó.",
       "Nếu một nhà cung cấp khác công bố QY cao hơn, hãy kiểm tra phương pháp (tương đối hay tuyệt đối), chất chuẩn, bước sóng kích thích và mức tinh sạch trước khi kết luận. Bài “Mua carbon quantum dots HiDots™ làm nguyên liệu R&D: cần kiểm tra gì?” liệt kê các câu hỏi khác nên gửi kèm yêu cầu mẫu."
@@ -1767,13 +1767,13 @@
       "Brouwer names quinine, fluorescein and rhodamine 6G as the best-established standards, with QY values known to within ±4 % or better under well-defined conditions. For quinine sulfate the value depends on the solution: 0.546 in 0.5 M H₂SO₄ at 25 °C and 0.60 in 0.1 M HClO₄, and chloride ions should be avoided. In Brouwer's compilation, the quinine measurements that state an excitation wavelength all used UV excitation between 347.5 and 366 nm. Resch-Genger and Rurack point out problematic features of quinine sulfate, such as an emission band position that depends on excitation wavelength, and recommend a standard that absorbs and emits in spectral regions similar to the sample. When quinine sulfate is used for CQDs, state the acid solution, the reference QY value and its source.",
       "## Absolute measurement with an integrating sphere",
       "The absolute method needs no reference standard: the numbers of absorbed and emitted photons are determined directly with a calibrated stand-alone integrating sphere setup (Würth et al., 2013). Integrating-sphere techniques can also handle scattering samples. By contrast, the IUPAC report by Resch-Genger and Rurack (2013) focuses on relative measurements of transparent, dilute solutions in conventional cuvettes with 0°/90° geometry and leaves scattering solutions, solids and films to other documents. Brouwer cautions that proper use of an integrating sphere requires considerable care.",
-      "On accuracy, Würth et al. report that with their protocols and standards, uncertainties of 5 – 10 % can be achieved within 2 hours, and Resch-Genger and Rurack give ±(5 – 10) % for moderate to high QY values when measurements are done properly. A difference of a few percentage points between two QY reports is therefore not necessarily a real difference between two samples. If a carbon dot dispersion scatters light, it falls outside the relative procedure described in that report; “Recognizing scattering features in carbon dot spectra” helps identify the problem.",
+      "On accuracy, Würth et al. report that with their protocols and standards, uncertainties of 5 – 10 % can be achieved within 2 hours, and Resch-Genger and Rurack give ±(5 – 10) % for moderate to high QY values when measurements are done properly. A difference of a few percentage points between two QY reports is therefore not necessarily a real difference between two samples. If a carbon dot dispersion scatters light, it falls outside the relative procedure described in that report; “Choosing a blank for carbon dot fluorescence: background subtraction, Rayleigh scatter and the water Raman peak” helps identify the problem.",
       "## Why do carbon dot QY values vary so much?",
       "Published QY values for carbon dots span a wide range. Surface-passivated carbon dots reported in 2006 had a QY of about 10 %; polymer-like carbon dots made hydrothermally from citric acid and ethylenediamine in 2013 reached about 80 %; and a QY of 99 % has been reported for CPDs in solution (Liu et al., 2020). Broadly, carbon dots made by top-down routes have lower QY than those from bottom-up routes.",
       "At least three factors make these figures hard to compare directly. First, the emission of many carbon dots depends on the excitation wavelength, so a QY value holds only for the excitation wavelength used. Second, Essner et al. (2018) showed that molecular fluorophores formed in citric-acid-based syntheses can contribute a majority of the emission if they are not removed, in which case the QY reflects by-products as well as carbon particles. Third, carbon dots are heterogeneous systems with several emissive species, and purification and post-treatment influence which emission mechanism dominates (Xiong et al., 2026).",
       "## What to record when reporting or comparing QY",
       "Resch-Genger and Rurack (2013) recommend that a QY value be reported with its uncertainty; sample details (purity, purification or supplier and batch, solvent); reference details (supplier, batch, purity, the reference value and its source); the instrument and its calibration; and the measurement conditions, including excitation wavelength, temperature, use of polarisers, presence of oxygen and the degassing method.",
-      "For CQDs, also record the absorbance of sample and standard at the excitation wavelength, the dilution, the integrated spectral range and how the blank was subtracted. When two reports use different methods, standards or excitation wavelengths, do not rank materials on the QY number alone; measure both samples in the same run. “Choosing a blank for carbon dot fluorescence” explains how to pick the background to subtract.",
+      "For CQDs, also record the absorbance of sample and standard at the excitation wavelength, the dilution, the integrated spectral range and how the blank was subtracted. When two reports use different methods, standards or excitation wavelengths, do not rank materials on the QY number alone; measure both samples in the same run. “Choosing a blank for carbon dot fluorescence: background subtraction, Rayleigh scatter and the water Raman peak” explains how to pick the background to subtract.",
       "## Reading the QY ≥ 10 % line on a HiDots™ CoA",
       "HIGEN's manufacturer standard for HiDots™ Carbon Quantum Dots requires a QY of at least 10 %, measured by the relative method against quinine sulfate, together with an emission peak at 430 – 470 nm. When you receive a CoA, check the lot result against the requirement and, if you need to compare it with your own data, ask for the excitation wavelength, the reference solution and the absorbances used. The figure describes the stock dispersion under the laboratory's measurement conditions. Once the material is mixed into a polymer, an ink or a salt-containing solution, the signal can change through quenching processes such as dynamic and static quenching, FRET or photoinduced electron transfer, reviewed by Xiong et al. (2026), so measure it again in that medium.",
       "If another supplier quotes a higher QY, check the method (relative or absolute), the reference standard, the excitation wavelength and the degree of purification before drawing conclusions. “Sourcing HiDots™ carbon quantum dots for R&D: what to check” lists further questions to send with a sample request."
@@ -1829,7 +1829,7 @@
       "Theo Brouwer (2011), phần ánh sáng được hấp thụ là f = 1 − 10^(−A), với A là độ hấp thụ. Khi A nhỏ, f gần như tỷ lệ với A; khi A lớn, quan hệ này bão hòa. Vì vậy chuẩn hóa cường độ theo độ hấp thụ chỉ đáng tin ở vùng độ hấp thụ thấp. Báo cáo IUPAC của Brouwer khuyên giữ độ hấp thụ dưới 0,1 khi đo QY, còn Sổ tay Molecular Probes ghi nhận quan hệ cường độ – nồng độ trở nên phi tuyến khi độ hấp thụ vượt khoảng 0,05 ở quang trình 1 cm.",
       "## Đo trong cùng điều kiện: những gì cần giữ cố định",
       "Cường độ huỳnh quang là đơn vị tùy ý của từng máy. Nó thay đổi theo độ rộng khe kích thích và phát xạ, điện áp hoặc độ nhạy đầu thu, thời gian tích phân, bước sóng kích thích, loại cuvet và vị trí cuvet. Sổ tay Molecular Probes nhấn mạnh định lượng huỳnh quang phụ thuộc thiết bị, nên chất chuẩn tham chiếu là cần thiết. Hai con số cường độ đo trên hai cấu hình khác nhau không so sánh trực tiếp được.",
-      "Cách làm gợi ý: đưa hai mẫu vào cùng một lần chạy, đo xen kẽ, cùng cuvet đã rửa hoặc hai cuvet cùng loại; dùng cùng bước sóng kích thích, cùng khe, cùng thời gian tích phân; trừ mẫu trắng; và so diện tích tích phân dưới phổ phát xạ chứ không chỉ chiều cao đỉnh, vì hai mẫu có thể có độ rộng hoặc vị trí đỉnh khác nhau. Lặp lại mỗi phép đo ít nhất ba lần để biết độ lặp lại trước khi kết luận về khác biệt nhỏ. Bài \"Chọn mẫu trắng khi đo huỳnh quang CQDs\" giải thích cách chọn nền để trừ.",
+      "Cách làm gợi ý: đưa hai mẫu vào cùng một lần chạy, đo xen kẽ, cùng cuvet đã rửa hoặc hai cuvet cùng loại; dùng cùng bước sóng kích thích, cùng khe, cùng thời gian tích phân; trừ mẫu trắng; và so diện tích tích phân dưới phổ phát xạ chứ không chỉ chiều cao đỉnh, vì hai mẫu có thể có độ rộng hoặc vị trí đỉnh khác nhau. Lặp lại mỗi phép đo ít nhất ba lần để biết độ lặp lại trước khi kết luận về khác biệt nhỏ. Bài \"Chọn mẫu trắng khi đo huỳnh quang CQDs: trừ nền, tán xạ Rayleigh và đỉnh Raman của nước\" giải thích cách chọn nền để trừ.",
       "Nhiều CQDs có phát xạ phụ thuộc bước sóng kích thích, nên mẫu A sáng hơn ở 360 nm có thể không sáng hơn ở 400 nm. Nếu ứng dụng dùng một nguồn sáng cụ thể, như đèn LED UV, hãy so ở bước sóng gần với nguồn đó. Bài \"Phổ kích thích và phổ phát xạ của CQDs khác nhau thế nào? Cách đọc và khi nào dùng EEM\" giúp chọn bước sóng.",
       "## So sánh giữa hai máy hoặc hai phòng thí nghiệm",
       "Khi không thể đo cùng máy, cần một thang chung. Lawaetz và Stedmon (2009) đề xuất dùng diện tích đỉnh tán xạ Raman của nước làm chuẩn để quy cường độ huỳnh quang về đơn vị Raman, giúp so dữ liệu giữa các máy và theo thời gian. Một cách khác là gửi kèm một mẫu tham chiếu chung, ví dụ một chất chuẩn huỳnh quang đã biết, để hai bên đo cùng với mẫu CQDs và báo cáo tỷ số. Ngay cả khi đã chuẩn hóa, sai khác vài phần trăm có thể nằm trong độ không đảm bảo đo: Würth và cộng sự (2013) cho biết phép đo QY làm đúng quy trình đạt độ không đảm bảo khoảng 5 – 10 %.",
@@ -1884,7 +1884,7 @@
       "According to Brouwer (2011), the fraction of light absorbed is f = 1 − 10^(−A), where A is absorbance. At low A, f is roughly proportional to A; at high A the relationship saturates. Normalising intensity by absorbance is therefore reliable only at low absorbance. Brouwer's IUPAC report advises keeping absorbance below 0.1 for QY measurements, and the Molecular Probes Handbook notes that the intensity–concentration relationship becomes nonlinear above an absorbance of about 0.05 in a 1 cm pathlength.",
       "## Measuring under matched conditions: what to hold constant",
       "Fluorescence intensity is in arbitrary, instrument-specific units. It varies with excitation and emission slit widths, detector voltage or gain, integration time, excitation wavelength, cuvette type and cuvette position. The Molecular Probes Handbook stresses that fluorescence quantitation depends on the instrument, which is why reference standards are essential. Two intensity values recorded on two different configurations cannot be compared directly.",
-      "A suggested approach: measure both samples in the same run, alternating between them, in the same cleaned cuvette or two cuvettes of the same type; use the same excitation wavelength, slits and integration time; subtract the blank; and compare the integrated area under the emission spectrum rather than peak height alone, since the two samples may differ in peak width or position. Repeat each measurement at least three times to know your repeatability before drawing conclusions about small differences. “Choosing a blank for carbon dot fluorescence” explains how to choose the background to subtract.",
+      "A suggested approach: measure both samples in the same run, alternating between them, in the same cleaned cuvette or two cuvettes of the same type; use the same excitation wavelength, slits and integration time; subtract the blank; and compare the integrated area under the emission spectrum rather than peak height alone, since the two samples may differ in peak width or position. Repeat each measurement at least three times to know your repeatability before drawing conclusions about small differences. “Choosing a blank for carbon dot fluorescence: background subtraction, Rayleigh scatter and the water Raman peak” explains how to choose the background to subtract.",
       "Many CQDs show excitation-dependent emission, so a sample that is brighter at 360 nm may not be brighter at 400 nm. If your application uses a particular light source, such as a UV LED, compare at a wavelength close to that source. “Excitation vs emission spectra of carbon dots: how to read them and when to use an EEM” helps with wavelength selection.",
       "## Comparing across two instruments or laboratories",
       "When the same instrument cannot be used, a common scale is needed. Lawaetz and Stedmon (2009) proposed using the area of the water Raman scatter peak to calibrate fluorescence intensity into Raman units, making data comparable across instruments and over time. Another approach is to ship a shared reference sample, such as a known fluorescence standard, so that both parties measure it alongside the CQDs and report the ratio. Even after normalisation, differences of a few percent may lie within measurement uncertainty: Würth et al. (2013) report that properly performed QY measurements achieve uncertainties of about 5 – 10 %.",
@@ -1939,13 +1939,13 @@
       "Dấu hiệu nghi ngờ hiệu ứng lọc trong gồm: cường độ tăng chậm dần rồi đi ngang khi tăng nồng độ; hình dạng phổ phát xạ thay đổi theo nồng độ, đặc biệt phần sóng ngắn bị cắt; và kết quả thay đổi khi đổi sang cuvet có quang trình ngắn hơn. Một cường độ giảm chưa đủ để kết luận có cơ chế dập tắt huỳnh quang. Xiong và cộng sự (2026) tổng quan các cơ chế dập tắt thật sự của carbon dots như dập tắt động, dập tắt tĩnh, FRET và truyền điện tử cảm ứng quang; cần loại trừ hiệu ứng lọc trong trước khi gán thay đổi tín hiệu cho các cơ chế này. Bài \"Đọc đồ thị Stern–Volmer khi nghiên cứu CQDs\" bàn tiếp về điểm này.",
       "## Kiểm tra độ tuyến tính bằng dãy pha loãng",
       "Một dãy pha loãng là cách trực tiếp nhất để biết vùng nồng độ nào dùng được. Hướng dẫn ICH Q2(R2) về thẩm định quy trình phân tích khuyến nghị đánh giá đáp ứng tuyến tính bằng tối thiểu năm mức nồng độ phân bố hợp lý trên khoảng làm việc, và cho rằng phân tích độ lệch của điểm thực nghiệm so với đường hồi quy giúp đánh giá tuyến tính. Hướng dẫn này cũng chấp nhận đáp ứng phi tuyến nếu có mô hình mô tả phù hợp. Dù viết cho dược phẩm, các nguyên tắc này hữu ích khi xây dựng quy trình đo CQDs nội bộ.",
-      "Cách làm gợi ý: pha ít nhất năm mức, đo độ hấp thụ của từng mức tại bước sóng kích thích, đo huỳnh quang với cùng khe, cùng bước sóng và cùng cuvet, trừ mẫu trắng, rồi vẽ cường độ theo nồng độ và theo độ hấp thụ. Xem đồ thị phần dư thay vì chỉ nhìn hệ số R²: phần dư âm dần ở đầu nồng độ cao là dấu hiệu điển hình của hiệu ứng lọc trong. Chỉ báo khả năng định lượng trong vùng đã kiểm tra và ghi bước sóng, thiết bị kèm đường chuẩn khi chuyển quy trình cho người khác. Bài \"Chọn mẫu trắng khi đo huỳnh quang CQDs\" giải thích cách chọn nền để trừ.",
+      "Cách làm gợi ý: pha ít nhất năm mức, đo độ hấp thụ của từng mức tại bước sóng kích thích, đo huỳnh quang với cùng khe, cùng bước sóng và cùng cuvet, trừ mẫu trắng, rồi vẽ cường độ theo nồng độ và theo độ hấp thụ. Xem đồ thị phần dư thay vì chỉ nhìn hệ số R²: phần dư âm dần ở đầu nồng độ cao là dấu hiệu điển hình của hiệu ứng lọc trong. Chỉ báo khả năng định lượng trong vùng đã kiểm tra và ghi bước sóng, thiết bị kèm đường chuẩn khi chuyển quy trình cho người khác. Bài \"Chọn mẫu trắng khi đo huỳnh quang CQDs: trừ nền, tán xạ Rayleigh và đỉnh Raman của nước\" giải thích cách chọn nền để trừ.",
       "## Hiệu chỉnh khi không thể pha loãng",
       "Có trường hợp phải đo mẫu đặc, ví dụ khi CQDs đã nằm trong màng, mực hoặc nền công thức. Khi đó có ba hướng. Thứ nhất, dùng cuvet quang trình ngắn hoặc vi cuvet để giảm quãng đường ánh sáng đi qua mẫu; Fonin và cộng sự ghi nhận cuvet tiết diện 5 × 5 mm và cuvet đo mặt trước mở rộng vùng độ hấp thụ đo được. Thứ hai, dùng hệ số hiệu chỉnh dựa trên độ hấp thụ; nhóm tác giả này đề xuất xác định một lần hệ số hiệu chỉnh riêng cho từng máy bằng chất chuẩn đã biết hiệu suất lượng tử, rồi áp dụng cho mẫu, và nhấn mạnh rằng hiệu chỉnh luôn cần thực hiện với mẫu hấp thụ cao. Thứ ba, chuyển sang chỉ tiêu không phụ thuộc cường độ tuyệt đối, như vị trí đỉnh phát xạ hoặc tỷ số giữa hai bước sóng, khi mục đích chỉ là so sánh.",
       "Bất kể chọn cách nào, cần ghi lại phương pháp hiệu chỉnh và giữ dữ liệu thô để người đọc có thể truy từ phổ gốc tới số liệu báo cáo.",
       "## Đo CQDs trong nền có màu hoặc có huỳnh quang riêng",
       "Nền công thức có màu, đục hoặc tự phát huỳnh quang làm bài toán phức tạp hơn: nền vừa hấp thụ ánh sáng như một bộ lọc trong, vừa đóng góp tín hiệu riêng. Trước tiên, đo phổ hấp thụ và phổ huỳnh quang của nền có cùng thành phần nhưng không chứa CQDs. So vùng kích thích và vùng thu tín hiệu của CQDs với phổ nền để chọn cửa sổ đo ít chồng lấp nhất. Nếu nền hấp thụ mạnh ở bước sóng kích thích, cường độ đo được sẽ thấp hơn so với cùng lượng CQDs trong nước, dù bản thân chấm carbon không thay đổi.",
-      "Khi trừ nền không giải quyết được tán xạ hay chồng lấp phổ, hãy cân nhắc chọn bước sóng kích thích khác, pha loãng nền, hoặc tách CQDs ra trước khi đo. Bài \"Nhận ra vệt tán xạ trong phổ CQDs\" giúp phân biệt đỉnh tán xạ với phát xạ thật. Trường hợp CQDs được thử trong sản phẩm nông nghiệp, mỹ phẩm hay vật liệu tiếp xúc người dùng, kết quả đo quang chỉ phục vụ R&D; thành phẩm vẫn phải đăng ký hoặc công bố theo quy định chuyên ngành.",
+      "Khi trừ nền không giải quyết được tán xạ hay chồng lấp phổ, hãy cân nhắc chọn bước sóng kích thích khác, pha loãng nền, hoặc tách CQDs ra trước khi đo. Bài \"Chọn mẫu trắng khi đo huỳnh quang CQDs: trừ nền, tán xạ Rayleigh và đỉnh Raman của nước\" giúp phân biệt đỉnh tán xạ với phát xạ thật. Trường hợp CQDs được thử trong sản phẩm nông nghiệp, mỹ phẩm hay vật liệu tiếp xúc người dùng, kết quả đo quang chỉ phục vụ R&D; thành phẩm vẫn phải đăng ký hoặc công bố theo quy định chuyên ngành.",
       "## Ghi gì trong báo cáo để kết quả so sánh được",
       "Một báo cáo huỳnh quang CQDs nên kèm: hệ số pha loãng và nồng độ cuối; độ hấp thụ tại bước sóng kích thích và trong dải phát xạ; quang trình và loại cuvet; bước sóng kích thích, độ rộng khe và thời gian tích phân; mẫu trắng đã trừ; và nếu có, cách hiệu chỉnh hiệu ứng lọc trong. Với những thông tin này, bên mua và nhà cung cấp có thể đối chiếu số liệu thay vì tranh luận về hai con số cường độ đo trong hai điều kiện khác nhau.",
       "Hiệu ứng lọc trong cũng ảnh hưởng trực tiếp tới phép đo hiệu suất lượng tử. Bài \"Hiệu suất lượng tử huỳnh quang (QY) của CQDs là gì và đo thế nào?\" giải thích vì sao phép đo tương đối giữ độ hấp thụ thấp và bằng nhau giữa mẫu và chất chuẩn, còn bài \"So sánh độ sáng CQDs: hấp thụ, hiệu suất lượng tử và điều kiện đo\" trình bày cách so hai mẫu mà không bị hiệu ứng này đánh lừa."
@@ -1997,13 +1997,13 @@
       "Signs that suggest an inner filter effect include intensity that rises ever more slowly and then levels off as concentration increases; an emission spectrum whose shape changes with concentration, especially a clipped short-wavelength side; and results that change when you switch to a shorter-pathlength cuvette. A drop in intensity is not, by itself, evidence of a quenching mechanism. Xiong et al. (2026) review genuine quenching mechanisms of carbon dots, including dynamic and static quenching, FRET and photoinduced electron transfer; inner filter effects need to be ruled out before signal changes are attributed to them. “Reading a Stern–Volmer plot in a carbon dot experiment” takes this point further.",
       "## Testing linearity with a dilution series",
       "A dilution series is the most direct way to find which concentration range is usable. The ICH Q2(R2) guideline on validation of analytical procedures recommends evaluating linear response with a minimum of five concentrations appropriately distributed across the range, and notes that analysing the deviation of data points from the regression line helps evaluate linearity. It also accepts non-linear responses when a suitable model describes them. Although written for pharmaceuticals, these principles are useful when setting up an in-house CQD method.",
-      "A suggested approach: prepare at least five levels, measure the absorbance of each at the excitation wavelength, record fluorescence with the same slits, wavelengths and cuvette, subtract the blank, and plot intensity against both concentration and absorbance. Look at the residual plot rather than R² alone: residuals turning increasingly negative at the high end are a typical sign of an inner filter effect. Report quantitative capability only within the range you actually tested, and keep the wavelengths and instrument with the calibration curve when you hand the method to someone else. “Choosing a blank for carbon dot fluorescence” explains how to choose the background to subtract.",
+      "A suggested approach: prepare at least five levels, measure the absorbance of each at the excitation wavelength, record fluorescence with the same slits, wavelengths and cuvette, subtract the blank, and plot intensity against both concentration and absorbance. Look at the residual plot rather than R² alone: residuals turning increasingly negative at the high end are a typical sign of an inner filter effect. Report quantitative capability only within the range you actually tested, and keep the wavelengths and instrument with the calibration curve when you hand the method to someone else. “Choosing a blank for carbon dot fluorescence: background subtraction, Rayleigh scatter and the water Raman peak” explains how to choose the background to subtract.",
       "## Correcting when you cannot dilute",
       "Sometimes a concentrated sample has to be measured, for example when CQDs are already in a film, an ink or a formulation. There are three routes. First, use a short-pathlength cuvette or microcell to shorten the light path through the sample; Fonin et al. note that 5 × 5 mm cells and front-face cells extend the measurable absorbance range. Second, apply an absorbance-based correction factor; these authors propose determining an instrument-specific correction once with a standard of known quantum yield and then applying it to samples, and they stress that correction should always be performed for highly absorbing samples. Third, switch to a readout that does not depend on absolute intensity, such as emission peak position or the ratio of two wavelengths, when the goal is only comparison.",
       "Whichever route you take, record the correction method and keep the raw data so that a reader can trace reported figures back to the original spectra.",
       "## Measuring CQDs in a coloured or fluorescent matrix",
       "A coloured, turbid or self-fluorescent formulation makes the problem harder: the matrix acts as an inner filter and contributes its own signal. First measure the absorption and fluorescence spectra of a matrix of the same composition without CQDs. Compare the CQD excitation and detection windows with the matrix spectra and choose the window with least overlap. If the matrix absorbs strongly at the excitation wavelength, the measured intensity will be lower than for the same amount of CQDs in water, even though the carbon dots themselves have not changed.",
-      "When background subtraction cannot deal with scattering or spectral overlap, consider another excitation wavelength, diluting the matrix, or separating the CQDs before measurement. “Recognizing scattering features in carbon dot spectra” helps tell scattering peaks from real emission. Where CQDs are trialled in agricultural products, cosmetics or materials in contact with users, optical measurements serve R&D only; the finished product still has to be registered or notified under the applicable sector regulations.",
+      "When background subtraction cannot deal with scattering or spectral overlap, consider another excitation wavelength, diluting the matrix, or separating the CQDs before measurement. “Choosing a blank for carbon dot fluorescence: background subtraction, Rayleigh scatter and the water Raman peak” helps tell scattering peaks from real emission. Where CQDs are trialled in agricultural products, cosmetics or materials in contact with users, optical measurements serve R&D only; the finished product still has to be registered or notified under the applicable sector regulations.",
       "## What to record so results can be compared",
       "A CQD fluorescence report should include the dilution factor and final concentration; absorbance at the excitation wavelength and across the emission band; pathlength and cuvette type; excitation wavelength, slit widths and integration time; the blank subtracted; and, where used, the inner filter correction. With this information, buyer and supplier can reconcile data instead of debating two intensity values measured under different conditions.",
       "The inner filter effect also bears directly on quantum yield. “Carbon dot quantum yield (PLQY): what it means and how to measure it” explains why the relative method keeps sample and standard absorbance low and matched, and “Comparing carbon dot brightness: absorbance, quantum yield and matched conditions” describes how to compare two samples without being misled by this effect."
@@ -2042,23 +2042,53 @@
     "series": "cqd",
     "category": "research",
     "date": "2026-12-08",
-    "title": "Chọn mẫu trắng khi đo huỳnh quang CQDs",
-    "summary": "Nhận ra tín hiệu do nền, vật chứa hoặc quy trình chuẩn bị mẫu.",
+    "title": "Chọn mẫu trắng khi đo huỳnh quang CQDs: trừ nền, tán xạ Rayleigh và đỉnh Raman của nước",
+    "summary": "Mẫu trắng nào phù hợp khi đo huỳnh quang chấm lượng tử carbon, cách nhận ra tán xạ Rayleigh và đỉnh Raman của nước, và khi nào trừ nền không còn đủ.",
     "body": [
-      "Một mẫu trắng chỉ có nước có thể bỏ sót tín hiệu từ nền thực hoặc dụng cụ đo. Hãy chọn mẫu trắng tái hiện phần nền và chuẩn bị mẫu mà phép thử cần đánh giá, đồng thời giữ thông tin về cuvet.",
-      "Khi tín hiệu nền đáng kể, xem lại phổ trắng trước khi trừ. Lưu phổ gốc cùng phổ đã xử lý để có thể đối chiếu nếu cần thay đổi cách tính."
+      "Mẫu trắng khi đo huỳnh quang chấm lượng tử carbon (CQDs) là dung dịch có đúng nền, đúng cuvet và đúng quy trình chuẩn bị như mẫu thật, chỉ thiếu CQDs. Phổ của mẫu trắng chứa tán xạ Rayleigh ở bước sóng kích thích, đỉnh Raman của nước và huỳnh quang riêng của nền hay dụng cụ. Trừ phổ trắng đo cùng điều kiện giúp loại phần lớn tín hiệu không thuộc CQDs. Nước khử ion chỉ là mẫu trắng đúng khi mẫu cũng được pha trong nước khử ion; nếu mẫu nằm trong đệm, dịch chiết hay nền công thức, mẫu trắng phải là chính nền đó.",
+      "## Ba loại mẫu trắng và khi nào dùng",
+      "Mẫu trắng dung môi chỉ chứa dung môi pha mẫu, dùng để ghi tán xạ, đỉnh Raman và nền của cuvet, đủ cho phép đo CQDs pha trong nước. Mẫu trắng nền chứa toàn bộ thành phần của nền thực (muối, đệm, chất hoạt động bề mặt, dịch chiết thực vật…) trừ CQDs; cần thiết khi nền có màu hoặc có huỳnh quang riêng. Mẫu trắng quy trình đi qua đủ các bước chuẩn bị như mẫu thật, gồm pha loãng, lọc, ly tâm hay chiết, để phát hiện tín hiệu do màng lọc, ống nhựa hay hóa chất đưa vào.",
+      "Hướng dẫn ICH Q2(R2) về thẩm định quy trình phân tích yêu cầu chứng minh tính đặc hiệu hoặc chọn lọc, tức là phép đo không bị các thành phần khác như tạp chất hay nền mẫu cản trở. Dù viết cho dược phẩm, nguyên tắc này áp dụng tốt cho phép đo CQDs: nếu chưa đo mẫu trắng nền, chưa thể nói tín hiệu thuộc về CQDs. Với phép đo hiệu suất lượng tử, báo cáo kỹ thuật IUPAC của Brouwer (2011) đặt các yêu cầu về dung môi, nồng độ và hiệu chỉnh phổ; bài “Hiệu suất lượng tử huỳnh quang (QY) của CQDs là gì và đo thế nào?” trình bày chi tiết.",
+      "## Tán xạ Rayleigh và đỉnh Raman của nước",
+      "Tán xạ Rayleigh xuất hiện tại đúng bước sóng kích thích và thường mạnh hơn nhiều so với tín hiệu mẫu loãng. Trên nhiều máy dùng cách tử, tán xạ bậc hai còn hiện ở bước sóng gấp đôi bước sóng kích thích. Mẫu đục hoặc có hạt lớn làm tán xạ tăng, nên phổ trắng của nước trong không đại diện cho mẫu đục.",
+      "Đỉnh Raman của nước khác tán xạ Rayleigh: nó nằm cách bước sóng kích thích một khoảng năng lượng cố định do dao động O–H, khoảng 3.400 cm⁻¹. Murphy (2011) xác định ở bước sóng kích thích 350 nm, đỉnh Raman của nước nằm trong vùng phát xạ 382 – 418 nm, và độ rộng đỉnh tăng từ khoảng 30 nm ở kích thích 300 nm lên khoảng 40 nm ở kích thích 380 nm trên dòng máy được khảo sát. Tính theo cùng độ dịch chuyển, kích thích 380 nm đưa đỉnh Raman tới khoảng 436 nm và kích thích 400 nm tới khoảng 463 nm. Với HiDots™, đỉnh phát xạ theo tiêu chuẩn cơ sở là 430 – 470 nm, nên khi kích thích ở vùng gần 380 – 400 nm, đỉnh Raman có thể rơi ngay vào dải phát xạ của CQDs. Đây là lý do mẫu trắng và việc ghi rõ bước sóng kích thích quan trọng đến vậy.",
+      "Cách kiểm tra nhanh: đổi bước sóng kích thích 10 – 20 nm. Nếu một đỉnh dịch chuyển đúng theo, giữ khoảng cách năng lượng không đổi, đó nhiều khả năng là Raman hoặc tán xạ chứ không phải phát xạ. Phát xạ của CQDs có thể cũng dịch theo kích thích, nhưng hiếm khi theo đúng quy luật này; bài “Phổ kích thích và phổ phát xạ của CQDs khác nhau thế nào? Cách đọc và khi nào dùng EEM” giải thích cách đọc trên bản đồ kích thích – phát xạ.",
+      "## Trừ nền đúng cách và khi nào trừ nền không đủ",
+      "Đo mẫu trắng ngay trong cùng phiên, cùng cuvet hoặc cuvet cùng loại, cùng khe, cùng thời gian tích phân và cùng điện áp đầu thu, rồi trừ phổ trắng khỏi phổ mẫu. Xem phổ trắng trước khi trừ: nếu phổ trắng mạnh bất thường, có thể cuvet bẩn, nước nhiễm bẩn hoặc nền phát quang. Lưu cả phổ thô, phổ trắng và phổ đã trừ để người khác tính lại được khi đổi cách xử lý.",
+      "Trừ nền không đủ trong ba tình huống. Thứ nhất, nền hấp thụ mạnh ánh sáng kích thích hoặc phát xạ: khi đó nền vừa đóng góp tín hiệu vừa làm yếu tín hiệu CQDs, và phép trừ tuyến tính không bù được phần bị hấp thụ; bài “Hiệu ứng lọc trong (inner filter) khi đo huỳnh quang CQDs: nhận biết, pha loãng và hiệu chỉnh” trình bày cách xử lý. Thứ hai, mẫu đục tán xạ mạnh hơn mẫu trắng trong. Thứ ba, CQDs tương tác với thành phần nền làm phổ nền thay đổi. Trong các trường hợp này, chọn bước sóng kích thích khác, pha loãng hoặc tách CQDs khỏi nền trước khi đo.",
+      "Khi cắt bỏ vùng tán xạ khỏi phổ hay bản đồ EEM, ghi lại quy tắc cắt (ví dụ cắt bao nhiêu nm quanh đỉnh Rayleigh và Raman). Một phép cắt không ghi chép có thể làm mất tín hiệu thật hoặc khiến phổ trông sạch hơn thực tế.",
+      "## Dùng đỉnh Raman của nước để so sánh giữa các máy",
+      "Đỉnh Raman không chỉ là nhiễu. Lawaetz và Stedmon (2009) mô tả phương pháp hiệu chuẩn cường độ huỳnh quang chỉ dùng diện tích tích phân của đỉnh Raman nước; áp dụng cho ba máy khác nhau, họ loại được các hệ số cường độ phụ thuộc thiết bị và đưa kết quả về thang chung gọi là đơn vị Raman, không cần hóa chất nguy hại. Murphy và cộng sự (2010) so sánh liên phòng thí nghiệm với 20 phòng thí nghiệm tại Mỹ, châu Âu và Australia, ghi nhận các thiếu sót trong đảm bảo chất lượng dữ liệu, hệ số hiệu chỉnh phổ và cách xử lý mẫu đậm đặc quang học; dữ liệu được hiệu chỉnh theo một quy trình chuẩn chung ít biến động hơn so với khi mỗi phòng tự hiệu chỉnh.",
+      "Với bên mua và bên bán CQDs, điều này có nghĩa là đo kèm một phổ nước khử ion ở cùng cài đặt trong mỗi phiên đo, và ghi diện tích đỉnh Raman, giúp so cường độ giữa hai máy hoặc hai ngày đo. Không nên so cường độ huỳnh quang tuyệt đối giữa hai phòng thí nghiệm khi không có chuẩn hóa như vậy.",
+      "## Ghi gì vào hồ sơ đo",
+      "Một hồ sơ đo huỳnh quang CQDs đầy đủ nên có: loại mẫu trắng đã dùng và thành phần của nó; cuvet và quang trình; bước sóng kích thích, khe, thời gian tích phân; phổ trắng thô; phổ mẫu thô và phổ đã trừ; diện tích đỉnh Raman nếu dùng để chuẩn hóa; và quy tắc cắt vùng tán xạ. Bài “Lưu dữ liệu phổ CQDs: cần giữ gì để đối chiếu và chia sẻ được” liệt kê đầy đủ các trường dữ liệu cần giữ."
     ],
     "sources": [
       {
-        "title": "IUPAC — Standards for photoluminescence quantum yield in solution",
-        "url": "https://publications.iupac.org/pac/pdf/2011/pdf/8312x2213.pdf"
+        "title": "Lawaetz AJ, Stedmon CA (2009) — Fluorescence intensity calibration using the Raman scatter peak of water. Appl Spectrosc 63:936–940",
+        "url": "https://doi.org/10.1366/000370209788964548"
       },
       {
-        "title": "ICH Q2(R2) — Validation of analytical procedures",
-        "url": "https://ich.org/guidelines/q2/"
+        "title": "Murphy KR (2011) — A note on determining the extent of the water Raman peak in fluorescence spectroscopy. Appl Spectrosc 65:233–236",
+        "url": "https://doi.org/10.1366/10-06136"
+      },
+      {
+        "title": "Murphy KR et al. (2010) — Measurement of dissolved organic matter fluorescence in aquatic environments: an interlaboratory comparison. Environ Sci Technol 44:9405–9412",
+        "url": "https://doi.org/10.1021/es102362t"
+      },
+      {
+        "title": "Brouwer AM (2011) — Standards for photoluminescence quantum yield measurements in solution (IUPAC Technical Report). Pure Appl Chem 83:2213–2228",
+        "url": "https://doi.org/10.1351/PAC-REP-10-09-31"
+      },
+      {
+        "title": "ICH Q2(R2) — Validation of analytical procedures (EMA, Step 5)",
+        "url": "https://www.ema.europa.eu/en/documents/scientific-guideline/ich-q2r2-guideline-validation-analytical-procedures-step-5-revision-1_en.pdf"
       }
     ],
-    "status": "published"
+    "status": "published",
+    "description": "Mẫu trắng khi đo huỳnh quang CQDs phải tái hiện nền, cuvet và cách chuẩn bị mẫu. Cách nhận tán xạ Rayleigh, đỉnh Raman nước và trừ nền đúng.",
+    "relatedId": "hieu-ung-loc-trong-pho-huynh-quang-cqds",
+    "updated": "2026-12-09"
   },
   {
     "id": "blank-selection-carbon-dot-fluorescence",
@@ -2067,23 +2097,53 @@
     "series": "cqd",
     "category": "research",
     "date": "2026-12-08",
-    "title": "Choosing a blank for carbon dot fluorescence",
-    "summary": "Distinguish sample fluorescence from background introduced by the workflow.",
+    "title": "Choosing a blank for carbon dot fluorescence: background subtraction, Rayleigh scatter and the water Raman peak",
+    "summary": "Which blank fits a carbon quantum dot fluorescence measurement, how to recognise Rayleigh scatter and the water Raman peak, and when background subtraction is no longer enough.",
     "body": [
-      "A water-only blank may miss signal from the actual matrix or the measurement setup. Select a blank that represents the background introduced by the relevant preparation and measurement steps.",
-      "Inspect a strong blank before subtraction. Retain raw and processed traces so anyone reviewing the data can reconstruct the comparison."
+      "A blank for carbon quantum dot (CQD) fluorescence is a solution with the same matrix, the same cuvette and the same preparation steps as the real sample, minus the CQDs. Its spectrum contains Rayleigh scatter at the excitation wavelength, the water Raman peak and any fluorescence from the matrix or labware. Subtracting a blank recorded under identical conditions removes most of the signal that does not belong to the CQDs. Deionized water is the right blank only when the sample is also diluted in deionized water; if the sample sits in a buffer, an extract or a formulation, the blank has to be that matrix.",
+      "## Three kinds of blank and when to use each",
+      "A solvent blank contains only the dilution solvent and records scatter, the Raman peak and cuvette background; it is enough for CQDs diluted in water. A matrix blank contains every component of the real matrix (salts, buffer, surfactants, plant extract and so on) except the CQDs; it is essential when the matrix is coloured or fluorescent in its own right. A procedural blank goes through every preparation step the sample does, including dilution, filtration, centrifugation or extraction, to reveal signal introduced by filters, plastic tubes or reagents.",
+      "The ICH Q2(R2) guideline on validation of analytical procedures requires a demonstration of specificity or selectivity, meaning that the measurement is not disturbed by other components such as impurities or matrix. Although written for pharmaceuticals, the principle carries over well to CQD measurements: without a matrix blank you cannot claim the signal belongs to the CQDs. For quantum yield measurements, the IUPAC technical report by Brouwer (2011) sets requirements for solvent, concentration and spectral correction; “Carbon dot quantum yield (PLQY): what it means and how to measure it” covers them in detail.",
+      "## Rayleigh scatter and the water Raman peak",
+      "Rayleigh scatter appears exactly at the excitation wavelength and is usually much stronger than the signal from a dilute sample. On many grating instruments, second-order scatter also shows up at twice the excitation wavelength. Turbid samples or samples with large particles scatter more, so a clear-water blank does not represent a cloudy sample.",
+      "The water Raman peak is different from Rayleigh scatter: it sits a fixed energy away from the excitation wavelength because of the O–H stretching vibration, roughly 3,400 cm⁻¹. Murphy (2011) found that at 350 nm excitation the water Raman peak lies within 382 – 418 nm emission, and that peak width rose from about 30 nm at 300 nm excitation to about 40 nm at 380 nm excitation on the instrument line studied. Applying the same shift, 380 nm excitation moves the Raman peak to about 436 nm and 400 nm excitation to about 463 nm. For HiDots™, the manufacturer standard places the emission peak at 430 – 470 nm, so with excitation near 380 – 400 nm the Raman peak can land right inside the CQD emission band. That is why the blank, and a clearly recorded excitation wavelength, matter so much.",
+      "A quick test: shift the excitation by 10 – 20 nm. If a peak moves with it, keeping a constant energy gap, it is most likely Raman or scatter rather than emission. CQD emission can also shift with excitation, but rarely follows exactly this rule; “Excitation vs emission spectra of carbon dots: how to read them and when to use an EEM” explains how to read this on an excitation–emission map.",
+      "## Subtracting background properly, and when it is not enough",
+      "Record the blank in the same session, in the same cuvette or one of the same type, with the same slits, integration time and detector voltage, then subtract it from the sample spectrum. Inspect the blank before subtracting: an unusually strong blank can point to a dirty cuvette, contaminated water or a fluorescent matrix. Keep the raw spectrum, the blank and the subtracted spectrum so anyone can recalculate if the processing changes.",
+      "Subtraction is not enough in three situations. First, when the matrix strongly absorbs the excitation or emission light: it then both adds signal and weakens the CQD signal, and linear subtraction cannot restore what was absorbed; “Inner filter effect in carbon dot fluorescence: how to spot it, dilute and correct” covers this. Second, when a turbid sample scatters far more than a clear blank. Third, when the CQDs interact with matrix components and change the matrix spectrum. In these cases choose another excitation wavelength, dilute, or separate the CQDs from the matrix before measuring.",
+      "When masking scatter regions in a spectrum or EEM, document the masking rule (for example how many nm are removed around the Rayleigh and Raman peaks). An undocumented mask can remove real signal or make the data look cleaner than they are.",
+      "## Using the water Raman peak to compare instruments",
+      "The Raman peak is not only a nuisance. Lawaetz and Stedmon (2009) describe a fluorescence intensity calibration that uses only the integrated area of the water Raman peak; applied to three different instruments, it removed instrument-dependent intensity factors and put results on a common scale of Raman units, with no hazardous chemicals required. Murphy et al. (2010) ran an interlaboratory comparison across 20 laboratories in the US, Europe and Australia and found shortcomings in data quality assurance, spectral correction factors and the treatment of optically dense samples; data corrected under a common standard protocol were less variable than data corrected by each laboratory's own procedure.",
+      "For CQD buyers and suppliers, this means recording a deionized-water spectrum at the same settings in every session and noting the Raman peak area, which makes intensities comparable between two instruments or two days. Do not compare absolute fluorescence intensities between two laboratories without such a normalization.",
+      "## What to record in the measurement file",
+      "A complete CQD fluorescence record includes the blank type and its composition; cuvette and pathlength; excitation wavelength, slits and integration time; the raw blank spectrum; the raw and subtracted sample spectra; the Raman peak area if used for normalization; and the scatter-masking rule. “Saving carbon dot spectral data: what to keep so results can be compared and shared” lists the full set of data fields to keep."
     ],
     "sources": [
       {
-        "title": "IUPAC — Standards for photoluminescence quantum yield in solution",
-        "url": "https://publications.iupac.org/pac/pdf/2011/pdf/8312x2213.pdf"
+        "title": "Lawaetz AJ, Stedmon CA (2009) — Fluorescence intensity calibration using the Raman scatter peak of water. Appl Spectrosc 63:936–940",
+        "url": "https://doi.org/10.1366/000370209788964548"
       },
       {
-        "title": "ICH Q2(R2) — Validation of analytical procedures",
-        "url": "https://ich.org/guidelines/q2/"
+        "title": "Murphy KR (2011) — A note on determining the extent of the water Raman peak in fluorescence spectroscopy. Appl Spectrosc 65:233–236",
+        "url": "https://doi.org/10.1366/10-06136"
+      },
+      {
+        "title": "Murphy KR et al. (2010) — Measurement of dissolved organic matter fluorescence in aquatic environments: an interlaboratory comparison. Environ Sci Technol 44:9405–9412",
+        "url": "https://doi.org/10.1021/es102362t"
+      },
+      {
+        "title": "Brouwer AM (2011) — Standards for photoluminescence quantum yield measurements in solution (IUPAC Technical Report). Pure Appl Chem 83:2213–2228",
+        "url": "https://doi.org/10.1351/PAC-REP-10-09-31"
+      },
+      {
+        "title": "ICH Q2(R2) — Validation of analytical procedures (EMA, Step 5)",
+        "url": "https://www.ema.europa.eu/en/documents/scientific-guideline/ich-q2r2-guideline-validation-analytical-procedures-step-5-revision-1_en.pdf"
       }
     ],
-    "status": "published"
+    "status": "published",
+    "description": "A blank for carbon dot fluorescence must match matrix, cuvette and preparation. Spot Rayleigh scatter and the water Raman peak, and subtract it right.",
+    "relatedId": "inner-filter-effects-in-carbon-dot-fluorescence",
+    "updated": "2026-12-09"
   },
   {
     "id": "huynh-quang-cqds-va-phan-doan-phan-tu",
@@ -2092,19 +2152,57 @@
     "series": "cqd",
     "category": "research",
     "date": "2026-12-08",
-    "title": "Tín hiệu huỳnh quang CQDs có thể đến từ đâu?",
-    "summary": "Câu hỏi về phân đoạn mẫu khi giải thích nguồn gốc phát quang.",
+    "title": "Huỳnh quang CQDs đến từ đâu? Lõi carbon, trạng thái bề mặt, phân tử phát quang và cách tách phân đoạn",
+    "summary": "Ba nguồn phát quang thường được bàn tới trong mẫu chấm lượng tử carbon, vì sao phân tử phát quang tự do làm sai kết luận, và cách đọc dữ liệu thẩm tích, siêu lọc và sắc ký cột.",
     "body": [
-      "Nghiên cứu công bố thảo luận nhiều nguồn phát quang trong mẫu carbon dots, gồm lõi carbon, trạng thái bề mặt và những cấu tử phân tử. Một đỉnh phổ đơn lẻ không đủ để gán nguồn phát cho một thành phần.",
-      "Khi việc gán nguồn phát ảnh hưởng kết luận nghiên cứu, đối chiếu phép tách phân đoạn và dữ liệu đặc trưng độc lập. Yêu cầu mô tả mẫu nào đã thực sự được đo trong từng phổ."
+      "Huỳnh quang của một mẫu chấm lượng tử carbon (CQDs) thường không đến từ một nguồn duy nhất. Các tổng quan gần đây xếp nguồn phát quang thành ba nhóm chính: trạng thái lõi carbon (liên quan hiệu ứng giam giữ lượng tử), trạng thái bề mặt và các phân tử phát quang (molecular fluorophores), có thể tự do trong dung dịch hoặc gắn lên lõi. Vì vậy, muốn biết huỳnh quang CQDs đến từ đâu, cần tách mẫu thành phân đoạn bằng thẩm tích, siêu lọc hoặc sắc ký, rồi đo phổ từng phân đoạn trên cùng điều kiện. Một đỉnh phát xạ đẹp của mẫu tổng không đủ để gán tín hiệu cho “chấm carbon”.",
+      "## Ba nguồn phát quang thường được đề xuất",
+      "Tổng quan của Garg, Salam và Nandi (2026) trên tạp chí Nanoscale nhận định rằng dù carbon nanodot được phát hiện từ năm 2004, nguồn gốc tính chất quang của chúng vẫn chưa thống nhất. Cấu trúc biến đổi mạnh giữa các cách tổng hợp tạo ra nhiều con đường phát xạ, gồm giam giữ lượng tử ở lõi, phát xạ từ trạng thái bề mặt, đóng góp của phân tử phát quang và các con đường qua khuyết tật. Nhóm tác giả cũng nhấn mạnh điều kiện môi trường như dung môi hay pH có thể điều biến phổ, và cho rằng cần kết hợp thực nghiệm với tính toán lý thuyết (DFT) để hiểu quan hệ cấu trúc – phát xạ.",
+      "Xiong và cộng sự (2026) tổng quan cùng chủ đề và các cơ chế dập tắt huỳnh quang của carbon dots. Với người dùng nguyên liệu, điểm thực tế là: khi một nghiên cứu nói “CQDs phát xạ ở bước sóng X”, cần hỏi tín hiệu đó đã được chứng minh thuộc về hạt, hay chỉ là phổ của toàn bộ hỗn hợp sau tổng hợp.",
+      "## Vì sao phân tử phát quang tự do làm sai kết luận",
+      "Các đường tổng hợp từ dưới lên (bottom-up) đi từ tiền chất phân tử như axit citric kèm amin rất phổ biến vì đơn giản. Song và cộng sự (2015) nghiên cứu carbon dots nhiệt phân từ axit citric và amin, xác định cấu trúc hóa học và chỉ ra phân tử IPCA là một tâm phát quang ở trạng thái phân tử. Nói cách khác, một phần huỳnh quang mạnh có thể đến từ phân tử nhỏ hình thành trong phản ứng chứ không phải từ lõi carbon.",
+      "Essner và cộng sự (2018) tổng hợp carbon dots từ axit citric với urê hoặc ethylenediamine bằng phương pháp thủy nhiệt và vi sóng, rồi tinh chế bằng thẩm tích hoặc siêu lọc. Khi so tính chất quang của phần đi qua màng (dịch thẩm tích hoặc dịch lọc) với phần giữ lại, nhóm tác giả kết luận các phân tử phát quang, có thể ở dạng oligome hoặc polyme, đóng góp phần lớn huỳnh quang của mẫu. Họ cho rằng tạp chất phát quang phải được loại bỏ triệt để mới có kết quả tin cậy, và nhiều công bố trước đó cần được xem lại với quy trình tinh chế chặt chẽ hơn.",
+      "Hệ quả cho R&D: hiệu suất lượng tử, độ bền quang, đáp ứng cảm biến hay hình ảnh tế bào đo trên mẫu chưa tinh chế có thể phản ánh tạp chất phân tử nhiều hơn chấm carbon. Bài “Hiệu suất lượng tử huỳnh quang (QY) của CQDs là gì và đo thế nào?” và bài “So sánh độ sáng CQDs: hấp thụ, hiệu suất lượng tử và điều kiện đo” cần được đọc cùng câu hỏi mẫu đã được tinh chế ra sao.",
+      "## Đọc hồ sơ thẩm tích và siêu lọc",
+      "Thẩm tích và siêu lọc tách theo kích thước qua màng, nhưng tính chọn lọc phụ thuộc màng và mẫu cụ thể. Một hồ sơ phân đoạn dùng được nên ghi: loại màng và ngưỡng cắt phân tử (MWCO), môi trường thẩm tích, số lần thay dịch và tổng thời gian, định nghĩa phần giữ lại và phần đi qua, lượng chất hoặc độ hấp thụ của mỗi phần, và phổ huỳnh quang của cả hai phần đo cùng bước sóng kích thích, cùng khe và cùng độ hấp thụ.",
+      "Khi đọc, đừng mặc định phần giữ lại là một quần thể chấm carbon tinh khiết. Otten và cộng sự (2022) ghi nhận tương tác mạnh giữa phân tử phát quang và sản phẩm phản ứng lớn hơn, nên một phần phân tử có thể bám lại trong phần giữ lại dù đã thẩm tích. Ngược lại, nếu phần đi qua màng vẫn phát quang mạnh, đó là bằng chứng có phân tử nhỏ phát quang trong mẫu gốc. Nếu việc gán nguồn phát quang quyết định kết luận, cần thêm một phép đặc trưng độc lập và dữ liệu thu hồi (bao nhiêu phần trăm tín hiệu ban đầu nằm ở mỗi phân đoạn).",
+      "## Sắc ký cột và phổ của từng phân đoạn",
+      "Sắc ký cột cho độ phân giải cao hơn thẩm tích. Hinterberger và cộng sự (2019) tổng hợp carbon dots thủy nhiệt từ axit citric và cysteine, dùng một cột sắc ký đơn giản để tách sản phẩm và xác định được ba loại cấu tử phát quang theo thứ tự rửa giải: phân tử phát quang tự do ra trước, tiếp theo là carbon dots huỳnh quang mạnh có phân tử phát quang gắn trên lõi carbon, cuối cùng là hạt carbon huỳnh quang yếu không có phân tử phát quang. Otten và cộng sự (2022) so sánh bốn đường tổng hợp với hai hệ tiền chất: mẫu chỉ từ axit citric cho phát xạ phụ thuộc mạnh vào bước sóng kích thích nhưng hiệu suất lượng tử tương đối thấp, còn khi thêm urê làm nguồn nitơ thì hiệu suất lượng tử tăng mạnh; kết hợp thẩm tích và sắc ký cột, nhóm tách được nhiều loại cấu tử phát quang với hiệu suất lượng tử cao.",
+      "Khi so phổ giữa các phân đoạn, ghi thứ tự thu, pha động và bước sóng đo; đo ở cùng điều kiện hoặc giải thích khác biệt không chuẩn hóa được. Một phân đoạn rất sáng chưa chắc đóng góp nhiều vào mẫu tổng: cần biết lượng chất và độ hấp thụ của phân đoạn đó trước khi suy ra tỷ lệ đóng góp. Giữ đường liên kết giữa mẫu gốc, mã từng phân đoạn và tệp phổ xuất ra để người khác kiểm tra lại. Bài “Phổ kích thích và phổ phát xạ của CQDs khác nhau thế nào? Cách đọc và khi nào dùng EEM” giúp nhận ra hỗn hợp nhiều cấu tử qua phổ phát xạ dịch chuyển theo bước sóng kích thích.",
+      "## Câu hỏi nên đặt cho nhà cung cấp CQDs",
+      "Khi đánh giá nguyên liệu CQDs, kể cả HiDots™, hãy hỏi: mẫu đã qua bước tinh chế nào; phép đo phát xạ và hiệu suất lượng tử trên CoA thực hiện trên dung dịch nào; và nhà cung cấp có dữ liệu phân đoạn hay không, hay có thể hỗ trợ thử nghiệm phân đoạn theo yêu cầu. Thông số công khai của HiDots™ theo tiêu chuẩn cơ sở là hàm lượng ≥ 1.000 ppm, đỉnh phát xạ 430 – 470 nm, hiệu suất lượng tử ≥ 10 % theo phương pháp so sánh với quinine sulfate và kích thước 1 – 20 nm theo DLS; kết quả từng lô nằm trên CoA. Các thông số này mô tả nguyên liệu như được giao, không phải kết luận về cơ chế phát quang.",
+      "Bài “Mua carbon quantum dots HiDots™ làm nguyên liệu R&D: cần kiểm tra gì?” và bài “Đọc FTIR và XPS khi trao đổi bề mặt CQDs” bổ sung các phép đặc trưng độc lập. Nếu CQDs được thử trong cảm biến, nông nghiệp hay vật liệu tiếp xúc người dùng, dữ liệu phân đoạn chỉ phục vụ nghiên cứu; thành phẩm vẫn phải đăng ký hoặc công bố theo quy định chuyên ngành."
     ],
     "sources": [
       {
-        "title": "Advances in photoluminescence and quenching mechanisms of carbon dots — PubMed",
-        "url": "https://pubmed.ncbi.nlm.nih.gov/42274692/"
+        "title": "Essner JB et al. (2018) — Artifacts and errors associated with the ubiquitous presence of fluorescent impurities in carbon nanodots. Chem Mater 30:1878–1887",
+        "url": "https://doi.org/10.1021/acs.chemmater.7b04446"
+      },
+      {
+        "title": "Hinterberger V et al. (2019) — Purification and structural elucidation of carbon dots by column chromatography. Nanoscale 11:8464–8474",
+        "url": "https://doi.org/10.1039/c9nr01029g"
+      },
+      {
+        "title": "Otten M et al. (2022) — Pyrolysis and solvothermal synthesis for carbon dots: role of purification and molecular fluorophores. Langmuir 38:6148–6157",
+        "url": "https://doi.org/10.1021/acs.langmuir.2c00508"
+      },
+      {
+        "title": "Song Y et al. (2015) — Investigation from chemical structure to photoluminescent mechanism: a type of carbon dots from the pyrolysis of citric acid and an amine. J Mater Chem C 3:5976–5984",
+        "url": "https://doi.org/10.1039/c5tc00813a"
+      },
+      {
+        "title": "Garg R, Salam A, Nandi CK (2026) — Experimental and theoretical overview on the origin of photoluminescence in carbon nanodots. Nanoscale 18:10459–10502",
+        "url": "https://doi.org/10.1039/d6nr00082g"
+      },
+      {
+        "title": "Xiong Q et al. (2026) — Advances in photoluminescence and quenching mechanism of carbon dots. Nanomaterials 16:686",
+        "url": "https://doi.org/10.3390/nano16110686"
       }
     ],
-    "status": "published"
+    "status": "published",
+    "description": "Huỳnh quang CQDs có thể đến từ lõi carbon, trạng thái bề mặt hoặc phân tử phát quang tự do. Cách tách phân đoạn và đọc phổ từng phần.",
+    "relatedId": "pho-kich-thich-va-phat-xa-cqds",
+    "updated": "2026-12-09"
   },
   {
     "id": "carbon-dot-emission-and-molecular-fractions",
@@ -2113,19 +2211,57 @@
     "series": "cqd",
     "category": "research",
     "date": "2026-12-08",
-    "title": "Where can fluorescence in a carbon dot sample come from?",
-    "summary": "Why fractionation matters before assigning the origin of emission.",
+    "title": "Where does carbon dot fluorescence come from? Core, surface states, molecular fluorophores and fractionation",
+    "summary": "The three emission sources usually discussed for carbon quantum dots, why free molecular fluorophores distort conclusions, and how to read dialysis, ultrafiltration and column chromatography data.",
     "body": [
-      "Published work discusses carbon-core, surface and molecular contributions to emission in carbon dot preparations. A single peak does not locate the emitting species on its own.",
-      "When emission assignment matters, look for independently characterized fractions or complementary evidence. Ask which material fraction was actually measured in each trace."
+      "The fluorescence of a carbon quantum dot (CQD) sample rarely comes from a single source. Recent reviews group emission sources into three main families: carbon-core states (linked to quantum confinement), surface states, and molecular fluorophores, which may be free in solution or bound to the core. To find out where carbon dot fluorescence comes from, the sample has to be separated into fractions by dialysis, ultrafiltration or chromatography, and each fraction measured under matched conditions. A clean emission peak from the whole sample is not enough to assign the signal to “carbon dots”.",
+      "## Three commonly proposed emission sources",
+      "In a 2026 Nanoscale review, Garg, Salam and Nandi note that although carbon nanodots were discovered in 2004, the origin of their optical properties remains unsettled. Structural variability between syntheses gives rise to several emission pathways, including core quantum confinement, surface-state emission, molecular fluorophore contributions and defect-mediated routes. The authors also stress that environmental conditions such as solvent and pH modulate the spectra, and argue for combining experiments with theoretical methods (DFT) to establish structure–emission relationships.",
+      "Xiong et al. (2026) review the same subject together with the quenching mechanisms of carbon dots. For a material user the practical point is this: when a study says “the CQDs emit at wavelength X”, ask whether the signal was shown to belong to the particles, or whether it is simply the spectrum of the whole post-synthesis mixture.",
+      "## Why free molecular fluorophores distort conclusions",
+      "Bottom-up syntheses from molecular precursors such as citric acid with an amine are popular because they are simple. Song et al. (2015) studied carbon dots made by pyrolysing citric acid and an amine, clarified their chemical structure and showed that the molecule IPCA acts as a molecular-state photoluminescence centre. In other words, much of the bright emission can come from small molecules formed in the reaction rather than from the carbon core.",
+      "Essner et al. (2018) made carbon dots from citric acid with urea or ethylenediamine by hydrothermal and microwave routes, then purified them by dialysis or ultrafiltration. Comparing the optical properties of the fraction that passed the membrane (dialysate or filtrate) with the retained fraction, they concluded that molecular fluorophores, possibly oligomeric or polymeric, contribute the majority of the emission from carbon dot samples. They argue that fluorescent by-products must be rigorously removed to obtain reliable results, and that many earlier studies need revisiting with more rigorous purification.",
+      "The consequence for R&D is that quantum yield, photostability, sensor response or cell images measured on an unpurified sample may reflect molecular impurities more than carbon dots. “Carbon dot quantum yield (PLQY): what it means and how to measure it” and “Comparing carbon dot brightness: absorbance, quantum yield and matched conditions” should be read together with the question of how the sample was purified.",
+      "## Reading a dialysis or ultrafiltration record",
+      "Dialysis and ultrafiltration separate by size across a membrane, but selectivity depends on the specific membrane and sample. A usable fractionation record states the membrane type and molecular weight cut-off (MWCO), the dialysis medium, the number of medium changes and total time, how the retained and permeating fractions are defined, the amount or absorbance of each fraction, and fluorescence spectra of both fractions recorded at the same excitation wavelength, slits and absorbance.",
+      "When reading one, do not assume the retained fraction is a pure carbon dot population. Otten et al. (2022) observed strong interactions between molecular fluorophores and larger reaction products, so some molecules may stay in the retentate even after dialysis. Conversely, if the permeate is still strongly fluorescent, that is evidence of small fluorescent molecules in the original sample. If assigning the emission source drives a conclusion, ask for an independent characterization method and recovery data (what share of the starting signal ended up in each fraction).",
+      "## Column chromatography and fraction-level spectra",
+      "Column chromatography resolves more than dialysis. Hinterberger et al. (2019) prepared carbon dots hydrothermally from citric acid and cysteine, separated the product on a simple column and identified three fluorescent species in elution order: free molecular fluorophores came off first, then highly fluorescent carbon dots with fluorophores bound to the carbon core, and finally weakly fluorescent carbon particles without fluorophores. Otten et al. (2022) compared four synthesis routes with two precursor systems: citric acid alone gave strongly excitation-dependent emission but relatively low quantum yields, while adding urea as a nitrogen source greatly increased quantum yield; combining dialysis and column chromatography, they isolated several luminescent species with high quantum yields.",
+      "When comparing spectra across fractions, record the collection order, mobile phase and measurement wavelengths; measure under matched conditions or explain differences that cannot be normalized. A very bright fraction does not necessarily contribute much to the parent sample: you need its amount and absorbance before inferring its share. Keep the parent sample, each fraction code and the exported spectrum files linked so someone else can recheck the interpretation. “Excitation vs emission spectra of carbon dots: how to read them and when to use an EEM” helps spot multi-component mixtures through emission that shifts with excitation wavelength.",
+      "## Questions to ask a CQD supplier",
+      "When evaluating a CQD material, HiDots™ included, ask which purification step the material went through; on which solution the emission and quantum yield on the CoA were measured; and whether the supplier has fractionation data or can support fractionation tests on request. The public HiDots™ specification under the manufacturer standard is a content of at least 1,000 ppm, an emission peak at 430 – 470 nm, a quantum yield of at least 10 % by the relative method against quinine sulfate, and a size of 1 – 20 nm by DLS; lot results appear on the CoA. These figures describe the material as supplied, not a conclusion about the emission mechanism.",
+      "“Sourcing HiDots™ carbon quantum dots for R&D: what to check” and “Interpreting FTIR and XPS in carbon dot evaluation” cover complementary, independent characterization. If CQDs are trialled in sensors, agriculture or consumer-contact materials, fractionation data serve research only; the finished product must still be registered or notified under the sector's regulations."
     ],
     "sources": [
       {
-        "title": "Advances in photoluminescence and quenching mechanisms of carbon dots — PubMed",
-        "url": "https://pubmed.ncbi.nlm.nih.gov/42274692/"
+        "title": "Essner JB et al. (2018) — Artifacts and errors associated with the ubiquitous presence of fluorescent impurities in carbon nanodots. Chem Mater 30:1878–1887",
+        "url": "https://doi.org/10.1021/acs.chemmater.7b04446"
+      },
+      {
+        "title": "Hinterberger V et al. (2019) — Purification and structural elucidation of carbon dots by column chromatography. Nanoscale 11:8464–8474",
+        "url": "https://doi.org/10.1039/c9nr01029g"
+      },
+      {
+        "title": "Otten M et al. (2022) — Pyrolysis and solvothermal synthesis for carbon dots: role of purification and molecular fluorophores. Langmuir 38:6148–6157",
+        "url": "https://doi.org/10.1021/acs.langmuir.2c00508"
+      },
+      {
+        "title": "Song Y et al. (2015) — Investigation from chemical structure to photoluminescent mechanism: a type of carbon dots from the pyrolysis of citric acid and an amine. J Mater Chem C 3:5976–5984",
+        "url": "https://doi.org/10.1039/c5tc00813a"
+      },
+      {
+        "title": "Garg R, Salam A, Nandi CK (2026) — Experimental and theoretical overview on the origin of photoluminescence in carbon nanodots. Nanoscale 18:10459–10502",
+        "url": "https://doi.org/10.1039/d6nr00082g"
+      },
+      {
+        "title": "Xiong Q et al. (2026) — Advances in photoluminescence and quenching mechanism of carbon dots. Nanomaterials 16:686",
+        "url": "https://doi.org/10.3390/nano16110686"
       }
     ],
-    "status": "published"
+    "status": "published",
+    "description": "Carbon dot fluorescence can come from the carbon core, surface states or free molecular fluorophores. How to fractionate and read each fraction.",
+    "relatedId": "carbon-dot-excitation-vs-emission-spectra",
+    "updated": "2026-12-09"
   },
   {
     "id": "do-ben-quang-cqds-photostability",
@@ -2356,23 +2492,57 @@
     "series": "cqd",
     "category": "knowledge",
     "date": "2026-12-08",
-    "title": "Nên lưu dữ liệu phổ nào khi thử CQDs?",
-    "summary": "Danh sách trường dữ liệu để nhóm R&D có thể đọc lại và đối chiếu phổ.",
+    "title": "Lưu dữ liệu phổ CQDs: cần giữ gì để đối chiếu và chia sẻ được",
+    "summary": "Danh sách dữ liệu phổ và thông tin đo cần lưu khi thử chấm lượng tử carbon, cách đặt tên tệp, phân biệt giá trị đo với giá trị nội suy, và gói dữ liệu nên trao đổi giữa bên mua và nhà cung cấp.",
     "body": [
-      "Giữ dữ liệu phổ thô theo bước sóng và cường độ cùng mã mẫu. Ghi bước sóng kích thích, môi trường, độ pha loãng, mẫu trắng, ngày đo và cấu hình máy liên quan.",
-      "Khi gửi phổ cho đồng nghiệp, thêm một bảng giải thích mỗi tệp thuộc mẫu và phép đo nào. Điều này giúp chuyển từ hình minh họa sang dữ liệu có thể đối chiếu giữa các lần thử."
+      "Khi thử chấm lượng tử carbon (CQDs), cần lưu phổ thô dạng số (từng cặp bước sóng – cường độ hoặc độ hấp thụ), phổ mẫu trắng, và toàn bộ thông tin để đo lại được: mã mẫu và mã lô, độ pha loãng, nền, cuvet, bước sóng kích thích, khe, thời gian tích phân, thiết bị, ngày và người đo. Một hình phổ dán vào báo cáo không đủ để đối chiếu; dữ liệu số có kèm điều kiện đo mới cho phép so giữa các lần thử, các máy và giữa bên mua với nhà cung cấp.",
+      "## Vì sao cần lưu dữ liệu phổ có cấu trúc",
+      "Nguyên tắc FAIR do Wilkinson và cộng sự (2016) đề xuất yêu cầu dữ liệu khoa học có thể tìm thấy (Findable), truy cập được (Accessible), tương thích (Interoperable) và tái sử dụng được (Reusable), với trọng tâm là máy tính cũng đọc và xử lý được dữ liệu, không chỉ con người. Với dữ liệu quang của CQDs, điều này có nghĩa là mỗi phổ có định danh rõ, ở định dạng mở và kèm siêu dữ liệu mô tả cách đo.",
+      "Trong lĩnh vực nano – sinh học, Faria và cộng sự (2018) đề xuất bộ thông tin tối thiểu MIRIBEL cho các công bố thực nghiệm, gồm ba nhóm: đặc trưng vật liệu, đặc trưng hệ sinh học và chi tiết quy trình thực nghiệm. Ý tưởng chung áp dụng được cho R&D với CQDs: kết quả chỉ có giá trị đối chiếu khi đi kèm mô tả vật liệu và quy trình đủ để người khác lặp lại.",
+      "Murphy và cộng sự (2010) cho thấy hệ quả khi thiếu chuẩn chung: trong so sánh liên phòng thí nghiệm với 20 phòng thí nghiệm, dữ liệu huỳnh quang được mỗi nơi hiệu chỉnh theo quy trình riêng biến động nhiều hơn so với khi hiệu chỉnh theo một quy trình chuẩn chung. Nhóm tác giả công bố chi tiết thuật toán hiệu chỉnh kèm mã MATLAB để các phòng khác áp dụng.",
+      "## Danh sách trường dữ liệu nên lưu",
+      "Về mẫu: mã mẫu, mã lô nguyên liệu, ngày nhận, ngày mở chai, cách bảo quản, hệ số pha loãng và nồng độ cuối, nền pha (nước khử ion, đệm, nền công thức) và pH nếu có. Với HiDots™, thông số công khai theo tiêu chuẩn cơ sở gồm hàm lượng ≥ 1.000 ppm, đỉnh phát xạ 430 – 470 nm, hiệu suất lượng tử ≥ 10 %, kích thước 1 – 20 nm theo DLS và pH 4,0 – 8,0; đỉnh hấp thụ UV-Vis và thế zeta được ghi theo lô trên CoA, nên mã lô là trường bắt buộc khi so dữ liệu với CoA.",
+      "Về phép đo hấp thụ UV-Vis: vùng bước sóng, bước nhảy, độ rộng khe phổ, cuvet và quang trình, mẫu trắng tham chiếu. Về phép đo huỳnh quang: bước sóng kích thích, vùng thu phát xạ, độ rộng khe kích thích và phát xạ, thời gian tích phân, điện áp đầu thu, phổ đã hay chưa hiệu chỉnh theo đáp ứng thiết bị, phổ mẫu trắng, và nếu có, diện tích đỉnh Raman của nước dùng để chuẩn hóa. Lawaetz và Stedmon (2009) cho thấy chuẩn hóa theo diện tích đỉnh Raman nước loại được các hệ số cường độ phụ thuộc thiết bị và đưa dữ liệu về đơn vị Raman chung; bài “Chọn mẫu trắng khi đo huỳnh quang CQDs: trừ nền, tán xạ Rayleigh và đỉnh Raman của nước” giải thích cách làm.",
+      "Về xử lý: phần mềm và phiên bản, các bước xử lý theo thứ tự (trừ nền, hiệu chỉnh hiệu ứng lọc trong, làm trơn, cắt vùng tán xạ), tham số của từng bước. Luôn giữ phổ thô bên cạnh phổ đã xử lý.",
+      "## Định dạng tệp và cách đặt tên",
+      "Xuất phổ ở định dạng văn bản mở như CSV hai cột kèm phần đầu tệp ghi điều kiện đo, thay vì chỉ lưu tệp gốc của phần mềm máy hoặc ảnh chụp màn hình. McDonald và Wilks (1988) công bố JCAMP-DX, một dạng chuẩn để trao đổi phổ hồng ngoại dưới dạng máy đọc được; định dạng này sau đó được dùng rộng rãi cho nhiều loại phổ và là ví dụ cho việc gói dữ liệu cùng siêu dữ liệu trong một tệp. Lưu thêm tệp gốc của máy để có thể đọc lại thông số mà bản xuất bỏ sót.",
+      "Đặt tên tệp theo một quy tắc cố định, ví dụ mã lô – mã mẫu – loại phép đo – bước sóng kích thích – ngày đo. Kèm một bảng danh mục cho biết mỗi tệp thuộc mẫu nào, phép đo nào và đã xử lý đến bước nào. Khi gửi dữ liệu cho đồng nghiệp hay đối tác, bảng danh mục này giúp người nhận không phải đoán.",
+      "## Giá trị đo, giá trị nội suy và giới hạn ngoại suy",
+      "Trên đồ thị và trong bảng, phân biệt rõ điểm đo thật với giá trị tính từ mô hình. Nếu cần đọc giữa hai mức nồng độ hay hai bước sóng đã đo, ghi rõ phương pháp nội suy. Không kéo dài đường chuẩn hay phổ ra ngoài vùng đã đo: ICH Q2(R2) gắn khoảng làm việc của một quy trình phân tích với vùng mà độ đúng, độ chụm và đáp ứng đã được chứng minh. Ví dụ, nếu nguồn sáng của thiết bị đích nằm ngoài vùng bước sóng kích thích đã khảo sát, cần đo thêm thay vì suy từ dữ liệu hiện có. Bài “Hiệu ứng lọc trong (inner filter) khi đo huỳnh quang CQDs: nhận biết, pha loãng và hiệu chỉnh” trình bày cách kiểm tra khoảng tuyến tính.",
+      "## Gói dữ liệu trao đổi giữa bên mua và nhà cung cấp",
+      "Khi đánh giá nguyên liệu CQDs ở quy mô B2B, gói dữ liệu tối thiểu nên liên kết phổ số, mã lô, điều kiện đo và đầu mối kỹ thuật có thể trả lời câu hỏi. Ghi riêng dữ liệu do nhà cung cấp cung cấp (ví dụ CoA), dữ liệu của phòng thử nghiệm bên ngoài và dữ liệu nhóm R&D của bên mua tự đo, vì ba nguồn này dùng thiết bị và quy trình khác nhau. Thống nhất trước tiêu chí đọc phổ sẽ dùng để nghiệm thu, như trong bài “Đặt tiêu chí đọc phổ khi nghiệm thu mẫu CQDs”.",
+      "HIGEN gửi TDS, SDS và CoA theo lô trực tiếp cho doanh nghiệp khi được yêu cầu; khi cần thêm hồ sơ, hãy nêu tiêu chí quyết định và ngôn ngữ tài liệu cần dùng. Dữ liệu phổ phục vụ R&D và nghiệm thu nguyên liệu; nếu CQDs được đưa vào sản phẩm nông nghiệp, mỹ phẩm hay vật liệu tiếp xúc người dùng, thành phẩm vẫn phải đăng ký hoặc công bố theo quy định chuyên ngành."
     ],
     "sources": [
       {
-        "title": "IUPAC — Standards for photoluminescence quantum yield in solution",
-        "url": "https://publications.iupac.org/pac/pdf/2011/pdf/8312x2213.pdf"
+        "title": "Wilkinson MD et al. (2016) — The FAIR Guiding Principles for scientific data management and stewardship. Sci Data 3:160018",
+        "url": "https://doi.org/10.1038/sdata.2016.18"
       },
       {
-        "title": "ICH Q2(R2) — Validation of analytical procedures",
-        "url": "https://ich.org/guidelines/q2/"
+        "title": "Faria M et al. (2018) — Minimum information reporting in bio–nano experimental literature. Nat Nanotechnol 13:777–785",
+        "url": "https://doi.org/10.1038/s41565-018-0246-4"
+      },
+      {
+        "title": "Murphy KR et al. (2010) — Measurement of dissolved organic matter fluorescence in aquatic environments: an interlaboratory comparison. Environ Sci Technol 44:9405–9412",
+        "url": "https://doi.org/10.1021/es102362t"
+      },
+      {
+        "title": "Lawaetz AJ, Stedmon CA (2009) — Fluorescence intensity calibration using the Raman scatter peak of water. Appl Spectrosc 63:936–940",
+        "url": "https://doi.org/10.1366/000370209788964548"
+      },
+      {
+        "title": "McDonald RS, Wilks PA (1988) — JCAMP-DX: a standard form for exchange of infrared spectra in computer readable form. Appl Spectrosc 42:151–162",
+        "url": "https://doi.org/10.1366/0003702884428734"
+      },
+      {
+        "title": "ICH Q2(R2) — Validation of analytical procedures (EMA, Step 5)",
+        "url": "https://www.ema.europa.eu/en/documents/scientific-guideline/ich-q2r2-guideline-validation-analytical-procedures-step-5-revision-1_en.pdf"
       }
     ],
-    "status": "published"
+    "status": "published",
+    "description": "Khi thử CQDs, lưu phổ thô dạng số, mẫu trắng, bước sóng kích thích, độ pha loãng, cài đặt máy và mã lô để đối chiếu và chia sẻ dữ liệu phổ.",
+    "relatedId": "cqds-co-so-nghiem-thu-pho-lap-lai",
+    "updated": "2026-12-09"
   },
   {
     "id": "carbon-dot-spectral-data-checklist",
@@ -2381,23 +2551,57 @@
     "series": "cqd",
     "category": "knowledge",
     "date": "2026-12-08",
-    "title": "A spectral data checklist for carbon dot evaluations",
-    "summary": "Data fields that make optical measurements usable by another team member.",
+    "title": "Saving carbon dot spectral data: what to keep so results can be compared and shared",
+    "summary": "The spectra and measurement details to keep when testing carbon quantum dots, how to name files, how to separate measured from interpolated values, and what data package buyers and suppliers should exchange.",
     "body": [
-      "Store raw wavelength-intensity pairs with a sample identifier. Capture excitation, matrix, dilution, blank, date and the relevant instrument settings.",
-      "Share a short file manifest matching each spectrum to its sample and measurement. A trace with context is useful for comparisons across operators or sessions."
+      "When testing carbon quantum dots (CQDs), keep the raw numeric spectra (each wavelength–intensity or wavelength–absorbance pair), the blank spectra, and everything needed to repeat the measurement: sample and lot codes, dilution, matrix, cuvette, excitation wavelength, slits, integration time, instrument, date and operator. A spectrum pasted into a report as an image is not enough for comparison; only numeric data with measurement conditions allow comparison across runs, instruments, and between a buyer and a supplier.",
+      "## Why spectral data need structure",
+      "The FAIR principles proposed by Wilkinson et al. (2016) ask that scientific data be Findable, Accessible, Interoperable and Reusable, with an emphasis on data that machines, not only people, can find and process. For CQD optical data this means each spectrum has a clear identifier, sits in an open format and carries metadata describing how it was measured.",
+      "In bio–nano research, Faria et al. (2018) proposed the MIRIBEL minimum information standard for experimental papers, grouped into three areas: material characterization, biological characterization and details of experimental protocols. The general idea carries over to CQD R&D: results are only comparable when they come with enough description of the material and procedure for someone else to repeat them.",
+      "Murphy et al. (2010) show what happens without a common standard: in an interlaboratory comparison across 20 laboratories, fluorescence data corrected by each laboratory's own procedure were more variable than data corrected under a common standard protocol. The authors published the correction algorithms in detail, with MATLAB scripts for other laboratories to apply.",
+      "## Data fields to keep",
+      "For the sample: sample code, material lot code, date received, date opened, storage, dilution factor and final concentration, dilution matrix (deionized water, buffer, formulation) and pH where relevant. For HiDots™, the public manufacturer-standard specification is a content of at least 1,000 ppm, an emission peak at 430 – 470 nm, a quantum yield of at least 10 %, a DLS size of 1 – 20 nm and pH 4.0 – 8.0; the UV-Vis absorption peak and zeta potential are reported per lot on the CoA, so the lot code is a mandatory field when comparing data with the CoA.",
+      "For UV-Vis absorbance: wavelength range, step, spectral bandwidth, cuvette and pathlength, and reference blank. For fluorescence: excitation wavelength, emission range, excitation and emission slit widths, integration time, detector voltage, whether spectra are corrected for instrument response, the blank spectrum and, where used, the water Raman peak area for normalization. Lawaetz and Stedmon (2009) showed that normalizing to the integrated water Raman peak removes instrument-dependent intensity factors and puts data on a common Raman-unit scale; “Choosing a blank for carbon dot fluorescence: background subtraction, Rayleigh scatter and the water Raman peak” explains how.",
+      "For processing: software and version, each processing step in order (blank subtraction, inner filter correction, smoothing, scatter masking) and its parameters. Always keep the raw spectra next to the processed ones.",
+      "## File formats and naming",
+      "Export spectra in an open text format such as two-column CSV with a header recording the measurement conditions, rather than keeping only the instrument's native file or a screenshot. McDonald and Wilks (1988) published JCAMP-DX, a standard form for exchanging infrared spectra in computer-readable form; it was later widely used for other spectral types and is an example of packaging data and metadata in one file. Keep the native instrument file as well, so settings dropped by the export can be recovered.",
+      "Name files by a fixed rule, for example lot code – sample code – measurement type – excitation wavelength – date. Add a manifest table stating which sample and measurement each file belongs to and how far it has been processed. When data go to a colleague or partner, the manifest saves them from guessing.",
+      "## Measured values, interpolation and the limits of extrapolation",
+      "In plots and tables, distinguish real measurement points from model-derived values. If you need a value between two measured concentrations or wavelengths, state the interpolation method. Do not extend a calibration curve or spectrum beyond the measured range: ICH Q2(R2) ties the working range of an analytical procedure to the interval over which accuracy, precision and response have been demonstrated. For example, if the target device's light source lies outside the excitation range you studied, measure it rather than extrapolating. “Inner filter effect in carbon dot fluorescence: how to spot it, dilute and correct” explains how to check the linear range.",
+      "## The data package between buyer and supplier",
+      "When evaluating a CQD material at B2B scale, a minimum data package links numeric spectra, lot code, measurement conditions and a technical contact who can answer questions. Keep supplier data (such as the CoA), external laboratory data and the buyer's own R&D measurements separate, because the three sources use different instruments and procedures. Agree beforehand on the spectral acceptance criteria, as described in “Defining spectral acceptance criteria for a CQD evaluation”.",
+      "HIGEN sends the TDS, SDS and lot CoA directly to companies on request; if more documentation is needed, state the decision criteria and the document language required. Spectral data serve R&D and material acceptance; if CQDs go into agricultural, cosmetic or consumer-contact products, the finished product must still be registered or notified under the sector's regulations."
     ],
     "sources": [
       {
-        "title": "IUPAC — Standards for photoluminescence quantum yield in solution",
-        "url": "https://publications.iupac.org/pac/pdf/2011/pdf/8312x2213.pdf"
+        "title": "Wilkinson MD et al. (2016) — The FAIR Guiding Principles for scientific data management and stewardship. Sci Data 3:160018",
+        "url": "https://doi.org/10.1038/sdata.2016.18"
       },
       {
-        "title": "ICH Q2(R2) — Validation of analytical procedures",
-        "url": "https://ich.org/guidelines/q2/"
+        "title": "Faria M et al. (2018) — Minimum information reporting in bio–nano experimental literature. Nat Nanotechnol 13:777–785",
+        "url": "https://doi.org/10.1038/s41565-018-0246-4"
+      },
+      {
+        "title": "Murphy KR et al. (2010) — Measurement of dissolved organic matter fluorescence in aquatic environments: an interlaboratory comparison. Environ Sci Technol 44:9405–9412",
+        "url": "https://doi.org/10.1021/es102362t"
+      },
+      {
+        "title": "Lawaetz AJ, Stedmon CA (2009) — Fluorescence intensity calibration using the Raman scatter peak of water. Appl Spectrosc 63:936–940",
+        "url": "https://doi.org/10.1366/000370209788964548"
+      },
+      {
+        "title": "McDonald RS, Wilks PA (1988) — JCAMP-DX: a standard form for exchange of infrared spectra in computer readable form. Appl Spectrosc 42:151–162",
+        "url": "https://doi.org/10.1366/0003702884428734"
+      },
+      {
+        "title": "ICH Q2(R2) — Validation of analytical procedures (EMA, Step 5)",
+        "url": "https://www.ema.europa.eu/en/documents/scientific-guideline/ich-q2r2-guideline-validation-analytical-procedures-step-5-revision-1_en.pdf"
       }
     ],
-    "status": "published"
+    "status": "published",
+    "description": "When testing carbon dots, keep raw numeric spectra, blanks, excitation, dilution, instrument settings and lot codes so spectral data can be compared.",
+    "relatedId": "spectral-acceptance-criteria-for-cqd-evaluation",
+    "updated": "2026-12-09"
   },
   {
     "id": "yeu-cau-mau-cqds-cho-nghien-cuu-quang",
@@ -6455,10 +6659,10 @@
       "Kích thước 1 – 20 nm theo DLS là kích thước thủy động trung bình của hạt trong chất lỏng; ISO 22412:2025 quy định dùng DLS để đo kích thước thủy động trung bình và phân bố kích thước của các hạt chủ yếu dưới micromet. Con số này thường khác đường kính lõi đo trên ảnh TEM hoặc AFM, vì mỗi kỹ thuật đo một đại lượng khác. Thế zeta và pH mô tả trạng thái bề mặt của dung dịch gốc; sau khi pha vào nền có muối hoặc pH khác, hãy kiểm tra lại độ phân tán như gợi ý trong bài “Sàng lọc CQDs trong môi trường chứa muối”.",
       "## Hỏi về độ tinh sạch và nguồn gốc tín hiệu",
       "Carbon dots là hệ không đồng nhất, chứa nhiều loại phát xạ như lõi carbon, trạng thái bề mặt, chất phát quang phân tử và cấu trúc oligomer. Theo Xiong và cộng sự (2026), tính không đồng nhất này gây khác biệt giữa các lô, nên các bước tinh sạch như thẩm tích, sắc ký và điện di rất quan trọng để tách các thành phần. Essner và cộng sự (2018) cho thấy với tổng hợp từ axit citric, chất phát quang phân tử sinh ra trong phản ứng có thể đóng góp phần lớn tín hiệu của mẫu nếu không được loại bỏ.",
-      "Những câu hỏi thực tế cho bất kỳ nhà cung cấp nào: nguyên liệu đã qua bước tinh sạch nào, phổ trên CoA được đo ở độ pha loãng bao nhiêu, và tính chất quang có giữ nguyên sau khi pha loãng hoặc lọc qua màng hay không. Nếu ứng dụng nhạy với phân tử nhỏ, bạn có thể thẩm tích một phần mẫu rồi so phổ của hai phần. Hai bài “Tín hiệu huỳnh quang CQDs có thể đến từ đâu?” và “Đọc hồ sơ phân đoạn CQDs sau thẩm tích” hướng dẫn cách đọc kết quả.",
+      "Những câu hỏi thực tế cho bất kỳ nhà cung cấp nào: nguyên liệu đã qua bước tinh sạch nào, phổ trên CoA được đo ở độ pha loãng bao nhiêu, và tính chất quang có giữ nguyên sau khi pha loãng hoặc lọc qua màng hay không. Nếu ứng dụng nhạy với phân tử nhỏ, bạn có thể thẩm tích một phần mẫu rồi so phổ của hai phần. Bài “Huỳnh quang CQDs đến từ đâu? Lõi carbon, trạng thái bề mặt, phân tử phát quang và cách tách phân đoạn” hướng dẫn cách đọc kết quả.",
       "## Chuẩn bị yêu cầu mẫu: thiết bị, nền và tiêu chí",
       "Một yêu cầu rõ ràng giúp nhà cung cấp gửi đúng tài liệu cho lần sàng lọc đầu tiên. Hãy nêu nguồn kích thích (LED, laser hay đèn của máy quang phổ) và bước sóng; vùng phổ của đầu thu hoặc bộ lọc; nền đo (nước, dung dịch đệm, polymer, mực in, dung dịch dinh dưỡng…); mục tiêu đánh giá và tiêu chí đạt; thể tích hoặc khối lượng tối thiểu. Nhóm dùng LED và camera cần bộ lọc có dải thông phù hợp, còn nhóm dùng phổ kế cần lưu phổ dạng số và ghi điều kiện quét.",
-      "Nếu định so nhiều mẫu, hãy thống nhất một cấu hình đo chung và đo các mẫu trong cùng lần chạy. Nếu có đối chứng, ghi rõ nó mô phỏng nền hay đại diện cho nguyên liệu đang dùng. Khi so với số liệu trong bài báo, đối chiếu dạng mẫu, thông số thiết bị và cách tính; không gắn một giá trị đã công bố cho một lô chưa được đo. Bài “Khách B2B cần gì trong gói dữ liệu đánh giá CQDs?” gợi ý cách lưu phổ gắn với mã lô.",
+      "Nếu định so nhiều mẫu, hãy thống nhất một cấu hình đo chung và đo các mẫu trong cùng lần chạy. Nếu có đối chứng, ghi rõ nó mô phỏng nền hay đại diện cho nguyên liệu đang dùng. Khi so với số liệu trong bài báo, đối chiếu dạng mẫu, thông số thiết bị và cách tính; không gắn một giá trị đã công bố cho một lô chưa được đo. Bài “Lưu dữ liệu phổ CQDs: cần giữ gì để đối chiếu và chia sẻ được” gợi ý cách lưu phổ gắn với mã lô.",
       "## Hỏi báo giá và gửi mẫu quốc tế",
       "Với báo giá, hãy ghi khối lượng hoặc thể tích cần, giai đoạn (mẫu đánh giá, pilot hay sản xuất), thời điểm cần hàng và nơi nhận. Khi so các báo giá, quy về cùng cơ sở là hàm lượng tối thiểu 1.000 ppm tính theo khối lượng khô trên thể tích, và cùng điều kiện giao hàng. Liệt kê tài liệu cần (TDS, SDS, CoA theo lô) và ngôn ngữ, thay vì chỉ hỏi “hồ sơ đầy đủ”.",
       "Khách quốc tế nên nêu nước nhận để chứng từ vận chuyển và SDS được chuẩn bị theo yêu cầu của nơi nhận. HIGEN phản hồi qua email admin.higen@gmail.com, WhatsApp hoặc Zalo và gửi TDS, SDS, CoA trực tiếp cho doanh nghiệp; công thức và hồ sơ sản xuất là thông tin nội bộ.",
@@ -6518,10 +6722,10 @@
       "The 1 – 20 nm DLS figure is an average hydrodynamic size of particles in liquid; ISO 22412:2025 applies DLS to average hydrodynamic particle size and to the size distribution of mainly sub-micrometre particles. It usually differs from core diameters measured by TEM or AFM, because each technique measures a different quantity. Zeta potential and pH describe the surface state of the stock; after dilution into a medium with salts or a different pH, re-check dispersion as suggested in “Screening carbon quantum dots in a salt-containing medium”.",
       "## Ask about purification and the origin of the signal",
       "Carbon dots are heterogeneous systems containing several emissive species, including carbon cores, surface states, molecular fluorophores and oligomeric structures. According to Xiong et al. (2026), this heterogeneity leads to batch-to-batch variability, which makes purification by dialysis, chromatography or electrophoresis critical for isolating distinct components. Essner et al. (2018) showed that in citric-acid-based syntheses, molecular fluorophores formed during the reaction can contribute a majority of a sample's emission if they are not removed.",
-      "Practical questions for any supplier: which purification steps the material has undergone, at what dilution the CoA spectra were measured, and whether optical properties hold after dilution or membrane filtration. If your application is sensitive to small molecules, you can dialyse part of the sample and compare the spectra of both portions. “Where can fluorescence in a carbon dot sample come from?” and “Reading a dialysis fractionation record for carbon dots” explain how to interpret the results.",
+      "Practical questions for any supplier: which purification steps the material has undergone, at what dilution the CoA spectra were measured, and whether optical properties hold after dilution or membrane filtration. If your application is sensitive to small molecules, you can dialyse part of the sample and compare the spectra of both portions. “Where does carbon dot fluorescence come from? Core, surface states, molecular fluorophores and fractionation” explains how to interpret the results.",
       "## Preparing a sample request: instrument, medium and endpoint",
       "A precise request helps the supplier send the right documents for initial screening. State the excitation source (LED, laser or spectrometer lamp) and wavelength; the spectral window of your detector or filters; the medium (water, buffer, polymer, printing ink, nutrient solution and so on); the evaluation endpoint and acceptance criterion; and the minimum volume or mass. An LED-and-camera setup needs filters with suitable bandpasses, whereas spectroscopy benefits from numerical spectra and recorded scan settings.",
-      "If you will compare several samples, agree on one acquisition configuration and measure them in the same run. If you use a control, state whether it mimics the medium or represents the material you currently use. When comparing with published data, check the sample form, instrument settings and calculation basis; a literature value does not transfer to an unmeasured lot. “What B2B buyers need in a CQD evaluation data package” suggests how to keep spectra linked to lot codes.",
+      "If you will compare several samples, agree on one acquisition configuration and measure them in the same run. If you use a control, state whether it mimics the medium or represents the material you currently use. When comparing with published data, check the sample form, instrument settings and calculation basis; a literature value does not transfer to an unmeasured lot. “Saving carbon dot spectral data: what to keep so results can be compared and shared” suggests how to keep spectra linked to lot codes.",
       "## Quotations and international samples",
       "For a quotation, state the mass or volume needed, the stage (evaluation sample, pilot or production), the timeline and the delivery destination. Compare offers on the same basis, a minimum content of 1,000 ppm by dry mass per volume, and on the same shipping terms. List the documents you need (TDS, SDS, lot CoA) and the language, rather than asking for a “full dossier”.",
       "International buyers should name the destination country so that shipping documents and the SDS can be prepared for local requirements. HIGEN replies by email at admin.higen@gmail.com, WhatsApp or Zalo and sends the TDS, SDS and CoA directly to companies; formulations and production records remain internal.",
@@ -6808,7 +7012,8 @@
         "url": "https://pubmed.ncbi.nlm.nih.gov/42274692/"
       }
     ],
-    "status": "published"
+    "status": "published",
+    "mergedInto": "cqd-blank"
   },
   {
     "id": "recognizing-scattering-in-carbon-dot-spectra",
@@ -6835,7 +7040,8 @@
         "url": "https://pubmed.ncbi.nlm.nih.gov/42274692/"
       }
     ],
-    "status": "published"
+    "status": "published",
+    "mergedInto": "cqd-blank"
   },
   {
     "id": "cqds-chon-cuvet-nhua-thuy-tinh-thach-anh",
@@ -7078,7 +7284,8 @@
         "url": "https://ich.org/guidelines/q2/"
       }
     ],
-    "status": "published"
+    "status": "published",
+    "mergedInto": "cqd-export"
   },
   {
     "id": "interpolation-and-extrapolation-in-cqd-spectroscopy",
@@ -7105,7 +7312,8 @@
         "url": "https://ich.org/guidelines/q2/"
       }
     ],
-    "status": "published"
+    "status": "published",
+    "mergedInto": "cqd-export"
   },
   {
     "id": "cqds-anh-huong-nong-do-den-do-thuan",
@@ -7572,7 +7780,8 @@
         "url": "https://doi.org/10.1787/f0539ec5-en"
       }
     ],
-    "status": "published"
+    "status": "published",
+    "mergedInto": "cqd-fractions"
   },
   {
     "id": "dialysis-fractionation-in-carbon-dot-analysis",
@@ -7599,7 +7808,8 @@
         "url": "https://doi.org/10.1787/f0539ec5-en"
       }
     ],
-    "status": "published"
+    "status": "published",
+    "mergedInto": "cqd-fractions"
   },
   {
     "id": "cqds-sac-ky-phan-doan-va-pho",
@@ -7626,7 +7836,8 @@
         "url": "https://pubmed.ncbi.nlm.nih.gov/42149025/"
       }
     ],
-    "status": "published"
+    "status": "published",
+    "mergedInto": "cqd-fractions"
   },
   {
     "id": "fraction-level-spectra-in-carbon-dot-chromatography",
@@ -7653,7 +7864,8 @@
         "url": "https://pubmed.ncbi.nlm.nih.gov/42149025/"
       }
     ],
-    "status": "published"
+    "status": "published",
+    "mergedInto": "cqd-fractions"
   },
   {
     "id": "cqds-mau-luu-kin-va-da-mo",
@@ -7952,7 +8164,8 @@
         "url": "https://ich.org/guidelines/q2/"
       }
     ],
-    "status": "published"
+    "status": "published",
+    "mergedInto": "cqd-export"
   },
   {
     "id": "cqd-sample-data-package-for-b2b-buyers",
@@ -7979,7 +8192,8 @@
         "url": "https://ich.org/guidelines/q2/"
       }
     ],
-    "status": "published"
+    "status": "published",
+    "mergedInto": "cqd-export"
   },
   {
     "id": "cqds-danh-gia-hieu-ung-nang-luong-quang",

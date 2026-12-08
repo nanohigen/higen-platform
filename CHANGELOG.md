@@ -1,5 +1,10 @@
 # Changelog
 
+## 2026-12-09 — tối ưu ba bài dữ liệu đo huỳnh quang CQDs, gộp năm chủ đề mỏng
+
+- Viết lại song ngữ "Huỳnh quang CQDs đến từ đâu? Lõi carbon, trạng thái bề mặt, phân tử phát quang và cách tách phân đoạn" (trước là "Tín hiệu huỳnh quang CQDs có thể đến từ đâu?"), "Chọn mẫu trắng khi đo huỳnh quang CQDs: trừ nền, tán xạ Rayleigh và đỉnh Raman của nước" và "Lưu dữ liệu phổ CQDs: cần giữ gì để đối chiếu và chia sẻ được" (trước là "Nên lưu dữ liệu phổ nào khi thử CQDs?"). Mỗi bản 860–1.350 chữ, 5 mục, nguồn gồm bài báo có DOI (Essner 2018, Hinterberger 2019, Otten 2022, Song 2015, Garg 2026, Xiong 2026, Lawaetz & Stedmon 2009, Murphy 2010, Murphy 2011, Wilkinson 2016, Faria 2018, McDonald & Wilks 1988), báo cáo IUPAC và ICH Q2(R2); thông số HiDots™ lấy từ `content/products.json`.
+- Gộp "Đọc hồ sơ phân đoạn CQDs sau thẩm tích" và "Đối chiếu phổ của các phân đoạn CQDs sau sắc ký" vào bài nguồn huỳnh quang; "Nhận ra vệt tán xạ trong phổ CQDs" vào bài mẫu trắng; "Khách B2B cần gì trong gói dữ liệu đánh giá CQDs?" và "Nội suy và ngoại suy dữ liệu quang CQDs" vào bài lưu dữ liệu phổ. Các bài CQDs là gì, màu dưới đèn UV, phổ kích thích – phát xạ, QY, độ sáng, hiệu ứng lọc trong và mua CQDs cập nhật tên bài mà chúng nhắc tới.
+
 ## 2026-12-09 — tối ưu ba bài đo huỳnh quang CQDs, gộp ba chủ đề mỏng
 
 - Viết lại song ngữ "Hiệu ứng lọc trong (inner filter) khi đo huỳnh quang CQDs: nhận biết, pha loãng và hiệu chỉnh", "Độ bền quang của CQDs: đánh giá photobleaching thế nào cho so sánh được" và "So sánh độ sáng CQDs: hấp thụ, hiệu suất lượng tử và điều kiện đo". Mỗi bản 1.000–1.470 chữ, 5–6 mục, nguồn gồm báo cáo IUPAC, ICH Q2(R2), ICH Q1B, sổ tay Molecular Probes và bài báo có DOI (Fonin 2014, Würth 2013, Lawaetz & Stedmon 2009, Essner 2018, Liu 2023, Xiong 2026); thông số HiDots™ lấy từ `content/products.json`.
