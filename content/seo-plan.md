@@ -57,9 +57,9 @@ Gộp: trước khi viết, xem cả bảng để tìm chủ đề cùng ý đ�
 | Trạng thái | translationKey | Tiêu đề hiện tại |
 | --- | --- | --- |
 | [x] | ag-ppm | Nano Silver 15.000 ppm nghĩa là gì? Cách đọc và quy đổi |
-| [ ] | ag-library-nano-bac-15000-ppm-cho-doanh-nghiep | Nano bạc 15.000 ppm cho doanh nghiệp sản xuất |
-| [ ] | ag-forms | Nano bạc và ion bạc Ag⁺ khác nhau thế nào? |
-| [ ] | ag-colour | Màu và phổ UV-Vis nói gì về nano bạc? |
+| [~] | ag-library-nano-bac-15000-ppm-cho-doanh-nghiep | Nano bạc 15.000 ppm cho doanh nghiệp sản xuất |
+| [~] | ag-forms | Nano bạc và ion bạc Ag⁺ khác nhau thế nào? |
+| [~] | ag-colour | Màu và phổ UV-Vis nói gì về nano bạc? |
 | [ ] | ag-size | Đọc kích thước hạt nano bạc qua DLS và TEM |
 | [ ] | ag-water | Nước pha ảnh hưởng thế nào đến nano bạc? |
 | [ ] | ag-total | Đo bạc tổng bằng ICP cho mẫu nano bạc |
