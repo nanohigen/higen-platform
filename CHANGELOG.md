@@ -1,5 +1,10 @@
 # Changelog
 
+## 2026-12-09 — tối ưu hai bài phổ bề mặt và độ bền trong muối của CQDs, gộp một chủ đề
+
+- Viết lại song ngữ "Đọc phổ FTIR, XPS và Raman của chấm lượng tử carbon (CQDs): nhóm bề mặt, hiệu chuẩn và giới hạn diễn giải" (trước là "Đọc FTIR và XPS khi trao đổi bề mặt CQDs") và "Độ bền CQDs trong nước muối: sàng lọc kết tụ và huỳnh quang theo lực ion" (trước là "Sàng lọc CQDs trong môi trường chứa muối"). Mỗi bản 990–1.400 chữ, 4–5 mục, nguồn gồm OECD GD 318 và TG 318, ISO 13099-2 và bài báo có DOI (Greczynski & Hultman 2020, Major 2020, Ferrari & Robertson 2000 và 2001, Essner 2018, Song 2015, Barati 2016, Huang 2023, Xiong 2026); thông số HiDots™ lấy từ `content/products.json`. Hai nguồn PubMed chung cũ được thay bằng tài liệu sát nội dung.
+- Gộp "Raman bổ sung gì cho hồ sơ đặc trưng chấm carbon?" vào bài FTIR, XPS và Raman. Các bài kích thước CQDs, nguồn huỳnh quang CQDs và mua CQDs cập nhật tên bài mà chúng nhắc tới.
+
 ## 2026-12-09 — tối ưu hai bài dập tắt và nghiệm thu phổ CQDs, gộp một chủ đề
 
 - Viết lại song ngữ "Đồ thị Stern–Volmer khi nghiên cứu CQDs: đọc K_SV và phân biệt dập tắt động, tĩnh, FRET, lọc trong" (trước là "Đọc đồ thị Stern–Volmer khi nghiên cứu CQDs") và "Tiêu chí nghiệm thu phổ CQDs: chọn chỉ tiêu, kiểm độ lặp lại và đặt ngưỡng mua hàng" (trước là "Đặt tiêu chí đọc phổ khi nghiệm thu mẫu CQDs"). Mỗi bản 900–1.400 chữ, 5 mục, nguồn gồm IUPAC Gold Book, ICH Q2(R2), NISTIR 7458, báo cáo IUPAC (Brouwer 2011) và bài báo có DOI (Xiong 2026, Fonin 2014); thông số HiDots™ lấy từ `content/products.json`.

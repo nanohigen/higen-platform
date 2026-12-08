@@ -2171,7 +2171,7 @@
       "Khi so phổ giữa các phân đoạn, ghi thứ tự thu, pha động và bước sóng đo; đo ở cùng điều kiện hoặc giải thích khác biệt không chuẩn hóa được. Một phân đoạn rất sáng chưa chắc đóng góp nhiều vào mẫu tổng: cần biết lượng chất và độ hấp thụ của phân đoạn đó trước khi suy ra tỷ lệ đóng góp. Giữ đường liên kết giữa mẫu gốc, mã từng phân đoạn và tệp phổ xuất ra để người khác kiểm tra lại. Bài “Phổ kích thích và phổ phát xạ của CQDs khác nhau thế nào? Cách đọc và khi nào dùng EEM” giúp nhận ra hỗn hợp nhiều cấu tử qua phổ phát xạ dịch chuyển theo bước sóng kích thích.",
       "## Câu hỏi nên đặt cho nhà cung cấp CQDs",
       "Khi đánh giá nguyên liệu CQDs, kể cả HiDots™, hãy hỏi: mẫu đã qua bước tinh chế nào; phép đo phát xạ và hiệu suất lượng tử trên CoA thực hiện trên dung dịch nào; và nhà cung cấp có dữ liệu phân đoạn hay không, hay có thể hỗ trợ thử nghiệm phân đoạn theo yêu cầu. Thông số công khai của HiDots™ theo tiêu chuẩn cơ sở là hàm lượng ≥ 1.000 ppm, đỉnh phát xạ 430 – 470 nm, hiệu suất lượng tử ≥ 10 % theo phương pháp so sánh với quinine sulfate và kích thước 1 – 20 nm theo DLS; kết quả từng lô nằm trên CoA. Các thông số này mô tả nguyên liệu như được giao, không phải kết luận về cơ chế phát quang.",
-      "Bài “Mua carbon quantum dots HiDots™ làm nguyên liệu R&D: cần kiểm tra gì?” và bài “Đọc FTIR và XPS khi trao đổi bề mặt CQDs” bổ sung các phép đặc trưng độc lập. Nếu CQDs được thử trong cảm biến, nông nghiệp hay vật liệu tiếp xúc người dùng, dữ liệu phân đoạn chỉ phục vụ nghiên cứu; thành phẩm vẫn phải đăng ký hoặc công bố theo quy định chuyên ngành."
+      "Bài “Mua carbon quantum dots HiDots™ làm nguyên liệu R&D: cần kiểm tra gì?” và bài “Đọc phổ FTIR, XPS và Raman của chấm lượng tử carbon (CQDs): nhóm bề mặt, hiệu chuẩn và giới hạn diễn giải” bổ sung các phép đặc trưng độc lập. Nếu CQDs được thử trong cảm biến, nông nghiệp hay vật liệu tiếp xúc người dùng, dữ liệu phân đoạn chỉ phục vụ nghiên cứu; thành phẩm vẫn phải đăng ký hoặc công bố theo quy định chuyên ngành."
     ],
     "sources": [
       {
@@ -2230,7 +2230,7 @@
       "When comparing spectra across fractions, record the collection order, mobile phase and measurement wavelengths; measure under matched conditions or explain differences that cannot be normalized. A very bright fraction does not necessarily contribute much to the parent sample: you need its amount and absorbance before inferring its share. Keep the parent sample, each fraction code and the exported spectrum files linked so someone else can recheck the interpretation. “Excitation vs emission spectra of carbon dots: how to read them and when to use an EEM” helps spot multi-component mixtures through emission that shifts with excitation wavelength.",
       "## Questions to ask a CQD supplier",
       "When evaluating a CQD material, HiDots™ included, ask which purification step the material went through; on which solution the emission and quantum yield on the CoA were measured; and whether the supplier has fractionation data or can support fractionation tests on request. The public HiDots™ specification under the manufacturer standard is a content of at least 1,000 ppm, an emission peak at 430 – 470 nm, a quantum yield of at least 10 % by the relative method against quinine sulfate, and a size of 1 – 20 nm by DLS; lot results appear on the CoA. These figures describe the material as supplied, not a conclusion about the emission mechanism.",
-      "“Sourcing HiDots™ carbon quantum dots for R&D: what to check” and “Interpreting FTIR and XPS in carbon dot evaluation” cover complementary, independent characterization. If CQDs are trialled in sensors, agriculture or consumer-contact materials, fractionation data serve research only; the finished product must still be registered or notified under the sector's regulations."
+      "“Sourcing HiDots™ carbon quantum dots for R&D: what to check” and “Reading FTIR, XPS and Raman spectra of carbon quantum dots: surface groups, calibration and limits of interpretation” cover complementary, independent characterization. If CQDs are trialled in sensors, agriculture or consumer-contact materials, fractionation data serve research only; the finished product must still be registered or notified under the sector's regulations."
     ],
     "sources": [
       {
@@ -2386,13 +2386,13 @@
       "Với TEM và AFM, hỏi số hạt được đo, độ phóng đại, cách hiệu chuẩn thang đo và biểu đồ phân bố chứ không chỉ một giá trị trung bình. Kiểm tra thanh tỷ lệ trên ảnh và đối chiếu với kích thước điểm ảnh. Một ảnh “đẹp” chỉ cho thấy vùng được chọn để chụp; nó không đại diện cho mẫu nếu không có số liệu thống kê. Bài “Chỉ số PDI trong báo cáo DLS là gì?” và “D10, D50 và D90 nói gì về phân bố kích thước?” giải thích thêm các đại lượng này.",
       "## Vân mạng trong ảnh HRTEM nói gì?",
       "Ảnh HRTEM có thể cho thấy các vân song song bên trong hạt, là dấu hiệu của miền có trật tự tinh thể. Trong một ví dụ được Xiong và cộng sự (2026) tổng hợp, ảnh HRTEM của carbon dots cho thấy mạng tinh thể với khoảng cách mặt 0,21 nm, được mô tả là đặc trưng của lõi carbon graphit. Liu và cộng sự (2020) mô tả GQDs có vân mạng graphene rõ, còn CQDs có cấu trúc graphit nhiều lớp với nhóm chức trên bề mặt.",
-      "Khi đọc vân mạng, đo khoảng cách qua nhiều vân rồi chia trung bình thay vì đo một khoảng, ghi cách hiệu chuẩn độ phóng đại và nêu số hạt có vân trên tổng số hạt đã xem. Vân mạng chỉ cho biết vùng được chụp có trật tự cục bộ; không thấy vân chưa chắc hạt vô định hình, vì hướng hạt và độ dày có thể làm vân không hiện. Cũng không nên dùng một ảnh HRTEM để suy ra phân bố kích thước. Nếu cần bằng chứng về cấu trúc carbon, hãy đối chiếu thêm phổ Raman; bài “Raman bổ sung gì cho hồ sơ đặc trưng chấm carbon?” trình bày điểm này.",
+      "Khi đọc vân mạng, đo khoảng cách qua nhiều vân rồi chia trung bình thay vì đo một khoảng, ghi cách hiệu chuẩn độ phóng đại và nêu số hạt có vân trên tổng số hạt đã xem. Vân mạng chỉ cho biết vùng được chụp có trật tự cục bộ; không thấy vân chưa chắc hạt vô định hình, vì hướng hạt và độ dày có thể làm vân không hiện. Cũng không nên dùng một ảnh HRTEM để suy ra phân bố kích thước. Nếu cần bằng chứng về cấu trúc carbon, hãy đối chiếu thêm phổ Raman; bài “Đọc phổ FTIR, XPS và Raman của chấm lượng tử carbon (CQDs): nhóm bề mặt, hiệu chuẩn và giới hạn diễn giải” trình bày điểm này.",
       "## Vì sao DLS và TEM của CQDs có thể chênh nhau nhiều?",
       "Ngoài khác biệt cơ bản giữa đường kính thủy động và đường kính hình chiếu, có ít nhất ba lý do khiến hai số liệu của cùng một mẫu CQDs lệch nhau. Thứ nhất, một ít cụm hạt hoặc bụi trong dung dịch làm tăng giá trị DLS, trong khi TEM có thể bỏ qua chúng nếu vùng chụp không có. Thứ hai, quá trình làm khô trên lưới có thể làm hạt kết tụ hoặc ngược lại, chỉ để lại các hạt bám tốt. Thứ ba, mẫu có thể chứa thành phần không phải hạt: Essner và cộng sự (2018) cho thấy chất phát quang phân tử sinh ra khi tổng hợp từ axit citric có thể đóng góp phần lớn huỳnh quang nếu không được loại bỏ bằng thẩm tích hoặc siêu lọc. Các phân tử này không hiện thành hạt trên ảnh TEM nhưng vẫn ảnh hưởng đến tính chất quang của mẫu.",
       "Kích thước cũng liên quan đến màu phát quang trong một số hệ. Xiong và cộng sự tổng hợp ví dụ CQDs tổng hợp từ axit citric và diaminonaphthalene có đỉnh phát xạ 430, 513, 535, 565 và 604 nm, với kích thước trung bình theo TEM lần lượt 1,95; 2,41; 3,78; 4,90 và 6,68 nm. Tuy vậy, các tác giả lưu ý phát xạ thay đổi theo kích thước chưa đủ để chứng minh hiệu ứng giam giữ lượng tử, vì nhiều cơ chế phát quang thường cùng tồn tại. Bài “Phổ kích thích và phổ phát xạ của CQDs khác nhau thế nào? Cách đọc và khi nào dùng EEM” bàn về các cơ chế này.",
       "## Đọc chỉ tiêu kích thước 1 – 20 nm trên CoA HiDots™",
       "Tiêu chuẩn cơ sở HiDots™ Carbon Quantum Dots quy định kích thước hạt 1 – 20 nm đo bằng DLS, nghĩa là kích thước thủy động trong chất lỏng của dung dịch gốc, cùng thế zeta ghi theo lô (ELS, ISO 13099-2) và pH 4,0 – 8,0. Đây không phải đường kính lõi trên ảnh TEM. Nếu dự án cần phân bố theo số lượng hạt, ảnh TEM hoặc chiều cao AFM, hãy nêu rõ trong yêu cầu mẫu để thống nhất phương pháp, số hạt cần đo và cách báo cáo.",
-      "Sau khi pha vào nền có muối, polymer hay pH khác, kích thước thủy động có thể thay đổi do kết tụ hoặc tương tác với nền, nên cần đo lại DLS trong đúng nền đó; bài “Sàng lọc CQDs trong môi trường chứa muối” gợi ý cách sàng lọc. Kích thước là chỉ tiêu của nguyên liệu, không nói lên hiệu quả trong ứng dụng; thành phẩm dùng CQDs trong nông nghiệp hay lĩnh vực khác phải được đăng ký hoặc công bố theo quy định chuyên ngành. Xem thêm “Chấm lượng tử carbon (CQDs) là gì? Khác carbon dots và GQDs thế nào” và “Mua carbon quantum dots HiDots™ làm nguyên liệu R&D: cần kiểm tra gì?”."
+      "Sau khi pha vào nền có muối, polymer hay pH khác, kích thước thủy động có thể thay đổi do kết tụ hoặc tương tác với nền, nên cần đo lại DLS trong đúng nền đó; bài “Độ bền CQDs trong nước muối: sàng lọc kết tụ và huỳnh quang theo lực ion” gợi ý cách sàng lọc. Kích thước là chỉ tiêu của nguyên liệu, không nói lên hiệu quả trong ứng dụng; thành phẩm dùng CQDs trong nông nghiệp hay lĩnh vực khác phải được đăng ký hoặc công bố theo quy định chuyên ngành. Xem thêm “Chấm lượng tử carbon (CQDs) là gì? Khác carbon dots và GQDs thế nào” và “Mua carbon quantum dots HiDots™ làm nguyên liệu R&D: cần kiểm tra gì?”."
     ],
     "sources": [
       {
@@ -2446,13 +2446,13 @@
       "For TEM and AFM, ask for the number of particles measured, magnification, scale calibration and the distribution histogram, not just a mean. Check the scale bar against the pixel size. A good-looking image shows only the area chosen for imaging; without statistics it does not represent the sample. “What the DLS polydispersity index can tell you” and “How to read D10, D50 and D90 particle size values” explain these quantities further.",
       "## What do lattice fringes in HRTEM tell you?",
       "HRTEM images may show parallel fringes inside a particle, a sign of a crystalline ordered domain. In an example summarised by Xiong et al. (2026), HRTEM images of carbon dots showed crystalline lattices with a d-spacing of 0.21 nm, described as characteristic of a graphitic carbon core. Liu et al. (2020) describe GQDs as having obvious graphene lattices and CQDs as having multilayer graphitic structures with surface groups.",
-      "When reading fringes, measure across several fringes and divide, rather than measuring a single spacing; record how magnification was calibrated; and state how many particles showed fringes out of the total examined. Fringes only show local order in the imaged region. Their absence does not prove that a particle is amorphous, because orientation and thickness can hide them. Nor should a single HRTEM image be used to infer a size distribution. If you need evidence about carbon structure, compare with Raman spectra; “What Raman can contribute to carbon dot characterization” covers this.",
+      "When reading fringes, measure across several fringes and divide, rather than measuring a single spacing; record how magnification was calibrated; and state how many particles showed fringes out of the total examined. Fringes only show local order in the imaged region. Their absence does not prove that a particle is amorphous, because orientation and thickness can hide them. Nor should a single HRTEM image be used to infer a size distribution. If you need evidence about carbon structure, compare with Raman spectra; “Reading FTIR, XPS and Raman spectra of carbon quantum dots: surface groups, calibration and limits of interpretation” covers this.",
       "## Why can DLS and TEM for CQDs differ so much?",
       "Beyond the basic difference between hydrodynamic and projected diameter, at least three factors can make two results for the same CQD sample disagree. First, a few aggregates or dust particles in the liquid raise the DLS value, while TEM may miss them if they are not in the imaged area. Second, drying on the grid can cause particles to aggregate or, conversely, leave only the particles that adhere well. Third, the sample may contain components that are not particles: Essner et al. (2018) showed that molecular fluorophores formed during citric-acid-based synthesis can contribute the majority of the fluorescence unless removed by dialysis or ultrafiltration. These molecules do not appear as particles in TEM but still affect the optical properties of the sample.",
       "Size is also linked to emission colour in some systems. Xiong et al. summarise an example of CQDs made from citric acid and diaminonaphthalene with emission peaks at 430, 513, 535, 565 and 604 nm and TEM mean sizes of 1.95, 2.41, 3.78, 4.90 and 6.68 nm respectively. The authors caution, however, that size-dependent emission alone is not enough to prove quantum confinement, because several emission mechanisms often coexist. “Excitation vs emission spectra of carbon dots: how to read them and when to use an EEM” discusses these mechanisms.",
       "## Reading the 1 – 20 nm size figure on a HiDots™ CoA",
       "The HiDots™ Carbon Quantum Dots specification sets a particle size of 1 – 20 nm by DLS, meaning the hydrodynamic size of the stock dispersion in liquid, together with zeta potential reported per lot (ELS, ISO 13099-2) and pH 4.0 – 8.0. This is not a core diameter from TEM images. If your project needs a number-based distribution, TEM images or AFM heights, state this in your sample request so the method, number of particles and reporting format can be agreed.",
-      "After dilution into a matrix containing salts, polymers or a different pH, the hydrodynamic size can change through aggregation or interaction with the matrix, so remeasure DLS in that matrix; “Screening carbon quantum dots in a salt-containing medium” suggests a screening approach. Size is a raw-material parameter and says nothing about performance in an application; a finished product using CQDs in agriculture or another sector must be registered or notified under the relevant sector rules. See also “What are carbon quantum dots (CQDs)? Carbon dots, GQDs and CPDs explained” and “Sourcing HiDots™ carbon quantum dots for R&D: what to check”."
+      "After dilution into a matrix containing salts, polymers or a different pH, the hydrodynamic size can change through aggregation or interaction with the matrix, so remeasure DLS in that matrix; “Carbon quantum dot stability in saline media: screening aggregation and fluorescence against ionic strength” suggests a screening approach. Size is a raw-material parameter and says nothing about performance in an application; a finished product using CQDs in agriculture or another sector must be registered or notified under the relevant sector rules. See also “What are carbon quantum dots (CQDs)? Carbon dots, GQDs and CPDs explained” and “Sourcing HiDots™ carbon quantum dots for R&D: what to check”."
     ],
     "sources": [
       {
@@ -6656,7 +6656,7 @@
       "Hàm lượng 1.000 ppm của HiDots™ được xác định bằng khối lượng khô, tức lượng chất rắn còn lại sau khi làm bay hơi nước trong một thể tích mẫu. Phép cân tính mọi thành phần không bay hơi, nên khi so hai nhà cung cấp, hãy hỏi cùng một cơ sở: mg chất khô trên mL hay khối lượng chấm carbon sau tinh sạch. Bài “Hàm lượng CQDs theo khối lượng khô: khác gì chất rắn tổng và cách quy đổi ppm, mg/mL” giải thích khác biệt này.",
       "Đỉnh phát xạ 430 – 470 nm nằm trong vùng xanh lam. Với carbon dots, đỉnh phát xạ thường dịch về phía bước sóng dài khi tăng bước sóng kích thích (Liu và cộng sự, 2020), nên hãy hỏi bước sóng kích thích đã dùng cho CoA. Nếu hệ của bạn kích thích bằng LED hoặc laser ở bước sóng khác, cần đo lại phổ trong đúng cấu hình đó; bài “Phổ kích thích và phổ phát xạ của CQDs khác nhau thế nào? Cách đọc và khi nào dùng EEM” hướng dẫn cách đọc.",
       "QY ≥ 10 % nghĩa là trong điều kiện đo của tiêu chuẩn, ít nhất 10 % số photon được hấp thụ phát ra thành huỳnh quang. Phương pháp so sánh đối chiếu mẫu với một chất chuẩn đã biết QY. Báo cáo kỹ thuật IUPAC của Brouwer (2011) ghi QY của quinine sulfate là 0,546 trong H₂SO₄ 0,5 M ở 25 °C và 0,60 trong HClO₄ 0,1 M, đồng thời cho biết độ hấp thụ tại bước sóng kích thích thường được giữ dưới 0,1 để tránh hiệu ứng lọc trong. Khi đọc CoA, hãy hỏi dung dịch của chất chuẩn, bước sóng kích thích, độ hấp thụ và nhiệt độ đo.",
-      "Kích thước 1 – 20 nm theo DLS là kích thước thủy động trung bình của hạt trong chất lỏng; ISO 22412:2025 quy định dùng DLS để đo kích thước thủy động trung bình và phân bố kích thước của các hạt chủ yếu dưới micromet. Con số này thường khác đường kính lõi đo trên ảnh TEM hoặc AFM, vì mỗi kỹ thuật đo một đại lượng khác. Thế zeta và pH mô tả trạng thái bề mặt của dung dịch gốc; sau khi pha vào nền có muối hoặc pH khác, hãy kiểm tra lại độ phân tán như gợi ý trong bài “Sàng lọc CQDs trong môi trường chứa muối”.",
+      "Kích thước 1 – 20 nm theo DLS là kích thước thủy động trung bình của hạt trong chất lỏng; ISO 22412:2025 quy định dùng DLS để đo kích thước thủy động trung bình và phân bố kích thước của các hạt chủ yếu dưới micromet. Con số này thường khác đường kính lõi đo trên ảnh TEM hoặc AFM, vì mỗi kỹ thuật đo một đại lượng khác. Thế zeta và pH mô tả trạng thái bề mặt của dung dịch gốc; sau khi pha vào nền có muối hoặc pH khác, hãy kiểm tra lại độ phân tán như gợi ý trong bài “Độ bền CQDs trong nước muối: sàng lọc kết tụ và huỳnh quang theo lực ion”.",
       "## Hỏi về độ tinh sạch và nguồn gốc tín hiệu",
       "Carbon dots là hệ không đồng nhất, chứa nhiều loại phát xạ như lõi carbon, trạng thái bề mặt, chất phát quang phân tử và cấu trúc oligomer. Theo Xiong và cộng sự (2026), tính không đồng nhất này gây khác biệt giữa các lô, nên các bước tinh sạch như thẩm tích, sắc ký và điện di rất quan trọng để tách các thành phần. Essner và cộng sự (2018) cho thấy với tổng hợp từ axit citric, chất phát quang phân tử sinh ra trong phản ứng có thể đóng góp phần lớn tín hiệu của mẫu nếu không được loại bỏ.",
       "Những câu hỏi thực tế cho bất kỳ nhà cung cấp nào: nguyên liệu đã qua bước tinh sạch nào, phổ trên CoA được đo ở độ pha loãng bao nhiêu, và tính chất quang có giữ nguyên sau khi pha loãng hoặc lọc qua màng hay không. Nếu ứng dụng nhạy với phân tử nhỏ, bạn có thể thẩm tích một phần mẫu rồi so phổ của hai phần. Bài “Huỳnh quang CQDs đến từ đâu? Lõi carbon, trạng thái bề mặt, phân tử phát quang và cách tách phân đoạn” hướng dẫn cách đọc kết quả.",
@@ -6719,7 +6719,7 @@
       "The 1,000 ppm content of HiDots™ is determined gravimetrically, that is, from the solids left after the water in a known volume is evaporated. Weighing counts every non-volatile component, so when you compare suppliers, ask for the same basis: mg of dry solids per mL, or mass of carbon dots after purification. “Carbon dot content by dry mass: total solids versus CQD mass, and converting ppm to mg/mL” explains the difference.",
       "An emission peak at 430 – 470 nm lies in the blue region. For carbon dots, the emission peak commonly shifts to longer wavelengths as the excitation wavelength increases (Liu et al., 2020), so ask which excitation wavelength was used for the CoA. If your system excites with an LED or laser at another wavelength, re-measure the spectrum in that configuration; “Excitation vs emission spectra of carbon dots: how to read them and when to use an EEM” shows how to read them.",
       "QY ≥ 10 % means that, under the standard's measurement conditions, at least 10 % of absorbed photons are emitted as fluorescence. The relative method compares the sample with a reference of known QY. The IUPAC technical report by Brouwer (2011) lists quinine sulfate at 0.546 in 0.5 M H₂SO₄ at 25 °C and 0.60 in 0.1 M HClO₄, and notes that absorbance at the excitation wavelength is typically kept below 0.1 to avoid inner filter effects. When reading the CoA, ask for the reference solution, excitation wavelength, absorbance and temperature.",
-      "The 1 – 20 nm DLS figure is an average hydrodynamic size of particles in liquid; ISO 22412:2025 applies DLS to average hydrodynamic particle size and to the size distribution of mainly sub-micrometre particles. It usually differs from core diameters measured by TEM or AFM, because each technique measures a different quantity. Zeta potential and pH describe the surface state of the stock; after dilution into a medium with salts or a different pH, re-check dispersion as suggested in “Screening carbon quantum dots in a salt-containing medium”.",
+      "The 1 – 20 nm DLS figure is an average hydrodynamic size of particles in liquid; ISO 22412:2025 applies DLS to average hydrodynamic particle size and to the size distribution of mainly sub-micrometre particles. It usually differs from core diameters measured by TEM or AFM, because each technique measures a different quantity. Zeta potential and pH describe the surface state of the stock; after dilution into a medium with salts or a different pH, re-check dispersion as suggested in “Carbon quantum dot stability in saline media: screening aggregation and fluorescence against ionic strength”.",
       "## Ask about purification and the origin of the signal",
       "Carbon dots are heterogeneous systems containing several emissive species, including carbon cores, surface states, molecular fluorophores and oligomeric structures. According to Xiong et al. (2026), this heterogeneity leads to batch-to-batch variability, which makes purification by dialysis, chromatography or electrophoresis critical for isolating distinct components. Essner et al. (2018) showed that in citric-acid-based syntheses, molecular fluorophores formed during the reaction can contribute a majority of a sample's emission if they are not removed.",
       "Practical questions for any supplier: which purification steps the material has undergone, at what dilution the CoA spectra were measured, and whether optical properties hold after dilution or membrane filtration. If your application is sensitive to small molecules, you can dialyse part of the sample and compare the spectra of both portions. “Where does carbon dot fluorescence come from? Core, surface states, molecular fluorophores and fractionation” explains how to interpret the results.",
@@ -7864,7 +7864,8 @@
         "url": "https://pubmed.ncbi.nlm.nih.gov/42274692/"
       }
     ],
-    "status": "published"
+    "status": "published",
+    "mergedInto": "cqd-library-cqds-ftir-va-xps-doc-tin-hieu-be-mat"
   },
   {
     "id": "raman-context-for-carbon-dot-characterization",
@@ -7891,17 +7892,30 @@
         "url": "https://pubmed.ncbi.nlm.nih.gov/42274692/"
       }
     ],
-    "status": "published"
+    "status": "published",
+    "mergedInto": "cqd-library-cqds-ftir-va-xps-doc-tin-hieu-be-mat"
   },
   {
     "id": "cqds-ftir-va-xps-doc-tin-hieu-be-mat",
     "lang": "vi",
-    "title": "Đọc FTIR và XPS khi trao đổi bề mặt CQDs",
-    "summary": "Hai phép phân tích bổ sung thông tin bề mặt và nhóm hóa học nhưng cần quan tâm chuẩn bị mẫu.",
-    "description": "Hai phép phân tích bổ sung thông tin bề mặt và nhóm hóa học nhưng cần quan tâm chuẩn bị mẫu.",
+    "title": "Đọc phổ FTIR, XPS và Raman của chấm lượng tử carbon (CQDs): nhóm bề mặt, hiệu chuẩn và giới hạn diễn giải",
+    "summary": "Cách đọc phổ FTIR, XPS và Raman trong hồ sơ đặc trưng chấm lượng tử carbon: mỗi phép đo trả lời câu hỏi gì, cần hỏi gì về chuẩn bị mẫu, hiệu chuẩn năng lượng liên kết, fit đỉnh, dải D và G, và vì sao không nên kết luận cấu trúc chỉ từ một phổ.",
+    "description": "Đọc phổ FTIR, XPS và Raman của CQDs: nhóm chức bề mặt, hiệu chuẩn C 1s, fit đỉnh XPS, dải D và G, và giới hạn khi kết luận cấu trúc.",
     "body": [
-      "Với FTIR, hỏi kiểu chuẩn bị và cách gán dải tín hiệu. Với XPS, xem mẫu, vùng phổ, hiệu chỉnh và cơ sở fit đỉnh. Khi hai kết quả củng cố một giả thuyết, ghi bằng chứng còn thiếu thay vì biến nhận định thành kết luận tuyệt đối.",
-      "Với một hệ có chất mang, hỏi mẫu đo là nguyên liệu nguyên trạng hay phần đã tách. Hai kiểu mẫu trả lời câu hỏi khác nhau."
+      "FTIR, XPS và Raman là ba phép đo thường gặp nhất trong hồ sơ đặc trưng chấm lượng tử carbon (CQDs), nhưng mỗi phép đo trả lời một câu hỏi khác nhau. FTIR cho biết mẫu có những nhóm chức nào, như O–H, N–H, C=O hay C–O. XPS cho biết thành phần nguyên tố và trạng thái hóa học ở lớp bề mặt, ví dụ tỷ lệ C, N, O và các kiểu liên kết của carbon. Raman cho thông tin về khung carbon, chủ yếu qua hai dải D và G. Không phép đo nào trong ba phép này một mình chứng minh được cấu trúc của CQDs; giá trị của chúng nằm ở chỗ củng cố lẫn nhau và được đọc cùng điều kiện chuẩn bị mẫu. Bài này gộp cả nội dung trước đây của bài về phổ Raman trong hồ sơ đặc trưng chấm carbon.",
+      "## FTIR: nhóm chức có mặt, nhưng không cho biết chúng nằm ở đâu",
+      "Phổ hồng ngoại biến đổi Fourier (FTIR) ghi các dải hấp thụ dao động của liên kết. Với CQDs tổng hợp từ axit citric, đường, axit amin hay sinh khối, phổ thường có dải rộng của O–H và N–H, dải C=O của nhóm carboxyl hoặc amide và các dải C–O, C–N. Điểm cần nhớ là tiền chất và sản phẩm phụ phân tử nhỏ cũng mang đúng những nhóm chức này. Essner và cộng sự (Chemistry of Materials, 2018) cho thấy sản phẩm tổng hợp carbon nanodots có thể chứa tạp chất phát quang, và nếu không tinh chế kỹ thì các kết luận về tính chất của chấm carbon có thể bị sai lệch. Song và cộng sự (Journal of Materials Chemistry C, 2015) nghiên cứu carbon dots từ axit citric và amin, và cho thấy một phân tử phát quang hình thành trong quá trình nhiệt phân đóng góp vào tín hiệu huỳnh quang. Vì vậy, một phổ FTIR có nhóm amide chỉ cho biết mẫu có amide, không cho biết nhóm đó gắn trên bề mặt hạt hay nằm trong phân tử tự do.",
+      "Khi đọc báo cáo FTIR, hãy hỏi: mẫu được làm khô thế nào (đông khô, sấy, để bay hơi trên tinh thể ATR), đo bằng ATR hay viên ép KBr, mẫu đã qua thẩm tích hoặc sắc ký chưa, và có phổ của tiền chất để đối chiếu không. Nước hấp phụ cũng cho dải O–H, nên mẫu hút ẩm có thể làm dải này mạnh hơn mà không phản ánh bề mặt hạt. Bài “Huỳnh quang CQDs đến từ đâu? Lõi carbon, trạng thái bề mặt, phân tử phát quang và cách tách phân đoạn” trình bày cách tách phân đoạn trước khi đo.",
+      "## XPS: thành phần bề mặt phụ thuộc hiệu chuẩn và cách fit đỉnh",
+      "Quang phổ điện tử tia X (XPS) đo năng lượng liên kết của điện tử lõi, từ đó suy ra nguyên tố và trạng thái hóa học. Với CQDs, phổ toàn dải cho tỷ lệ nguyên tử C, N, O; phổ phân giải cao vùng C 1s, N 1s và O 1s được tách thành các thành phần như C–C/C=C, C–N, C–O, C=O và O–C=O. Hai bước dễ gây sai lệch là hiệu chuẩn thang năng lượng và fit đỉnh.",
+      "Về hiệu chuẩn, Greczynski và Hultman (Progress in Materials Science, 2020) nhấn mạnh rằng XPS không có mốc năng lượng liên kết nội tại, và cách phổ biến nhất là gán đỉnh C 1s của lớp carbon bám từ không khí (adventitious carbon) về một giá trị cố định. Khảo sát tài liệu của nhóm tác giả cho thấy cách làm này được áp dụng rất tùy tiện, dẫn đến diễn giải sai, kết quả mâu thuẫn và độ phân tán lớn giữa các giá trị năng lượng liên kết được báo cáo cho cùng một trạng thái hóa học. Với CQDs, vấn đề còn khó hơn vì chính mẫu là vật liệu carbon: đỉnh C–C của hạt và của lớp carbon bám ngoài trùng nhau, nên báo cáo cần ghi rõ đã hiệu chuẩn theo đỉnh nào, giá trị nào và mẫu có bị tích điện không.",
+      "Về fit đỉnh, Major và cộng sự (Journal of Vacuum Science & Technology A, 2020) viết hướng dẫn thực hành vì việc dùng XPS tăng nhanh nhưng chuyên môn của người dùng mới không theo kịp, và việc fit đỉnh sai đã gây mơ hồ trong một phần tài liệu. Khi nhận một bảng tỷ lệ phần trăm C–O, C=O hay N-pyridinic, hãy hỏi kiểu đường nền, hình dạng đỉnh, độ rộng bán phổ có được ràng buộc không và số thành phần được chọn dựa trên cơ sở nào. Một fit có nhiều thành phần hơn mức dữ liệu cho phép có thể khớp đẹp nhưng không có ý nghĩa hóa học. Nếu mẫu là dung dịch đã làm khô, muối, chất đệm hay phân tử tự do còn lại sẽ đóng góp vào phổ giống như với FTIR.",
+      "## Raman: dải D và G nói gì về khung carbon",
+      "Ferrari và Robertson (Physical Review B, 2000) giải thích phổ Raman của carbon vô định hình và mất trật tự qua hai dải G và D, với vị trí, cường độ và độ rộng phụ thuộc cấu hình của các cụm carbon sp². Công trình tiếp theo của hai tác giả (Physical Review B, 2001) đo phổ với bước sóng kích thích từ 785 đến 229 nm, ghi nhận rằng với kích thích khả kiến, hai dải này nằm quanh 1350 và 1600 cm⁻¹, và vị trí cũng như cường độ thay đổi theo bước sóng laser. Hệ quả thực tế là tỷ số cường độ I(D)/I(G) chỉ so sánh được khi cùng bước sóng laser và cùng cách xử lý đường nền. Theo Ferrari và Robertson, việc suy ra tỷ lệ sp³ từ phổ Raman khả kiến chỉ áp dụng cho những trường hợp mà sự tạo cụm sp² bị chi phối bởi tỷ lệ sp³, như màng carbon vô định hình; không nên áp thẳng phép suy này cho CQDs.",
+      "CQDs phát huỳnh quang mạnh, nên nền huỳnh quang có thể che phổ Raman khi dùng laser khả kiến. Báo cáo cần ghi bước sóng laser, công suất, thời gian tích lũy, trạng thái mẫu (khô hay lỏng) và cách trừ nền. Khi so hai báo cáo có tỷ số I(D)/I(G) khác nhau, hãy kiểm tra các yếu tố này trước khi kết luận hai mẫu khác nhau về cấu trúc. Raman nên được đọc cùng ảnh HRTEM; bài “Kích thước chấm lượng tử carbon: đọc DLS, TEM, AFM và HRTEM thế nào?” bàn về vân mạng và giới hạn của ảnh hiển vi.",
+      "## Kết hợp ba phép đo và viết kết luận cho hồ sơ nguyên liệu",
+      "Một lập luận về cấu trúc đáng tin khi các bằng chứng độc lập cùng chỉ về một hướng: FTIR và XPS cùng cho thấy nhóm chứa nitơ, Raman cho dải D và G phù hợp với khung carbon sp², ảnh HRTEM cho thấy vùng có trật tự, và tất cả được đo trên cùng một phân đoạn đã tinh chế. Khi chỉ có một phép đo, hãy viết kết luận ở mức “phù hợp với” thay vì “chứng minh”. Ghi rõ mẫu đo là dung dịch gốc nguyên trạng hay phân đoạn đã tách, vì hai mẫu này trả lời hai câu hỏi khác nhau.",
+      "Với HiDots™, các chỉ tiêu theo tiêu chuẩn cơ sở gồm hàm lượng CQD ≥ 1.000 ppm theo khối lượng khô, đỉnh phát xạ 430 – 470 nm, kích thước 1 – 20 nm theo DLS, hiệu suất lượng tử ≥ 10 % và pH 4,0 – 8,0; đỉnh hấp thụ UV-Vis và thế zeta được ghi theo lô trên CoA. FTIR, XPS và Raman không nằm trong bộ chỉ tiêu này, nên nếu dự án cần, hai bên nên thống nhất trước phép đo, phòng thử nghiệm và cách chuẩn bị mẫu. Bài “Mua carbon quantum dots HiDots™ làm nguyên liệu R&D: cần kiểm tra gì?” liệt kê các thông tin nên hỏi khi đặt mẫu. Dữ liệu đặc trưng là hồ sơ nghiên cứu; một thành phẩm dùng CQDs trong nông nghiệp, thủy sản hay mỹ phẩm vẫn phải đăng ký hoặc công bố theo quy định chuyên ngành."
     ],
     "relatedId": "huynh-quang-cqds-va-phan-doan-phan-tu",
     "translationKey": "cqd-library-cqds-ftir-va-xps-doc-tin-hieu-be-mat",
@@ -7910,25 +7924,54 @@
     "date": "2026-12-08",
     "sources": [
       {
-        "title": "Nanoscale — Origin of carbon nanodot photoluminescence",
-        "url": "https://pubmed.ncbi.nlm.nih.gov/42149025/"
+        "title": "Greczynski G, Hultman L (2020) — X-ray photoelectron spectroscopy: towards reliable binding energy referencing. Prog Mater Sci 107:100591",
+        "url": "https://doi.org/10.1016/j.pmatsci.2019.100591"
       },
       {
-        "title": "Nanomaterials — Photoluminescence and quenching of carbon dots",
-        "url": "https://pubmed.ncbi.nlm.nih.gov/42274692/"
+        "title": "Major GH et al. (2020) — Practical guide for curve fitting in X-ray photoelectron spectroscopy. J Vac Sci Technol A 38:061203",
+        "url": "https://doi.org/10.1116/6.0000377"
+      },
+      {
+        "title": "Ferrari AC, Robertson J (2000) — Interpretation of Raman spectra of disordered and amorphous carbon. Phys Rev B 61:14095",
+        "url": "https://doi.org/10.1103/PhysRevB.61.14095"
+      },
+      {
+        "title": "Ferrari AC, Robertson J (2001) — Resonant Raman spectroscopy of disordered, amorphous, and diamondlike carbon. Phys Rev B 64:075414",
+        "url": "https://doi.org/10.1103/PhysRevB.64.075414"
+      },
+      {
+        "title": "Essner JB et al. (2018) — Artifacts and errors associated with the ubiquitous presence of fluorescent impurities in carbon nanodots. Chem Mater 30:1878–1887",
+        "url": "https://doi.org/10.1021/acs.chemmater.7b04446"
+      },
+      {
+        "title": "Song Y et al. (2015) — Investigation from chemical structure to photoluminescent mechanism: a type of carbon dots from the pyrolysis of citric acid and an amine. J Mater Chem C 3:5976–5984",
+        "url": "https://doi.org/10.1039/c5tc00813a"
       }
     ],
-    "status": "published"
+    "status": "published",
+    "updated": "2026-12-09"
   },
   {
     "id": "ftir-and-xps-context-for-carbon-dots",
     "lang": "en",
-    "title": "Interpreting FTIR and XPS in carbon dot evaluation",
-    "summary": "FTIR and XPS can provide complementary chemical context, with interpretations tied to preparation and analysis.",
-    "description": "FTIR and XPS can provide complementary chemical context, with interpretations tied to preparation and analysis.",
+    "title": "Reading FTIR, XPS and Raman spectra of carbon quantum dots: surface groups, calibration and limits of interpretation",
+    "summary": "How to read FTIR, XPS and Raman data in a carbon quantum dot characterization package: what each technique answers, what to ask about sample preparation, binding energy referencing, XPS peak fitting and the D and G bands, and why one spectrum cannot settle a structure.",
+    "description": "Read FTIR, XPS and Raman data for carbon quantum dots: surface groups, C 1s referencing, XPS peak fitting, D and G bands and limits of interpretation.",
     "body": [
-      "Record preparation and band assignments for FTIR. For XPS, review spectral regions, calibration and fitting choices. Report uncertainty when supporting evidence is incomplete.",
-      "For carrier-based material, confirm whether the data were collected from the as-received dispersion or a separated fraction."
+      "FTIR, XPS and Raman are the three techniques most often found in a carbon quantum dot (CQD) characterization package, but each answers a different question. FTIR shows which functional groups are present, such as O–H, N–H, C=O or C–O. XPS gives elemental composition and chemical states in the surface region, for example the C, N and O ratio and the bonding environments of carbon. Raman reports on the carbon framework, mainly through the D and G bands. None of the three proves a CQD structure on its own; their value lies in corroborating each other and in being read together with how the sample was prepared. This article now also includes the content of the former article on what Raman contributes to carbon dot characterization.",
+      "## FTIR: which groups are present, not where they sit",
+      "Fourier-transform infrared (FTIR) spectroscopy records vibrational absorption bands of chemical bonds. For CQDs made from citric acid, sugars, amino acids or biomass, spectra typically show broad O–H and N–H bands, C=O bands from carboxyl or amide groups, and C–O and C–N bands. The catch is that precursors and small-molecule by-products carry exactly the same groups. Essner and colleagues (Chemistry of Materials, 2018) showed that carbon nanodot preparations can contain fluorescent impurities and that, without thorough purification, conclusions about the dots themselves can be wrong. Song and colleagues (Journal of Materials Chemistry C, 2015) studied carbon dots from citric acid and an amine and showed that a molecular fluorophore formed during pyrolysis contributes to the emission. An FTIR spectrum with amide bands therefore shows that the sample contains amides, not whether they are bound to particle surfaces or present as free molecules.",
+      "When reading an FTIR report, ask how the sample was dried (freeze-dried, oven-dried or evaporated on an ATR crystal), whether ATR or a KBr pellet was used, whether the material was dialysed or chromatographed first, and whether precursor spectra are shown for comparison. Adsorbed water also contributes to the O–H region, so a hygroscopic sample can show a stronger band that says nothing about the particle surface. “Where does carbon dot fluorescence come from? Core, surface states, molecular fluorophores and fractionation” explains how to fractionate before measuring.",
+      "## XPS: surface composition depends on referencing and peak fitting",
+      "X-ray photoelectron spectroscopy (XPS) measures core-electron binding energies, from which elements and chemical states are inferred. For CQDs, the survey spectrum gives atomic C, N and O ratios, and high-resolution C 1s, N 1s and O 1s regions are split into components such as C–C/C=C, C–N, C–O, C=O and O–C=O. Two steps commonly go wrong: energy-scale referencing and peak fitting.",
+      "On referencing, Greczynski and Hultman (Progress in Materials Science, 2020) stress that XPS has no internal binding energy reference and that the most common practice is to set the C 1s peak of adventitious carbon, the layer that forms on any air-exposed surface, to a fixed value. Their literature survey found the procedure is applied in a highly arbitrary way, leading to incorrect interpretation, contradictory results and a wide spread of reported binding energies for the same chemical state. With CQDs the problem is harder because the sample itself is carbon: the C–C signal of the dots overlaps that of the contamination layer, so a report should state which peak was used, at what value, and whether the sample charged.",
+      "On peak fitting, Major and colleagues (Journal of Vacuum Science & Technology A, 2020) wrote a practical guide because XPS use has grown faster than user expertise and erroneous curve fitting has caused ambiguity in parts of the literature. When you receive a table of C–O, C=O or pyridinic-N percentages, ask about the background type, peak shapes, whether widths were constrained and how the number of components was justified. A fit with more components than the data support can match well yet carry no chemical meaning. If the sample is a dried dispersion, residual salts, buffers or free molecules contribute to the spectrum just as they do in FTIR.",
+      "## Raman: what the D and G bands say about the carbon framework",
+      "Ferrari and Robertson (Physical Review B, 2000) explained the Raman spectra of disordered and amorphous carbon through the G and D bands, whose position, intensity and width depend on the configuration of sp² carbon clusters. Their follow-up work (Physical Review B, 2001) measured spectra with excitation from 785 to 229 nm, reported the D and G bands around 1350 and 1600 cm⁻¹ under visible excitation, and showed that peak positions and intensities shift with laser wavelength. In practice, an I(D)/I(G) ratio is only comparable at the same laser wavelength and the same baseline treatment. According to Ferrari and Robertson, deriving the sp³ fraction from visible Raman applies only where sp² clustering is controlled by the sp³ fraction, as in amorphous carbon films; it should not be transferred directly to CQDs.",
+      "Because CQDs fluoresce strongly, the fluorescence background can swamp the Raman signal under visible excitation. A report should state laser wavelength, power, acquisition time, sample state (dry or liquid) and how the background was removed. If two reports give different I(D)/I(G) ratios, check these factors before concluding that the samples differ structurally. Raman is best read alongside HRTEM; “Carbon quantum dot size: how to read DLS, TEM, AFM and HRTEM data” discusses lattice fringes and the limits of microscopy.",
+      "## Combining the three and writing conclusions for a material file",
+      "A structural argument becomes credible when independent evidence points the same way: FTIR and XPS both show nitrogen-containing groups, Raman shows D and G bands consistent with an sp² framework, HRTEM shows ordered domains, and all were measured on the same purified fraction. With only one technique, write conclusions as “consistent with” rather than “proves”. State whether the measured sample was the as-received stock or a separated fraction, because they answer different questions.",
+      "For HiDots™, the manufacturer-standard requirements are CQD content ≥ 1,000 ppm by dry mass, emission peak 430 – 470 nm, size 1 – 20 nm by DLS, quantum yield ≥ 10 % and pH 4.0 – 8.0, with the UV-Vis absorption peak and zeta potential reported per lot on the CoA. FTIR, XPS and Raman are not part of that specification, so if a project needs them, agree the techniques, laboratory and sample preparation in advance. “Sourcing HiDots™ carbon quantum dots for R&D: what to check” lists what to ask when requesting samples. Characterization data are research records; a finished product using CQDs in agriculture, aquaculture or cosmetics still has to be registered or notified under the relevant sector regulations."
     ],
     "relatedId": "carbon-dot-emission-and-molecular-fractions",
     "translationKey": "cqd-library-cqds-ftir-va-xps-doc-tin-hieu-be-mat",
@@ -7937,15 +7980,32 @@
     "date": "2026-12-08",
     "sources": [
       {
-        "title": "Nanoscale — Origin of carbon nanodot photoluminescence",
-        "url": "https://pubmed.ncbi.nlm.nih.gov/42149025/"
+        "title": "Greczynski G, Hultman L (2020) — X-ray photoelectron spectroscopy: towards reliable binding energy referencing. Prog Mater Sci 107:100591",
+        "url": "https://doi.org/10.1016/j.pmatsci.2019.100591"
       },
       {
-        "title": "Nanomaterials — Photoluminescence and quenching of carbon dots",
-        "url": "https://pubmed.ncbi.nlm.nih.gov/42274692/"
+        "title": "Major GH et al. (2020) — Practical guide for curve fitting in X-ray photoelectron spectroscopy. J Vac Sci Technol A 38:061203",
+        "url": "https://doi.org/10.1116/6.0000377"
+      },
+      {
+        "title": "Ferrari AC, Robertson J (2000) — Interpretation of Raman spectra of disordered and amorphous carbon. Phys Rev B 61:14095",
+        "url": "https://doi.org/10.1103/PhysRevB.61.14095"
+      },
+      {
+        "title": "Ferrari AC, Robertson J (2001) — Resonant Raman spectroscopy of disordered, amorphous, and diamondlike carbon. Phys Rev B 64:075414",
+        "url": "https://doi.org/10.1103/PhysRevB.64.075414"
+      },
+      {
+        "title": "Essner JB et al. (2018) — Artifacts and errors associated with the ubiquitous presence of fluorescent impurities in carbon nanodots. Chem Mater 30:1878–1887",
+        "url": "https://doi.org/10.1021/acs.chemmater.7b04446"
+      },
+      {
+        "title": "Song Y et al. (2015) — Investigation from chemical structure to photoluminescent mechanism: a type of carbon dots from the pyrolysis of citric acid and an amine. J Mater Chem C 3:5976–5984",
+        "url": "https://doi.org/10.1039/c5tc00813a"
       }
     ],
-    "status": "published"
+    "status": "published",
+    "updated": "2026-12-09"
   },
   {
     "id": "cqds-dialysis-va-phan-tu-nho",
@@ -8226,56 +8286,116 @@
   {
     "id": "cqds-kiem-tra-tinh-on-dinh-trong-nen-muoi",
     "lang": "vi",
-    "title": "Sàng lọc CQDs trong môi trường chứa muối",
-    "summary": "Muối làm thay đổi môi trường của hệ, có thể ảnh hưởng cả trạng thái phân tán và tín hiệu đo.",
-    "description": "Muối làm thay đổi môi trường của hệ, có thể ảnh hưởng cả trạng thái phân tán và tín hiệu đo.",
+    "title": "Độ bền CQDs trong nước muối: sàng lọc kết tụ và huỳnh quang theo lực ion",
+    "summary": "Cách sàng lọc độ bền chấm lượng tử carbon (CQDs) trong môi trường chứa muối: muối tác động thế nào đến độ phân tán và tín hiệu huỳnh quang, thiết kế dãy nồng độ, đo những gì, và vì sao kết quả “bền đến 2 M NaCl” trong một bài báo không chuyển sang nguyên liệu khác.",
+    "description": "Sàng lọc độ bền CQDs trong nước muối: muối ảnh hưởng độ phân tán và huỳnh quang ra sao, cách thiết kế dãy nồng độ, đo DLS, UV-Vis, PL.",
     "body": [
-      "Dùng nền trắng tương ứng, một nền tham chiếu và các mức thành phần có ý nghĩa với phương án sử dụng. Giữ điều kiện đo và thời gian quan sát giống nhau. Nếu ghi tín hiệu giảm, kiểm tra thêm độ hấp thụ hay độ đục để tách biến quang khỏi khả năng thay đổi vật lý.",
-      "Không suy điều kiện tối ưu từ một mức muối duy nhất. Báo cáo dải đã khảo sát và nền cụ thể."
+      "Chấm lượng tử carbon (CQDs) có giữ được độ phân tán và huỳnh quang trong nước muối hay không phụ thuộc vào chính lô vật liệu, loại muối, nồng độ, pH và thời gian tiếp xúc, nên câu trả lời phải đến từ một phép sàng lọc trong đúng nền sử dụng. Muối có thể tác động theo hai đường: làm giảm lực đẩy tĩnh điện giữa các hạt, dẫn đến kết tụ, và tương tác với nhóm chức bề mặt, làm thay đổi tín hiệu quang. Một phép sàng lọc tốt tách được hai đường này bằng cách đo song song độ hấp thụ, huỳnh quang và kích thước hạt theo một dãy nồng độ muối, có mẫu trắng và mẫu đối chứng ở cùng điều kiện.",
+      "## Muối ảnh hưởng đến CQDs như thế nào",
+      "CQDs phân tán trong nước thường mang nhóm chức tích điện trên bề mặt, như carboxyl hoặc amin, và độ bền của hệ keo một phần dựa vào lực đẩy tĩnh điện giữa các hạt. Khi lực ion tăng, lớp điện tích kép bị nén, lực đẩy giảm và hạt dễ kết tụ hơn; ion hóa trị hai như Ca²⁺ hay Mg²⁺ thường tác động mạnh hơn ion hóa trị một. Tài liệu hướng dẫn số 318 của OECD (2020) về thử độ hòa tan và độ bền phân tán của vật liệu nano trong môi trường nước trình bày ảnh hưởng của các điều kiện thí nghiệm như thành phần nước và cách diễn giải kết quả. Hướng dẫn thử nghiệm TG 318 của OECD (2017) mô tả phép đo độ bền phân tán: vật liệu được phân tán bằng quy trình siêu âm đã hiệu chuẩn, sau đó theo dõi nồng độ khối lượng trong các lọ thử khi hạt kết tụ và lắng trong các môi trường có hóa học nước khác nhau.",
+      "Về mặt quang học, ion kim loại có thể làm giảm huỳnh quang qua dập tắt tĩnh hoặc động, và kết tụ cũng làm thay đổi tán xạ và độ hấp thụ đo được. Tổng quan của Xiong và cộng sự (Nanomaterials, 2026) tóm tắt các cơ chế làm giảm huỳnh quang carbon dots, gồm dập tắt động, dập tắt tĩnh, FRET, truyền điện tử cảm ứng quang và hiệu ứng lọc trong. Vì vậy, khi tín hiệu giảm trong nước muối, chưa thể kết luận ngay là hạt bị kết tụ hay bị dập tắt; cần thêm dữ liệu.",
+      "## Đọc đúng các kết quả “bền trong muối” đã công bố",
+      "Nhiều bài báo về cảm biến dùng carbon dots báo cáo độ bền trong môi trường lực ion cao. Barati và cộng sự (Analytica Chimica Acta, 2016) cho biết giá trị pH dự đoán bởi cảm biến carbon dots pha tạp nitơ của họ không thay đổi ở lực ion cao, đến 2 M NaCl. Huang và cộng sự (Analytical Methods, 2023) báo cáo carbon dots phát đỏ của họ giữ huỳnh quang ổn định ở 1,8 M NaCl, trong khoảng pH 2–11 và sau 160 phút chiếu UV. Những kết quả này là dữ liệu của đúng các vật liệu được tổng hợp trong nghiên cứu đó, với tiền chất, cách tinh chế và điều kiện đo riêng. Chúng cho thấy carbon dots có thể bền trong muối, nhưng không chứng minh một lô CQDs khác, kể cả HiDots™, cũng bền ở cùng mức. Ngoài ra, phép thử trong các bài này thường chỉ dùng NaCl và thời gian ngắn; nước biển, nước lợ, dung dịch dinh dưỡng hay nền công thức có thêm ion hóa trị hai, chất hữu cơ và pH khác.",
+      "## Thiết kế phép sàng lọc trong nền chứa muối",
+      "Bắt đầu từ nền thực tế dự định dùng và chọn ít nhất năm mức muối trải từ nước khử ion đến trên mức cao nhất có thể gặp trong ứng dụng, thay vì thử một mức duy nhất. Nếu nền có cả NaCl và muối canxi hoặc magie, nên thử riêng từng loại ion trước, sau đó thử nền thật. Giữ cố định nồng độ CQDs, pH, nhiệt độ, thể tích và thứ tự pha; ghi độ dẫn điện của từng mức muối. Với HiDots™, nhà sản xuất khuyến nghị pha loãng dung dịch gốc bằng nước khử ion hoặc nước cất, và pH của dung dịch gốc theo tiêu chuẩn cơ sở là 4,0 – 8,0, nên cần ghi lại pH sau khi pha vào nền muối vì pH có thể thay đổi.",
+      "Mỗi mức muối cần một mẫu trắng chứa nền muối nhưng không có CQDs, để trừ nền và nhận ra tán xạ. Đo ở ít nhất hai mốc thời gian, ví dụ ngay sau khi pha và sau một khoảng thời gian tương ứng với cách dùng thực tế, vì kết tụ là quá trình theo thời gian. Bài “Chọn mẫu trắng khi đo huỳnh quang CQDs: trừ nền, tán xạ Rayleigh và đỉnh Raman của nước” hướng dẫn cách chọn và trừ mẫu trắng.",
+      "## Đo gì để tách kết tụ khỏi dập tắt",
+      "Với mỗi mẫu, đo bốn nhóm dữ liệu. Thứ nhất, phổ UV-Vis: đường nền nâng lên ở bước sóng dài thường là dấu hiệu tán xạ do hạt lớn hơn, còn đỉnh hấp thụ đổi hình dạng có thể cho thấy tương tác hóa học. Thứ hai, phổ huỳnh quang ở cùng bước sóng kích thích và cùng cài đặt thiết bị; với HiDots™, đỉnh phát xạ theo tiêu chuẩn cơ sở nằm trong 430 – 470 nm, nên theo dõi cả cường độ và vị trí đỉnh. Thứ ba, kích thước thủy động bằng DLS và, nếu có thể, thế zeta theo ISO 13099-2 kèm độ dẫn điện, vì thế zeta đo trong nền muối khác không so sánh trực tiếp được với giá trị trong nước. Thứ tư, quan sát lắng và ly tâm nhẹ để xem phần nổi còn giữ bao nhiêu tín hiệu.",
+      "Nếu huỳnh quang giảm nhưng độ hấp thụ, đường nền và kích thước không đổi, khả năng cao là dập tắt quang học. Nếu kích thước tăng, đường nền UV-Vis nâng lên và tín hiệu ở phần nổi giảm sau ly tâm, khả năng cao là kết tụ. Khi độ hấp thụ của nền ở bước sóng kích thích hoặc phát xạ đáng kể, cần hiệu chỉnh hiệu ứng lọc trong trước khi so sánh; bài “Hiệu ứng lọc trong (inner filter) khi đo huỳnh quang CQDs: nhận biết, pha loãng và hiệu chỉnh” trình bày cách tính, và bài “Đồ thị Stern–Volmer khi nghiên cứu CQDs: đọc K_SV và phân biệt dập tắt động, tĩnh, FRET, lọc trong” giúp đọc dữ liệu dập tắt theo nồng độ ion.",
+      "## Báo cáo kết quả và giới hạn của phép sàng lọc",
+      "Báo cáo nên ghi loại muối, dãy nồng độ và độ dẫn điện, pH sau khi pha, nồng độ CQDs, thời gian và nhiệt độ, cài đặt thiết bị, cách trừ mẫu trắng, và kết quả của cả bốn nhóm dữ liệu ở từng mức. Kết luận nên viết theo dải đã thử, ví dụ “tín hiệu và kích thước không đổi trong khoảng đã khảo sát”, thay vì “bền trong muối”. Không ngoại suy ra ngoài dải nồng độ, loại ion hay thời gian đã thử. Bài “Kích thước chấm lượng tử carbon: đọc DLS, TEM, AFM và HRTEM thế nào?” giải thích cách đọc DLS khi hạt có thể kết tụ.",
+      "Phép sàng lọc này đánh giá nguyên liệu trong một nền cụ thể, không nói lên hiệu quả của thành phẩm. Khi CQDs được thử cho ứng dụng trong thủy sản nước lợ, tưới bằng nước nhiễm mặn hay phân bón lá, thành phẩm phải đăng ký hoặc công bố theo quy định chuyên ngành trước khi lưu hành."
     ],
-    "relatedId": "so-sanh-do-sang-cqds-dung-cach",
+    "relatedId": "doc-kich-thuoc-cham-luong-tu-carbon",
     "translationKey": "cqd-library-cqds-kiem-tra-tinh-on-dinh-trong-nen-muoi",
     "series": "cqd",
     "category": "research",
     "date": "2026-12-08",
     "sources": [
       {
-        "title": "OECD GD 318 — Dissolution and dispersion stability",
+        "title": "OECD (2020) — Guidance Document 318 for the testing of dissolution and dispersion stability of nanomaterials",
         "url": "https://doi.org/10.1787/f0539ec5-en"
       },
       {
-        "title": "Nanomaterials — Photoluminescence and quenching of carbon dots",
-        "url": "https://pubmed.ncbi.nlm.nih.gov/42274692/"
+        "title": "OECD (2017) — Test No. 318: Dispersion stability of nanomaterials in simulated environmental media",
+        "url": "https://doi.org/10.1787/9789264284142-en"
+      },
+      {
+        "title": "Barati A, Shamsipur M, Abdollahi H (2016) — Carbon dots with strong excitation-dependent fluorescence changes towards pH. Anal Chim Acta 931:25–33",
+        "url": "https://doi.org/10.1016/j.aca.2016.05.011"
+      },
+      {
+        "title": "Huang S et al. (2023) — Rapid microwave fabrication of red-carbon quantum dots as fluorescent on-off-on probes for Fe(III) and ascorbic acid. Anal Methods 15:3101–3113",
+        "url": "https://doi.org/10.1039/d3ay00501a"
+      },
+      {
+        "title": "Xiong Q, Ilyas HMA, Cao W, Xiong J (2026) — Advances in photoluminescence and quenching mechanism of carbon dots. Nanomaterials 16(11):686",
+        "url": "https://doi.org/10.3390/nano16110686"
+      },
+      {
+        "title": "ISO 13099-2:2025 — Zeta potential: optical methods",
+        "url": "https://www.iso.org/standard/86762.html"
       }
     ],
-    "status": "published"
+    "status": "published",
+    "updated": "2026-12-09"
   },
   {
     "id": "salt-matrix-screen-for-carbon-quantum-dots",
     "lang": "en",
-    "title": "Screening carbon quantum dots in a salt-containing medium",
-    "summary": "Salt changes the dispersion environment and can affect optical measurements as well as material behaviour.",
-    "description": "Salt changes the dispersion environment and can affect optical measurements as well as material behaviour.",
+    "title": "Carbon quantum dot stability in saline media: screening aggregation and fluorescence against ionic strength",
+    "summary": "How to screen carbon quantum dot (CQD) stability in salt-containing media: how salts affect dispersion and fluorescence, how to design a concentration series, what to measure, and why a paper's “stable up to 2 M NaCl” does not transfer to another material.",
+    "description": "Screen carbon quantum dot stability in saline media: how salt affects dispersion and fluorescence, designing a concentration series, DLS, UV-Vis, PL.",
     "body": [
-      "Use matched blanks, a reference medium and levels representative of the planned application. Align timing and optical settings. If the signal falls, consider absorbance or turbidity measurements to distinguish optical and physical effects.",
-      "Report the tested range and matrix. One salt condition cannot establish the entire working window."
+      "Whether carbon quantum dots (CQDs) keep their dispersion and fluorescence in saline media depends on the lot itself, the salt, its concentration, pH and contact time, so the answer has to come from a screen in the actual medium of use. Salt can act in two ways: it weakens electrostatic repulsion between particles, which can lead to aggregation, and it can interact with surface groups and change the optical signal. A good screen separates the two by measuring absorbance, fluorescence and particle size in parallel across a salt concentration series, with blanks and controls under the same conditions.",
+      "## How salts affect CQDs",
+      "Water-dispersed CQDs usually carry charged surface groups such as carboxyl or amine, and colloidal stability relies partly on electrostatic repulsion between particles. As ionic strength rises, the electrical double layer is compressed, repulsion falls and particles aggregate more easily; divalent ions such as Ca²⁺ or Mg²⁺ usually act more strongly than monovalent ions. OECD Guidance Document 318 (2020) on testing the dissolution and dispersion stability of nanomaterials in aqueous media discusses how experimental conditions such as water chemistry influence outcomes and how to interpret results. OECD Test Guideline 318 (2017) describes the dispersion stability test: the material is dispersed with a calibrated sonication procedure, then the mass concentration is followed in test vials as particles agglomerate and settle in media of different hydrochemistry.",
+      "Optically, metal ions can reduce fluorescence through static or dynamic quenching, and aggregation also changes the measured scattering and absorbance. The review by Xiong and colleagues (Nanomaterials, 2026) summarises the processes that reduce carbon dot fluorescence: dynamic quenching, static quenching, FRET, photoinduced electron transfer and the inner filter effect. So when the signal drops in saline media, it is too early to say whether the particles aggregated or were quenched; more data are needed.",
+      "## Reading published “salt-stable” results correctly",
+      "Many carbon dot sensor papers report stability at high ionic strength. Barati and colleagues (Analytica Chimica Acta, 2016) reported that the pH predicted by their nitrogen-doped carbon dot sensor did not change at high ionic strength, up to 2 M NaCl. Huang and colleagues (Analytical Methods, 2023) reported that their red-emitting carbon dots kept stable fluorescence at 1.8 M NaCl, across pH 2–11 and after 160 minutes of UV irradiation. These results describe the specific materials made in those studies, with their own precursors, purification and measurement conditions. They show that carbon dots can be salt-tolerant, but they do not prove that another CQD lot, HiDots™ included, behaves the same. The tests also usually use NaCl alone over short times; seawater, brackish water, nutrient solutions or formulation bases add divalent ions, organic matter and different pH.",
+      "## Designing a screen in a salt-containing medium",
+      "Start from the real medium you intend to use and choose at least five salt levels from deionised water to above the highest level expected in the application, rather than testing a single level. If the medium contains both NaCl and calcium or magnesium salts, test each ion type separately first, then the real medium. Keep CQD concentration, pH, temperature, volume and order of addition fixed, and record the conductivity of each salt level. For HiDots™, the manufacturer recommends diluting the stock with deionised or distilled water, and the stock pH under the manufacturer standard is 4.0 – 8.0, so record the pH after dilution into the saline medium because it may shift.",
+      "Each salt level needs a blank containing the saline medium without CQDs, to subtract the background and recognise scattering. Measure at least at two time points, for example immediately after mixing and after a period that matches real use, because aggregation develops over time. “Choosing a blank for carbon dot fluorescence: background subtraction, Rayleigh scatter and the water Raman peak” explains how to choose and subtract blanks.",
+      "## What to measure to tell aggregation from quenching",
+      "For each sample, collect four sets of data. First, UV-Vis spectra: a rising baseline at long wavelengths usually signals scattering from larger particles, while a change in absorption band shape can point to chemical interaction. Second, fluorescence spectra at the same excitation wavelength and instrument settings; for HiDots™ the manufacturer-standard emission peak is 430 – 470 nm, so follow both intensity and peak position. Third, hydrodynamic size by DLS and, where possible, zeta potential under ISO 13099-2 together with conductivity, because zeta potential measured in a different saline medium is not directly comparable with a value in water. Fourth, observe settling and apply gentle centrifugation to see how much signal remains in the supernatant.",
+      "If fluorescence falls while absorbance, baseline and size stay unchanged, optical quenching is the likely cause. If size grows, the UV-Vis baseline rises and the supernatant loses signal after centrifugation, aggregation is likely. When the medium absorbs appreciably at the excitation or emission wavelength, correct for the inner filter effect before comparing; “Inner filter effect in carbon dot fluorescence: how to spot it, dilute and correct” shows how, and “Stern–Volmer plots for carbon dots: reading K_SV and telling dynamic, static, FRET and inner filter quenching apart” helps read quenching data against ion concentration.",
+      "## Reporting results and the limits of the screen",
+      "Report the salt type, concentration series and conductivity, pH after mixing, CQD concentration, time and temperature, instrument settings, blank subtraction, and all four data sets at each level. Write conclusions in terms of the tested range, for example “signal and size unchanged across the range tested”, rather than “salt-stable”. Do not extrapolate beyond the concentrations, ion types or times tested. “Carbon quantum dot size: how to read DLS, TEM, AFM and HRTEM data” explains how to read DLS when particles may aggregate.",
+      "This screen evaluates a raw material in a specific medium; it says nothing about the performance of a finished product. When CQDs are trialled for brackish-water aquaculture, saline irrigation or foliar fertilisers, the finished product must be registered or notified under the relevant sector regulations before it is placed on the market."
     ],
-    "relatedId": "compare-carbon-dot-brightness-fairly",
+    "relatedId": "interpreting-carbon-dot-particle-size",
     "translationKey": "cqd-library-cqds-kiem-tra-tinh-on-dinh-trong-nen-muoi",
     "series": "cqd",
     "category": "research",
     "date": "2026-12-08",
     "sources": [
       {
-        "title": "OECD GD 318 — Dissolution and dispersion stability",
+        "title": "OECD (2020) — Guidance Document 318 for the testing of dissolution and dispersion stability of nanomaterials",
         "url": "https://doi.org/10.1787/f0539ec5-en"
       },
       {
-        "title": "Nanomaterials — Photoluminescence and quenching of carbon dots",
-        "url": "https://pubmed.ncbi.nlm.nih.gov/42274692/"
+        "title": "OECD (2017) — Test No. 318: Dispersion stability of nanomaterials in simulated environmental media",
+        "url": "https://doi.org/10.1787/9789264284142-en"
+      },
+      {
+        "title": "Barati A, Shamsipur M, Abdollahi H (2016) — Carbon dots with strong excitation-dependent fluorescence changes towards pH. Anal Chim Acta 931:25–33",
+        "url": "https://doi.org/10.1016/j.aca.2016.05.011"
+      },
+      {
+        "title": "Huang S et al. (2023) — Rapid microwave fabrication of red-carbon quantum dots as fluorescent on-off-on probes for Fe(III) and ascorbic acid. Anal Methods 15:3101–3113",
+        "url": "https://doi.org/10.1039/d3ay00501a"
+      },
+      {
+        "title": "Xiong Q, Ilyas HMA, Cao W, Xiong J (2026) — Advances in photoluminescence and quenching mechanism of carbon dots. Nanomaterials 16(11):686",
+        "url": "https://doi.org/10.3390/nano16110686"
+      },
+      {
+        "title": "ISO 13099-2:2025 — Zeta potential: optical methods",
+        "url": "https://www.iso.org/standard/86762.html"
       }
     ],
-    "status": "published"
+    "status": "published",
+    "updated": "2026-12-09"
   },
   {
     "id": "cqds-co-so-nghiem-thu-pho-lap-lai",

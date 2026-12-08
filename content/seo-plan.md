@@ -105,10 +105,10 @@ Gộp: trước khi viết, xem cả bảng để tìm chủ đề cùng ý đ�
 | [x] gộp vào cqd-size | cqd-library-cqds-do-kich-thuoc-afm-tem | AFM và TEM bổ sung gì khi đặc trưng CQDs? |
 | [x] gộp vào cqd-inner | cqd-library-cqds-do-pho-trong-nen-mau-phuc-tap | Đo CQDs trong nền có màu hoặc huỳnh quang riêng |
 | [x] | cqd-library-cqds-duong-stern-volmer-quanh-nguyen-lieu | Đọc đồ thị Stern–Volmer khi nghiên cứu CQDs |
-| [~] | cqd-library-cqds-ftir-va-xps-doc-tin-hieu-be-mat | Đọc FTIR và XPS khi trao đổi bề mặt CQDs |
+| [x] | cqd-library-cqds-ftir-va-xps-doc-tin-hieu-be-mat | Đọc FTIR và XPS khi trao đổi bề mặt CQDs |
 | [x] gộp vào cqd-qy | cqd-library-cqds-hieu-suat-tuong-doi-va-tuyet-doi | Hiệu suất lượng tử CQDs đo tương đối và tuyệt đối |
 | [x] gộp vào cqd-photo | cqd-library-cqds-ho-so-ben-quang-trong-nen-polymer | Đánh giá độ bền quang của CQDs trong nền polymer |
-| [~] | cqd-library-cqds-kiem-tra-tinh-on-dinh-trong-nen-muoi | Sàng lọc CQDs trong môi trường chứa muối |
+| [x] | cqd-library-cqds-kiem-tra-tinh-on-dinh-trong-nen-muoi | Sàng lọc CQDs trong môi trường chứa muối |
 | [x] gộp vào cqd-library-cqds-chon-bo-loc-quang | cqd-library-cqds-led-va-pho-ke | Chọn LED hay phổ kế khi thử CQDs lần đầu? |
 | [ ] | cqd-library-cqds-mang-in-va-su-khac-biet-giua-nen | Thử CQDs trên nền in và bề mặt vật liệu |
 | [ ] | cqd-library-cqds-mau-luu-kin-va-da-mo | Mẫu lưu kín và mẫu CQDs đã mở nhiều lần |
@@ -118,7 +118,7 @@ Gộp: trước khi viết, xem cả bảng để tìm chủ đề cùng ý đ�
 | [x] gộp vào cqd-blank | cqd-library-cqds-phon-tan-xa-quang-pho | Nhận ra vệt tán xạ trong phổ CQDs |
 | [x] gộp vào cqd-fractions | cqd-library-cqds-sac-ky-phan-doan-va-pho | Đối chiếu phổ của các phân đoạn CQDs sau sắc ký |
 | [ ] | cqd-library-cqds-thoi-gian-song-phat-quang | Thời gian sống huỳnh quang giúp đọc gì về CQDs? |
-| [~] | cqd-library-cqds-thong-tin-pho-raman-va-cau-truc | Raman bổ sung gì cho hồ sơ đặc trưng chấm carbon? |
+| [x] gộp vào cqd-library-cqds-ftir-va-xps-doc-tin-hieu-be-mat | cqd-library-cqds-thong-tin-pho-raman-va-cau-truc | Raman bổ sung gì cho hồ sơ đặc trưng chấm carbon? |
 | [ ] | buy-coa | Đọc CoA nguyên liệu nano theo mã lô |
 | [ ] | buy-ppm | Đổi ppm, mg/kg và mg/L cho nguyên liệu dạng lỏng |
 | [ ] | buy-tds | TDS, SDS và CoA khác nhau thế nào khi mua nguyên liệu? |
