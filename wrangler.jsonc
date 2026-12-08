@@ -1,0 +1,8 @@
+{
+  "name": "higen-platform",
+  "compatibility_date": "2026-12-08",
+  "assets": {
+    "directory": "./public",
+    "not_found_handling": "404-page"
+  }
+}
