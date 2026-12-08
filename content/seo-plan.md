@@ -143,7 +143,7 @@ Gộp: trước khi viết, xem cả bảng để tìm chủ đề cùng ý đ�
 | [ ] | bbr-salt | Berberin và berberin clorid khác nhau thế nào trên giấy tờ? |
 | [ ] | bbr-hplc | Định lượng berberin bằng HPLC trong mẫu phân tán |
 | [ ] | bbr-light | Theo dõi mẫu berberin khi điều kiện ánh sáng khác nhau |
-| [ ] | ag-filtration | Đọc kết quả bạc hòa tan sau tách lọc |
+| [~] | ag-filtration | Đọc kết quả bạc hòa tan sau tách lọc |
 | [ ] | ag-library-anh-tem-nano-bac-co-thuoc-do | Đọc thước tỷ lệ trên ảnh TEM của nano bạc |
 | [ ] | ag-library-mau-nano-bac-kho-va-long | Mẫu nano bạc đã làm khô và mẫu đang phân tán |
 | [ ] | ag-library-nano-bac-anh-tem-2d-hinh-dang | Ảnh TEM hai chiều cho biết gì về hình dạng nano bạc? |
@@ -159,12 +159,12 @@ Gộp: trước khi viết, xem cả bảng để tìm chủ đề cùng ý đ�
 | [ ] | ag-library-nano-bac-loi-tuong-thich-hoi-dap-rd | Gửi báo cáo bất tương thích nano bạc sao cho dễ xử lý |
 | [ ] | ag-library-nano-bac-lop-phu-do-bam-va-di-chuyen | Độ bám lớp phủ và lượng bạc di chuyển là hai chỉ tiêu riêng |
 | [ ] | ag-library-nano-bac-ly-tam-va-do-ben-thuc | Ly tâm sàng lọc và độ bền thực của nano bạc |
-| [ ] | ag-library-nano-bac-mang-loc-va-can-bang-khoi-luong | Cân bằng lượng bạc trước và sau màng lọc |
+| [~] | ag-library-nano-bac-mang-loc-va-can-bang-khoi-luong | Cân bằng lượng bạc trước và sau màng lọc |
 | [ ] | ag-library-nano-bac-nen-bien-doi-gia-toc-va-thuc | Dùng thử gia tốc cho nano bạc mà không suy quá hạn |
 | [ ] | ag-library-nano-bac-nen-chua-clorua | Nano bạc trong nền chứa clorua cần đánh giá gì? |
 | [ ] | ag-library-nano-bac-nen-chua-luu-huynh | Nano bạc trong nền có hợp chất chứa lưu huỳnh |
-| [ ] | ag-library-nano-bac-pho-va-den-nen | Khi ánh sáng nền làm sai lệch ảnh nano bạc |
-| [ ] | ag-library-nano-bac-quy-cach-giai-doan-mau-va-pilot | Hỏi quy cách nano bạc theo từng giai đoạn thử |
+| [~] | ag-library-nano-bac-pho-va-den-nen | Khi ánh sáng nền làm sai lệch ảnh nano bạc |
+| [~] | ag-library-nano-bac-quy-cach-giai-doan-mau-va-pilot | Hỏi quy cách nano bạc theo từng giai đoạn thử |
 | [ ] | ag-library-nano-bac-tam-quan-trong-cua-nen-icp | Nền mẫu và thử độ thu hồi khi đặt ICP cho nano bạc |
 | [ ] | ag-library-nano-bac-tang-kich-thuoc-giam-ham-luong | Kích thước nano bạc tăng có làm bạc tổng giảm không? |
 | [ ] | ag-library-nano-bac-thoi-gian-dau-va-sau-pha | Nano bạc trước và sau thời gian chờ sử dụng |
@@ -175,7 +175,7 @@ Gộp: trước khi viết, xem cả bảng để tìm chủ đề cùng ý đ�
 | [ ] | ag-library-nano-bac-yeu-cau-du-lieu-xuat-khau | Hỏi thông tin xuất khẩu nguyên liệu nano bạc |
 | [ ] | ag-pilot | Sàng lọc tương thích nano bạc trước thử quy mô lớn |
 | [ ] | ag-receiving | Nhận mẫu nano bạc và truy xuất theo lô |
-| [ ] | ag-sample | Yêu cầu mẫu Nano Silver cho R&D cần ghi gì? |
+| [~] | ag-sample | Yêu cầu mẫu Nano Silver cho R&D cần ghi gì? |
 | [ ] | ag-transport | Theo dõi điều kiện vận chuyển mẫu nano bạc |
 | [ ] | bbr-compare | So sánh hai mẫu nano berberin cùng cơ sở |
 | [ ] | bbr-dry | Hàm lượng berberin khác gì tổng chất khô? |
