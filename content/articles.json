@@ -1936,7 +1936,7 @@
       "## Khi nào tín hiệu bắt đầu lệch khỏi đường thẳng?",
       "Sổ tay Molecular Probes của Thermo Fisher nêu rằng khi độ hấp thụ của mẫu vượt khoảng 0,05 với quang trình 1 cm, quan hệ giữa cường độ huỳnh quang và nồng độ trở nên phi tuyến. Báo cáo kỹ thuật IUPAC của Brouwer (2011) cũng khuyên giữ độ hấp thụ dưới 0,1 khi đo hiệu suất lượng tử để tránh hiệu ứng lọc trong. Fonin và cộng sự tính rằng trong cấu hình cuvet 10 mm họ khảo sát, ngay ở độ hấp thụ 0,1 tín hiệu đã thấp hơn đường tuyến tính lý tưởng khoảng 12 %, và ở 0,3 là khoảng 38 %.",
       "Các ngưỡng này phụ thuộc hình học đo, độ rộng khe và vị trí chùm sáng trong cuvet, nên không nên xem là con số cố định cho mọi máy. Điểm thực tế cần nhớ là dung dịch gốc CQDs ≥ 1.000 ppm hầu như luôn quá đặc để đo huỳnh quang trực tiếp; cần pha loãng rồi đo độ hấp thụ của chính dung dịch đã pha.",
-      "Dấu hiệu nghi ngờ hiệu ứng lọc trong gồm: cường độ tăng chậm dần rồi đi ngang khi tăng nồng độ; hình dạng phổ phát xạ thay đổi theo nồng độ, đặc biệt phần sóng ngắn bị cắt; và kết quả thay đổi khi đổi sang cuvet có quang trình ngắn hơn. Một cường độ giảm chưa đủ để kết luận có cơ chế dập tắt huỳnh quang. Xiong và cộng sự (2026) tổng quan các cơ chế dập tắt thật sự của carbon dots như dập tắt động, dập tắt tĩnh, FRET và truyền điện tử cảm ứng quang; cần loại trừ hiệu ứng lọc trong trước khi gán thay đổi tín hiệu cho các cơ chế này. Bài \"Đọc đồ thị Stern–Volmer khi nghiên cứu CQDs\" bàn tiếp về điểm này.",
+      "Dấu hiệu nghi ngờ hiệu ứng lọc trong gồm: cường độ tăng chậm dần rồi đi ngang khi tăng nồng độ; hình dạng phổ phát xạ thay đổi theo nồng độ, đặc biệt phần sóng ngắn bị cắt; và kết quả thay đổi khi đổi sang cuvet có quang trình ngắn hơn. Một cường độ giảm chưa đủ để kết luận có cơ chế dập tắt huỳnh quang. Xiong và cộng sự (2026) tổng quan các cơ chế dập tắt thật sự của carbon dots như dập tắt động, dập tắt tĩnh, FRET và truyền điện tử cảm ứng quang; cần loại trừ hiệu ứng lọc trong trước khi gán thay đổi tín hiệu cho các cơ chế này. Bài \"Đồ thị Stern–Volmer khi nghiên cứu CQDs: đọc K_SV và phân biệt dập tắt động, tĩnh, FRET, lọc trong\" bàn tiếp về điểm này.",
       "## Kiểm tra độ tuyến tính bằng dãy pha loãng",
       "Một dãy pha loãng là cách trực tiếp nhất để biết vùng nồng độ nào dùng được. Hướng dẫn ICH Q2(R2) về thẩm định quy trình phân tích khuyến nghị đánh giá đáp ứng tuyến tính bằng tối thiểu năm mức nồng độ phân bố hợp lý trên khoảng làm việc, và cho rằng phân tích độ lệch của điểm thực nghiệm so với đường hồi quy giúp đánh giá tuyến tính. Hướng dẫn này cũng chấp nhận đáp ứng phi tuyến nếu có mô hình mô tả phù hợp. Dù viết cho dược phẩm, các nguyên tắc này hữu ích khi xây dựng quy trình đo CQDs nội bộ.",
       "Cách làm gợi ý: pha ít nhất năm mức, đo độ hấp thụ của từng mức tại bước sóng kích thích, đo huỳnh quang với cùng khe, cùng bước sóng và cùng cuvet, trừ mẫu trắng, rồi vẽ cường độ theo nồng độ và theo độ hấp thụ. Xem đồ thị phần dư thay vì chỉ nhìn hệ số R²: phần dư âm dần ở đầu nồng độ cao là dấu hiệu điển hình của hiệu ứng lọc trong. Chỉ báo khả năng định lượng trong vùng đã kiểm tra và ghi bước sóng, thiết bị kèm đường chuẩn khi chuyển quy trình cho người khác. Bài \"Chọn mẫu trắng khi đo huỳnh quang CQDs: trừ nền, tán xạ Rayleigh và đỉnh Raman của nước\" giải thích cách chọn nền để trừ.",
@@ -1994,7 +1994,7 @@
       "## When does the signal start to depart from linearity?",
       "The Thermo Fisher Molecular Probes Handbook states that when sample absorbance exceeds about 0.05 in a 1 cm pathlength, the relationship between fluorescence intensity and concentration becomes nonlinear. The IUPAC technical report by Brouwer (2011) likewise advises keeping absorbance below 0.1 in quantum yield measurements to avoid inner filter effects. Fonin et al. calculated that in the 10 mm cuvette geometry they studied, the signal was already about 12 % below the ideal linear line at an absorbance of 0.1, and about 38 % below it at 0.3.",
       "These thresholds depend on measurement geometry, slit width and beam position in the cuvette, so they should not be treated as fixed numbers for every instrument. The practical point is that a CQD stock of at least 1,000 ppm is almost always too concentrated to measure directly; dilute it and measure the absorbance of the diluted solution itself.",
-      "Signs that suggest an inner filter effect include intensity that rises ever more slowly and then levels off as concentration increases; an emission spectrum whose shape changes with concentration, especially a clipped short-wavelength side; and results that change when you switch to a shorter-pathlength cuvette. A drop in intensity is not, by itself, evidence of a quenching mechanism. Xiong et al. (2026) review genuine quenching mechanisms of carbon dots, including dynamic and static quenching, FRET and photoinduced electron transfer; inner filter effects need to be ruled out before signal changes are attributed to them. “Reading a Stern–Volmer plot in a carbon dot experiment” takes this point further.",
+      "Signs that suggest an inner filter effect include intensity that rises ever more slowly and then levels off as concentration increases; an emission spectrum whose shape changes with concentration, especially a clipped short-wavelength side; and results that change when you switch to a shorter-pathlength cuvette. A drop in intensity is not, by itself, evidence of a quenching mechanism. Xiong et al. (2026) review genuine quenching mechanisms of carbon dots, including dynamic and static quenching, FRET and photoinduced electron transfer; inner filter effects need to be ruled out before signal changes are attributed to them. “Stern–Volmer plots for carbon dots: reading K_SV and telling dynamic, static, FRET and inner filter quenching apart” takes this point further.",
       "## Testing linearity with a dilution series",
       "A dilution series is the most direct way to find which concentration range is usable. The ICH Q2(R2) guideline on validation of analytical procedures recommends evaluating linear response with a minimum of five concentrations appropriately distributed across the range, and notes that analysing the deviation of data points from the regression line helps evaluate linearity. It also accepts non-linear responses when a suitable model describes them. Although written for pharmaceuticals, these principles are useful when setting up an in-house CQD method.",
       "A suggested approach: prepare at least five levels, measure the absorbance of each at the excitation wavelength, record fluorescence with the same slits, wavelengths and cuvette, subtract the blank, and plot intensity against both concentration and absorbance. Look at the residual plot rather than R² alone: residuals turning increasingly negative at the high end are a typical sign of an inner filter effect. Report quantitative capability only within the range you actually tested, and keep the wavelengths and instrument with the calibration curve when you hand the method to someone else. “Choosing a blank for carbon dot fluorescence: background subtraction, Rayleigh scatter and the water Raman peak” explains how to choose the background to subtract.",
@@ -2510,7 +2510,7 @@
       "## Giá trị đo, giá trị nội suy và giới hạn ngoại suy",
       "Trên đồ thị và trong bảng, phân biệt rõ điểm đo thật với giá trị tính từ mô hình. Nếu cần đọc giữa hai mức nồng độ hay hai bước sóng đã đo, ghi rõ phương pháp nội suy. Không kéo dài đường chuẩn hay phổ ra ngoài vùng đã đo: ICH Q2(R2) gắn khoảng làm việc của một quy trình phân tích với vùng mà độ đúng, độ chụm và đáp ứng đã được chứng minh. Ví dụ, nếu nguồn sáng của thiết bị đích nằm ngoài vùng bước sóng kích thích đã khảo sát, cần đo thêm thay vì suy từ dữ liệu hiện có. Bài “Hiệu ứng lọc trong (inner filter) khi đo huỳnh quang CQDs: nhận biết, pha loãng và hiệu chỉnh” trình bày cách kiểm tra khoảng tuyến tính.",
       "## Gói dữ liệu trao đổi giữa bên mua và nhà cung cấp",
-      "Khi đánh giá nguyên liệu CQDs ở quy mô B2B, gói dữ liệu tối thiểu nên liên kết phổ số, mã lô, điều kiện đo và đầu mối kỹ thuật có thể trả lời câu hỏi. Ghi riêng dữ liệu do nhà cung cấp cung cấp (ví dụ CoA), dữ liệu của phòng thử nghiệm bên ngoài và dữ liệu nhóm R&D của bên mua tự đo, vì ba nguồn này dùng thiết bị và quy trình khác nhau. Thống nhất trước tiêu chí đọc phổ sẽ dùng để nghiệm thu, như trong bài “Đặt tiêu chí đọc phổ khi nghiệm thu mẫu CQDs”.",
+      "Khi đánh giá nguyên liệu CQDs ở quy mô B2B, gói dữ liệu tối thiểu nên liên kết phổ số, mã lô, điều kiện đo và đầu mối kỹ thuật có thể trả lời câu hỏi. Ghi riêng dữ liệu do nhà cung cấp cung cấp (ví dụ CoA), dữ liệu của phòng thử nghiệm bên ngoài và dữ liệu nhóm R&D của bên mua tự đo, vì ba nguồn này dùng thiết bị và quy trình khác nhau. Thống nhất trước tiêu chí đọc phổ sẽ dùng để nghiệm thu, như trong bài “Tiêu chí nghiệm thu phổ CQDs: chọn chỉ tiêu, kiểm độ lặp lại và đặt ngưỡng mua hàng”.",
       "HIGEN gửi TDS, SDS và CoA theo lô trực tiếp cho doanh nghiệp khi được yêu cầu; khi cần thêm hồ sơ, hãy nêu tiêu chí quyết định và ngôn ngữ tài liệu cần dùng. Dữ liệu phổ phục vụ R&D và nghiệm thu nguyên liệu; nếu CQDs được đưa vào sản phẩm nông nghiệp, mỹ phẩm hay vật liệu tiếp xúc người dùng, thành phẩm vẫn phải đăng ký hoặc công bố theo quy định chuyên ngành."
     ],
     "sources": [
@@ -2569,7 +2569,7 @@
       "## Measured values, interpolation and the limits of extrapolation",
       "In plots and tables, distinguish real measurement points from model-derived values. If you need a value between two measured concentrations or wavelengths, state the interpolation method. Do not extend a calibration curve or spectrum beyond the measured range: ICH Q2(R2) ties the working range of an analytical procedure to the interval over which accuracy, precision and response have been demonstrated. For example, if the target device's light source lies outside the excitation range you studied, measure it rather than extrapolating. “Inner filter effect in carbon dot fluorescence: how to spot it, dilute and correct” explains how to check the linear range.",
       "## The data package between buyer and supplier",
-      "When evaluating a CQD material at B2B scale, a minimum data package links numeric spectra, lot code, measurement conditions and a technical contact who can answer questions. Keep supplier data (such as the CoA), external laboratory data and the buyer's own R&D measurements separate, because the three sources use different instruments and procedures. Agree beforehand on the spectral acceptance criteria, as described in “Defining spectral acceptance criteria for a CQD evaluation”.",
+      "When evaluating a CQD material at B2B scale, a minimum data package links numeric spectra, lot code, measurement conditions and a technical contact who can answer questions. Keep supplier data (such as the CoA), external laboratory data and the buyer's own R&D measurements separate, because the three sources use different instruments and procedures. Agree beforehand on the spectral acceptance criteria, as described in “Spectral acceptance criteria for carbon quantum dots: choosing endpoints, checking repeatability, setting purchase limits”.",
       "HIGEN sends the TDS, SDS and lot CoA directly to companies on request; if more documentation is needed, state the decision criteria and the document language required. Spectral data serve R&D and material acceptance; if CQDs go into agricultural, cosmetic or consumer-contact products, the finished product must still be registered or notified under the sector's regulations."
     ],
     "sources": [
@@ -7324,12 +7324,25 @@
   {
     "id": "cqds-duong-stern-volmer-quanh-nguyen-lieu",
     "lang": "vi",
-    "title": "Đọc đồ thị Stern–Volmer khi nghiên cứu CQDs",
-    "summary": "Đồ thị Stern–Volmer hỗ trợ mô tả sự thay đổi tín hiệu theo thành phần có thể dập tắt phát quang.",
-    "description": "Đồ thị Stern–Volmer hỗ trợ mô tả sự thay đổi tín hiệu theo thành phần có thể dập tắt phát quang.",
+    "title": "Đồ thị Stern–Volmer khi nghiên cứu CQDs: đọc K_SV và phân biệt dập tắt động, tĩnh, FRET, lọc trong",
+    "summary": "Cách đọc đồ thị Stern–Volmer của chấm lượng tử carbon, tính K_SV và k_q, và dùng thời gian sống, phổ hấp thụ, nhiệt độ để phân biệt dập tắt động, tĩnh, truyền năng lượng FRET và hiệu ứng lọc trong.",
+    "description": "Đọc đồ thị Stern–Volmer của CQDs: K_SV, k_q và cách tách dập tắt động, tĩnh, FRET, PET với hiệu ứng lọc trong bằng thời gian sống và phổ hấp thụ.",
     "body": [
-      "Nêu đúng đại lượng trên hai trục và điều kiện môi trường. Xem liệu hệ có đổi độ hấp thụ, pha hay tán xạ cùng lúc hay không. Một đường thẳng chưa đủ để kết luận cơ chế dập tắt nếu phép kiểm độc lập chưa có.",
-      "Khi công bố hệ số, ghi rõ khoảng dữ liệu được khớp, mẫu đối chứng và bằng chứng bổ sung như thời gian sống nếu có."
+      "Đồ thị Stern–Volmer của chấm lượng tử carbon (CQDs) vẽ tỷ số cường độ huỳnh quang khi chưa có và khi có chất dập tắt (F₀/F) theo nồng độ chất dập tắt [Q]. Hệ số góc là hằng số Stern–Volmer K_SV, cho biết tín hiệu giảm nhanh đến đâu khi thêm chất đó. Đồ thị này mô tả mức giảm tín hiệu, nhưng một đường thẳng đẹp chưa đủ để kết luận cơ chế. Muốn nói tín hiệu giảm do va chạm, do tạo phức, do truyền năng lượng hay chỉ do chất thêm vào hấp thụ ánh sáng, cần đo thêm thời gian sống, phổ hấp thụ và thử ở nhiều nhiệt độ. Bài này gộp cả nội dung trước đây của bài kiểm tra giả thuyết truyền năng lượng trong nghiên cứu CQDs.",
+      "## Phương trình Stern–Volmer và ý nghĩa của K_SV",
+      "Sách thuật ngữ IUPAC (Gold Book) mô tả quan hệ Stern–Volmer trong trường hợp đơn giản nhất: đồ thị Φ⁰/Φ hoặc M⁰/M theo [Q] là đường thẳng, Φ⁰/Φ = M⁰/M = 1 + K_SV[Q], trong đó Φ là hiệu suất lượng tử và M là cường độ phát xạ, chỉ số ⁰ là khi không có chất dập tắt. Với dập tắt động (do va chạm), K_SV = k_q·τ⁰, với k_q là hằng số tốc độ dập tắt và τ⁰ là thời gian sống trạng thái kích thích khi chưa dập tắt. Cũng theo IUPAC, trong dập tắt động tỷ số thời gian sống tuân theo τ⁰/τ = 1 + k_q·τ⁰[Q].",
+      "Từ đó có một phép thử đơn giản. Nếu đo được τ⁰ của CQDs, có thể tính k_q = K_SV/τ⁰. Tổng quan của Xiong và cộng sự (Nanomaterials, 2026) về cơ chế phát quang và dập tắt của carbon dots nêu rằng k_q của dập tắt động thường dưới 1,0 × 10¹⁰ M⁻¹ s⁻¹, giới hạn do tốc độ khuếch tán. Một ví dụ trong tổng quan này là carbon dots pha tạp Mg với hematin cho k_q = 5,8 × 10¹² M⁻¹ s⁻¹, cao hơn nhiều so với giới hạn đó, nên tác giả gán cho dập tắt tĩnh. Khi tính k_q, ghi rõ τ⁰ lấy từ phép đo nào, vì CQDs thường có suy giảm nhiều thành phần và cách lấy thời gian sống trung bình ảnh hưởng trực tiếp đến kết quả; bài “Thời gian sống huỳnh quang giúp đọc gì về CQDs?” bàn về điểm này.",
+      "## Năm cơ chế thường được nêu và dấu hiệu phân biệt",
+      "Tổng quan của Xiong và cộng sự tóm tắt năm quá trình làm giảm huỳnh quang carbon dots trong các cảm biến: dập tắt động, dập tắt tĩnh, truyền năng lượng cộng hưởng Förster (FRET), truyền điện tử cảm ứng quang (PET) và hiệu ứng lọc trong (IFE). Các dấu hiệu thực nghiệm chính theo tổng quan này như sau.",
+      "Dập tắt động làm thời gian sống giảm, phổ hấp thụ hầu như không đổi, đồ thị Stern–Volmer tuyến tính, và mức dập tắt tăng khi nhiệt độ tăng vì khuếch tán nhanh hơn. Dập tắt tĩnh do tạo phức ở trạng thái cơ bản nên thời gian sống ít thay đổi, phổ hấp thụ có thể xuất hiện thay đổi do phức, và mức dập tắt giảm khi nhiệt độ tăng vì phức kém bền hơn. FRET đòi hỏi phổ phát xạ của CQDs (chất cho) chồng lên phổ hấp thụ của chất nhận và khoảng cách cho – nhận thường trong 10–100 Å; thời gian sống của chất cho giảm. PET làm thời gian sống giảm, đồ thị Stern–Volmer thường không tuyến tính, và thường cần thế oxy hóa – khử hoặc đo điện hóa như quét thế vòng (CV) để củng cố. Hiệu ứng lọc trong là quá trình bức xạ: chất thêm vào hấp thụ ánh sáng kích thích hoặc ánh sáng phát xạ, nên thời gian sống không đổi, nhiệt độ không ảnh hưởng, nhưng đồ thị Stern–Volmer vẫn có thể trông tuyến tính.",
+      "## Kiểm tra giả thuyết truyền năng lượng trong một bài báo",
+      "Khi một nghiên cứu kết luận CQDs bị dập tắt do FRET, hãy đọc theo thứ tự sau. Thứ nhất, bài có chồng phổ phát xạ của CQDs với phổ hấp thụ của chất nhận đo trong cùng nền không. Vùng chồng phổ là điều kiện cần, nhưng chính nó cũng là điều kiện để hiệu ứng lọc trong xảy ra, nên chồng phổ không loại được lời giải thích thay thế. Thứ hai, thời gian sống của CQDs có giảm khi thêm chất nhận không. Nếu cường độ giảm mà thời gian sống giữ nguyên, khả năng cao là lọc trong hoặc dập tắt tĩnh chứ không phải FRET. Tổng quan của Xiong và cộng sự còn nêu các cách củng cố thêm như tương quan giữa tích phân chồng phổ J(λ) và K_SV, hoặc giữa tỷ số thời gian sống τ_DA/τ_D và K_SV.",
+      "Thứ ba, bài đã hiệu chỉnh hiệu ứng lọc trong chưa. Fonin và cộng sự (PLoS One, 2014) cho thấy hiệu ứng lọc trong sơ cấp làm cường độ huỳnh quang không còn tỷ lệ với nồng độ chất phát quang, và đề xuất tính hệ số hiệu chỉnh từ độ hấp thụ của dung dịch; nhóm tác giả cho rằng phép hiệu chỉnh nên luôn được thực hiện. Tổng quan năm 2026 cũng khuyên hiệu chỉnh cường độ bằng phương trình dựa trên độ hấp thụ và dùng hình học đo mặt trước (front-face) cho hệ hấp thụ mạnh. Cuối cùng, bài có đối chứng cho tán xạ, thay đổi pH và nền mẫu không. Bài “Hiệu ứng lọc trong (inner filter) khi đo huỳnh quang CQDs: nhận biết, pha loãng và hiệu chỉnh” hướng dẫn cách tính và hiệu chỉnh.",
+      "## Quy trình đo và báo cáo một đồ thị Stern–Volmer",
+      "Trước khi chuẩn độ, đo phổ hấp thụ của CQDs và của chất dập tắt ở nồng độ cao nhất định dùng, tại bước sóng kích thích và trong dải phát xạ. Với HiDots™, đỉnh phát xạ theo tiêu chuẩn cơ sở là 430 – 470 nm và đỉnh hấp thụ UV-Vis được ghi theo lô trên CoA, nên chất dập tắt hấp thụ trong các vùng này cần được xem xét kỹ. Giữ nồng độ CQDs, pH, nhiệt độ và thể tích cố định; nếu thêm chất dập tắt làm loãng mẫu, hiệu chỉnh độ pha loãng. Mỗi nồng độ nên đo lặp và kèm mẫu trắng chứa chất dập tắt nhưng không có CQDs.",
+      "Khi báo cáo, ghi: đại lượng trên hai trục và cách lấy cường độ (đỉnh hay tích phân dải), bước sóng kích thích và dải phát xạ, khoảng nồng độ được khớp, K_SV kèm sai số và hệ số xác định, đã hiệu chỉnh lọc trong và pha loãng chưa, nhiệt độ, và các bằng chứng độc lập như thời gian sống hay phổ hấp thụ. Nếu đồ thị cong lên ở nồng độ cao, ghi nhận thay vì cắt bỏ điểm, vì độ cong là thông tin về cơ chế. Bài “Chọn mẫu trắng khi đo huỳnh quang CQDs: trừ nền, tán xạ Rayleigh và đỉnh Raman của nước” và “Lưu dữ liệu phổ CQDs: cần giữ gì để đối chiếu và chia sẻ được” bổ sung phần nền và dữ liệu cần lưu.",
+      "## Viết kết luận cho báo cáo doanh nghiệp",
+      "Trong báo cáo dùng cho quyết định phát triển sản phẩm hoặc thu mua, tách rõ hai tầng: điều quan sát được (tín hiệu giảm bao nhiêu phần trăm, trong khoảng nồng độ nào, ở điều kiện nào) và giả thuyết cơ chế (dập tắt động, tĩnh, FRET, PET hay lọc trong) cùng mức bằng chứng cho giả thuyết đó. Cách viết này giúp người đọc biết kết quả nào có thể dùng ngay và kết quả nào cần thêm thí nghiệm. Kết quả dập tắt trong dung dịch đệm sạch thường không chuyển thẳng sang nền mẫu thực. Một cảm biến hay chế phẩm dùng CQDs khi đưa ra thị trường trong nông nghiệp, thủy sản hay môi trường còn phải đáp ứng yêu cầu đăng ký hoặc công bố theo quy định chuyên ngành; dữ liệu Stern–Volmer chỉ là một phần của hồ sơ nghiên cứu, không thay cho các yêu cầu đó."
     ],
     "relatedId": "hieu-ung-loc-trong-pho-huynh-quang-cqds",
     "translationKey": "cqd-library-cqds-duong-stern-volmer-quanh-nguyen-lieu",
@@ -7338,25 +7351,43 @@
     "date": "2026-12-08",
     "sources": [
       {
-        "title": "IUPAC Gold Book — Stern–Volmer kinetic relationships",
+        "title": "IUPAC Compendium of Chemical Terminology (Gold Book) — Stern–Volmer kinetic relationships",
         "url": "https://goldbook.iupac.org/terms/view/S06004"
       },
       {
-        "title": "Nanomaterials — Photoluminescence and quenching of carbon dots",
-        "url": "https://pubmed.ncbi.nlm.nih.gov/42274692/"
+        "title": "Xiong Q, Ilyas HMA, Cao W, Xiong J (2026) — Advances in photoluminescence and quenching mechanism of carbon dots. Nanomaterials 16(11):686",
+        "url": "https://doi.org/10.3390/nano16110686"
+      },
+      {
+        "title": "Fonin AV et al. (2014) — Fluorescence of dyes in solutions with high absorbance. Inner filter effect correction. PLoS One 9:e103878",
+        "url": "https://doi.org/10.1371/journal.pone.0103878"
       }
     ],
-    "status": "published"
+    "status": "published",
+    "updated": "2026-12-09"
   },
   {
     "id": "reading-stern-volmer-plots-for-carbon-dots",
     "lang": "en",
-    "title": "Reading a Stern–Volmer plot in a carbon dot experiment",
-    "summary": "A Stern–Volmer plot can describe signal change as a potential quencher is varied.",
-    "description": "A Stern–Volmer plot can describe signal change as a potential quencher is varied.",
+    "title": "Stern–Volmer plots for carbon dots: reading K_SV and telling dynamic, static, FRET and inner filter quenching apart",
+    "summary": "How to read a Stern–Volmer plot for carbon quantum dots, calculate K_SV and k_q, and use lifetime, absorbance and temperature to separate dynamic, static, FRET and inner filter effects.",
+    "description": "Read a carbon dot Stern–Volmer plot: K_SV, k_q, and how lifetime and absorbance separate dynamic, static, FRET and PET quenching from inner filter effects.",
     "body": [
-      "Identify the axes and test conditions. Investigate concurrent changes in absorbance, phase or scattering. A linear fit alone cannot establish the quenching mechanism.",
-      "Report the fitted range, controls and supporting evidence such as lifetime measurements where available."
+      "A Stern–Volmer plot for carbon quantum dots (CQDs) shows the ratio of fluorescence intensity without and with a quencher (F₀/F) against quencher concentration [Q]. The slope is the Stern–Volmer constant K_SV, which tells you how quickly the signal falls as the substance is added. The plot describes the size of the signal loss; a clean straight line does not by itself establish a mechanism. To say whether the loss comes from collisions, complex formation, energy transfer or simply light absorption by the added substance, you also need lifetime data, absorption spectra and measurements at more than one temperature. This article also absorbs the content of the former piece on reviewing energy-transfer claims in CQD studies.",
+      "## The Stern–Volmer equation and what K_SV means",
+      "The IUPAC Gold Book gives the simplest form of the Stern–Volmer relationship: a plot of Φ⁰/Φ or M⁰/M against [Q] is linear, Φ⁰/Φ = M⁰/M = 1 + K_SV[Q], where Φ is quantum yield, M is emission intensity and the superscript ⁰ denotes no quencher. For dynamic (collisional) quenching, K_SV = k_q·τ⁰, where k_q is the quenching rate constant and τ⁰ is the unquenched excited-state lifetime. IUPAC also gives the lifetime form for dynamic quenching, τ⁰/τ = 1 + k_q·τ⁰[Q].",
+      "This gives a simple test. If τ⁰ of the CQDs is known, k_q = K_SV/τ⁰. The 2026 review by Xiong and co-workers in Nanomaterials on photoluminescence and quenching of carbon dots states that k_q for dynamic quenching is typically below 1.0 × 10¹⁰ M⁻¹ s⁻¹, a limit set by diffusion. One example in that review is Mg-doped carbon dots with hematin, which gave k_q = 5.8 × 10¹² M⁻¹ s⁻¹, far above that limit, so the authors assign static quenching. When you calculate k_q, state where τ⁰ came from: CQDs often show multi-component decays, and the way an average lifetime is taken directly affects the result. “What fluorescence lifetime adds to CQD characterization” discusses this point.",
+      "## Five commonly cited mechanisms and how to tell them apart",
+      "The review by Xiong and co-workers summarises five processes that lower carbon dot fluorescence in sensing work: dynamic quenching, static quenching, Förster resonance energy transfer (FRET), photoinduced electron transfer (PET) and the inner filter effect (IFE). The main experimental signatures given in the review are as follows.",
+      "Dynamic quenching shortens the lifetime, leaves the absorption spectrum essentially unchanged, gives a linear Stern–Volmer plot, and increases with temperature because diffusion speeds up. Static quenching comes from a ground-state complex, so the lifetime changes little, the absorption spectrum may show changes from the complex, and quenching decreases at higher temperature because the complex is less stable. FRET requires the emission spectrum of the CQDs (donor) to overlap the absorption spectrum of the acceptor, with donor–acceptor separation typically within 10–100 Å; the donor lifetime decreases. PET shortens the lifetime, often gives a non-linear Stern–Volmer plot, and usually needs redox potentials or electrochemistry such as cyclic voltammetry to support it. The inner filter effect is a radiative process: the added substance absorbs excitation or emitted light, so the lifetime is unchanged and temperature has no effect, yet the Stern–Volmer plot can still look linear.",
+      "## Reviewing an energy-transfer claim in a paper",
+      "When a study concludes that CQDs are quenched by FRET, read it in this order. First, does it overlay the CQD emission spectrum with the acceptor absorption spectrum measured in the same medium? Spectral overlap is necessary, but it is also exactly the condition for an inner filter effect, so overlap alone does not rule out the alternative. Second, does the CQD lifetime fall when the acceptor is added? If intensity drops while lifetime stays the same, inner filtering or static quenching is more likely than FRET. The 2026 review also lists supporting checks such as a correlation between the overlap integral J(λ) and K_SV, or between the lifetime ratio τ_DA/τ_D and K_SV.",
+      "Third, has the inner filter effect been corrected? Fonin and co-workers (PLoS One, 2014) showed that the primary inner filter effect makes fluorescence intensity non-linear with fluorophore concentration, proposed a correction factor calculated from solution absorbance, and argued that correction should always be performed. The 2026 review likewise recommends correcting intensities with absorbance-based equations and using front-face geometry for strongly absorbing systems. Finally, are there controls for scattering, pH change and matrix effects? “Inner filter effect in carbon dot fluorescence: how to spot it, dilute and correct” explains the calculation and correction.",
+      "## Measuring and reporting a Stern–Volmer plot",
+      "Before titrating, measure the absorption spectra of the CQDs and of the quencher at the highest concentration you intend to use, at the excitation wavelength and across the emission band. For HiDots™, the emission peak in the manufacturer standard is 430 – 470 nm and the UV-Vis absorption peak is reported per lot on the CoA, so any quencher absorbing in these regions deserves close attention. Keep CQD concentration, pH, temperature and volume fixed; if adding quencher dilutes the sample, correct for dilution. Measure each concentration in replicate, with a blank containing the quencher but no CQDs.",
+      "In the report, state the quantities on both axes and how intensity was taken (peak or integrated band), the excitation wavelength and emission window, the concentration range fitted, K_SV with its uncertainty and coefficient of determination, whether inner filter and dilution corrections were applied, the temperature, and independent evidence such as lifetime or absorption data. If the plot curves upward at high concentration, report it rather than trimming points, because the curvature is information about mechanism. “Choosing a blank for carbon dot fluorescence: background subtraction, Rayleigh scatter and the water Raman peak” and “Saving carbon dot spectral data: what to keep so results can be compared and shared” cover backgrounds and data retention.",
+      "## Writing the conclusion for a business report",
+      "In a report used for product development or sourcing decisions, separate two layers: what was observed (how much the signal fell, over which concentration range, under which conditions) and the proposed mechanism (dynamic, static, FRET, PET or inner filter) with the strength of evidence behind it. Readers can then see which results are usable now and which need more experiments. Quenching results in clean buffer often do not transfer directly to real sample matrices. A sensor or formulated product using CQDs for agriculture, aquaculture or environmental applications must also meet the registration or notification requirements of the relevant regulator before it is marketed; Stern–Volmer data are one part of a research dossier and do not replace those requirements."
     ],
     "relatedId": "inner-filter-effects-in-carbon-dot-fluorescence",
     "translationKey": "cqd-library-cqds-duong-stern-volmer-quanh-nguyen-lieu",
@@ -7365,15 +7396,20 @@
     "date": "2026-12-08",
     "sources": [
       {
-        "title": "IUPAC Gold Book — Stern–Volmer kinetic relationships",
+        "title": "IUPAC Compendium of Chemical Terminology (Gold Book) — Stern–Volmer kinetic relationships",
         "url": "https://goldbook.iupac.org/terms/view/S06004"
       },
       {
-        "title": "Nanomaterials — Photoluminescence and quenching of carbon dots",
-        "url": "https://pubmed.ncbi.nlm.nih.gov/42274692/"
+        "title": "Xiong Q, Ilyas HMA, Cao W, Xiong J (2026) — Advances in photoluminescence and quenching mechanism of carbon dots. Nanomaterials 16(11):686",
+        "url": "https://doi.org/10.3390/nano16110686"
+      },
+      {
+        "title": "Fonin AV et al. (2014) — Fluorescence of dyes in solutions with high absorbance. Inner filter effect correction. PLoS One 9:e103878",
+        "url": "https://doi.org/10.1371/journal.pone.0103878"
       }
     ],
-    "status": "published"
+    "status": "published",
+    "updated": "2026-12-09"
   },
   {
     "id": "cqds-noi-suy-ngoai-suy-pho",
@@ -8244,12 +8280,25 @@
   {
     "id": "cqds-co-so-nghiem-thu-pho-lap-lai",
     "lang": "vi",
-    "title": "Đặt tiêu chí đọc phổ khi nghiệm thu mẫu CQDs",
-    "summary": "Một thông số có giá trị khi gắn với vùng phổ, môi trường đo và quyết định sử dụng cụ thể.",
-    "description": "Một thông số có giá trị khi gắn với vùng phổ, môi trường đo và quyết định sử dụng cụ thể.",
+    "title": "Tiêu chí nghiệm thu phổ CQDs: chọn chỉ tiêu, kiểm độ lặp lại và đặt ngưỡng mua hàng",
+    "summary": "Cách đặt tiêu chí nghiệm thu dựa trên phổ cho chấm lượng tử carbon: chọn chỉ tiêu gắn với mục đích dùng, cố định điều kiện đo, kiểm độ lặp lại theo ICH Q2(R2) và dùng mẫu tham chiếu trước khi biến số đo thành ngưỡng mua hàng.",
+    "description": "Đặt tiêu chí nghiệm thu phổ CQDs: chọn chỉ tiêu như đỉnh phát xạ, QY, cố định điều kiện đo, kiểm độ lặp lại và dùng mẫu tham chiếu trước khi đặt ngưỡng.",
     "body": [
-      "Chọn chỉ tiêu phù hợp, chẳng hạn vùng phát xạ hoặc tín hiệu tại cửa sổ nhất định. Ghi bước sóng kích, nền, độ pha và cách chuẩn hóa. Xác nhận khả năng lặp của phép đọc trước khi đưa thành ngưỡng mua hàng.",
-      "Khi phát hiện lệch giữa hai phép đo, giữ phổ gốc và kiểm tra điều kiện chạy. Chỉ đổi ngưỡng sau khi thảo luận đúng mục đích kỹ thuật."
+      "Tiêu chí nghiệm thu phổ cho chấm lượng tử carbon (CQDs) là một chỉ tiêu đọc từ phổ, chẳng hạn vị trí đỉnh phát xạ, hiệu suất lượng tử hay tỷ số tín hiệu trong một dải bước sóng, kèm điều kiện đo cố định và ngưỡng đạt đã thống nhất trước. Một tiêu chí dùng được khi đáp ứng ba điều: gắn với quyết định thật của doanh nghiệp, được đo theo một quy trình mô tả đủ để lặp lại, và ngưỡng đặt rộng hơn sai số của chính phép đo. Nếu thiếu một trong ba điều này, mẫu có thể bị loại hoặc được nhận vì khác biệt của thiết bị chứ không phải của nguyên liệu.",
+      "## Bắt đầu từ quyết định cần ra, không từ con số",
+      "Hỏi trước: tiêu chí này trả lời câu hỏi gì. Nếu CQDs dùng làm nguồn phát xạ xanh lam trong một lớp phủ, chỉ tiêu hợp lý là đỉnh phát xạ và độ sáng tương đối trong dải kính lọc của thiết bị đích. Nếu dùng cho cảm biến huỳnh quang, chỉ tiêu có thể là tín hiệu nền và độ ổn định trong đệm thử. Nếu chỉ cần xác nhận lô giao đúng loại hàng, các chỉ tiêu trong tiêu chuẩn cơ sở của nhà cung cấp thường đủ.",
+      "Với HiDots™, tiêu chuẩn cơ sở công bố ở trang sản phẩm gồm: hàm lượng ≥ 1.000 ppm (≥ 1,0 mg/mL) theo khối lượng khô, đỉnh phát xạ 430 – 470 nm đo bằng quang phổ huỳnh quang, hiệu suất lượng tử ≥ 10 % theo phương pháp so sánh với quinine sulfate, kích thước 1 – 20 nm theo DLS, pH 4,0 – 8,0 ở 25 °C; đỉnh hấp thụ UV-Vis và thế zeta được ghi theo lô. Kết quả từng lô ghi trên CoA. Tiêu chí riêng của khách hàng nên được đặt cạnh các chỉ tiêu này, không thay thế chúng, và nên ghi rõ chỉ tiêu nào là của nhà cung cấp, chỉ tiêu nào là phép thử ứng dụng của khách.",
+      "## Cố định điều kiện đo trước khi đặt ngưỡng",
+      "Một con số phổ không có nghĩa nếu thiếu điều kiện đo. Hướng dẫn NISTIR 7458 của NIST về hiệu chuẩn thiết bị huỳnh quang lưu ý độ nhạy phổ tương đối của hệ thu có thể thay đổi đáng kể trong dải bước sóng, nên phổ chưa hiệu chỉnh từ hai máy khác nhau có thể cho vị trí đỉnh và tỷ số cường độ khác nhau. Vì vậy phần mô tả tiêu chí cần ghi: hệ số pha loãng và dung môi pha, bước sóng kích thích, độ rộng khe hoặc kính lọc, phổ đã hiệu chỉnh hay chưa, cách lấy giá trị (đỉnh, trọng tâm dải hay tích phân), cuvet, nhiệt độ và mẫu trắng.",
+      "Độ hấp thụ của mẫu đo cần được giữ đủ thấp để tránh hiệu ứng lọc trong, như bài “Hiệu ứng lọc trong (inner filter) khi đo huỳnh quang CQDs: nhận biết, pha loãng và hiệu chỉnh” trình bày. Với chỉ tiêu hiệu suất lượng tử, chọn trước chất chuẩn và cách đo; báo cáo kỹ thuật IUPAC về chất chuẩn hiệu suất lượng tử quang phát quang (Brouwer, 2011) là tài liệu tham khảo cho việc chọn chất chuẩn, còn bài “Hiệu suất lượng tử huỳnh quang (QY) của CQDs là gì và đo thế nào?” mô tả quy trình đo so sánh.",
+      "## Kiểm độ lặp lại trước khi biến kết quả thành ngưỡng",
+      "Hướng dẫn ICH Q2(R2) về thẩm định quy trình phân tích, thông qua năm 2023, định nghĩa độ lặp lại là độ chụm trong cùng điều kiện vận hành trong một khoảng thời gian ngắn, độ chụm trung gian là biến động trong nội bộ phòng thí nghiệm, và độ tái lập là độ chụm giữa các phòng thí nghiệm. Với độ lặp lại, ICH Q2(R2) đề nghị tối thiểu 9 lần xác định phủ khoảng báo cáo (ví dụ 3 nồng độ, mỗi nồng độ 3 lần) hoặc tối thiểu 6 lần xác định ở 100 % nồng độ thử. Độ chụm trung gian xét các biến động như ngày đo, điều kiện môi trường, người phân tích và thiết bị khi phù hợp. Kết quả độ chụm được báo cáo bằng độ lệch chuẩn, độ lệch chuẩn tương đối và khoảng tin cậy phù hợp.",
+      "Không phải phép thử nghiệm thu nào của doanh nghiệp cũng cần thẩm định đầy đủ, nhưng cách nghĩ này giúp tránh một lỗi phổ biến: đặt ngưỡng hẹp hơn độ lặp lại của chính phép đo. Ví dụ, nếu đo lặp cùng một mẫu cho vị trí đỉnh dao động vài nanomet, ngưỡng chênh lệch giữa hai lô không nên chặt hơn mức dao động đó. ICH Q2(R2) cũng coi phép thử tính phù hợp của hệ thống (system suitability) là một phần của quy trình phân tích; với phép đo huỳnh quang, phần này có thể là đo một mẫu tham chiếu ổn định ở đầu và cuối mỗi dãy.",
+      "## Dùng mẫu tham chiếu và giữ phổ gốc",
+      "NISTIR 7458 mô tả chuẩn cường độ dùng hằng ngày: vật liệu có cường độ huỳnh quang không đổi theo thời gian và theo chiếu sáng, dùng để theo dõi hiệu năng thiết bị. Tài liệu này cũng cho rằng đường chuẩn và chuẩn hiệu năng giúp so sánh nồng độ hay lượng chất phát quang theo thời gian và giữa các thiết bị. Trong nghiệm thu CQDs, nên đo một mẫu tham chiếu chung, có thể là phần mẫu lưu của lô đã được chấp nhận, cùng với lô mới, trên cùng thiết bị và cùng ngày. Bài “Độ bền quang của CQDs: đánh giá photobleaching thế nào cho so sánh được” giúp chọn điều kiện để mẫu tham chiếu không bị suy giảm do chiếu sáng.",
+      "Khi hai phép đo lệch nhau, giữ phổ gốc, nhật ký thiết bị và mẫu, rồi kiểm tra điều kiện đo trước khi kết luận về lô hàng. Bài “Lưu dữ liệu phổ CQDs: cần giữ gì để đối chiếu và chia sẻ được” liệt kê các trường nên lưu. Chỉ điều chỉnh ngưỡng sau khi hai bên thống nhất lại mục đích kỹ thuật, và ghi lại lý do điều chỉnh.",
+      "## Ghi tiêu chí vào thỏa thuận mua hàng",
+      "Một tiêu chí nghiệm thu hoàn chỉnh nên có: tên chỉ tiêu, phương pháp và điều kiện đo, mẫu tham chiếu, số lần đo và cách tính, ngưỡng đạt, ai đo và xử lý thế nào khi kết quả nằm sát ngưỡng. Thống nhất các điểm này với nhà cung cấp trước khi đặt lô pilot giúp tránh tranh luận sau khi nhận hàng. Bài “Mua carbon quantum dots HiDots™ làm nguyên liệu R&D: cần kiểm tra gì?” hướng dẫn các bước trao đổi mẫu và hồ sơ. Lưu ý rằng tiêu chí nghiệm thu nguyên liệu không thay cho yêu cầu đăng ký hoặc công bố thành phẩm theo quy định chuyên ngành khi CQDs được đưa vào sản phẩm dùng trong nông nghiệp, thủy sản hay các lĩnh vực có quản lý khác."
     ],
     "relatedId": "du-lieu-pho-cqds-nen-luu-khi-thu",
     "translationKey": "cqd-library-cqds-co-so-nghiem-thu-pho-lap-lai",
@@ -8258,25 +8307,43 @@
     "date": "2026-12-08",
     "sources": [
       {
-        "title": "IUPAC — Photoluminescence quantum yield standards",
-        "url": "https://publications.iupac.org/pac/pdf/2011/pdf/8312x2213.pdf"
+        "title": "ICH Q2(R2) — Validation of analytical procedures (2023)",
+        "url": "https://ich.org/guidelines/q2/"
       },
       {
-        "title": "ICH Q2(R2) — Validation of analytical procedures",
-        "url": "https://ich.org/guidelines/q2/"
+        "title": "DeRose PC (2007) — Standard guide to fluorescence instrument calibration and validation. NISTIR 7458, NIST",
+        "url": "https://nvlpubs.nist.gov/nistpubs/Legacy/IR/nistir7458.pdf"
+      },
+      {
+        "title": "Brouwer AM (2011) — Standards for photoluminescence quantum yield measurements in solution (IUPAC Technical Report). Pure Appl Chem 83:2213–2228",
+        "url": "https://doi.org/10.1351/PAC-REP-10-09-31"
       }
     ],
-    "status": "published"
+    "status": "published",
+    "updated": "2026-12-09"
   },
   {
     "id": "spectral-acceptance-criteria-for-cqd-evaluation",
     "lang": "en",
-    "title": "Defining spectral acceptance criteria for a CQD evaluation",
-    "summary": "A spectral specification matters only in connection with an optical window, measurement medium and intended decision.",
-    "description": "A spectral specification matters only in connection with an optical window, measurement medium and intended decision.",
+    "title": "Spectral acceptance criteria for carbon quantum dots: choosing endpoints, checking repeatability, setting purchase limits",
+    "summary": "How to set spectrum-based acceptance criteria for carbon quantum dots: pick endpoints tied to the intended use, fix measurement conditions, check repeatability along ICH Q2(R2) lines and use a reference sample before turning a reading into a purchase limit.",
+    "description": "Set spectral acceptance criteria for CQDs: choose endpoints such as emission peak or QY, fix conditions, check repeatability and use a reference sample.",
     "body": [
-      "Choose the relevant endpoint, such as emission region or a signal within a selected band. State excitation, matrix, dilution and normalization. Establish repeatability before using it as a purchase criterion.",
-      "Keep raw traces and check acquisition conditions when measurements differ. Any criterion changes should address the actual decision."
+      "A spectral acceptance criterion for carbon quantum dots (CQDs) is an endpoint read from a spectrum, such as the emission peak position, the quantum yield or the signal within a wavelength band, together with fixed measurement conditions and a pass limit agreed in advance. A criterion is usable when it meets three conditions: it is tied to a real business decision, it is measured by a procedure described well enough to be repeated, and its limit is wider than the uncertainty of the measurement itself. Without all three, a lot may be rejected or accepted because of instrument differences rather than the material.",
+      "## Start from the decision, not the number",
+      "First ask what question the criterion answers. If the CQDs serve as a blue emitter in a coating, sensible endpoints are emission peak and relative brightness within the filter band of the target device. For a fluorescence sensor, the endpoint may be background signal and stability in the test buffer. If you only need to confirm that a delivery is the right material, the supplier's specification items are usually enough.",
+      "For HiDots™, the manufacturer standard published on the product page lists: content ≥ 1,000 ppm (≥ 1.0 mg/mL) by gravimetry, emission peak 430 – 470 nm by PL spectroscopy, quantum yield ≥ 10 % by the relative method against quinine sulfate, particle size 1 – 20 nm by DLS and pH 4.0 – 8.0 at 25 °C; the UV-Vis absorption peak and zeta potential are reported per lot. Each lot's results appear on the CoA. A customer's own criteria should sit alongside these items rather than replace them, with a clear note of which items are supplier specifications and which are the customer's application tests.",
+      "## Fix measurement conditions before setting a limit",
+      "A spectral number means little without its conditions. NIST's NISTIR 7458 guide to fluorescence instrument calibration notes that the relative spectral responsivity of a detection system can change significantly over its wavelength range, so uncorrected spectra from two instruments can give different peak positions and intensity ratios. The criterion should therefore state the dilution factor and diluent, excitation wavelength, slit widths or filters, whether spectra are corrected, how the value is taken (peak, band centroid or integral), the cuvette, temperature and blank.",
+      "Keep sample absorbance low enough to avoid inner filter effects, as described in “Inner filter effect in carbon dot fluorescence: how to spot it, dilute and correct”. For a quantum yield endpoint, choose the standard and method in advance; the IUPAC technical report on photoluminescence quantum yield standards (Brouwer, 2011) is the reference for choosing a standard, and “Carbon dot quantum yield (PLQY): what it means and how to measure it” describes the relative procedure.",
+      "## Check repeatability before a result becomes a limit",
+      "ICH Q2(R2) on validation of analytical procedures, adopted in 2023, defines repeatability as precision under the same operating conditions over a short interval of time, intermediate precision as intra-laboratory variation, and reproducibility as precision between laboratories. For repeatability it recommends a minimum of 9 determinations covering the reportable range (for example 3 concentrations with 3 replicates each) or a minimum of 6 determinations at 100 % of the test concentration. Intermediate precision looks at variations such as different days, environmental conditions, analysts and equipment, as relevant. Precision is reported as standard deviation, relative standard deviation and an appropriate confidence interval.",
+      "Not every in-house acceptance test needs full validation, but this way of thinking prevents a common mistake: a limit tighter than the measurement's own repeatability. If repeated readings of one sample move the peak by a few nanometres, the allowed difference between two lots should not be tighter than that. ICH Q2(R2) also treats the system suitability test as an integral part of an analytical procedure; for fluorescence this can be a stable reference sample measured at the start and end of each sequence.",
+      "## Use a reference sample and keep raw spectra",
+      "NISTIR 7458 describes day-to-day intensity standards: materials whose fluorescence intensity does not change with time or irradiation, used to monitor instrument performance. It also explains that calibration curves and performance standards allow amounts of fluorophores to be compared over time and between instruments. For CQD acceptance, measure a common reference, such as a retained portion of a previously accepted lot, alongside the new lot on the same instrument on the same day. “Carbon dot photostability: how to test photobleaching so results compare” helps choose conditions so the reference itself is not degraded by light.",
+      "When two measurements disagree, keep the raw spectra, instrument logs and samples, and check acquisition conditions before drawing conclusions about the lot. “Saving carbon dot spectral data: what to keep so results can be compared and shared” lists the fields to retain. Change a limit only after both parties have agreed again on the technical purpose, and record the reason.",
+      "## Writing the criterion into a purchase agreement",
+      "A complete acceptance criterion names the endpoint, the method and conditions, the reference sample, the number of measurements and how they are combined, the pass limit, who measures, and what happens when a result sits close to the limit. Agreeing these points with the supplier before a pilot lot avoids disputes after delivery. “Sourcing HiDots™ carbon quantum dots for R&D: what to check” covers sample and document exchange. Raw-material acceptance criteria do not replace the registration or notification requirements for finished products when CQDs go into products for agriculture, aquaculture or other regulated uses."
     ],
     "relatedId": "carbon-dot-spectral-data-checklist",
     "translationKey": "cqd-library-cqds-co-so-nghiem-thu-pho-lap-lai",
@@ -8285,15 +8352,20 @@
     "date": "2026-12-08",
     "sources": [
       {
-        "title": "IUPAC — Photoluminescence quantum yield standards",
-        "url": "https://publications.iupac.org/pac/pdf/2011/pdf/8312x2213.pdf"
+        "title": "ICH Q2(R2) — Validation of analytical procedures (2023)",
+        "url": "https://ich.org/guidelines/q2/"
       },
       {
-        "title": "ICH Q2(R2) — Validation of analytical procedures",
-        "url": "https://ich.org/guidelines/q2/"
+        "title": "DeRose PC (2007) — Standard guide to fluorescence instrument calibration and validation. NISTIR 7458, NIST",
+        "url": "https://nvlpubs.nist.gov/nistpubs/Legacy/IR/nistir7458.pdf"
+      },
+      {
+        "title": "Brouwer AM (2011) — Standards for photoluminescence quantum yield measurements in solution (IUPAC Technical Report). Pure Appl Chem 83:2213–2228",
+        "url": "https://doi.org/10.1351/PAC-REP-10-09-31"
       }
     ],
-    "status": "published"
+    "status": "published",
+    "updated": "2026-12-09"
   },
   {
     "id": "cqds-danh-muc-du-lieu-giao-doi",
@@ -8376,7 +8448,8 @@
         "url": "https://goldbook.iupac.org/terms/view/S06004"
       }
     ],
-    "status": "published"
+    "status": "published",
+    "mergedInto": "cqd-library-cqds-duong-stern-volmer-quanh-nguyen-lieu"
   },
   {
     "id": "checking-energy-transfer-claims-in-cqd-studies",
@@ -8403,7 +8476,8 @@
         "url": "https://goldbook.iupac.org/terms/view/S06004"
       }
     ],
-    "status": "published"
+    "status": "published",
+    "mergedInto": "cqd-library-cqds-duong-stern-volmer-quanh-nguyen-lieu"
   },
   {
     "id": "cqds-phan-biet-phat-quang-va-phan-xa",

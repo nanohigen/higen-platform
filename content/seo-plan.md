@@ -98,13 +98,13 @@ Gộp: trước khi viết, xem cả bảng để tìm chủ đề cùng ý đ�
 | [x] | cqd-library-cqds-chon-bo-loc-quang | Chọn bộ lọc quang khi làm việc với CQDs |
 | [x] | cqd-library-cqds-chon-cuvet-nhua-thuy-tinh-thach-anh | Chọn cuvet cho phép đo quang CQDs |
 | [x] | cqd-library-cqds-co-so-can-khoi-luong-va-chat-ran | Khối lượng mẫu CQDs khác gì lượng chất rắn trong mẫu? |
-| [~] | cqd-library-cqds-co-so-nghiem-thu-pho-lap-lai | Đặt tiêu chí đọc phổ khi nghiệm thu mẫu CQDs |
-| [~] | cqd-library-cqds-danh-gia-hieu-ung-nang-luong-quang | Kiểm tra giả thuyết truyền năng lượng trong bài nghiên cứu CQDs |
+| [x] | cqd-library-cqds-co-so-nghiem-thu-pho-lap-lai | Đặt tiêu chí đọc phổ khi nghiệm thu mẫu CQDs |
+| [x] gộp vào cqd-library-cqds-duong-stern-volmer-quanh-nguyen-lieu | cqd-library-cqds-danh-gia-hieu-ung-nang-luong-quang | Kiểm tra giả thuyết truyền năng lượng trong bài nghiên cứu CQDs |
 | [x] gộp vào cqd-export | cqd-library-cqds-danh-muc-du-lieu-giao-doi | Khách B2B cần gì trong gói dữ liệu đánh giá CQDs? |
 | [x] gộp vào cqd-fractions | cqd-library-cqds-dialysis-va-phan-tu-nho | Đọc hồ sơ phân đoạn CQDs sau thẩm tích |
 | [x] gộp vào cqd-size | cqd-library-cqds-do-kich-thuoc-afm-tem | AFM và TEM bổ sung gì khi đặc trưng CQDs? |
 | [x] gộp vào cqd-inner | cqd-library-cqds-do-pho-trong-nen-mau-phuc-tap | Đo CQDs trong nền có màu hoặc huỳnh quang riêng |
-| [~] | cqd-library-cqds-duong-stern-volmer-quanh-nguyen-lieu | Đọc đồ thị Stern–Volmer khi nghiên cứu CQDs |
+| [x] | cqd-library-cqds-duong-stern-volmer-quanh-nguyen-lieu | Đọc đồ thị Stern–Volmer khi nghiên cứu CQDs |
 | [ ] | cqd-library-cqds-ftir-va-xps-doc-tin-hieu-be-mat | Đọc FTIR và XPS khi trao đổi bề mặt CQDs |
 | [x] gộp vào cqd-qy | cqd-library-cqds-hieu-suat-tuong-doi-va-tuyet-doi | Hiệu suất lượng tử CQDs đo tương đối và tuyệt đối |
 | [x] gộp vào cqd-photo | cqd-library-cqds-ho-so-ben-quang-trong-nen-polymer | Đánh giá độ bền quang của CQDs trong nền polymer |

@@ -1,5 +1,10 @@
 # Changelog
 
+## 2026-12-09 — tối ưu hai bài dập tắt và nghiệm thu phổ CQDs, gộp một chủ đề
+
+- Viết lại song ngữ "Đồ thị Stern–Volmer khi nghiên cứu CQDs: đọc K_SV và phân biệt dập tắt động, tĩnh, FRET, lọc trong" (trước là "Đọc đồ thị Stern–Volmer khi nghiên cứu CQDs") và "Tiêu chí nghiệm thu phổ CQDs: chọn chỉ tiêu, kiểm độ lặp lại và đặt ngưỡng mua hàng" (trước là "Đặt tiêu chí đọc phổ khi nghiệm thu mẫu CQDs"). Mỗi bản 900–1.400 chữ, 5 mục, nguồn gồm IUPAC Gold Book, ICH Q2(R2), NISTIR 7458, báo cáo IUPAC (Brouwer 2011) và bài báo có DOI (Xiong 2026, Fonin 2014); thông số HiDots™ lấy từ `content/products.json`.
+- Gộp "Kiểm tra giả thuyết truyền năng lượng trong bài nghiên cứu CQDs" vào bài Stern–Volmer. Các bài hiệu ứng lọc trong và lưu dữ liệu phổ CQDs cập nhật tên bài mà chúng nhắc tới.
+
 ## 2026-12-09 — tối ưu ba bài thiết bị và hàm lượng CQDs, gộp một chủ đề mỏng
 
 - Viết lại song ngữ "Chọn bộ lọc quang khi đo huỳnh quang CQDs: kính lọc kích thích, phát xạ và khi nào dùng LED hay phổ kế" (trước là "Chọn bộ lọc quang khi làm việc với CQDs"), "Chọn cuvet đo quang CQDs: thạch anh, thủy tinh hay nhựa, hai mặt hay bốn mặt trong" (trước là "Chọn cuvet cho phép đo quang CQDs") và "Hàm lượng CQDs theo khối lượng khô: khác gì chất rắn tổng và cách quy đổi ppm, mg/mL" (trước là "Khối lượng mẫu CQDs khác gì lượng chất rắn trong mẫu?"). Mỗi bản 990–1.490 chữ, 5 mục, nguồn gồm báo cáo IUPAC (Resch-Genger & DeRose 2010), NISTIR 7458, US EPA Method 1684, sổ tay Molecular Probes, tài liệu kỹ thuật Edinburgh Instruments và bài báo có DOI (Friedrichs 2017, Fonin 2014, Essner 2018, Ullal 2024); thông số HiDots™ lấy từ `content/products.json`. Nguồn chung cũ được thay bằng tài liệu sát nội dung từng bài.
