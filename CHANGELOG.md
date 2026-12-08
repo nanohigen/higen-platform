@@ -1,5 +1,10 @@
 # Changelog
 
+## 2026-12-08 — bắt đầu tối ưu bài cũ
+
+- Viết lại cặp bài "Nano Silver 15.000 ppm nghĩa là gì?": giải thích cơ sở mg/kg và mg/L, quy đổi bằng khối lượng riêng, bạc tổng và kích thước hạt, pha loãng và checklist so sánh báo giá.
+- Thêm hàng đợi tối ưu 140 chủ đề cũ vào `content/seo-plan.md`, mỗi ngày 3 chủ đề.
+
 ## 2026-12-08 — thông số CQDs và chỉ tiêu kiểm nghiệm Nano Berberin
 
 - Trang Carbon Quantum Dots công khai khoảng yêu cầu theo CoA HiDots™ do chủ sở hữu cung cấp: hàm lượng ≥ 1.000 ppm, phát xạ 430–470 nm, QY ≥ 10 %, DLS 1–20 nm, pH 4,0–8,0.

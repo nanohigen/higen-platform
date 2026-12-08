@@ -1,13 +1,10 @@
 # Kế hoạch SEO hằng ngày
 
-Mỗi ngày làm **một** việc theo thứ tự ưu tiên dưới đây, xuất bản thành cặp Việt–Anh trong `content/articles.json`.
-
-1. Lấy chủ đề đầu tiên trong **Hàng đợi** chưa đánh dấu `[x]`, viết bài mới chuyên sâu.
-2. Khi hàng đợi hết, chọn một bài cũ có phần thân ngắn nhất (dưới 400 chữ) và viết lại sâu hơn, giữ nguyên `id`, `translationKey` và `date`, thêm `updated`.
+Ưu tiên hiện tại (chủ sở hữu yêu cầu ngày 08/12/2026): **tối ưu lần lượt toàn bộ bài cũ** theo bảng *Hàng đợi tối ưu bài cũ* ở cuối tệp, 3 chủ đề mỗi lần chạy. Khi bảng đó xong mới chuyển sang *Hàng đợi chủ đề* mới, mỗi lần một chủ đề.
 
 ## Tiêu chuẩn mỗi bài
 
-- Bản tiếng Việt 900–1.500 chữ, bản tiếng Anh tương đương. Mở bài trả lời ngay câu hỏi trong tiêu đề.
+- Bản tiếng Việt 700–1.500 chữ, bản tiếng Anh tương đương. Mở bài trả lời ngay câu hỏi trong tiêu đề.
 - 3–6 tiêu đề mục bằng đoạn bắt đầu `## `. Từ khóa chính xuất hiện trong tiêu đề, `description` (tối đa 155 ký tự) và đoạn đầu.
 - Ít nhất 2 nguồn công khai đã kiểm tra (bài báo khoa học có DOI, cơ quan quản lý, tiêu chuẩn). Số liệu nêu trong bài phải có trong nguồn; ghi rõ khi kết quả chỉ là in vitro hoặc thí nghiệm nhỏ.
 - Không tuyên bố công dụng chữa bệnh, không hứa hiệu quả của sản phẩm HIGEN, không đưa liều dùng cụ thể cho thành phẩm. Nhắc rằng thành phẩm phải đăng ký hoặc công bố theo quy định chuyên ngành khi bài nói về ứng dụng trong nông nghiệp, thủy sản, thú y hay mỹ phẩm.
@@ -48,3 +45,150 @@ Mỗi ngày làm **một** việc theo thứ tự ưu tiên dưới đây, xuấ
 | [ ] | nguyên liệu nano cho thuốc thú y thủy sản: quy định | buy | Quy định |
 | [ ] | so sánh nano bạc và ion bạc | ag | Kiến thức khoa học |
 | [ ] | thử tương thích nguyên liệu nano trong công thức | buy | Kỹ thuật R&D |
+
+## Hàng đợi tối ưu bài cũ
+
+Mỗi lần chạy tối ưu **3 chủ đề** đầu tiên chưa đánh dấu `[x]`, theo thứ tự. Viết lại cả bản Việt và Anh: giữ `id`, `translationKey`, `series`, `date`; cập nhật `title` (thêm từ khóa nếu cần), `summary`, `description`, `body`, `sources`; thêm `updated` là ngày chạy. Nếu hai chủ đề trùng ý định tìm kiếm, gộp nội dung vào bài mạnh hơn và giữ bài kia ngắn gọn, có câu dẫn sang bài chính.
+
+| Trạng thái | translationKey | Tiêu đề hiện tại |
+| --- | --- | --- |
+| [x] | ag-ppm | Nano Silver 15.000 ppm nghĩa là gì? Cách đọc và quy đổi |
+| [ ] | ag-library-nano-bac-15000-ppm-cho-doanh-nghiep | Nano bạc 15.000 ppm cho doanh nghiệp sản xuất |
+| [ ] | ag-forms | Nano bạc và ion bạc Ag⁺ khác nhau thế nào? |
+| [ ] | ag-colour | Màu và phổ UV-Vis nói gì về nano bạc? |
+| [ ] | ag-size | Đọc kích thước hạt nano bạc qua DLS và TEM |
+| [ ] | ag-water | Nước pha ảnh hưởng thế nào đến nano bạc? |
+| [ ] | ag-total | Đo bạc tổng bằng ICP cho mẫu nano bạc |
+| [ ] | ag-comparison | So sánh báo giá nano bạc theo hàm lượng |
+| [ ] | bbr-name | Nano Berberin 10.000 ppm nghĩa là gì? |
+| [ ] | bbr-library-nano-berberin-10000-ppm-cho-rd | Nano Berberin 10.000 ppm cho R&D và thu mua |
+| [ ] | bbr-dispersion | Nano berberin hòa tan hay phân tán? |
+| [ ] | bbr-salt | Berberin và berberin clorid khác nhau thế nào trên giấy tờ? |
+| [ ] | bbr-hplc | Định lượng berberin bằng HPLC trong mẫu phân tán |
+| [ ] | bbr-light | Theo dõi mẫu berberin khi điều kiện ánh sáng khác nhau |
+| [ ] | cqd-intro | Chấm lượng tử carbon (CQDs) là gì? |
+| [ ] | cqd-library-carbon-quantum-dots-nguyen-lieu-rd | Carbon Quantum Dots cho R&D và lựa chọn nguyên liệu |
+| [ ] | cqd-qy | Hiệu suất lượng tử huỳnh quang của CQDs |
+| [ ] | cqd-excitation | Phổ kích thích và phổ phát xạ CQDs khác nhau thế nào? |
+| [ ] | cqd-colour | Màu huỳnh quang của CQDs dưới đèn UV |
+| [ ] | cqd-size | Đọc dữ liệu kích thước chấm lượng tử carbon |
+| [ ] | cqd-inner | Hiệu ứng lọc trong khi đo huỳnh quang CQDs |
+| [ ] | buy-coa | Đọc CoA nguyên liệu nano theo mã lô |
+| [ ] | buy-ppm | Đổi ppm, mg/kg và mg/L cho nguyên liệu dạng lỏng |
+| [ ] | buy-tds | TDS, SDS và CoA khác nhau thế nào khi mua nguyên liệu? |
+| [ ] | buy-pdi | Chỉ số PDI trong báo cáo DLS là gì? |
+| [ ] | buy-zeta | Đọc điện thế zeta trong báo cáo nguyên liệu phân tán |
+| [ ] | buy-range | D10, D50 và D90 nói gì về phân bố kích thước? |
+| [ ] | buy-brief | Checklist thu mua nguyên liệu nano cho doanh nghiệp |
+| [ ] | buy-rfq | Mẫu email hỏi báo giá nguyên liệu nano B2B |
+| [ ] | ag-filtration | Đọc kết quả bạc hòa tan sau tách lọc |
+| [ ] | ag-library-anh-tem-nano-bac-co-thuoc-do | Đọc thước tỷ lệ trên ảnh TEM của nano bạc |
+| [ ] | ag-library-mau-nano-bac-kho-va-long | Mẫu nano bạc đã làm khô và mẫu đang phân tán |
+| [ ] | ag-library-nano-bac-anh-tem-2d-hinh-dang | Ảnh TEM hai chiều cho biết gì về hình dạng nano bạc? |
+| [ ] | ag-library-nano-bac-change-control-nha-cung-cap | Kiểm soát thay đổi khi đặt lại nguyên liệu nano bạc |
+| [ ] | ag-library-nano-bac-chu-ky-nhiet-va-luu-tam | Theo dõi nano bạc qua chu kỳ nhiệt khi lưu tạm |
+| [ ] | ag-library-nano-bac-coating-nhat-ky-thu-mau | Nhật ký thử nano bạc trong hệ lớp phủ |
+| [ ] | ag-library-nano-bac-dien-the-zeta-do-dan-doi-chieu | Đọc điện thế zeta của nano bạc cùng độ dẫn điện |
+| [ ] | ag-library-nano-bac-do-cung-va-do-man | Tách ảnh hưởng độ cứng và độ mặn khi thử nano bạc |
+| [ ] | ag-library-nano-bac-doi-thung-chua-den-quy-mo-pilot | Từ chai thử đến bồn pilot với nguyên liệu nano bạc |
+| [ ] | ag-library-nano-bac-hat-it-anh-huong-dls | Một ít hạt lớn có thể chi phối tín hiệu DLS của nano bạc? |
+| [ ] | ag-library-nano-bac-icp-don-hat-khi-nao | Khi nào spICP-MS hữu ích cho mẫu nano bạc? |
+| [ ] | ag-library-nano-bac-lo-mau-luu-va-chuoi-ban-giao | Mẫu lưu và chuỗi bàn giao cho lô nano bạc |
+| [ ] | ag-library-nano-bac-loi-tuong-thich-hoi-dap-rd | Gửi báo cáo bất tương thích nano bạc sao cho dễ xử lý |
+| [ ] | ag-library-nano-bac-lop-phu-do-bam-va-di-chuyen | Độ bám lớp phủ và lượng bạc di chuyển là hai chỉ tiêu riêng |
+| [ ] | ag-library-nano-bac-ly-tam-va-do-ben-thuc | Ly tâm sàng lọc và độ bền thực của nano bạc |
+| [ ] | ag-library-nano-bac-mang-loc-va-can-bang-khoi-luong | Cân bằng lượng bạc trước và sau màng lọc |
+| [ ] | ag-library-nano-bac-nen-bien-doi-gia-toc-va-thuc | Dùng thử gia tốc cho nano bạc mà không suy quá hạn |
+| [ ] | ag-library-nano-bac-nen-chua-clorua | Nano bạc trong nền chứa clorua cần đánh giá gì? |
+| [ ] | ag-library-nano-bac-nen-chua-luu-huynh | Nano bạc trong nền có hợp chất chứa lưu huỳnh |
+| [ ] | ag-library-nano-bac-pho-va-den-nen | Khi ánh sáng nền làm sai lệch ảnh nano bạc |
+| [ ] | ag-library-nano-bac-quy-cach-giai-doan-mau-va-pilot | Hỏi quy cách nano bạc theo từng giai đoạn thử |
+| [ ] | ag-library-nano-bac-tam-quan-trong-cua-nen-icp | Nền mẫu và thử độ thu hồi khi đặt ICP cho nano bạc |
+| [ ] | ag-library-nano-bac-tang-kich-thuoc-giam-ham-luong | Kích thước nano bạc tăng có làm bạc tổng giảm không? |
+| [ ] | ag-library-nano-bac-thoi-gian-dau-va-sau-pha | Nano bạc trước và sau thời gian chờ sử dụng |
+| [ ] | ag-library-nano-bac-thu-trong-nen-nhieu-mau | Đánh giá nano bạc trong nền đậm màu hoặc đục |
+| [ ] | ag-library-nano-bac-vat-lieu-bao-bi-thu-mau | Chọn vật liệu chai để thử mẫu nano bạc |
+| [ ] | ag-library-nano-bac-vat-lieu-soi-rd | Thiết kế thử nguyên liệu nano bạc trên vật liệu sợi |
+| [ ] | ag-library-nano-bac-xu-ly-sai-khac-sau-van-chuyen | Điều tra mẫu nano bạc đổi ngoại quan khi nhận |
+| [ ] | ag-library-nano-bac-yeu-cau-du-lieu-xuat-khau | Hỏi thông tin xuất khẩu nguyên liệu nano bạc |
+| [ ] | ag-pilot | Sàng lọc tương thích nano bạc trước thử quy mô lớn |
+| [ ] | ag-receiving | Nhận mẫu nano bạc và truy xuất theo lô |
+| [ ] | ag-sample | Yêu cầu mẫu Nano Silver cho R&D cần ghi gì? |
+| [ ] | ag-transport | Theo dõi điều kiện vận chuyển mẫu nano bạc |
+| [ ] | bbr-compare | So sánh hai mẫu nano berberin cùng cơ sở |
+| [ ] | bbr-dry | Hàm lượng berberin khác gì tổng chất khô? |
+| [ ] | bbr-library-nano-berberin-ban-giao-mau-lab | Phiếu bàn giao mẫu nano berberin cho phòng thử nghiệm |
+| [ ] | bbr-library-nano-berberin-bao-bi-chai-amber | Chai màu và chai trong trong thử nghiệm nano berberin |
+| [ ] | bbr-library-nano-berberin-bao-gia-theo-khoi-luong-mau-va-lo | Hỏi báo giá nano berberin cho mẫu, pilot và lô sản xuất |
+| [ ] | bbr-library-nano-berberin-bien-doi-pho-khi-doi-ph | Kiểm tra tín hiệu berberin khi nền thay đổi pH |
+| [ ] | bbr-library-nano-berberin-cach-doc-gioi-han-dinh-luong | Đọc LOQ trên báo cáo mẫu berberin đã pha |
+| [ ] | bbr-library-nano-berberin-chap-nhan-thay-doi-ben-cung-cap | Xác định phạm vi thử lại khi thay nguồn berberin |
+| [ ] | bbr-library-nano-berberin-chi-phi-thu-sai-nen | Giảm số phép thử ban đầu bằng cách chọn nền đại diện |
+| [ ] | bbr-library-nano-berberin-chuan-doi-chieu-luu-ho-so | Cách quản lý chất chuẩn khi so hàm lượng berberin |
+| [ ] | bbr-library-nano-berberin-do-duc-va-ngoai-quan | Độ đục và ngoại quan trong hồ sơ thử nano berberin |
+| [ ] | bbr-library-nano-berberin-dung-moi-anh-huong-do-thu-hoi | Đọc ảnh hưởng của dung môi chuẩn bị mẫu đến độ thu hồi berberin |
+| [ ] | bbr-library-nano-berberin-giai-doan-cho-truoc-khi-do | Thời gian chờ trước khi phân tích mẫu nano berberin |
+| [ ] | bbr-library-nano-berberin-ham-luong-danh-dinh-va-gan-nhan | Gắn nhãn nội bộ đúng khi thử Nano Berberin 10.000 ppm |
+| [ ] | bbr-library-nano-berberin-ho-so-xuat-khau-mau-rd | Yêu cầu mẫu nano berberin quốc tế nên ghi gì? |
+| [ ] | bbr-library-nano-berberin-hplc-mau-nen-khong-chua-bbr | Mẫu nền không berberin trong phép thử HPLC |
+| [ ] | bbr-library-nano-berberin-hplc-tin-hieu-con-lai | Phân biệt nhiễm chéo và tín hiệu thật khi chạy HPLC berberin |
+| [ ] | bbr-library-nano-berberin-kiem-tra-chen-doi-chung | Xen mẫu kiểm tra để theo dõi dãy đo berberin |
+| [ ] | bbr-library-nano-berberin-nghiem-thu-hai-moc-thoi-gian | Hai mốc nghiệm thu cho mẫu nano berberin |
+| [ ] | bbr-library-nano-berberin-ngoai-quan-giua-cac-lo | Lập bảng theo dõi ngoại quan giữa các lô nano berberin |
+| [ ] | bbr-library-nano-berberin-nhieu-dot-lay-mau | Phân biệt sai khác giữa phần mẫu và sai số phép đo |
+| [ ] | bbr-library-nano-berberin-pham-vi-dinh-luong-pha-mau | Phạm vi định lượng berberin và hệ số pha mẫu |
+| [ ] | bbr-library-nano-berberin-phan-tang-va-lay-mau-top-bottom | Đo mẫu phía trên và phía dưới để đánh giá phân tầng |
+| [ ] | bbr-library-nano-berberin-quy-doi-muoi-va-do-am | Dạng muối và độ ẩm ảnh hưởng cách đọc hàm lượng berberin |
+| [ ] | bbr-library-nano-berberin-thu-lai-sau-sai-lech-quy-trinh | Khi nào cần thử lại nano berberin sau sai lệch thao tác? |
+| [ ] | bbr-library-nano-berberin-thu-trong-nen-polymer | Đánh giá nano berberin trong nền polymer thử nghiệm |
+| [ ] | bbr-library-nano-berberin-ton-dong-sau-luu-mau | Ứng xử với cặn quan sát được khi lưu mẫu nano berberin |
+| [ ] | bbr-library-nano-berberin-uv-vis-pho-chuan-va-mau-thuc | So phổ chuẩn và phổ berberin trong nền thật |
+| [ ] | bbr-library-nano-berberin-vach-ngan-phan-tan | Đọc phân đoạn berberin sau tách màng |
+| [ ] | bbr-library-nano-berberin-vet-mau-va-cat-hap-thu | Vết màu và độ hấp thụ của nano berberin |
+| [ ] | bbr-library-nanoberberin-va-hat-mang | Kích thước đo được thuộc berberin hay thuộc hệ mang? |
+| [ ] | bbr-request | Yêu cầu mẫu Nano Berberin 10.000 ppm để đánh giá |
+| [ ] | bbr-return | Độ thu hồi berberin trong nền mẫu cần hiểu thế nào? |
+| [ ] | bbr-sampling | Lấy mẫu nano berberin sao cho đại diện |
+| [ ] | bbr-uv | Đọc UV–Vis của berberin khi nền cũng có màu |
+| [ ] | bbr-water | Sàng lọc nano berberin trong nước hoặc nền pha thực tế |
+| [ ] | buy-blank | Chọn mẫu trắng và đối chứng khi thử nguyên liệu nano |
+| [ ] | buy-drift | Nhận biết trôi tín hiệu thiết bị khi đo mẫu nano |
+| [ ] | buy-lot-compare | Đối chiếu mẫu thử và lô giao hàng sau khi đặt mua |
+| [ ] | buy-method | Chọn phòng thử nghiệm cho mẫu nguyên liệu nano |
+| [ ] | buy-pilot | Đặt tiêu chí đạt trước khi thử nguyên liệu nano |
+| [ ] | buy-repeat | Phân biệt độ lặp lại phép đo với khác biệt giữa các lô |
+| [ ] | cqd-blank | Chọn mẫu trắng khi đo huỳnh quang CQDs |
+| [ ] | cqd-bright | So sánh độ sáng CQDs trong cùng điều kiện |
+| [ ] | cqd-export | Nên lưu dữ liệu phổ nào khi thử CQDs? |
+| [ ] | cqd-fractions | Tín hiệu huỳnh quang CQDs có thể đến từ đâu? |
+| [ ] | cqd-library-cqds-anh-hrtem-va-van-mang | Đọc vân mạng trong ảnh HRTEM của chấm carbon |
+| [ ] | cqd-library-cqds-anh-huong-nong-do-den-do-thuan | Kiểm tra độ tuyến tính của tín hiệu CQDs theo nồng độ |
+| [ ] | cqd-library-cqds-anh-uv-may-anh-va-camera | Chụp ảnh mẫu CQDs dưới UV sao cho so sánh được |
+| [ ] | cqd-library-cqds-ban-do-kich-thich-phat-xa-eem | Bản đồ kích thích–phát xạ EEM dùng khi nào với CQDs? |
+| [ ] | cqd-library-cqds-bao-gia-va-yeu-cau-mau-quoc-te | Hỏi mẫu và báo giá CQDs cho khách quốc tế |
+| [ ] | cqd-library-cqds-chon-bo-loc-quang | Chọn bộ lọc quang khi làm việc với CQDs |
+| [ ] | cqd-library-cqds-chon-cuvet-nhua-thuy-tinh-thach-anh | Chọn cuvet cho phép đo quang CQDs |
+| [ ] | cqd-library-cqds-co-so-can-khoi-luong-va-chat-ran | Khối lượng mẫu CQDs khác gì lượng chất rắn trong mẫu? |
+| [ ] | cqd-library-cqds-co-so-nghiem-thu-pho-lap-lai | Đặt tiêu chí đọc phổ khi nghiệm thu mẫu CQDs |
+| [ ] | cqd-library-cqds-danh-gia-hieu-ung-nang-luong-quang | Kiểm tra giả thuyết truyền năng lượng trong bài nghiên cứu CQDs |
+| [ ] | cqd-library-cqds-danh-muc-du-lieu-giao-doi | Khách B2B cần gì trong gói dữ liệu đánh giá CQDs? |
+| [ ] | cqd-library-cqds-dialysis-va-phan-tu-nho | Đọc hồ sơ phân đoạn CQDs sau thẩm tích |
+| [ ] | cqd-library-cqds-do-kich-thuoc-afm-tem | AFM và TEM bổ sung gì khi đặc trưng CQDs? |
+| [ ] | cqd-library-cqds-do-pho-trong-nen-mau-phuc-tap | Đo CQDs trong nền có màu hoặc huỳnh quang riêng |
+| [ ] | cqd-library-cqds-duong-stern-volmer-quanh-nguyen-lieu | Đọc đồ thị Stern–Volmer khi nghiên cứu CQDs |
+| [ ] | cqd-library-cqds-ftir-va-xps-doc-tin-hieu-be-mat | Đọc FTIR và XPS khi trao đổi bề mặt CQDs |
+| [ ] | cqd-library-cqds-hieu-suat-tuong-doi-va-tuyet-doi | Hiệu suất lượng tử CQDs đo tương đối và tuyệt đối |
+| [ ] | cqd-library-cqds-ho-so-ben-quang-trong-nen-polymer | Đánh giá độ bền quang của CQDs trong nền polymer |
+| [ ] | cqd-library-cqds-kiem-tra-tinh-on-dinh-trong-nen-muoi | Sàng lọc CQDs trong môi trường chứa muối |
+| [ ] | cqd-library-cqds-led-va-pho-ke | Chọn LED hay phổ kế khi thử CQDs lần đầu? |
+| [ ] | cqd-library-cqds-mang-in-va-su-khac-biet-giua-nen | Thử CQDs trên nền in và bề mặt vật liệu |
+| [ ] | cqd-library-cqds-mau-luu-kin-va-da-mo | Mẫu lưu kín và mẫu CQDs đã mở nhiều lần |
+| [ ] | cqd-library-cqds-noi-suy-ngoai-suy-pho | Nội suy và ngoại suy dữ liệu quang CQDs |
+| [ ] | cqd-library-cqds-phan-biet-phat-quang-va-phan-xa | Phân biệt huỳnh quang CQDs với ánh sáng phản xạ |
+| [ ] | cqd-library-cqds-pho-o-nhiet-do-khac-nhau | Đối chiếu tín hiệu quang CQDs ở các nhiệt độ khác nhau |
+| [ ] | cqd-library-cqds-phon-tan-xa-quang-pho | Nhận ra vệt tán xạ trong phổ CQDs |
+| [ ] | cqd-library-cqds-sac-ky-phan-doan-va-pho | Đối chiếu phổ của các phân đoạn CQDs sau sắc ký |
+| [ ] | cqd-library-cqds-thoi-gian-song-phat-quang | Thời gian sống huỳnh quang giúp đọc gì về CQDs? |
+| [ ] | cqd-library-cqds-thong-tin-pho-raman-va-cau-truc | Raman bổ sung gì cho hồ sơ đặc trưng chấm carbon? |
+| [ ] | cqd-photo | Độ bền quang của CQDs nên đánh giá ra sao? |
+| [ ] | cqd-request | Yêu cầu mẫu CQDs cho thử nghiệm quang học |

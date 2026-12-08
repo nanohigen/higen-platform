@@ -6,11 +6,28 @@
     "series": "ag",
     "category": "knowledge",
     "date": "2026-12-08",
-    "title": "Nano Silver 15.000 ppm nghĩa là gì?",
-    "summary": "Cách đọc hàm lượng danh định khi hỏi mua nguyên liệu nano bạc.",
+    "title": "Nano Silver 15.000 ppm nghĩa là gì? Cách đọc và quy đổi",
+    "summary": "Ý nghĩa của 15.000 ppm, cách quy đổi sang mg/L và những gì cần kiểm tra trên CoA khi mua nano bạc.",
     "body": [
-      "Con số 15.000 ppm cho biết tỷ lệ của chất được định lượng trên cơ sở ghi trong thông số. Với nano bạc, hãy hỏi chỉ tiêu là bạc tổng hay một phân đoạn bạc, và ppm được biểu thị theo khối lượng hay theo thể tích. Cơ sở tính ảnh hưởng trực tiếp tới phép quy đổi khi chuẩn bị mẫu.",
-      "Nhãn danh định giúp nhận diện dòng nguyên liệu. Khi so sánh hai báo giá, đặt cạnh nhau tên chỉ tiêu, đơn vị và phương pháp xác định. Chỉ dùng khối lượng riêng để đổi giữa mg/kg và mg/L khi nó được xác định cho mẫu tương ứng."
+      "Nano Silver 15.000 ppm là dung dịch keo nano bạc chứa khoảng 15.000 phần triệu bạc tổng, tức cỡ 1,5 %. Với nguyên liệu của HIGEN, 15.000 ppm là hàm lượng danh định: tiêu chuẩn cơ sở TCCS 01:2026/HIGEN yêu cầu hàm lượng bạc của mỗi lô nằm trong khoảng 14.500 – 16.500 ppm, đo bằng ICP-OES hoặc AAS và ghi trên phiếu kiểm nghiệm (CoA). Bài này giải thích con số đó được tính trên cơ sở nào, quy đổi sang mg/L ra sao và cần kiểm tra gì khi so sánh hai nhà cung cấp.",
+      "## ppm là đơn vị gì",
+      "ppm (parts per million) là tỷ lệ một phần triệu. 15.000 ppm nghĩa là cứ một triệu phần dung dịch có 15.000 phần bạc, tức 15.000 × 10⁻⁶ = 1,5 × 10⁻².",
+      "Điểm yếu của ppm là không cho biết “phần” được tính bằng gì. Hướng dẫn sử dụng hệ SI của NIST (SP 811, mục 7.10.3) không chấp nhận ppm để biểu thị giá trị đại lượng vì sự mơ hồ này và khuyên ghi đơn vị rõ ràng như mg/kg hoặc mg/L. Trong mua bán nguyên liệu, ppm vẫn được dùng rộng rãi, nên người mua cần hỏi thêm cơ sở tính.",
+      "## Theo khối lượng hay theo thể tích",
+      "Có hai cách hiểu thường gặp: miligam bạc trong 1 kg dung dịch (mg/kg, theo khối lượng) và miligam bạc trong 1 lít dung dịch (mg/L). Với dung dịch loãng có khối lượng riêng gần 1 g/mL, hai con số gần như trùng nhau. Với dung dịch đậm đặc, chúng bắt đầu lệch nhau.",
+      "Công thức quy đổi là mg/L = mg/kg × khối lượng riêng (g/mL). Nano Silver 15.000 ppm của HIGEN có khối lượng riêng yêu cầu 1,05 – 1,15 g/mL ở 25 °C; một lô đo được 1,092 g/mL. Nếu hiểu 15.000 là mg/kg thì mỗi lít chứa khoảng 15.000 × 1,092 ≈ 16.380 mg bạc. Nếu hiểu 15.000 là mg/L thì mỗi kilôgam chứa khoảng 15.000 ÷ 1,092 ≈ 13.740 mg bạc. Chênh lệch khoảng 9 % đủ làm sai phép tính pha loãng và phép so sánh giá.",
+      "Vì vậy, khi đặt hàng hãy hỏi nhà cung cấp hàm lượng trên CoA tính theo mg/kg hay mg/L, và dùng khối lượng riêng của chính lô đó khi quy đổi.",
+      "## Bạc tổng, không chỉ là hạt nano",
+      "ICP-OES và AAS phá mẫu rồi đo toàn bộ nguyên tố bạc, nên kết quả là bạc tổng: gồm bạc ở dạng hạt và phần bạc hòa tan dưới dạng ion. Ngay cả vật liệu chuẩn NIST RM 8017 (hạt nano bạc bọc PVP, đường kính danh định 75 nm) cũng có phần bạc hòa tan khoảng 3 – 4 % tổng lượng bạc.",
+      "Nếu ứng dụng cần phân biệt hai phần này, phải dùng thêm kỹ thuật tách như siêu lọc hoặc đo đơn hạt (spICP-MS). Hai bài “Nano bạc và ion bạc Ag⁺ khác nhau thế nào?” và “Đo bạc tổng bằng ICP cho mẫu nano bạc” trong thư viện trình bày chi tiết hơn.",
+      "## Hàm lượng không nói lên kích thước hạt",
+      "Hai lô cùng 15.000 ppm vẫn có thể khác nhau về kích thước và độ ổn định của hạt. Vì vậy CoA của HIGEN còn ghi đỉnh hấp thụ UV-Vis (yêu cầu 395 – 420 nm), kích thước hạt theo DLS (≤ 100 nm), thế zeta và pH.",
+      "Lưu ý DLS cho kích thước thủy động học, gồm cả lớp chất bao quanh hạt, nên thường lớn hơn kích thước lõi kim loại thấy trên ảnh TEM. Với RM 8017, DLS cho 105,6 nm trong khi TEM cho 74,6 nm trên cùng vật liệu.",
+      "## Pha loãng từ dung dịch 15.000 ppm",
+      "Dùng công thức C₁ × V₁ = C₂ × V₂, trong đó C₁ và C₂ phải cùng cơ sở. Ví dụ, để có 1 lít dung dịch 50 mg/L từ dung dịch gốc 15.000 mg/L, cần 50 × 1.000 ÷ 15.000 ≈ 3,33 mL dung dịch gốc, rồi thêm nước đến đủ 1 lít. Nếu hàm lượng gốc ghi theo mg/kg, hãy đổi sang mg/L bằng khối lượng riêng trước khi tính, hoặc cân dung dịch gốc thay vì đong. Chỉ dùng nước khử ion hoặc nước cất để pha nano bạc.",
+      "## Checklist khi so sánh hai báo giá nano bạc",
+      "Đặt cạnh nhau bảy điểm: chỉ tiêu là bạc tổng hay một phân đoạn; ppm tính theo mg/kg hay mg/L; khối lượng riêng của lô; khoảng yêu cầu và kết quả lô trên CoA; phương pháp đo; kích thước hạt, đỉnh UV-Vis và thế zeta; giá quy về cùng một đơn vị, chẳng hạn giá trên mỗi gam bạc. Bài “So sánh báo giá nano bạc theo hàm lượng” hướng dẫn cách quy đổi giá.",
+      "Nano Silver 15.000 ppm là nguyên liệu cho doanh nghiệp sản xuất và đơn vị nghiên cứu. Thành phẩm chứa nano bạc như thuốc bảo vệ thực vật, sản phẩm xử lý môi trường nuôi trồng thủy sản, thuốc thú y hay mỹ phẩm phải được đăng ký hoặc công bố theo quy định chuyên ngành trước khi lưu hành."
     ],
     "sources": [
       {
@@ -22,7 +39,9 @@
         "url": "https://tsapps.nist.gov/srmext/certificates/8017.pdf"
       }
     ],
-    "status": "published"
+    "status": "published",
+    "description": "15.000 ppm nano bạc là khoảng 1,5 % bạc tổng. Cách hiểu ppm theo mg/kg hay mg/L, quy đổi bằng khối lượng riêng và pha loãng đúng.",
+    "updated": "2026-12-08"
   },
   {
     "id": "what-is-15000-ppm-nano-silver",
@@ -31,11 +50,28 @@
     "series": "ag",
     "category": "knowledge",
     "date": "2026-12-08",
-    "title": "What does 15,000 ppm nano silver mean?",
-    "summary": "How to interpret a nominal silver concentration when sourcing raw material.",
+    "title": "What does 15,000 ppm nano silver mean? Reading and converting it",
+    "summary": "What 15,000 ppm means, how to convert it to mg/L and what to check on the CoA when buying nano silver.",
     "body": [
-      "Ask whether 15,000 ppm describes total silver or one fraction of the silver. Then confirm the concentration basis. A value in milligrams per kilogram cannot be treated as the same value in milligrams per litre without knowing the density of the dispersion.",
-      "A buyer comparing offers should tabulate the analyte, concentration basis and measurement method before comparing price. For lot acceptance, use the agreed specification and the result for the actual lot."
+      "Nano Silver 15,000 ppm is a colloidal nano silver dispersion containing about 15,000 parts per million of total silver, roughly 1.5 %. For HIGEN's material, 15,000 ppm is the nominal content: the manufacturer standard TCCS 01:2026/HIGEN requires each lot to contain 14,500 – 16,500 ppm silver, measured by ICP-OES or AAS and reported on the certificate of analysis (CoA). This article explains what basis the number uses, how to convert it to mg/L and what to check when comparing suppliers.",
+      "## What ppm means",
+      "ppm (parts per million) is a ratio of one in a million. 15,000 ppm means 15,000 parts of silver per million parts of dispersion, that is 15,000 × 10⁻⁶ = 1.5 × 10⁻².",
+      "The weakness of ppm is that it does not say what the parts are. NIST's guide to the SI (SP 811, section 7.10.3) does not accept ppm for expressing the values of quantities for this reason and recommends explicit units such as mg/kg or mg/L. In raw-material trade ppm is still common, so buyers should ask for the basis.",
+      "## Mass basis or volume basis",
+      "Two readings are common: milligrams of silver per kilogram of dispersion (mg/kg, by mass) and milligrams of silver per litre of dispersion (mg/L). For dilute solutions with a density close to 1 g/mL the two numbers almost coincide. For concentrates they drift apart.",
+      "The conversion is mg/L = mg/kg × density (g/mL). HIGEN's Nano Silver 15,000 ppm has a density requirement of 1.05 – 1.15 g/mL at 25 °C; one lot measured 1.092 g/mL. Read as mg/kg, 15,000 ppm gives about 15,000 × 1.092 ≈ 16,380 mg of silver per litre. Read as mg/L, it gives about 15,000 ÷ 1.092 ≈ 13,740 mg of silver per kilogram. A gap of about 9 % is enough to throw off dilution and price comparisons.",
+      "When ordering, ask whether the CoA value is mg/kg or mg/L, and use the density of that same lot for conversions.",
+      "## Total silver, not only nanoparticles",
+      "ICP-OES and AAS digest the sample and measure all silver, so the result is total silver: particulate silver plus any dissolved ionic silver. Even the reference material NIST RM 8017 (PVP-coated silver nanoparticles, nominal 75 nm) carries a dissolved silver fraction of about 3 – 4 % of total silver.",
+      "If your application must separate the two fractions, add a separation technique such as ultrafiltration or single-particle ICP-MS. The library articles on silver nanoparticles versus silver ions and on total silver testing by ICP cover this in more detail.",
+      "## Concentration says nothing about particle size",
+      "Two lots at 15,000 ppm can still differ in particle size and stability. That is why HIGEN's CoA also reports the UV-Vis absorption peak (requirement 395 – 420 nm), DLS particle size (≤ 100 nm), zeta potential and pH.",
+      "Note that DLS gives a hydrodynamic size that includes the shell around each particle, so it usually reads larger than the metal core seen by TEM. For RM 8017, DLS gives 105.6 nm while TEM gives 74.6 nm on the same material.",
+      "## Diluting a 15,000 ppm stock",
+      "Use C₁ × V₁ = C₂ × V₂ with C₁ and C₂ on the same basis. For example, to make 1 L at 50 mg/L from a 15,000 mg/L stock, take 50 × 1,000 ÷ 15,000 ≈ 3.33 mL of stock and make up to 1 L. If the stock is stated in mg/kg, convert it to mg/L with the density first, or weigh the stock instead of measuring it by volume. Dilute nano silver only with deionized or distilled water.",
+      "## Checklist for comparing two nano silver quotes",
+      "Line up seven points: whether the parameter is total silver or a fraction; whether ppm means mg/kg or mg/L; the lot density; the requirement range and lot result on the CoA; the test method; particle size, UV-Vis peak and zeta potential; and price normalised to one unit, such as price per gram of silver. The article on comparing nano silver quotes by silver content walks through the price conversion.",
+      "Nano Silver 15,000 ppm is a raw material for manufacturers and research groups. Finished products that contain nano silver must be registered or notified under the regulations of the market where they are sold."
     ],
     "sources": [
       {
@@ -47,7 +83,9 @@
         "url": "https://tsapps.nist.gov/srmext/certificates/8017.pdf"
       }
     ],
-    "status": "published"
+    "status": "published",
+    "description": "15,000 ppm nano silver is about 1.5 % total silver. Whether ppm means mg/kg or mg/L, how density converts them, and how to dilute correctly.",
+    "updated": "2026-12-08"
   },
   {
     "id": "nano-bac-va-ion-bac-ag",
