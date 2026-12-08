@@ -1,5 +1,9 @@
 # Changelog
 
+## 2026-12-08 — ảnh bìa ba nguyên liệu
+
+- Thay ảnh bìa Nano Silver, Nano Berberin và CQDs bằng hình mô phỏng theo phong cách kính hiển vi. Ảnh JPEG tối ưu cho web. Chú thích phân biệt ảnh minh họa với ảnh TEM và kết quả kiểm nghiệm của HIGEN.
+
 ## 2026-12-08 — thanh liên hệ trên điện thoại
 
 - Ghim Zalo, Gọi và WhatsApp ở chân màn hình trên trang chủ và các trang bài viết tiếng Việt. Nút Nhắn Zalo đứng đầu.

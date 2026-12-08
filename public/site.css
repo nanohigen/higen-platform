@@ -135,12 +135,11 @@ h2 { margin-top: 10px; font-size: clamp(2rem, 3.2vw, 3.1rem); font-weight: 640; 
   inset: 0;
   width: 100%;
   height: 100%;
-  padding: 12px;
-  object-fit: contain;
+  object-fit: cover;
 }
-.silver { background: radial-gradient(ellipse at 40% 25%, #f1f2ea, #c2d0c7); }
-.berberin { background: radial-gradient(ellipse at 42% 30%, #f8e9ba, #dfb85b); }
-.carbon { background: radial-gradient(ellipse at 55% 45%, #2f6359, #153a39); }
+.silver { background: #132737; }
+.berberin { background: #4c2815; }
+.carbon { background: #102a32; }
 .product-copy { display: flex; flex: 1; flex-direction: column; padding: clamp(18px, 2vw, 27px); }
 .product-copy h3 { font-size: clamp(1.29rem, 1.8vw, 1.6rem); letter-spacing: -.035em; font-weight: 650; }
 .spec { margin: 7px 0 13px; color: var(--teal); font-size: 1.44rem; line-height: 1.2; font-weight: 650; }
