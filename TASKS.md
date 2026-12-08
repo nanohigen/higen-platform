@@ -14,6 +14,7 @@ Cập nhật ngày 08/12/2026. Phạm vi công khai gồm Nano Silver 15.000 ppm
 
 - [x] Bổ sung logo Higen Biotechnology, gửi yêu cầu hồ sơ riêng theo sản phẩm và hai chuyên mục bài viết tiếng Việt, tiếng Anh.
 - [x] Tạo trang HTML riêng cho từng bài đã duyệt, sitemap và liên kết giữa các bản dịch.
+- [x] Đã nghiệm thu bản `3173a53` trên nanohigen.com và thử chuyển giữa hai ngôn ngữ. Đã kiểm tra đường dẫn bài có bản dịch và bài đơn ngữ bằng dữ liệu thử cục bộ.
 
 ## Ưu tiên ngày 09/12/2026
 

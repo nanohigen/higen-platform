@@ -6,6 +6,8 @@
 - Bỏ phần tra cứu loại tài liệu. Khách gửi yêu cầu riêng cho từng nguyên liệu qua email.
 - Mở `/thu-vien/` và `/en/insights/`. Hệ thống tạo trang HTML riêng, tiêu đề, mô tả và URL chuẩn cho từng bài đã duyệt. Hai bản dịch liên kết với nhau khi cùng khóa dịch.
 - Xuất sitemap và robots.txt từ bản dựng. Worker phục vụ đúng tập tệp công khai đã liệt kê trong lệnh kiểm tra.
+- Đã nghiệm thu bản `3173a53` trên tên miền chính. Logo hiển thị đúng trên trang chủ, ba nút yêu cầu hồ sơ mở email theo sản phẩm, hai chuyên mục chuyển đổi được qua lại. Đã đọc trực tiếp sitemap và khai báo sitemap trong robots.txt.
+- Trang chủ hiển thị ở 320, 390, 768 và 1440 px. Cả hai chuyên mục hiển thị ở 320 px. Không phát hiện tràn ngang trong các lần kiểm tra này. Danh sách bài công khai hiện trống.
 
 ## 2026-12-08 — v1.1, phát hành tại nanohigen.com
 
