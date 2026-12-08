@@ -10,22 +10,22 @@ Website B2B của Công ty TNHH CNSH HIGEN tại [nanohigen.com](https://nanohig
 | Quốc tế, tiếng Anh | `/en/insights/` | `/en/insights/{id}/` |
 
 1. Biên tập và duyệt nội dung trong không gian riêng của HIGEN. Kho GitHub này công khai, bao gồm cả các nhánh và lịch sử commit.
-2. Thêm bản đã duyệt vào [content/articles.json](content/articles.json). Mỗi phiên bản ngôn ngữ là một mục. Các trường được mô tả dưới đây.
+2. Thêm cả hai bản Việt và Anh đã duyệt trong cùng một lần cập nhật vào [content/articles.json](content/articles.json). Mỗi phiên bản ngôn ngữ là một mục. Các trường được mô tả dưới đây.
 3. Chạy `node scripts/check.mjs`. Sau khi thay đổi vào `main`, Cloudflare dựng trang chuyên mục, trang riêng cho từng bài và [sitemap](https://nanohigen.com/sitemap.xml).
-4. Mở URL của bài trên miền chính. Đối chiếu tiêu đề, nội dung, liên kết nguồn và nút chuyển ngôn ngữ nếu đã có bản dịch.
+4. Mở URL của bài trên miền chính. Đối chiếu tiêu đề, nội dung, liên kết nguồn và nút chuyển ngôn ngữ.
 
 | Trường | Nội dung |
 | --- | --- |
-| `lang` | `vi` hoặc `en`. Bài cũ thiếu trường này dùng tiếng Việt. |
+| `lang` | Bắt buộc. Dùng `vi` cho bản tiếng Việt và `en` cho bản tiếng Anh. |
 | `id` | Phần cuối URL dùng chữ thường không dấu, số và dấu gạch nối. Giữ ổn định sau khi xuất bản. |
-| `translationKey` | Khóa chung cho hai phiên bản của cùng một bài. Dùng chữ thường không dấu, số và dấu gạch nối. Có thể để trống bằng cách bỏ trường này. |
+| `translationKey` | Khóa chung cho hai phiên bản của cùng một bài. Dùng chữ thường không dấu, số và dấu gạch nối. Bắt buộc. Mỗi khóa có đúng một bản Việt và một bản Anh. |
 | `category` | `knowledge` cho kiến thức, `research` cho nghiên cứu và ứng dụng, `news` cho tin HIGEN. |
 | `date` | Ngày xuất bản theo dạng `YYYY-MM-DD`. |
 | `title`, `summary`, `body` | Tiêu đề, tóm tắt riêng cho ngôn ngữ đang đăng và nội dung dưới dạng mảng đoạn văn. |
 | `sources` | Mảng đối tượng với `title` và `url` HTTPS. Bài nghiên cứu cần ít nhất một nguồn công khai. |
 | `status` | `published` cho phiên bản đã duyệt. |
 
-Bài có thể ra mắt từng ngôn ngữ. Khi cả hai phiên bản có cùng `translationKey`, website tự liên kết chúng và khai báo `hreflang` hai chiều. Dữ liệu bài viết và sơ đồ trang được cập nhật trong cùng một bản triển khai.
+Mỗi chủ đề xuất bản đồng thời bằng tiếng Việt và tiếng Anh, tạo hai URL. Bộ kiểm tra yêu cầu đủ hai bản cùng `translationKey`. Website tự liên kết chúng và khai báo `hreflang` hai chiều. Có thể gom nhiều cặp bài vào cùng một lần triển khai.
 
 ## Hồ sơ khách hàng yêu cầu
 

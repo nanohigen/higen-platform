@@ -10,7 +10,7 @@ const copy = {
     empty: "Thư viện tiếng Việt chưa có bài viết.", catalog: "Xem danh mục nguyên liệu",
     nav: "Điều hướng chính", home: "Trang chủ HIGEN", skip: "Đến nội dung chính",
     topics: "Chuyên mục", sources: "Nguồn tham khảo", by: "HIGEN", other: "English",
-    otherHub: "English library", contact: "Email HIGEN", whatsapp: "Nhắn HIGEN qua WhatsApp", dateLocale: "vi-VN"
+    contact: "Email HIGEN", whatsapp: "Nhắn HIGEN qua WhatsApp", dateLocale: "vi-VN"
   },
   en: {
     locale: "en_US", name: "HIGEN Insights", title: "Nano materials insights",
@@ -19,7 +19,7 @@ const copy = {
     empty: "There are no English articles yet.", catalog: "Browse materials (Vietnamese)",
     nav: "Main navigation", home: "HIGEN homepage in Vietnamese", skip: "Skip to content",
     topics: "Topics", sources: "References", by: "HIGEN", other: "Tiếng Việt",
-    otherHub: "Thư viện tiếng Việt", contact: "Email HIGEN", whatsapp: "Message HIGEN on WhatsApp", dateLocale: "en-GB"
+    contact: "Email HIGEN", whatsapp: "Message HIGEN on WhatsApp", dateLocale: "en-GB"
   }
 };
 const slug = /^[a-z0-9]+(?:-[a-z0-9]+)*$/;
@@ -35,7 +35,7 @@ function prepare(records) {
   const translations = new Set();
   const articles = records.map(record => {
     assert.ok(record && typeof record === "object", "Missing article");
-    const a = { ...record, lang: record.lang ?? "vi" };
+    const a = record;
     assert.ok(Object.hasOwn(hubs, a.lang) && typeof a.id === "string" && slug.test(a.id), "Invalid language or slug");
     const path = articlePath(a);
     assert.ok(!paths.has(path), "Duplicate article URL " + path);
@@ -52,14 +52,15 @@ function prepare(records) {
       const url = new URL(source.url);
       assert.ok(url.protocol === "https:" && !url.username && !url.password, "Invalid reference URL for " + path);
     }
-    if (a.translationKey !== undefined) {
-      assert.ok(typeof a.translationKey === "string" && slug.test(a.translationKey), "Invalid translation key for " + path);
-      const key = a.lang + "/" + a.translationKey;
-      assert.ok(!translations.has(key), "Duplicate translation for " + key);
-      translations.add(key);
-    }
+    assert.ok(typeof a.translationKey === "string" && slug.test(a.translationKey), "Invalid translation key for " + path);
+    const key = a.lang + "/" + a.translationKey;
+    assert.ok(!translations.has(key), "Duplicate translation for " + key);
+    translations.add(key);
     return a;
   });
+  for (const a of articles) {
+    assert.ok(translations.has(otherLang(a.lang) + "/" + a.translationKey), "Missing Vietnamese or English version for " + a.translationKey);
+  }
   return articles.sort((a, b) => b.date.localeCompare(a.date) || a.id.localeCompare(b.id));
 }
 
@@ -73,8 +74,8 @@ function dateTag(a) {
 function layout({ lang, path, title, summary, links, intro, body, article }) {
   const t = copy[lang];
   const other = otherLang(lang);
-  const switchPath = links[other] ?? hubs[other];
-  const switchText = links[other] ? t.other : t.otherHub;
+  const switchPath = links[other];
+  const switchText = t.other;
   const alternates = Object.entries(links).map(([language, url]) =>
     `  <link rel="alternate" hreflang="${language}" href="${origin}${url}">`).join("\n");
   const type = article ? "article" : "website";
@@ -134,7 +135,7 @@ function indexPage(lang, articles) {
 function articlePage(a, translation) {
   const t = copy[a.lang];
   const path = articlePath(a);
-  const links = translation ? { [a.lang]: path, [translation.lang]: articlePath(translation) } : {};
+  const links = { [a.lang]: path, [translation.lang]: articlePath(translation) };
   const intro = `<header class="editorial-intro"><div class="wrap"><p class="eyebrow">${t.categories[a.category]}</p>
     <h1>${escape(a.title)}</h1><p class="article-lead">${escape(a.summary)}</p>
     <p class="editorial-meta">${t.by} · ${dateTag(a)}</p></div></header>`;
@@ -148,9 +149,9 @@ function articlePage(a, translation) {
 export function renderPublications(records) {
   const articles = prepare(records);
   const pages = new Map(Object.entries(hubs).map(([lang, path]) => [path, indexPage(lang, articles)]));
-  const translations = new Map(articles.filter(a => a.translationKey).map(a => [a.lang + "/" + a.translationKey, a]));
+  const translations = new Map(articles.map(a => [a.lang + "/" + a.translationKey, a]));
   for (const a of articles) {
-    const partner = a.translationKey && translations.get(otherLang(a.lang) + "/" + a.translationKey);
+    const partner = translations.get(otherLang(a.lang) + "/" + a.translationKey);
     pages.set(articlePath(a), articlePage(a, partner));
   }
   const urls = ["/", ...pages.keys()].map(path => `  <url><loc>${origin}${path}</loc></url>`);

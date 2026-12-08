@@ -1,5 +1,9 @@
 # Changelog
 
+## 2026-12-08 — phát hành bài theo cặp Việt–Anh
+
+- Mỗi chủ đề có đúng một bản Việt và một bản Anh với cùng khóa dịch. Bộ kiểm tra dừng bản dựng nếu thiếu một ngôn ngữ.
+
 ## 2026-12-08 — địa chỉ email liên hệ
 
 - Dùng `admin.higen@gmail.com` cho yêu cầu báo giá, mẫu thử, hồ sơ theo sản phẩm và email từ cả hai thư viện bài viết.
