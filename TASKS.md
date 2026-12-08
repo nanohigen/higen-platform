@@ -33,3 +33,7 @@ Cập nhật ngày 08/12/2026. Phạm vi công khai gồm Nano Silver 15.000 ppm
 - [ ] Chuẩn bị môi trường riêng trước khi triển khai phần quản trị doanh nghiệp.
 
 Ghi kết quả đã kiểm tra và thay đổi đáng kể vào `CHANGELOG.md`. Cập nhật ưu tiên ngày làm việc tiếp theo khi có tiến độ mới.
+
+## Phát hành bổ sung
+
+- [x] Đăng 90 chủ đề đã duyệt, gồm 30 chủ đề cho mỗi nguyên liệu, luôn phát hành đủ hai phiên bản Việt–Anh trong cùng lần triển khai.

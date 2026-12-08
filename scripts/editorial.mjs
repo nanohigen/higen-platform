@@ -52,6 +52,8 @@ function prepare(records) {
     assert.ok(typeof a.date === "string" && /^\d{4}-\d{2}-\d{2}$/.test(a.date) &&
       !Number.isNaN(Date.parse(a.date)) && new Date(a.date).toISOString().startsWith(a.date + "T"), "Invalid publication date for " + path);
     assert.ok(hasText(a.title) && hasText(a.summary), "Missing title or summary for " + path);
+    if (a.description !== undefined) assert.ok(hasText(a.description) && a.description.length <= 155, "Invalid SEO description for " + path);
+    if (a.relatedId !== undefined) assert.ok(typeof a.relatedId === "string" && slug.test(a.relatedId) && a.relatedId !== a.id, "Invalid related article for " + path);
     assert.ok(Array.isArray(a.body) && a.body.length && a.body.every(hasText), "Missing article body for " + path);
     assert.ok(Array.isArray(a.sources) && (a.category !== "research" || a.sources.length), "Missing references for " + path);
     for (const source of a.sources) {
@@ -69,6 +71,7 @@ function prepare(records) {
     const partner = translations.get(otherLang(a.lang) + "/" + a.translationKey);
     assert.ok(partner, "Missing Vietnamese or English version for " + a.translationKey);
     assert.equal(partner.series, a.series, "Mismatched series for " + a.translationKey);
+    if (a.relatedId !== undefined) assert.ok(paths.has(hubs[a.lang] + a.relatedId + "/"), "Missing related article for " + a.id);
   }
   return articles.sort((a, b) => b.date.localeCompare(a.date) || a.id.localeCompare(b.id));
 }
@@ -167,21 +170,27 @@ function articlePage(a, translation, related) {
     <ul>${related.map(record => `<li><a href="${articlePath(record)}">${escape(record.title)}</a></li>`).join("")}</ul></section>` : "";
   const material = seriesNames[a.series];
   const catalog = `<a class="text-link" href="/#${material.product}">${t.catalog} →</a>`;
+  const contact = material.product === "san-pham" ? "" : vi
+    ? '<p><a class="text-link" href="https://zalo.me/0934660397">Nhắn Zalo hỏi mẫu hoặc hồ sơ</a></p>'
+    : '<p><a class="text-link" href="https://wa.me/84934660397">Ask HIGEN about a sample on WhatsApp</a> · <a href="mailto:admin.higen@gmail.com">Email HIGEN</a></p>';
   const body = `<div class="reading">${a.body.map(p => `<p>${escape(p)}</p>`).join("\n")}
-    ${references}${catalog}${relatedLinks}<br><a class="text-link" href="${hubs[a.lang]}#${a.series}">← ${t.name}</a></div>`;
-  return layout({ lang: a.lang, path, title: a.title, summary: a.summary, links, intro, body, article: a });
+    ${references}${contact}${catalog}${relatedLinks}<br><a class="text-link" href="${hubs[a.lang]}#${a.series}">← ${t.name}</a></div>`;
+  return layout({ lang: a.lang, path, title: a.title, summary: a.description ?? a.summary, links, intro, body, article: a });
 }
 
 export function renderPublications(records) {
   const articles = prepare(records);
   const pages = new Map(Object.entries(hubs).map(([lang, path]) => [path, indexPage(lang, articles)]));
   const translations = new Map(articles.map(a => [a.lang + "/" + a.translationKey, a]));
+  const articleLookup = new Map(articles.map(a => [a.lang + "/" + a.id, a]));
   for (const a of articles) {
     const partner = translations.get(otherLang(a.lang) + "/" + a.translationKey);
     const group = articles.filter(candidate => candidate.lang === a.lang && candidate.series === a.series);
     const index = group.indexOf(a);
-    const next = [...group.slice(index + 1), ...group.slice(0, index)].slice(0, 3);
-    pages.set(articlePath(a), articlePage(a, partner, next));
+    const selected = articleLookup.get(a.lang + "/" + a.relatedId);
+    const next = [...group.slice(index + 1), ...group.slice(0, index)].filter(candidate => candidate !== selected);
+    if (selected) next.unshift(selected);
+    pages.set(articlePath(a), articlePage(a, partner, next.slice(0, 3)));
   }
   const urls = ["/", ...pages.keys()].map(path => `  <url><loc>${origin}${path}</loc></url>`);
   const sitemap = `<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n${urls.join("\n")}\n</urlset>\n`;

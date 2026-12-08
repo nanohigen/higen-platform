@@ -1,5 +1,10 @@
 # Changelog
 
+## 2026-12-08 — đăng thêm 90 chủ đề theo ba nguyên liệu
+
+- Phát hành 30 chủ đề cho mỗi nguyên liệu Nano Silver 15.000 ppm, Nano Berberin 10.000 ppm và CQDs. Mỗi chủ đề có bản tiếng Việt và tiếng Anh. Tổng thư viện có 140 chủ đề và 280 trang bài viết.
+- Thêm mô tả SEO riêng với phần mở bài và giữ liên kết đọc thêm do biên tập chọn. Bài nguyên liệu có nút hỏi mẫu hoặc hồ sơ qua các kênh phù hợp từng ngôn ngữ.
+
 ## 2026-12-08 — ảnh bìa ba nguyên liệu
 
 - Thay ảnh bìa Nano Silver, Nano Berberin và CQDs bằng hình mô phỏng theo phong cách kính hiển vi. Ảnh JPEG tối ưu cho web. Chú thích phân biệt ảnh minh họa với ảnh TEM và kết quả kiểm nghiệm của HIGEN.
