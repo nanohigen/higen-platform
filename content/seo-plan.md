@@ -77,9 +77,9 @@ Gộp: trước khi viết, xem cả bảng để tìm chủ đề cùng ý đ�
 | [x] | ag-library-nano-bac-15000-ppm-cho-doanh-nghiep | Mua nano bạc 15.000 ppm làm nguyên liệu: doanh nghiệp cần kiểm tra gì? |
 | [x] | ag-forms | Nano bạc và ion bạc Ag⁺ khác nhau thế nào? Cách phân biệt và đo |
 | [x] | ag-colour | Màu và phổ UV-Vis nói gì về nano bạc? Cách đọc đỉnh hấp thụ |
-| [ ] | cqd-intro | Chấm lượng tử carbon (CQDs) là gì? |
-| [ ] | cqd-library-carbon-quantum-dots-nguyen-lieu-rd | Carbon Quantum Dots cho R&D và lựa chọn nguyên liệu |
-| [ ] | cqd-qy | Hiệu suất lượng tử huỳnh quang của CQDs |
+| [~] | cqd-intro | Chấm lượng tử carbon (CQDs) là gì? |
+| [~] | cqd-library-carbon-quantum-dots-nguyen-lieu-rd | Carbon Quantum Dots cho R&D và lựa chọn nguyên liệu |
+| [~] | cqd-qy | Hiệu suất lượng tử huỳnh quang của CQDs |
 | [ ] | cqd-excitation | Phổ kích thích và phổ phát xạ CQDs khác nhau thế nào? |
 | [ ] | cqd-colour | Màu huỳnh quang của CQDs dưới đèn UV |
 | [ ] | cqd-size | Đọc dữ liệu kích thước chấm lượng tử carbon |
