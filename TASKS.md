@@ -21,13 +21,14 @@ Cập nhật ngày 08/12/2026. Phạm vi công khai gồm Nano Silver 15.000 ppm
 | Ưu tiên | Công việc | Tiêu chí hoàn thành |
 | --- | --- | --- |
 | 1 | Kiểm tra lại trang công khai sau ngày ra mắt | Trang chủ và hai chuyên mục trả 200 qua HTTPS, đúng logo và ba liên kết yêu cầu hồ sơ qua email. Trang lỗi trả 404. |
-| 2 | Lập đề cương riêng cho ba bài mở đầu, mỗi bài về một nguyên liệu | Mỗi đề cương có độc giả mục tiêu (Việt Nam hoặc quốc tế), tiêu đề dự kiến, chuyên mục và nguồn tham khảo công khai. Duyệt cả hai bản Việt–Anh rồi đưa cùng lúc lên GitHub. |
+| 2 | Biên tập và đăng 3–5 chủ đề mới mỗi ngày sau đợt mở màn | Mỗi chủ đề có hai trang Việt–Anh, trả lời một câu hỏi riêng, dẫn nguồn công khai và có liên kết đến các bài liên quan. |
 | 3 | Chốt nội dung công khai cho ba trang nguyên liệu riêng | Có tên hiển thị, đường dẫn dự kiến và nội dung đã duyệt của từng nguyên liệu trước bước triển khai. |
 
 ## Công việc tiếp theo
 
 - [x] Bản dựng yêu cầu đủ cặp Việt–Anh cho từng chủ đề.
-- [ ] Đăng các cặp bài đầu tiên sau khi cả hai bản đã được duyệt.
+- [x] Hoàn thành đợt mở màn gồm 50 chủ đề, 100 trang Việt–Anh.
+- [x] Thêm liên hệ nhanh qua Zalo, Gọi và WhatsApp. Trang tiếng Việt đặt Zalo trước.
 - [ ] Tạo trang riêng cho sản phẩm khi nội dung được duyệt. Đường dẫn riêng cho bài viết đã sẵn sàng.
 - [ ] Chuẩn bị môi trường riêng trước khi triển khai phần quản trị doanh nghiệp.
 

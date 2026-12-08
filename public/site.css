@@ -104,6 +104,14 @@ h1 em { color: var(--lime); font-family: Cambria, "Times New Roman", serif; font
 .button-lime { background: var(--lime); color: #123a2c; }
 .button-lime:hover { background: #eff8d3; }
 .hero-link { min-height: 44px; gap: 9px; color: #f5f8ed; font-size: .94rem; }
+.quick-contact { display: flex; flex-wrap: wrap; gap: 8px; margin-top: 15px; }
+.quick-contact a { display: inline-flex; align-items: center; justify-content: center; gap: 7px; min-height: 44px; padding: 5px 12px; border: 1px solid #64867a; border-radius: 6px; color: inherit; font-size: .88rem; font-weight: 650; text-decoration: none; }
+.quick-contact a:hover { text-decoration: underline; }
+.quick-contact .quick-primary { background: #174eb5; border-color: #85aeff; color: white; }
+.editorial .quick-contact { margin: 0; }
+.editorial .footer .wrap { flex-wrap: wrap; }
+.article-more { margin-top: 34px; }
+.article-more a { color: var(--teal); }
 .hero-visual { display: grid; place-items: center; width: 100%; padding: 10px 0; }
 .hero-visual img { width: min(100%, 500px); height: auto; }
 .section { padding-block: clamp(50px, 6vw, 86px); }

@@ -19,6 +19,7 @@ Website B2B của Công ty TNHH CNSH HIGEN tại [nanohigen.com](https://nanohig
 | `lang` | Bắt buộc. Dùng `vi` cho bản tiếng Việt và `en` cho bản tiếng Anh. |
 | `id` | Phần cuối URL dùng chữ thường không dấu, số và dấu gạch nối. Giữ ổn định sau khi xuất bản. |
 | `translationKey` | Khóa chung cho hai phiên bản của cùng một bài. Dùng chữ thường không dấu, số và dấu gạch nối. Bắt buộc. Mỗi khóa có đúng một bản Việt và một bản Anh. |
+| `series` | `ag` cho nano bạc, `bbr` cho nano berberin, `cqd` cho chấm lượng tử carbon hoặc `buy` cho thu mua và kiểm tra nguyên liệu. Hai bản cùng chủ đề dùng cùng nhóm. |
 | `category` | `knowledge` cho kiến thức, `research` cho nghiên cứu và ứng dụng, `news` cho tin HIGEN. |
 | `date` | Ngày xuất bản theo dạng `YYYY-MM-DD`. |
 | `title`, `summary`, `body` | Tiêu đề, tóm tắt riêng cho ngôn ngữ đang đăng và nội dung dưới dạng mảng đoạn văn. |

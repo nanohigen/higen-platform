@@ -1,5 +1,11 @@
 # Changelog
 
+## 2026-12-08 — mở thư viện với 100 trang bài viết và liên hệ nhanh
+
+- Xuất bản 50 chủ đề với đầy đủ hai phiên bản tiếng Việt và tiếng Anh. Thư viện sắp bài theo ba nguyên liệu và nhóm thu mua, kiểm tra vật liệu.
+- Trang bài có URL chuẩn, thông tin ngày đăng, tài liệu tham khảo, liên kết bản dịch và bài liên quan. Sitemap bao gồm cả hai phiên bản của từng chủ đề.
+- Thêm ba nút Zalo, Gọi và WhatsApp. Trang tiếng Việt ưu tiên Zalo và trang tiếng Anh ưu tiên WhatsApp.
+
 ## 2026-12-08 — phát hành bài theo cặp Việt–Anh
 
 - Mỗi chủ đề có đúng một bản Việt và một bản Anh với cùng khóa dịch. Bộ kiểm tra dừng bản dựng nếu thiếu một ngôn ngữ.

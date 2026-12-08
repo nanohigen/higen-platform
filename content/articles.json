@@ -1,1 +1,2342 @@
-[]
+[
+  {
+    "id": "nano-silver-15000-ppm-la-gi",
+    "lang": "vi",
+    "translationKey": "ag-ppm",
+    "series": "ag",
+    "category": "knowledge",
+    "date": "2026-12-08",
+    "title": "Nano Silver 15.000 ppm nghĩa là gì?",
+    "summary": "Cách đọc hàm lượng danh định khi hỏi mua nguyên liệu nano bạc.",
+    "body": [
+      "Con số 15.000 ppm cho biết tỷ lệ của chất được định lượng trên cơ sở ghi trong thông số. Với nano bạc, hãy hỏi chỉ tiêu là bạc tổng hay một phân đoạn bạc, và ppm được biểu thị theo khối lượng hay theo thể tích. Cơ sở tính ảnh hưởng trực tiếp tới phép quy đổi khi chuẩn bị mẫu.",
+      "Nhãn danh định giúp nhận diện dòng nguyên liệu. Khi so sánh hai báo giá, đặt cạnh nhau tên chỉ tiêu, đơn vị và phương pháp xác định. Chỉ dùng khối lượng riêng để đổi giữa mg/kg và mg/L khi nó được xác định cho mẫu tương ứng."
+    ],
+    "sources": [
+      {
+        "title": "NIST SP 811 — SI units and dimensionless quantities",
+        "url": "https://www.nist.gov/pml/special-publication-811/nist-guide-si-chapter-7-rules-and-style-conventions-expressing-values"
+      },
+      {
+        "title": "NIST RM 8017 — Reference material for silver nanoparticles",
+        "url": "https://tsapps.nist.gov/srmext/certificates/8017.pdf"
+      }
+    ],
+    "status": "published"
+  },
+  {
+    "id": "what-is-15000-ppm-nano-silver",
+    "lang": "en",
+    "translationKey": "ag-ppm",
+    "series": "ag",
+    "category": "knowledge",
+    "date": "2026-12-08",
+    "title": "What does 15,000 ppm nano silver mean?",
+    "summary": "How to interpret a nominal silver concentration when sourcing raw material.",
+    "body": [
+      "Ask whether 15,000 ppm describes total silver or one fraction of the silver. Then confirm the concentration basis. A value in milligrams per kilogram cannot be treated as the same value in milligrams per litre without knowing the density of the dispersion.",
+      "A buyer comparing offers should tabulate the analyte, concentration basis and measurement method before comparing price. For lot acceptance, use the agreed specification and the result for the actual lot."
+    ],
+    "sources": [
+      {
+        "title": "NIST SP 811 — SI units and dimensionless quantities",
+        "url": "https://www.nist.gov/pml/special-publication-811/nist-guide-si-chapter-7-rules-and-style-conventions-expressing-values"
+      },
+      {
+        "title": "NIST RM 8017 — Reference material for silver nanoparticles",
+        "url": "https://tsapps.nist.gov/srmext/certificates/8017.pdf"
+      }
+    ],
+    "status": "published"
+  },
+  {
+    "id": "nano-bac-va-ion-bac-ag",
+    "lang": "vi",
+    "translationKey": "ag-forms",
+    "series": "ag",
+    "category": "knowledge",
+    "date": "2026-12-08",
+    "title": "Nano bạc và ion bạc Ag⁺ khác nhau thế nào?",
+    "summary": "Phân biệt bạc ở dạng hạt với bạc ở dạng ion khi trao đổi chỉ tiêu.",
+    "body": [
+      "Trong hệ phân tán nano bạc có thể tồn tại hạt chứa bạc và các dạng bạc trong pha liên tục. Tỷ lệ giữa các dạng có thể thay đổi theo môi trường và thời gian. Phép đo bạc tổng trả lời lượng nguyên tố bạc có mặt trên mẫu theo quy trình đo đã dùng.",
+      "Nếu mục tiêu thử nghiệm cần phân biệt các dạng, hãy yêu cầu phòng thử nghiệm ghi rõ cách tách phân đoạn, thời gian lấy mẫu và giới hạn phương pháp. Phần bạc hòa tan theo định nghĩa thao tác có thể gồm các dạng khác ngoài ion bạc tự do."
+    ],
+    "sources": [
+      {
+        "title": "OECD Guidance 318 — Dissolution and dispersion stability",
+        "url": "https://doi.org/10.1787/f0539ec5-en"
+      },
+      {
+        "title": "NIST RM 8017 — Reference material for silver nanoparticles",
+        "url": "https://tsapps.nist.gov/srmext/certificates/8017.pdf"
+      }
+    ],
+    "status": "published"
+  },
+  {
+    "id": "silver-nanoparticles-vs-silver-ions",
+    "lang": "en",
+    "translationKey": "ag-forms",
+    "series": "ag",
+    "category": "knowledge",
+    "date": "2026-12-08",
+    "title": "Silver nanoparticles vs silver ions in a dispersion",
+    "summary": "Separate silver speciation from the total silver concentration on a label.",
+    "body": [
+      "A silver dispersion can contain particles and dissolved forms of silver. Speciation can change with medium composition and time. Total silver testing reports the element recovered by the method under the stated preparation conditions.",
+      "If the distinction matters for your study, define the separation procedure and sampling time. An operationally defined dissolved fraction and free silver ions are different measurement targets."
+    ],
+    "sources": [
+      {
+        "title": "OECD Guidance 318 — Dissolution and dispersion stability",
+        "url": "https://doi.org/10.1787/f0539ec5-en"
+      },
+      {
+        "title": "NIST RM 8017 — Reference material for silver nanoparticles",
+        "url": "https://tsapps.nist.gov/srmext/certificates/8017.pdf"
+      }
+    ],
+    "status": "published"
+  },
+  {
+    "id": "do-ham-luong-bac-tong-icp",
+    "lang": "vi",
+    "translationKey": "ag-total",
+    "series": "ag",
+    "category": "research",
+    "date": "2026-12-08",
+    "title": "Đo bạc tổng bằng ICP cho mẫu nano bạc",
+    "summary": "Những thông tin cần thống nhất trước khi gửi mẫu định lượng bạc tổng.",
+    "body": [
+      "Khi đặt phép đo bạc tổng, mô tả rõ mẫu là hệ phân tán và xác nhận phương pháp xử lý mẫu có mục tiêu thu hồi bạc trong các dạng có mặt. Yêu cầu kỹ thuật nên chỉ định đơn vị báo cáo và cách xử lý việc pha loãng hoặc quy đổi.",
+      "Phiếu kết quả hữu ích khi có mã mẫu, phương pháp, đơn vị và thông tin phù hợp về phạm vi đo. Nếu kết quả dùng để so với ngưỡng nghiệm thu, hỏi phòng thử nghiệm về độ không đảm bảo hoặc cách xác minh độ thu hồi trên nền tương tự."
+    ],
+    "sources": [
+      {
+        "title": "NIST RM 8017 — Reference material for silver nanoparticles",
+        "url": "https://tsapps.nist.gov/srmext/certificates/8017.pdf"
+      },
+      {
+        "title": "ICH Q2(R2) — Validation of analytical procedures",
+        "url": "https://ich.org/guidelines/q2/"
+      }
+    ],
+    "status": "published"
+  },
+  {
+    "id": "total-silver-assay-icp",
+    "lang": "en",
+    "translationKey": "ag-total",
+    "series": "ag",
+    "category": "research",
+    "date": "2026-12-08",
+    "title": "Total silver testing by ICP for nano silver dispersions",
+    "summary": "What to agree with a laboratory before submitting a sample for total silver analysis.",
+    "body": [
+      "A total silver request begins with the sample matrix and the intended recovery of silver from all forms present. Agree on the reporting units and whether the laboratory will account for dilution or convert between mass and volume bases.",
+      "For decisions near an acceptance threshold, ask about measurement uncertainty and recovery on a comparable matrix. A numerical result is much easier to interpret when the sample identifier and analytical method travel with it."
+    ],
+    "sources": [
+      {
+        "title": "NIST RM 8017 — Reference material for silver nanoparticles",
+        "url": "https://tsapps.nist.gov/srmext/certificates/8017.pdf"
+      },
+      {
+        "title": "ICH Q2(R2) — Validation of analytical procedures",
+        "url": "https://ich.org/guidelines/q2/"
+      }
+    ],
+    "status": "published"
+  },
+  {
+    "id": "kich-thuoc-hat-nano-bac-dls-tem",
+    "lang": "vi",
+    "translationKey": "ag-size",
+    "series": "ag",
+    "category": "research",
+    "date": "2026-12-08",
+    "title": "Đọc kích thước hạt nano bạc qua DLS và TEM",
+    "summary": "Vì sao hai phương pháp có thể cho hai giá trị kích thước hữu ích khác nhau.",
+    "body": [
+      "DLS ước tính kích thước thủy động của các đối tượng tán xạ trong môi trường đo. TEM cho ảnh chiếu của hạt trên mẫu đã chuẩn bị. Lớp liên kết bề mặt, trạng thái phân tán và cách phân tích ảnh có thể làm các giá trị lệch nhau.",
+      "Muốn so hai lô, hãy giữ phương pháp và điều kiện đo nhất quán. Ghi cả cách biểu diễn phân bố và tình trạng mẫu, đồng thời hỏi phương pháp nào phục vụ câu hỏi của mình, chẳng hạn quan sát hình thái hay theo dõi trạng thái phân tán."
+    ],
+    "sources": [
+      {
+        "title": "OECD Test Guideline 125 — Particle size and size distribution",
+        "url": "https://www.oecd.org/en/publications/test-no-125-nanomaterial-particle-size-and-size-distribution-of-nanomaterials_af5f9bda-en.html"
+      },
+      {
+        "title": "NIST RM 8017 — Reference material for silver nanoparticles",
+        "url": "https://tsapps.nist.gov/srmext/certificates/8017.pdf"
+      }
+    ],
+    "status": "published"
+  },
+  {
+    "id": "nano-silver-particle-size-dls-tem",
+    "lang": "en",
+    "translationKey": "ag-size",
+    "series": "ag",
+    "category": "research",
+    "date": "2026-12-08",
+    "title": "Reading nano silver particle size from DLS and TEM",
+    "summary": "Why microscopy and light scattering can legitimately report different sizes.",
+    "body": [
+      "DLS estimates hydrodynamic size in the test medium. TEM measures projected images of particles on a prepared specimen. Surface layers, agglomeration and microscopy preparation can all affect the comparison.",
+      "Use the same protocol across lots and preserve the distribution basis and sample conditions. Choose microscopy for projected morphology and use dispersion measurements to address the behaviour of the material in a stated medium."
+    ],
+    "sources": [
+      {
+        "title": "OECD Test Guideline 125 — Particle size and size distribution",
+        "url": "https://www.oecd.org/en/publications/test-no-125-nanomaterial-particle-size-and-size-distribution-of-nanomaterials_af5f9bda-en.html"
+      },
+      {
+        "title": "NIST RM 8017 — Reference material for silver nanoparticles",
+        "url": "https://tsapps.nist.gov/srmext/certificates/8017.pdf"
+      }
+    ],
+    "status": "published"
+  },
+  {
+    "id": "nuoc-pha-anh-huong-nano-bac",
+    "lang": "vi",
+    "translationKey": "ag-water",
+    "series": "ag",
+    "category": "research",
+    "date": "2026-12-08",
+    "title": "Nước pha ảnh hưởng thế nào đến nano bạc?",
+    "summary": "Cách thiết kế phép so sánh nguyên liệu trong nước thực tế và nước đối chứng.",
+    "body": [
+      "Nước dùng trong sản xuất có thể khác nước phòng thử nghiệm về thành phần ion và chất hữu cơ. Vì vậy, một hệ phân tán có hình thức giống nhau khi vừa pha có thể có độ ổn định khác nhau theo thời gian.",
+      "Chuẩn bị hai mẫu cùng nồng độ mục tiêu, một trong nước tham chiếu và một trong nước thực tế, kèm mẫu trắng mỗi loại nước. So sánh tại cùng các thời điểm đã định và ghi lại điều kiện thay vì suy rộng từ quan sát ở một môi trường."
+    ],
+    "sources": [
+      {
+        "title": "OECD Guidance 318 — Dissolution and dispersion stability",
+        "url": "https://doi.org/10.1787/f0539ec5-en"
+      }
+    ],
+    "status": "published"
+  },
+  {
+    "id": "dilution-water-effects-on-nano-silver",
+    "lang": "en",
+    "translationKey": "ag-water",
+    "series": "ag",
+    "category": "research",
+    "date": "2026-12-08",
+    "title": "How dilution water affects a nano silver dispersion",
+    "summary": "How to plan a comparison between process water and a reference medium.",
+    "body": [
+      "Process water can differ from laboratory water in ion content and dissolved organic matter. A dispersion that looks the same immediately after dilution may behave differently later.",
+      "Use parallel samples at the same target concentration with a blank for each water type. Predefine observation points and record the media used. The result describes compatibility under those conditions."
+    ],
+    "sources": [
+      {
+        "title": "OECD Guidance 318 — Dissolution and dispersion stability",
+        "url": "https://doi.org/10.1787/f0539ec5-en"
+      }
+    ],
+    "status": "published"
+  },
+  {
+    "id": "mau-nano-bac-va-pho-uv-vis",
+    "lang": "vi",
+    "translationKey": "ag-colour",
+    "series": "ag",
+    "category": "research",
+    "date": "2026-12-08",
+    "title": "Màu và phổ UV-Vis nói gì về nano bạc?",
+    "summary": "Dùng phổ làm dấu hiệu so sánh và xác định lúc cần phép đo bổ sung.",
+    "body": [
+      "Màu quan sát phụ thuộc vào ánh sáng, đường đi quang và nền mẫu. Với hệ nano bạc, phổ hấp thụ có thể dùng như dấu hiệu so sánh giữa các mẫu xử lý giống nhau, nhưng nền và độ đục cũng có thể làm tín hiệu thay đổi.",
+      "Khi cần theo dõi giữa các lô, lưu dữ liệu phổ, mẫu trắng và quy trình pha mẫu. Nếu câu hỏi là bạc tổng hoặc kích thước hạt, chọn phép đo được thiết kế để trả lời trực tiếp chỉ tiêu đó."
+    ],
+    "sources": [
+      {
+        "title": "NIST RM 8017 — Reference material for silver nanoparticles",
+        "url": "https://tsapps.nist.gov/srmext/certificates/8017.pdf"
+      },
+      {
+        "title": "OECD Test Guideline 125 — Particle size and size distribution",
+        "url": "https://www.oecd.org/en/publications/test-no-125-nanomaterial-particle-size-and-size-distribution-of-nanomaterials_af5f9bda-en.html"
+      }
+    ],
+    "status": "published"
+  },
+  {
+    "id": "nano-silver-colour-and-uv-vis",
+    "lang": "en",
+    "translationKey": "ag-colour",
+    "series": "ag",
+    "category": "research",
+    "date": "2026-12-08",
+    "title": "What colour and UV–Vis can tell you about nano silver",
+    "summary": "Use spectral trends for comparison and identify when independent measurements are needed.",
+    "body": [
+      "Visual colour depends on lighting, optical path and the sample matrix. A UV–Vis spectrum can be a useful comparison signal for silver dispersions under a matched protocol. Turbidity and matrix contributions can also change the observed trace.",
+      "Retain full spectra, blanks and preparation details for lot comparisons. Use elemental analysis or an appropriate particle sizing method when the decision depends on total silver or particle size."
+    ],
+    "sources": [
+      {
+        "title": "NIST RM 8017 — Reference material for silver nanoparticles",
+        "url": "https://tsapps.nist.gov/srmext/certificates/8017.pdf"
+      },
+      {
+        "title": "OECD Test Guideline 125 — Particle size and size distribution",
+        "url": "https://www.oecd.org/en/publications/test-no-125-nanomaterial-particle-size-and-size-distribution-of-nanomaterials_af5f9bda-en.html"
+      }
+    ],
+    "status": "published"
+  },
+  {
+    "id": "yeu-cau-mau-nano-bac-cho-rd",
+    "lang": "vi",
+    "translationKey": "ag-sample",
+    "series": "ag",
+    "category": "knowledge",
+    "date": "2026-12-08",
+    "title": "Yêu cầu mẫu Nano Silver cho R&D cần ghi gì?",
+    "summary": "Mẫu thông tin giúp hai bên thống nhất mục tiêu thử và số lượng mẫu.",
+    "body": [
+      "Một yêu cầu mẫu tốt ghi rõ dòng Nano Silver 15.000 ppm, đơn vị nhận, khối lượng dự kiến và môi trường thử. Mục tiêu thử nên cụ thể, ví dụ quan sát tương thích trong nền công thức so với một mẫu đối chứng.",
+      "Cho biết mã lô nếu anh chị cần đối chiếu với lô đã nhận. Khi mẫu đến, gắn mã thử riêng và giữ thông tin truy xuất giữa bình mẫu, bảng kết quả và quyết định tiếp tục."
+    ],
+    "sources": [
+      {
+        "title": "OECD Guidance 318 — Dissolution and dispersion stability",
+        "url": "https://doi.org/10.1787/f0539ec5-en"
+      }
+    ],
+    "status": "published"
+  },
+  {
+    "id": "request-nano-silver-sample-for-rd",
+    "lang": "en",
+    "translationKey": "ag-sample",
+    "series": "ag",
+    "category": "knowledge",
+    "date": "2026-12-08",
+    "title": "What to include in a nano silver sample request",
+    "summary": "A practical brief for matching sample quantity and evaluation goals.",
+    "body": [
+      "State the material grade, intended sample quantity, recipient and test matrix. Set an observable evaluation objective, such as comparing compatibility in a documented matrix against a control.",
+      "Include an existing lot number for a repeat request. On receipt, assign an internal sample ID and retain the link between that ID, the supplier lot and the study record."
+    ],
+    "sources": [
+      {
+        "title": "OECD Guidance 318 — Dissolution and dispersion stability",
+        "url": "https://doi.org/10.1787/f0539ec5-en"
+      }
+    ],
+    "status": "published"
+  },
+  {
+    "id": "bac-hoa-tan-sau-loc-doc-ket-qua",
+    "lang": "vi",
+    "translationKey": "ag-filtration",
+    "series": "ag",
+    "category": "research",
+    "date": "2026-12-08",
+    "title": "Đọc kết quả bạc hòa tan sau tách lọc",
+    "summary": "Vì sao điều kiện tách là một phần của kết quả phân đoạn bạc.",
+    "body": [
+      "Khi phần bạc hòa tan được xác định sau bước lọc hoặc tách, kết quả phụ thuộc vào quy trình đã chọn. Kích thước danh định của màng, thời gian tiếp xúc và tương tác giữa bạc với thiết bị đều liên quan đến độ thu hồi.",
+      "Khi sử dụng dữ liệu để so sánh mẫu, ghi lại tiêu chí phân đoạn cùng loại nền và thời gian. Có thể yêu cầu đối chiếu cân bằng khối lượng hay kiểm tra đối chứng thu hồi trước khi giải thích nguyên nhân chênh lệch."
+    ],
+    "sources": [
+      {
+        "title": "OECD Guidance 318 — Dissolution and dispersion stability",
+        "url": "https://doi.org/10.1787/f0539ec5-en"
+      }
+    ],
+    "status": "published"
+  },
+  {
+    "id": "interpreting-dissolved-silver-after-filtration",
+    "lang": "en",
+    "translationKey": "ag-filtration",
+    "series": "ag",
+    "category": "research",
+    "date": "2026-12-08",
+    "title": "Interpreting dissolved silver after filtration",
+    "summary": "Why separation conditions matter to the reported dissolved fraction.",
+    "body": [
+      "A reported dissolved fraction is tied to the separation method. Membrane characteristics, contact time and interactions with the setup can influence what ends up in the measured fraction.",
+      "Compare results only after checking the operational definition, matrix and elapsed time. A recovery check or mass balance can make it easier to distinguish separation artefacts from sample differences."
+    ],
+    "sources": [
+      {
+        "title": "OECD Guidance 318 — Dissolution and dispersion stability",
+        "url": "https://doi.org/10.1787/f0539ec5-en"
+      }
+    ],
+    "status": "published"
+  },
+  {
+    "id": "nhan-mau-nano-bac-va-truy-xuat-lo",
+    "lang": "vi",
+    "translationKey": "ag-receiving",
+    "series": "ag",
+    "category": "knowledge",
+    "date": "2026-12-08",
+    "title": "Nhận mẫu nano bạc và truy xuất theo lô",
+    "summary": "Các mục nên kiểm khi nhận hàng để kết quả thử còn giá trị sử dụng.",
+    "body": [
+      "Lúc nhận mẫu, đối chiếu tên nguyên liệu, mã lô, dung lượng và tình trạng niêm phong. Chụp nhãn hoặc ghi mã vào sổ nhận mẫu trước khi chia sang chai dùng thử. Hỏi HIGEN về yêu cầu lưu giữ phù hợp với mã lô.",
+      "Nếu hai chai thuộc hai lô, ghi riêng kết quả dù chúng có cùng hàm lượng danh định. Khi có sai khác hoặc quyết định đặt tiếp, thông tin theo lô giúp xác định mẫu nào đã được đánh giá."
+    ],
+    "sources": [
+      {
+        "title": "NIST RM 8017 — Reference material for silver nanoparticles",
+        "url": "https://tsapps.nist.gov/srmext/certificates/8017.pdf"
+      }
+    ],
+    "status": "published"
+  },
+  {
+    "id": "receiving-and-tracing-nano-silver-lots",
+    "lang": "en",
+    "translationKey": "ag-receiving",
+    "series": "ag",
+    "category": "knowledge",
+    "date": "2026-12-08",
+    "title": "Receiving nano silver and keeping lot traceability",
+    "summary": "A receiving checklist that keeps evaluation results traceable.",
+    "body": [
+      "At receiving, check grade, lot identifier, quantity and seal condition. Capture the label details before aliquoting, then link each test container back to the supplier lot.",
+      "Keep results separate for different lots even when they share a nominal grade. Traceability makes repeat orders and investigations easier because the evaluation can be matched to the material originally tested."
+    ],
+    "sources": [
+      {
+        "title": "NIST RM 8017 — Reference material for silver nanoparticles",
+        "url": "https://tsapps.nist.gov/srmext/certificates/8017.pdf"
+      }
+    ],
+    "status": "published"
+  },
+  {
+    "id": "thu-tuong-thich-nano-bac-quy-mo-nho",
+    "lang": "vi",
+    "translationKey": "ag-pilot",
+    "series": "ag",
+    "category": "research",
+    "date": "2026-12-08",
+    "title": "Sàng lọc tương thích nano bạc trước thử quy mô lớn",
+    "summary": "Chọn chỉ tiêu quan sát, nền đối chứng và điểm dừng cho phép thử ban đầu.",
+    "body": [
+      "Trước khi chạy thử lớn, chọn một nền đại diện và một mẫu đối chứng có cùng thành phần ngoài biến đang xét. Ghi nồng độ đích, trình tự bổ sung theo quy trình dự kiến và điều kiện chung cho mọi mẫu.",
+      "Nên định trước khi nào đạt yêu cầu đánh giá tiếp, chẳng hạn tiêu chí về ngoại quan, độ đục hoặc kết quả của phép đo phù hợp. Một thay đổi ở mẫu sàng lọc là dữ liệu để khoanh vùng tương thích, chưa đủ kết luận về hiệu quả trong ứng dụng cuối."
+    ],
+    "sources": [
+      {
+        "title": "OECD Guidance 318 — Dissolution and dispersion stability",
+        "url": "https://doi.org/10.1787/f0539ec5-en"
+      }
+    ],
+    "status": "published"
+  },
+  {
+    "id": "nano-silver-small-scale-compatibility-screen",
+    "lang": "en",
+    "translationKey": "ag-pilot",
+    "series": "ag",
+    "category": "research",
+    "date": "2026-12-08",
+    "title": "Screen nano silver compatibility before a larger pilot",
+    "summary": "Define comparison conditions and decision criteria before a pilot.",
+    "body": [
+      "Start with a representative matrix and a matched comparison lacking the material under evaluation. Record target concentration and the intended sequence of additions so later tests are comparable.",
+      "Define the criteria for progressing before testing. A small-scale result can guide a compatibility decision, while downstream performance requires its own evidence in the intended application."
+    ],
+    "sources": [
+      {
+        "title": "OECD Guidance 318 — Dissolution and dispersion stability",
+        "url": "https://doi.org/10.1787/f0539ec5-en"
+      }
+    ],
+    "status": "published"
+  },
+  {
+    "id": "nhiet-do-van-chuyen-mau-nano-bac",
+    "lang": "vi",
+    "translationKey": "ag-transport",
+    "series": "ag",
+    "category": "knowledge",
+    "date": "2026-12-08",
+    "title": "Theo dõi điều kiện vận chuyển mẫu nano bạc",
+    "summary": "Thông tin cần ghi khi điều kiện vận chuyển có thể ảnh hưởng kết quả so sánh.",
+    "body": [
+      "Với mẫu phân tán, tình trạng kiện lúc đến và khoảng thời gian vận chuyển có thể giúp giải thích sự khác nhau giữa kết quả nhận hàng và mẫu lưu. Thống nhất với bên cung cấp cách vận chuyển phù hợp trước khi gửi.",
+      "Khi có dấu hiệu bất thường như rò rỉ, mất niêm phong hoặc lịch sử nhiệt độ khác kế hoạch, ghi lại và đối chiếu mã lô trước khi dùng mẫu cho nghiên cứu so sánh. Điều kiện bảo quản phải căn cứ vào thông tin của nguyên liệu cụ thể."
+    ],
+    "sources": [
+      {
+        "title": "OECD Guidance 318 — Dissolution and dispersion stability",
+        "url": "https://doi.org/10.1787/f0539ec5-en"
+      }
+    ],
+    "status": "published"
+  },
+  {
+    "id": "shipping-temperature-nano-silver-samples",
+    "lang": "en",
+    "translationKey": "ag-transport",
+    "series": "ag",
+    "category": "knowledge",
+    "date": "2026-12-08",
+    "title": "Documenting shipping conditions for nano silver samples",
+    "summary": "How to preserve context when transport conditions can affect a comparison.",
+    "body": [
+      "Record transit duration and package condition for dispersion samples. If transport conditions are critical to the study, agree on the required handling and evidence with the supplier before dispatch.",
+      "Document leaks, compromised seals or departures from the agreed temperature history. Check the lot and ask for the storage instructions relevant to that material before relying on it for comparative work."
+    ],
+    "sources": [
+      {
+        "title": "OECD Guidance 318 — Dissolution and dispersion stability",
+        "url": "https://doi.org/10.1787/f0539ec5-en"
+      }
+    ],
+    "status": "published"
+  },
+  {
+    "id": "so-bao-gia-nano-bac-theo-ham-luong",
+    "lang": "vi",
+    "translationKey": "ag-comparison",
+    "series": "ag",
+    "category": "knowledge",
+    "date": "2026-12-08",
+    "title": "So sánh báo giá nano bạc theo hàm lượng",
+    "summary": "Cách tách giá dung dịch, hàm lượng và điều kiện cung ứng khi hỏi giá.",
+    "body": [
+      "Giá theo can hoặc theo lít chỉ so được khi quy cách, đơn vị và cơ sở hàm lượng đã thống nhất. Nếu muốn quy về khối lượng bạc danh định, sử dụng khối lượng nguyên liệu thực và tỷ phần bạc theo cùng hệ đơn vị.",
+      "Bảng so sánh nên có thêm cỡ đơn hàng, quy cách bao gói, chi phí giao hàng và hồ sơ có thể cung cấp theo yêu cầu. Dùng dữ liệu thử tương thích để quyết định nguyên liệu nào phù hợp với mục tiêu sản xuất của anh chị."
+    ],
+    "sources": [
+      {
+        "title": "NIST SP 811 — SI units and dimensionless quantities",
+        "url": "https://www.nist.gov/pml/special-publication-811/nist-guide-si-chapter-7-rules-and-style-conventions-expressing-values"
+      },
+      {
+        "title": "NIST RM 8017 — Reference material for silver nanoparticles",
+        "url": "https://tsapps.nist.gov/srmext/certificates/8017.pdf"
+      }
+    ],
+    "status": "published"
+  },
+  {
+    "id": "compare-nano-silver-quotes-by-silver-content",
+    "lang": "en",
+    "translationKey": "ag-comparison",
+    "series": "ag",
+    "category": "knowledge",
+    "date": "2026-12-08",
+    "title": "Compare nano silver quotes on a consistent basis",
+    "summary": "Separate the price of dispersion, silver content and supply terms.",
+    "body": [
+      "Container and litre prices are comparable only after the pack size and concentration basis are aligned. To normalize by nominal silver mass, use actual material mass and the specified silver mass fraction on a common basis.",
+      "Record minimum order, packaging, shipping costs and document availability. Treat compatibility and lot requirements as separate decision criteria from normalized price."
+    ],
+    "sources": [
+      {
+        "title": "NIST SP 811 — SI units and dimensionless quantities",
+        "url": "https://www.nist.gov/pml/special-publication-811/nist-guide-si-chapter-7-rules-and-style-conventions-expressing-values"
+      },
+      {
+        "title": "NIST RM 8017 — Reference material for silver nanoparticles",
+        "url": "https://tsapps.nist.gov/srmext/certificates/8017.pdf"
+      }
+    ],
+    "status": "published"
+  },
+  {
+    "id": "nano-berberin-10000-ppm-la-gi",
+    "lang": "vi",
+    "translationKey": "bbr-name",
+    "series": "bbr",
+    "category": "knowledge",
+    "date": "2026-12-08",
+    "title": "Nano Berberin 10.000 ppm nghĩa là gì?",
+    "summary": "Cách đọc tên nguyên liệu và hỏi rõ chất được dùng để biểu thị hàm lượng.",
+    "body": [
+      "HIGEN dùng tên Nano Berberin 10.000 ppm để nhận diện dòng nguyên liệu. Khi đối chiếu báo giá hoặc mẫu, hãy hỏi chỉ tiêu tính theo berberin, theo dạng muối được nêu, hay theo một cơ sở quy đổi khác. Cùng con số nhưng khác cơ sở sẽ cho cách tính khác nhau.",
+      "Trước khi tính lượng nguyên liệu cho phép thử, xác nhận đơn vị mg/kg hoặc mg/L và tài liệu theo lô khi cần. Nếu lượng được đong theo thể tích mà chỉ tiêu dựa trên khối lượng, hỏi thêm dữ liệu khối lượng riêng phù hợp."
+    ],
+    "sources": [
+      {
+        "title": "PubChem — Berberine, CID 2353",
+        "url": "https://pubchem.ncbi.nlm.nih.gov/compound/2353"
+      },
+      {
+        "title": "NIST SP 811 — SI units and dimensionless quantities",
+        "url": "https://www.nist.gov/pml/special-publication-811/nist-guide-si-chapter-7-rules-and-style-conventions-expressing-values"
+      }
+    ],
+    "status": "published"
+  },
+  {
+    "id": "what-is-10000-ppm-nano-berberine",
+    "lang": "en",
+    "translationKey": "bbr-name",
+    "series": "bbr",
+    "category": "knowledge",
+    "date": "2026-12-08",
+    "title": "What does 10,000 ppm nano berberine mean?",
+    "summary": "Read the grade name and confirm the concentration basis when sourcing.",
+    "body": [
+      "HIGEN uses Nano Berberine 10,000 ppm as a material grade name. For procurement comparisons, establish whether the result is expressed as berberine, as a named salt or on another explicitly defined basis.",
+      "Confirm whether the supplier expresses concentration per kilogram or per litre before calculating the material needed for a trial. If you dispense by volume against a mass-based assay, request the relevant density information."
+    ],
+    "sources": [
+      {
+        "title": "PubChem — Berberine, CID 2353",
+        "url": "https://pubchem.ncbi.nlm.nih.gov/compound/2353"
+      },
+      {
+        "title": "NIST SP 811 — SI units and dimensionless quantities",
+        "url": "https://www.nist.gov/pml/special-publication-811/nist-guide-si-chapter-7-rules-and-style-conventions-expressing-values"
+      }
+    ],
+    "status": "published"
+  },
+  {
+    "id": "berberin-va-berberin-clorid-khac-nhau",
+    "lang": "vi",
+    "translationKey": "bbr-salt",
+    "series": "bbr",
+    "category": "knowledge",
+    "date": "2026-12-08",
+    "title": "Berberin và berberin clorid khác nhau thế nào trên giấy tờ?",
+    "summary": "Nhận diện dạng hóa học và cơ sở quy đổi trước khi so sánh dữ liệu.",
+    "body": [
+      "PubChem có hồ sơ riêng cho berberin và berberin clorid. Vì tên có thể được rút gọn trong giao dịch, yêu cầu tên hóa học đầy đủ và dạng được dùng trong phép định lượng, đặc biệt khi sử dụng chất chuẩn của bên thứ ba.",
+      "Nếu tài liệu dùng hàm lượng quy về một dạng khác, cần ghi rõ quy ước và căn cứ tính. Khi lập bảng so sánh, giữ cả giá trị được báo cáo và giá trị đã quy đổi để người đọc thấy nguồn chênh lệch."
+    ],
+    "sources": [
+      {
+        "title": "PubChem — Berberine, CID 2353",
+        "url": "https://pubchem.ncbi.nlm.nih.gov/compound/2353"
+      },
+      {
+        "title": "PubChem — Berberine chloride, CID 12456",
+        "url": "https://pubchem.ncbi.nlm.nih.gov/compound/12456"
+      }
+    ],
+    "status": "published"
+  },
+  {
+    "id": "berberine-vs-berberine-chloride",
+    "lang": "en",
+    "translationKey": "bbr-salt",
+    "series": "bbr",
+    "category": "knowledge",
+    "date": "2026-12-08",
+    "title": "Berberine vs berberine chloride on a material specification",
+    "summary": "Identify the chemical form before comparing an assay result or reference standard.",
+    "body": [
+      "PubChem records berberine and berberine chloride separately. Procurement names may be shortened, so request the full chemical identity and establish which form the assay references.",
+      "If values are converted to a common basis, keep both the original result and the converted number in the record. This helps another reviewer distinguish chemical-basis differences from measured differences."
+    ],
+    "sources": [
+      {
+        "title": "PubChem — Berberine, CID 2353",
+        "url": "https://pubchem.ncbi.nlm.nih.gov/compound/2353"
+      },
+      {
+        "title": "PubChem — Berberine chloride, CID 12456",
+        "url": "https://pubchem.ncbi.nlm.nih.gov/compound/12456"
+      }
+    ],
+    "status": "published"
+  },
+  {
+    "id": "nano-berberin-hoa-tan-hay-phan-tan",
+    "lang": "vi",
+    "translationKey": "bbr-dispersion",
+    "series": "bbr",
+    "category": "research",
+    "date": "2026-12-08",
+    "title": "Nano berberin hòa tan hay phân tán?",
+    "summary": "Phân biệt quan sát ngoại quan với phép đo phần hòa tan hoặc phần dạng hạt.",
+    "body": [
+      "Một mẫu có thể nhìn đồng đều dù vẫn chứa đối tượng phân tán. Ngược lại, màu hoặc độ đục không chỉ ra tỷ lệ chất ở trạng thái hòa tan. Hãy tách câu hỏi ngoại quan khỏi câu hỏi định lượng.",
+      "Nếu sự phân bố giữa các pha ảnh hưởng quyết định, ghi rõ môi trường và thời điểm đo. Dùng định nghĩa thao tác đã thỏa thuận khi tách mẫu rồi xác nhận phép định lượng phù hợp với từng phân đoạn."
+    ],
+    "sources": [
+      {
+        "title": "OECD Guidance 318 — Dissolution and dispersion stability",
+        "url": "https://doi.org/10.1787/f0539ec5-en"
+      },
+      {
+        "title": "ICH Q2(R2) — Validation of analytical procedures",
+        "url": "https://ich.org/guidelines/q2/"
+      }
+    ],
+    "status": "published"
+  },
+  {
+    "id": "nano-berberine-dissolution-vs-dispersion",
+    "lang": "en",
+    "translationKey": "bbr-dispersion",
+    "series": "bbr",
+    "category": "research",
+    "date": "2026-12-08",
+    "title": "Nano berberine: dissolution and dispersion are different measurements",
+    "summary": "Assess dissolved and dispersed fractions with methods matched to the question.",
+    "body": [
+      "A visually uniform sample can still contain dispersed material. Colour and turbidity do not establish the dissolved fraction. Set separate criteria for appearance and for the analytical determination.",
+      "When the distribution matters, document the medium and sampling time. Define the separation operationally and establish that the assay is fit for each fraction before comparing samples."
+    ],
+    "sources": [
+      {
+        "title": "OECD Guidance 318 — Dissolution and dispersion stability",
+        "url": "https://doi.org/10.1787/f0539ec5-en"
+      },
+      {
+        "title": "ICH Q2(R2) — Validation of analytical procedures",
+        "url": "https://ich.org/guidelines/q2/"
+      }
+    ],
+    "status": "published"
+  },
+  {
+    "id": "dinh-luong-berberin-bang-hplc",
+    "lang": "vi",
+    "translationKey": "bbr-hplc",
+    "series": "bbr",
+    "category": "research",
+    "date": "2026-12-08",
+    "title": "Định lượng berberin bằng HPLC trong mẫu phân tán",
+    "summary": "Những câu hỏi để phòng thử nghiệm xác định phương pháp phù hợp với nền mẫu.",
+    "body": [
+      "Khi gửi mẫu nano berberin để định lượng, cung cấp dạng nguyên liệu và nền có thể ảnh hưởng đến phép đo. Hỏi phòng thử nghiệm về khả năng chuẩn bị mẫu đại diện, thu hồi chất cần đo, và tách tín hiệu khỏi thành phần khác.",
+      "Xác nhận chất chuẩn, cơ sở tính và đơn vị báo cáo trước khi gửi. Nếu kết quả được dùng để quyết định nghiệm thu, thống nhất phạm vi báo cáo và thông tin xác nhận phương pháp cần có."
+    ],
+    "sources": [
+      {
+        "title": "ICH Q2(R2) — Validation of analytical procedures",
+        "url": "https://ich.org/guidelines/q2/"
+      },
+      {
+        "title": "PubChem — Berberine, CID 2353",
+        "url": "https://pubchem.ncbi.nlm.nih.gov/compound/2353"
+      }
+    ],
+    "status": "published"
+  },
+  {
+    "id": "hplc-assay-for-berberine-dispersions",
+    "lang": "en",
+    "translationKey": "bbr-hplc",
+    "series": "bbr",
+    "category": "research",
+    "date": "2026-12-08",
+    "title": "HPLC assay planning for berberine dispersions",
+    "summary": "Questions about sample preparation, specificity and recovery before ordering an assay.",
+    "body": [
+      "Tell the laboratory what type of dispersion it will receive and which matrix components may affect analysis. Ask how it will obtain a representative sample, recover the analyte and distinguish the target peak from interferences.",
+      "Agree on the reference standard, calculation basis and reporting unit in advance. Define the analytical evidence needed if the assay will support a release or acceptance decision."
+    ],
+    "sources": [
+      {
+        "title": "ICH Q2(R2) — Validation of analytical procedures",
+        "url": "https://ich.org/guidelines/q2/"
+      },
+      {
+        "title": "PubChem — Berberine, CID 2353",
+        "url": "https://pubchem.ncbi.nlm.nih.gov/compound/2353"
+      }
+    ],
+    "status": "published"
+  },
+  {
+    "id": "uv-vis-berberin-nhieu-tu-nen-mau",
+    "lang": "vi",
+    "translationKey": "bbr-uv",
+    "series": "bbr",
+    "category": "research",
+    "date": "2026-12-08",
+    "title": "Đọc UV–Vis của berberin khi nền cũng có màu",
+    "summary": "Mẫu trắng và phạm vi đo quyết định phổ có dùng được cho mục tiêu định lượng không.",
+    "body": [
+      "Nền có màu hoặc tán xạ có thể đóng góp tín hiệu cùng vùng với berberin. Dùng mẫu trắng có thành phần nền tương ứng và lưu cả đường phổ để phát hiện thay đổi, thay vì chỉ lưu một giá trị hấp thụ.",
+      "Nếu so mẫu khác nền, trước hết kiểm tra tín hiệu nền và ảnh hưởng của nồng độ. Khi không chứng minh được độ chọn lọc phù hợp mục đích, cân nhắc phép đo có bước tách."
+    ],
+    "sources": [
+      {
+        "title": "ICH Q2(R2) — Validation of analytical procedures",
+        "url": "https://ich.org/guidelines/q2/"
+      }
+    ],
+    "status": "published"
+  },
+  {
+    "id": "uv-vis-berberine-matrix-interference",
+    "lang": "en",
+    "translationKey": "bbr-uv",
+    "series": "bbr",
+    "category": "research",
+    "date": "2026-12-08",
+    "title": "Interpreting berberine UV–Vis in a coloured matrix",
+    "summary": "How blanks and selectivity affect decisions based on an absorbance trace.",
+    "body": [
+      "Coloured or scattering matrices may contribute signal in the same spectral region as berberine. A matched blank and a retained full spectrum give more context than a single absorbance reading.",
+      "Check what the matrix and concentration do to the signal before comparing formulations. Consider a separation-based assay when the required selectivity cannot be demonstrated by a direct spectral method."
+    ],
+    "sources": [
+      {
+        "title": "ICH Q2(R2) — Validation of analytical procedures",
+        "url": "https://ich.org/guidelines/q2/"
+      }
+    ],
+    "status": "published"
+  },
+  {
+    "id": "do-thu-hoi-berberin-trong-nen",
+    "lang": "vi",
+    "translationKey": "bbr-return",
+    "series": "bbr",
+    "category": "research",
+    "date": "2026-12-08",
+    "title": "Độ thu hồi berberin trong nền mẫu cần hiểu thế nào?",
+    "summary": "Phân biệt mất tín hiệu do phương pháp với khác biệt thực giữa các mẫu.",
+    "body": [
+      "Độ thu hồi phản ánh khả năng phép đo tìm lại lượng chất đã biết trong điều kiện kiểm tra. Nếu nền có thể giữ chất hoặc làm nhiễu phép đo, kết quả thấp có thể bắt nguồn từ chuẩn bị mẫu hoặc phép phân tích.",
+      "Khi làm việc với phòng thử nghiệm, hãy hỏi phép kiểm thu hồi được thực hiện trên nền nào, ở những mức nào và có bao phủ vùng nồng độ cần quyết định không. Ghi lại nền thử để người sau không suy rộng kết luận sang hệ khác."
+    ],
+    "sources": [
+      {
+        "title": "ICH Q2(R2) — Validation of analytical procedures",
+        "url": "https://ich.org/guidelines/q2/"
+      }
+    ],
+    "status": "published"
+  },
+  {
+    "id": "berberine-recovery-in-a-test-matrix",
+    "lang": "en",
+    "translationKey": "bbr-return",
+    "series": "bbr",
+    "category": "research",
+    "date": "2026-12-08",
+    "title": "What berberine recovery tells you about an assay",
+    "summary": "Use recovery evidence to investigate misleading differences between samples.",
+    "body": [
+      "Recovery provides evidence about whether a known amount can be measured in the selected conditions. A low result can reflect extraction, adsorption or interference as well as a genuine difference between samples.",
+      "Ask which matrix and concentration levels were covered. Recovery data are most useful when the check brackets the concentrations and matrix relevant to the actual procurement or study decision."
+    ],
+    "sources": [
+      {
+        "title": "ICH Q2(R2) — Validation of analytical procedures",
+        "url": "https://ich.org/guidelines/q2/"
+      }
+    ],
+    "status": "published"
+  },
+  {
+    "id": "pha-nano-berberin-nuoc-thuc-te",
+    "lang": "vi",
+    "translationKey": "bbr-water",
+    "series": "bbr",
+    "category": "research",
+    "date": "2026-12-08",
+    "title": "Sàng lọc nano berberin trong nước hoặc nền pha thực tế",
+    "summary": "Cách dùng mẫu đối chứng để phát hiện thay đổi do nền pha.",
+    "body": [
+      "Một kết quả trong nước phòng thử nghiệm chỉ phản ánh nền đã dùng. Để đánh giá thực tế, so mẫu pha trong môi trường đích với môi trường tham chiếu ở cùng hàm lượng nguyên liệu và thời điểm quan sát.",
+      "Ghi pH hoặc thông tin nền nếu đó là yếu tố cần theo dõi. Với hiện tượng đổi màu hay tăng độ đục, dùng mẫu trắng và lưu ảnh dưới cùng điều kiện trước khi quyết định thực hiện phép đo chuyên biệt."
+    ],
+    "sources": [
+      {
+        "title": "OECD Guidance 318 — Dissolution and dispersion stability",
+        "url": "https://doi.org/10.1787/f0539ec5-en"
+      }
+    ],
+    "status": "published"
+  },
+  {
+    "id": "diluting-nano-berberine-in-process-water",
+    "lang": "en",
+    "translationKey": "bbr-water",
+    "series": "bbr",
+    "category": "research",
+    "date": "2026-12-08",
+    "title": "Screening nano berberine in the actual dilution medium",
+    "summary": "Design a controlled first comparison for dilution compatibility.",
+    "body": [
+      "A laboratory-water result applies to the medium tested. Compare the intended medium against a reference at the same material loading and observation times.",
+      "Record relevant matrix conditions and keep matched blanks. If colour or turbidity changes, document the observation consistently and decide which separate measurement is needed to identify the cause."
+    ],
+    "sources": [
+      {
+        "title": "OECD Guidance 318 — Dissolution and dispersion stability",
+        "url": "https://doi.org/10.1787/f0539ec5-en"
+      }
+    ],
+    "status": "published"
+  },
+  {
+    "id": "lay-mau-nano-berberin-de-phan-tich",
+    "lang": "vi",
+    "translationKey": "bbr-sampling",
+    "series": "bbr",
+    "category": "knowledge",
+    "date": "2026-12-08",
+    "title": "Lấy mẫu nano berberin sao cho đại diện",
+    "summary": "Cách ghi thông tin lấy mẫu để phép so sánh giữa hai chai có ý nghĩa.",
+    "body": [
+      "Ghi rõ chai, mã lô, thời gian lấy mẫu và tình trạng quan sát. Nếu có cách chuẩn bị hoặc đồng nhất mẫu theo hướng dẫn của bên cung cấp, dùng cùng một cách giữa các chai trong phép so sánh.",
+      "Nếu muốn biết phân bố trong chai thay đổi ra sao, lấy các phần theo kế hoạch lấy mẫu riêng và ghi vị trí. Nếu chỉ đánh giá một mẫu đại diện, thống nhất cách lấy trước để tránh trộn lẫn hai mục tiêu."
+    ],
+    "sources": [
+      {
+        "title": "OECD Guidance 318 — Dissolution and dispersion stability",
+        "url": "https://doi.org/10.1787/f0539ec5-en"
+      },
+      {
+        "title": "ICH Q2(R2) — Validation of analytical procedures",
+        "url": "https://ich.org/guidelines/q2/"
+      }
+    ],
+    "status": "published"
+  },
+  {
+    "id": "representative-sampling-for-nano-berberine",
+    "lang": "en",
+    "translationKey": "bbr-sampling",
+    "series": "bbr",
+    "category": "knowledge",
+    "date": "2026-12-08",
+    "title": "Representative sampling for a nano berberine dispersion",
+    "summary": "Document sampling before comparing different containers or lots.",
+    "body": [
+      "Record the container, lot ID, sampling time and visible condition. Apply the same appropriate preparation procedure across all sample containers included in the comparison.",
+      "Use a defined positional sampling plan to investigate stratification. For a representative bulk result, agree on a suitable sampling procedure before interpreting differences between containers."
+    ],
+    "sources": [
+      {
+        "title": "OECD Guidance 318 — Dissolution and dispersion stability",
+        "url": "https://doi.org/10.1787/f0539ec5-en"
+      },
+      {
+        "title": "ICH Q2(R2) — Validation of analytical procedures",
+        "url": "https://ich.org/guidelines/q2/"
+      }
+    ],
+    "status": "published"
+  },
+  {
+    "id": "ham-luong-berberin-va-chat-kho",
+    "lang": "vi",
+    "translationKey": "bbr-dry",
+    "series": "bbr",
+    "category": "knowledge",
+    "date": "2026-12-08",
+    "title": "Hàm lượng berberin khác gì tổng chất khô?",
+    "summary": "Cách đọc hai thông số thường được dùng cho hai quyết định khác nhau.",
+    "body": [
+      "Tổng chất khô đo phần còn lại theo một quy trình xác định. Phần đó có thể gồm cả berberin và những thành phần khác. Hàm lượng berberin là một phép định lượng chất cụ thể.",
+      "Nếu cần so sánh cách pha hoặc lượng chất mang đi vào nền, biết rõ chỉ tiêu nào đang dùng trong phép tính. Giữ riêng hai cột trên bảng kỹ thuật và ghi cơ sở tính cho từng cột."
+    ],
+    "sources": [
+      {
+        "title": "ICH Q2(R2) — Validation of analytical procedures",
+        "url": "https://ich.org/guidelines/q2/"
+      },
+      {
+        "title": "PubChem — Berberine, CID 2353",
+        "url": "https://pubchem.ncbi.nlm.nih.gov/compound/2353"
+      }
+    ],
+    "status": "published"
+  },
+  {
+    "id": "berberine-assay-vs-dry-solids",
+    "lang": "en",
+    "translationKey": "bbr-dry",
+    "series": "bbr",
+    "category": "knowledge",
+    "date": "2026-12-08",
+    "title": "Berberine assay vs total dry solids",
+    "summary": "Why two common concentration-related metrics answer different questions.",
+    "body": [
+      "Total solids measures the residue under stated conditions. That residue may include the target compound along with other ingredients. A berberine assay measures a chemically defined target.",
+      "Keep the two metrics in separate columns and record their individual calculation bases. Use the assay for target loading and the solids result for questions related to total material carried into the formulation."
+    ],
+    "sources": [
+      {
+        "title": "ICH Q2(R2) — Validation of analytical procedures",
+        "url": "https://ich.org/guidelines/q2/"
+      },
+      {
+        "title": "PubChem — Berberine, CID 2353",
+        "url": "https://pubchem.ncbi.nlm.nih.gov/compound/2353"
+      }
+    ],
+    "status": "published"
+  },
+  {
+    "id": "cach-yeu-cau-mau-nano-berberin",
+    "lang": "vi",
+    "translationKey": "bbr-request",
+    "series": "bbr",
+    "category": "knowledge",
+    "date": "2026-12-08",
+    "title": "Yêu cầu mẫu Nano Berberin 10.000 ppm để đánh giá",
+    "summary": "Các thông tin để HIGEN hiểu đúng nhu cầu thử và đối chiếu tài liệu theo lô.",
+    "body": [
+      "Khi hỏi mẫu, ghi rõ dòng Nano Berberin 10.000 ppm, số lượng, lịch thử và yêu cầu theo dõi được. Một mô tả ngắn về dạng nền, chẳng hạn nền nước có màu, thường đủ để đặt đúng câu hỏi ban đầu mà vẫn giữ công thức riêng.",
+      "Nếu mục tiêu là xác nhận một chỉ tiêu, ghi tên chỉ tiêu và phương pháp dự kiến. Gửi mã lô nếu đề nghị tài liệu liên quan đến mẫu HIGEN đã cung cấp trước đó."
+    ],
+    "sources": [
+      {
+        "title": "ICH Q2(R2) — Validation of analytical procedures",
+        "url": "https://ich.org/guidelines/q2/"
+      }
+    ],
+    "status": "published"
+  },
+  {
+    "id": "request-nano-berberine-evaluation-sample",
+    "lang": "en",
+    "translationKey": "bbr-request",
+    "series": "bbr",
+    "category": "knowledge",
+    "date": "2026-12-08",
+    "title": "Requesting a Nano Berberine 10,000 ppm evaluation sample",
+    "summary": "What to share so the supplier can identify the grade, trial context and any documents needed.",
+    "body": [
+      "Specify Nano Berberine 10,000 ppm, quantity, trial timing and a defined evaluation goal. A high-level description of the matrix can guide technical discussion while preserving your formulation details.",
+      "For an assay-driven evaluation, state the analyte and the planned measurement. Include the lot code if you need documentation linked to a sample you already received."
+    ],
+    "sources": [
+      {
+        "title": "ICH Q2(R2) — Validation of analytical procedures",
+        "url": "https://ich.org/guidelines/q2/"
+      }
+    ],
+    "status": "published"
+  },
+  {
+    "id": "theo-doi-mau-berberin-theo-anh-sang",
+    "lang": "vi",
+    "translationKey": "bbr-light",
+    "series": "bbr",
+    "category": "research",
+    "date": "2026-12-08",
+    "title": "Theo dõi mẫu berberin khi điều kiện ánh sáng khác nhau",
+    "summary": "Cách tổ chức mẫu để tách biến ánh sáng khỏi sai khác bao bì và thời gian.",
+    "body": [
+      "Nếu anh chị cần biết ánh sáng ảnh hưởng đến mẫu ra sao, dùng các phần mẫu cùng nguồn và xác định rõ đối chứng. Giữ những yếu tố khác có thể ảnh hưởng, như loại chai, thời gian và nhiệt độ, nhất quán khi có thể.",
+      "Màu là dấu hiệu tiện để ghi nhận nhưng chưa đủ để kết luận về hàm lượng. Nếu hàm lượng là tiêu chí, đưa phép định lượng vào các mốc đo đã định trước."
+    ],
+    "sources": [
+      {
+        "title": "ICH Q2(R2) — Validation of analytical procedures",
+        "url": "https://ich.org/guidelines/q2/"
+      }
+    ],
+    "status": "published"
+  },
+  {
+    "id": "tracking-light-exposure-berberine-samples",
+    "lang": "en",
+    "translationKey": "bbr-light",
+    "series": "bbr",
+    "category": "research",
+    "date": "2026-12-08",
+    "title": "Comparing berberine samples under different light exposure",
+    "summary": "An evaluation design that isolates light exposure from packaging and time.",
+    "body": [
+      "Start with aliquots from a common sample and define a comparison with different exposure. Keep factors such as container type, elapsed time and temperature comparable where possible.",
+      "Record visual appearance consistently. If assay retention is the actual endpoint, measure it at agreed time points rather than drawing a concentration conclusion from colour alone."
+    ],
+    "sources": [
+      {
+        "title": "ICH Q2(R2) — Validation of analytical procedures",
+        "url": "https://ich.org/guidelines/q2/"
+      }
+    ],
+    "status": "published"
+  },
+  {
+    "id": "so-sanh-mau-nano-berberin-theo-co-so-ham-luong",
+    "lang": "vi",
+    "translationKey": "bbr-compare",
+    "series": "bbr",
+    "category": "knowledge",
+    "date": "2026-12-08",
+    "title": "So sánh hai mẫu nano berberin cùng cơ sở",
+    "summary": "Khung so sánh theo hàm lượng quy đổi, nền thực tế và tiêu chí nghiệm thu.",
+    "body": [
+      "Đưa hai mẫu về cùng cơ sở tính hàm lượng trước khi pha đối chiếu. Ghi lại lượng nguyên liệu theo mẫu, hàm lượng quy đổi và thông tin nền khi có. Nếu thiếu một dữ kiện cần quy đổi, yêu cầu bổ sung thay vì điền giả định.",
+      "Đặt phép so sánh trong đúng môi trường sử dụng và ghi cả đo được lẫn quan sát. Mẫu có ngoại quan tốt hơn chưa đủ để kết luận rằng nó đáp ứng tiêu chí đã chọn cho bước tiếp theo."
+    ],
+    "sources": [
+      {
+        "title": "ICH Q2(R2) — Validation of analytical procedures",
+        "url": "https://ich.org/guidelines/q2/"
+      },
+      {
+        "title": "NIST SP 811 — SI units and dimensionless quantities",
+        "url": "https://www.nist.gov/pml/special-publication-811/nist-guide-si-chapter-7-rules-and-style-conventions-expressing-values"
+      }
+    ],
+    "status": "published"
+  },
+  {
+    "id": "compare-nano-berberine-samples-on-a-common-basis",
+    "lang": "en",
+    "translationKey": "bbr-compare",
+    "series": "bbr",
+    "category": "knowledge",
+    "date": "2026-12-08",
+    "title": "Compare two nano berberine samples on a common basis",
+    "summary": "Build a comparison around chemical basis, test matrix and acceptance criteria.",
+    "body": [
+      "Normalize the concentration basis before setting up a comparative dilution. Record how much raw material was used, the converted target loading and the known matrix details. Keep missing inputs visible until confirmed.",
+      "Run the comparison in the relevant matrix and capture analytical results alongside observations. Decide which result justifies further testing using the acceptance criteria agreed before the trial."
+    ],
+    "sources": [
+      {
+        "title": "ICH Q2(R2) — Validation of analytical procedures",
+        "url": "https://ich.org/guidelines/q2/"
+      },
+      {
+        "title": "NIST SP 811 — SI units and dimensionless quantities",
+        "url": "https://www.nist.gov/pml/special-publication-811/nist-guide-si-chapter-7-rules-and-style-conventions-expressing-values"
+      }
+    ],
+    "status": "published"
+  },
+  {
+    "id": "carbon-quantum-dots-la-gi",
+    "lang": "vi",
+    "translationKey": "cqd-intro",
+    "series": "cqd",
+    "category": "knowledge",
+    "date": "2026-12-08",
+    "title": "Chấm lượng tử carbon (CQDs) là gì?",
+    "summary": "Nhận diện nhóm vật liệu carbon qua các thông số quang học và kích thước.",
+    "body": [
+      "Chấm lượng tử carbon thuộc nhóm vật liệu nano carbon được khảo sát rộng rãi về tính chất quang. Tài liệu có thể dùng tên carbon dots cho một nhóm rộng hơn. Khi mua mẫu, hãy đọc định nghĩa sử dụng cùng các phép đặc trưng kèm theo.",
+      "Đối với nghiên cứu quang học, xác định trước bước sóng kích thích, khoảng bước sóng phát xạ cần khảo sát và nền mẫu. Ba thông tin này giúp chọn dữ liệu phù hợp để xem trước khi thử."
+    ],
+    "sources": [
+      {
+        "title": "Advances in photoluminescence and quenching mechanisms of carbon dots — PubMed",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/42274692/"
+      },
+      {
+        "title": "OECD Test Guideline 125 — Particle size and size distribution",
+        "url": "https://www.oecd.org/en/publications/test-no-125-nanomaterial-particle-size-and-size-distribution-of-nanomaterials_af5f9bda-en.html"
+      }
+    ],
+    "status": "published"
+  },
+  {
+    "id": "what-are-carbon-quantum-dots",
+    "lang": "en",
+    "translationKey": "cqd-intro",
+    "series": "cqd",
+    "category": "knowledge",
+    "date": "2026-12-08",
+    "title": "What are carbon quantum dots?",
+    "summary": "An introduction to a family of carbon-based materials for optical research.",
+    "body": [
+      "Carbon quantum dots are part of the broader family of carbon-based nanomaterials investigated for optical properties. Authors may use “carbon dots” more broadly, so establish how each source defines its material.",
+      "For a first optical trial, identify the excitation wavelength, the useful emission window and the intended medium. Request results measured under comparable conditions when evaluating a sample."
+    ],
+    "sources": [
+      {
+        "title": "Advances in photoluminescence and quenching mechanisms of carbon dots — PubMed",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/42274692/"
+      },
+      {
+        "title": "OECD Test Guideline 125 — Particle size and size distribution",
+        "url": "https://www.oecd.org/en/publications/test-no-125-nanomaterial-particle-size-and-size-distribution-of-nanomaterials_af5f9bda-en.html"
+      }
+    ],
+    "status": "published"
+  },
+  {
+    "id": "mau-huynh-quang-cqds-den-uv",
+    "lang": "vi",
+    "translationKey": "cqd-colour",
+    "series": "cqd",
+    "category": "research",
+    "date": "2026-12-08",
+    "title": "Màu huỳnh quang của CQDs dưới đèn UV",
+    "summary": "Cách dùng ảnh để sàng lọc rồi kiểm chứng bằng phổ phát xạ.",
+    "body": [
+      "Màu nhìn thấy dưới đèn UV phụ thuộc vào bước sóng đèn và điều kiện quan sát. Máy ảnh, nền chai và phơi sáng cũng có thể làm hai ảnh khác nhau dù người đo dùng cùng một loại mẫu.",
+      "Nếu mục tiêu là chọn cửa sổ phát xạ, ghi bước sóng đèn để tái lập phép quan sát và đo phổ tại bước sóng kích thích quan tâm. Giữ ảnh và phổ dưới hai mục thông tin riêng."
+    ],
+    "sources": [
+      {
+        "title": "Advances in photoluminescence and quenching mechanisms of carbon dots — PubMed",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/42274692/"
+      },
+      {
+        "title": "IUPAC — Standards for photoluminescence quantum yield in solution",
+        "url": "https://publications.iupac.org/pac/pdf/2011/pdf/8312x2213.pdf"
+      }
+    ],
+    "status": "published"
+  },
+  {
+    "id": "carbon-dot-fluorescence-colour-under-uv",
+    "lang": "en",
+    "translationKey": "cqd-colour",
+    "series": "cqd",
+    "category": "research",
+    "date": "2026-12-08",
+    "title": "Interpreting carbon dot fluorescence colour under UV",
+    "summary": "A visual screening photo and a fluorescence spectrum serve different jobs.",
+    "body": [
+      "Appearance under UV depends on the lamp wavelength and viewing conditions. Camera exposure, container fluorescence and background can change the photograph without revealing what happened to the sample spectrum.",
+      "Record the illumination wavelength and use an emission spectrum to select an optical window. A screening image is valuable for orientation if the acquisition conditions are preserved."
+    ],
+    "sources": [
+      {
+        "title": "Advances in photoluminescence and quenching mechanisms of carbon dots — PubMed",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/42274692/"
+      },
+      {
+        "title": "IUPAC — Standards for photoluminescence quantum yield in solution",
+        "url": "https://publications.iupac.org/pac/pdf/2011/pdf/8312x2213.pdf"
+      }
+    ],
+    "status": "published"
+  },
+  {
+    "id": "pho-kich-thich-va-phat-xa-cqds",
+    "lang": "vi",
+    "translationKey": "cqd-excitation",
+    "series": "cqd",
+    "category": "research",
+    "date": "2026-12-08",
+    "title": "Phổ kích thích và phổ phát xạ CQDs khác nhau thế nào?",
+    "summary": "Hai cách quét phổ giúp trả lời hai câu hỏi khác nhau khi chọn thiết bị.",
+    "body": [
+      "Phổ phát xạ quét tín hiệu theo bước sóng phát, trong khi giữ bước sóng kích thích đã chọn. Phổ kích thích thay đổi bước sóng kích thích và theo dõi tín hiệu tại bước sóng phát đã chọn.",
+      "Khi yêu cầu dữ liệu, ghi rõ bước sóng cố định của mỗi phép quét. Một đỉnh trong phổ kích thích chỉ có ý nghĩa đầy đủ khi biết đang theo dõi vùng phát xạ nào."
+    ],
+    "sources": [
+      {
+        "title": "Advances in photoluminescence and quenching mechanisms of carbon dots — PubMed",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/42274692/"
+      },
+      {
+        "title": "IUPAC — Standards for photoluminescence quantum yield in solution",
+        "url": "https://publications.iupac.org/pac/pdf/2011/pdf/8312x2213.pdf"
+      }
+    ],
+    "status": "published"
+  },
+  {
+    "id": "carbon-dot-excitation-vs-emission-spectra",
+    "lang": "en",
+    "translationKey": "cqd-excitation",
+    "series": "cqd",
+    "category": "research",
+    "date": "2026-12-08",
+    "title": "Excitation versus emission spectra for carbon dots",
+    "summary": "Two complementary scans answer different wavelength-selection questions.",
+    "body": [
+      "An emission scan changes the detection wavelength while holding excitation fixed. An excitation scan changes excitation while the instrument monitors a specified emission wavelength.",
+      "Always record the fixed wavelength with each scan. An excitation peak answers a more specific question once the monitored emission window is known."
+    ],
+    "sources": [
+      {
+        "title": "Advances in photoluminescence and quenching mechanisms of carbon dots — PubMed",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/42274692/"
+      },
+      {
+        "title": "IUPAC — Standards for photoluminescence quantum yield in solution",
+        "url": "https://publications.iupac.org/pac/pdf/2011/pdf/8312x2213.pdf"
+      }
+    ],
+    "status": "published"
+  },
+  {
+    "id": "hieu-suat-luong-tu-huynh-quang-cqds",
+    "lang": "vi",
+    "translationKey": "cqd-qy",
+    "series": "cqd",
+    "category": "research",
+    "date": "2026-12-08",
+    "title": "Hiệu suất lượng tử huỳnh quang của CQDs",
+    "summary": "Diễn giải tỷ lệ photon và những điều kiện cần ghi khi so sánh.",
+    "body": [
+      "Hiệu suất lượng tử phát quang biểu thị số photon phát ra trên số photon được hấp thụ trong điều kiện phép đo. Nó khác cường độ trên đồ thị phổ của một mẫu tại một nồng độ cụ thể.",
+      "Khi đối chiếu hai báo cáo, yêu cầu ghi bước sóng kích thích, môi trường và cách xác định. Với phương pháp so sánh, thông tin chất chuẩn giúp người đọc hiểu căn cứ của phép đo."
+    ],
+    "sources": [
+      {
+        "title": "IUPAC — Standards for photoluminescence quantum yield in solution",
+        "url": "https://publications.iupac.org/pac/pdf/2011/pdf/8312x2213.pdf"
+      },
+      {
+        "title": "Advances in photoluminescence and quenching mechanisms of carbon dots — PubMed",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/42274692/"
+      }
+    ],
+    "status": "published"
+  },
+  {
+    "id": "carbon-dot-photoluminescence-quantum-yield",
+    "lang": "en",
+    "translationKey": "cqd-qy",
+    "series": "cqd",
+    "category": "research",
+    "date": "2026-12-08",
+    "title": "Understanding carbon dot photoluminescence quantum yield",
+    "summary": "What the photon ratio means and what to record alongside it.",
+    "body": [
+      "Photoluminescence quantum yield expresses emitted photons relative to absorbed photons under specified conditions. It is a different quantity from the signal height of one spectrum acquired at one concentration.",
+      "Compare values with the excitation wavelength, medium and measurement approach in view. A relative determination also needs a defined reference so the result can be interpreted."
+    ],
+    "sources": [
+      {
+        "title": "IUPAC — Standards for photoluminescence quantum yield in solution",
+        "url": "https://publications.iupac.org/pac/pdf/2011/pdf/8312x2213.pdf"
+      },
+      {
+        "title": "Advances in photoluminescence and quenching mechanisms of carbon dots — PubMed",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/42274692/"
+      }
+    ],
+    "status": "published"
+  },
+  {
+    "id": "so-sanh-do-sang-cqds-dung-cach",
+    "lang": "vi",
+    "translationKey": "cqd-bright",
+    "series": "cqd",
+    "category": "research",
+    "date": "2026-12-08",
+    "title": "So sánh độ sáng CQDs trong cùng điều kiện",
+    "summary": "Các biến cần giữ cố định khi so tín hiệu đọc trên máy huỳnh quang.",
+    "body": [
+      "Hai giá trị cường độ lấy trên hai cấu hình máy có thể khác nhau do cách thu tín hiệu. Hãy ghi nồng độ, bước sóng, độ rộng khe và chế độ đo, hoặc đưa hai mẫu vào cùng một lần chạy khi điều kiện cho phép.",
+      "Nếu mẫu hấp thụ khác nhau đáng kể ở bước sóng kích thích, so cường độ đơn thuần có thể bỏ qua lượng ánh sáng thực sự đi vào mẫu. Xác định trước đang so tín hiệu theo khối lượng, theo độ hấp thụ hay theo cách khác."
+    ],
+    "sources": [
+      {
+        "title": "IUPAC — Standards for photoluminescence quantum yield in solution",
+        "url": "https://publications.iupac.org/pac/pdf/2011/pdf/8312x2213.pdf"
+      }
+    ],
+    "status": "published"
+  },
+  {
+    "id": "compare-carbon-dot-brightness-fairly",
+    "lang": "en",
+    "translationKey": "cqd-bright",
+    "series": "cqd",
+    "category": "research",
+    "date": "2026-12-08",
+    "title": "Comparing carbon dot brightness on a fair basis",
+    "summary": "Control the measurement variables before ranking fluorescence readings.",
+    "body": [
+      "Signals acquired under different settings cannot be ranked on detector counts alone. Record concentration, wavelength, slit widths and acquisition mode or compare samples in the same run.",
+      "Declare the intended normalization, such as response per unit mass or response at matched absorbance. Different normalizations answer different selection questions."
+    ],
+    "sources": [
+      {
+        "title": "IUPAC — Standards for photoluminescence quantum yield in solution",
+        "url": "https://publications.iupac.org/pac/pdf/2011/pdf/8312x2213.pdf"
+      }
+    ],
+    "status": "published"
+  },
+  {
+    "id": "hieu-ung-loc-trong-pho-huynh-quang-cqds",
+    "lang": "vi",
+    "translationKey": "cqd-inner",
+    "series": "cqd",
+    "category": "research",
+    "date": "2026-12-08",
+    "title": "Hiệu ứng lọc trong khi đo huỳnh quang CQDs",
+    "summary": "Dấu hiệu giúp phát hiện tín hiệu bị ảnh hưởng bởi độ hấp thụ của mẫu.",
+    "body": [
+      "Mẫu hấp thụ mạnh có thể làm giảm ánh sáng kích thích tới vùng đo hoặc làm tín hiệu phát đi yếu hơn trước khi đến đầu thu. Khi đó, cường độ có thể không còn tăng đều với nồng độ.",
+      "Dùng một dãy pha loãng phù hợp và ghi độ hấp thụ tại bước sóng liên quan để nhận diện vùng so sánh. Không xem mọi trường hợp phổ giảm cường độ là bằng chứng của một cơ chế dập tắt riêng."
+    ],
+    "sources": [
+      {
+        "title": "IUPAC — Standards for photoluminescence quantum yield in solution",
+        "url": "https://publications.iupac.org/pac/pdf/2011/pdf/8312x2213.pdf"
+      },
+      {
+        "title": "Advances in photoluminescence and quenching mechanisms of carbon dots — PubMed",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/42274692/"
+      }
+    ],
+    "status": "published"
+  },
+  {
+    "id": "inner-filter-effects-in-carbon-dot-fluorescence",
+    "lang": "en",
+    "translationKey": "cqd-inner",
+    "series": "cqd",
+    "category": "research",
+    "date": "2026-12-08",
+    "title": "Inner-filter effects in carbon dot fluorescence",
+    "summary": "Recognize when absorption can distort concentration-dependent fluorescence.",
+    "body": [
+      "Strong absorption can attenuate excitation before it reaches the observed volume, or diminish emitted light before detection. A concentration series may then depart from a proportional instrument response.",
+      "Inspect absorbance and fluorescence across a dilution series before interpreting the effect. A lower trace alone is insufficient to assign an independent quenching mechanism."
+    ],
+    "sources": [
+      {
+        "title": "IUPAC — Standards for photoluminescence quantum yield in solution",
+        "url": "https://publications.iupac.org/pac/pdf/2011/pdf/8312x2213.pdf"
+      },
+      {
+        "title": "Advances in photoluminescence and quenching mechanisms of carbon dots — PubMed",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/42274692/"
+      }
+    ],
+    "status": "published"
+  },
+  {
+    "id": "mau-trang-pho-huynh-quang-cqds",
+    "lang": "vi",
+    "translationKey": "cqd-blank",
+    "series": "cqd",
+    "category": "research",
+    "date": "2026-12-08",
+    "title": "Chọn mẫu trắng khi đo huỳnh quang CQDs",
+    "summary": "Nhận ra tín hiệu do nền, vật chứa hoặc quy trình chuẩn bị mẫu.",
+    "body": [
+      "Một mẫu trắng chỉ có nước có thể bỏ sót tín hiệu từ nền thực hoặc dụng cụ đo. Hãy chọn mẫu trắng tái hiện phần nền và chuẩn bị mẫu mà phép thử cần đánh giá, đồng thời giữ thông tin về cuvet.",
+      "Khi tín hiệu nền đáng kể, xem lại phổ trắng trước khi trừ. Lưu phổ gốc cùng phổ đã xử lý để có thể đối chiếu nếu cần thay đổi cách tính."
+    ],
+    "sources": [
+      {
+        "title": "IUPAC — Standards for photoluminescence quantum yield in solution",
+        "url": "https://publications.iupac.org/pac/pdf/2011/pdf/8312x2213.pdf"
+      },
+      {
+        "title": "ICH Q2(R2) — Validation of analytical procedures",
+        "url": "https://ich.org/guidelines/q2/"
+      }
+    ],
+    "status": "published"
+  },
+  {
+    "id": "blank-selection-carbon-dot-fluorescence",
+    "lang": "en",
+    "translationKey": "cqd-blank",
+    "series": "cqd",
+    "category": "research",
+    "date": "2026-12-08",
+    "title": "Choosing a blank for carbon dot fluorescence",
+    "summary": "Distinguish sample fluorescence from background introduced by the workflow.",
+    "body": [
+      "A water-only blank may miss signal from the actual matrix or the measurement setup. Select a blank that represents the background introduced by the relevant preparation and measurement steps.",
+      "Inspect a strong blank before subtraction. Retain raw and processed traces so anyone reviewing the data can reconstruct the comparison."
+    ],
+    "sources": [
+      {
+        "title": "IUPAC — Standards for photoluminescence quantum yield in solution",
+        "url": "https://publications.iupac.org/pac/pdf/2011/pdf/8312x2213.pdf"
+      },
+      {
+        "title": "ICH Q2(R2) — Validation of analytical procedures",
+        "url": "https://ich.org/guidelines/q2/"
+      }
+    ],
+    "status": "published"
+  },
+  {
+    "id": "huynh-quang-cqds-va-phan-doan-phan-tu",
+    "lang": "vi",
+    "translationKey": "cqd-fractions",
+    "series": "cqd",
+    "category": "research",
+    "date": "2026-12-08",
+    "title": "Tín hiệu huỳnh quang CQDs có thể đến từ đâu?",
+    "summary": "Câu hỏi về phân đoạn mẫu khi giải thích nguồn gốc phát quang.",
+    "body": [
+      "Nghiên cứu công bố thảo luận nhiều nguồn phát quang trong mẫu carbon dots, gồm lõi carbon, trạng thái bề mặt và những cấu tử phân tử. Một đỉnh phổ đơn lẻ không đủ để gán nguồn phát cho một thành phần.",
+      "Khi việc gán nguồn phát ảnh hưởng kết luận nghiên cứu, đối chiếu phép tách phân đoạn và dữ liệu đặc trưng độc lập. Yêu cầu mô tả mẫu nào đã thực sự được đo trong từng phổ."
+    ],
+    "sources": [
+      {
+        "title": "Advances in photoluminescence and quenching mechanisms of carbon dots — PubMed",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/42274692/"
+      }
+    ],
+    "status": "published"
+  },
+  {
+    "id": "carbon-dot-emission-and-molecular-fractions",
+    "lang": "en",
+    "translationKey": "cqd-fractions",
+    "series": "cqd",
+    "category": "research",
+    "date": "2026-12-08",
+    "title": "Where can fluorescence in a carbon dot sample come from?",
+    "summary": "Why fractionation matters before assigning the origin of emission.",
+    "body": [
+      "Published work discusses carbon-core, surface and molecular contributions to emission in carbon dot preparations. A single peak does not locate the emitting species on its own.",
+      "When emission assignment matters, look for independently characterized fractions or complementary evidence. Ask which material fraction was actually measured in each trace."
+    ],
+    "sources": [
+      {
+        "title": "Advances in photoluminescence and quenching mechanisms of carbon dots — PubMed",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/42274692/"
+      }
+    ],
+    "status": "published"
+  },
+  {
+    "id": "do-ben-quang-cqds-photostability",
+    "lang": "vi",
+    "translationKey": "cqd-photo",
+    "series": "cqd",
+    "category": "research",
+    "date": "2026-12-08",
+    "title": "Độ bền quang của CQDs nên đánh giá ra sao?",
+    "summary": "Mô tả phơi sáng và mẫu đối chứng để kết quả có thể lặp lại.",
+    "body": [
+      "Một nhận xét về độ bền quang cần đi kèm điều kiện chiếu như nguồn sáng, bước sóng, khoảng thời gian và cách giữ mẫu. Để so mẫu, dùng cùng điều kiện đo đầu và cuối, đồng thời theo dõi một mẫu đối chứng phù hợp.",
+      "Báo cáo mức giữ tín hiệu cùng khoảng thời gian và dữ liệu đối chứng. Khi cường độ thay đổi, xem lại tác động của nền, thiết bị và điều kiện lưu mẫu trước khi quy kết nguyên nhân."
+    ],
+    "sources": [
+      {
+        "title": "Advances in photoluminescence and quenching mechanisms of carbon dots — PubMed",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/42274692/"
+      },
+      {
+        "title": "IUPAC — Standards for photoluminescence quantum yield in solution",
+        "url": "https://publications.iupac.org/pac/pdf/2011/pdf/8312x2213.pdf"
+      }
+    ],
+    "status": "published"
+  },
+  {
+    "id": "how-to-compare-carbon-dot-photostability",
+    "lang": "en",
+    "translationKey": "cqd-photo",
+    "series": "cqd",
+    "category": "research",
+    "date": "2026-12-08",
+    "title": "How to compare carbon dot photostability",
+    "summary": "Characterize exposure and controls so a photostability comparison can be repeated.",
+    "body": [
+      "Specify the light source, wavelength, exposure window and sample handling. Use a matched measurement procedure at baseline and after exposure and include an appropriate companion control.",
+      "Report signal retention together with the exposure conditions and control result. Instrument or matrix changes should be examined before assigning the loss to the material."
+    ],
+    "sources": [
+      {
+        "title": "Advances in photoluminescence and quenching mechanisms of carbon dots — PubMed",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/42274692/"
+      },
+      {
+        "title": "IUPAC — Standards for photoluminescence quantum yield in solution",
+        "url": "https://publications.iupac.org/pac/pdf/2011/pdf/8312x2213.pdf"
+      }
+    ],
+    "status": "published"
+  },
+  {
+    "id": "doc-kich-thuoc-cham-luong-tu-carbon",
+    "lang": "vi",
+    "translationKey": "cqd-size",
+    "series": "cqd",
+    "category": "research",
+    "date": "2026-12-08",
+    "title": "Đọc dữ liệu kích thước chấm lượng tử carbon",
+    "summary": "Đối chiếu giới hạn phương pháp và dữ liệu kích thước khi lựa chọn mẫu.",
+    "body": [
+      "Khi đọc kích thước CQDs, yêu cầu tên phương pháp, môi trường đo và loại giá trị được tóm tắt. Các phương pháp ảnh và phương pháp trong dung dịch có cách xác định đối tượng khác nhau.",
+      "Nếu số đo ở sát giới hạn hữu ích của phương pháp, hỏi dữ liệu bổ trợ và cách chọn đối tượng phân tích. Tránh dùng một giá trị đơn lẻ để kết luận tất cả hạt có kích thước đó."
+    ],
+    "sources": [
+      {
+        "title": "OECD Test Guideline 125 — Particle size and size distribution",
+        "url": "https://www.oecd.org/en/publications/test-no-125-nanomaterial-particle-size-and-size-distribution-of-nanomaterials_af5f9bda-en.html"
+      },
+      {
+        "title": "Advances in photoluminescence and quenching mechanisms of carbon dots — PubMed",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/42274692/"
+      }
+    ],
+    "status": "published"
+  },
+  {
+    "id": "interpreting-carbon-dot-particle-size",
+    "lang": "en",
+    "translationKey": "cqd-size",
+    "series": "cqd",
+    "category": "research",
+    "date": "2026-12-08",
+    "title": "Interpreting carbon dot particle size measurements",
+    "summary": "Match the sizing method and its useful range to a specific decision.",
+    "body": [
+      "Record the sizing technique, measurement medium and statistic used. Imaging and suspension measurements each define the measured objects differently.",
+      "Near the useful limit of a method, review supporting evidence and selection rules. A single average should not be interpreted as a uniform particle size."
+    ],
+    "sources": [
+      {
+        "title": "OECD Test Guideline 125 — Particle size and size distribution",
+        "url": "https://www.oecd.org/en/publications/test-no-125-nanomaterial-particle-size-and-size-distribution-of-nanomaterials_af5f9bda-en.html"
+      },
+      {
+        "title": "Advances in photoluminescence and quenching mechanisms of carbon dots — PubMed",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/42274692/"
+      }
+    ],
+    "status": "published"
+  },
+  {
+    "id": "du-lieu-pho-cqds-nen-luu-khi-thu",
+    "lang": "vi",
+    "translationKey": "cqd-export",
+    "series": "cqd",
+    "category": "knowledge",
+    "date": "2026-12-08",
+    "title": "Nên lưu dữ liệu phổ nào khi thử CQDs?",
+    "summary": "Danh sách trường dữ liệu để nhóm R&D có thể đọc lại và đối chiếu phổ.",
+    "body": [
+      "Giữ dữ liệu phổ thô theo bước sóng và cường độ cùng mã mẫu. Ghi bước sóng kích thích, môi trường, độ pha loãng, mẫu trắng, ngày đo và cấu hình máy liên quan.",
+      "Khi gửi phổ cho đồng nghiệp, thêm một bảng giải thích mỗi tệp thuộc mẫu và phép đo nào. Điều này giúp chuyển từ hình minh họa sang dữ liệu có thể đối chiếu giữa các lần thử."
+    ],
+    "sources": [
+      {
+        "title": "IUPAC — Standards for photoluminescence quantum yield in solution",
+        "url": "https://publications.iupac.org/pac/pdf/2011/pdf/8312x2213.pdf"
+      },
+      {
+        "title": "ICH Q2(R2) — Validation of analytical procedures",
+        "url": "https://ich.org/guidelines/q2/"
+      }
+    ],
+    "status": "published"
+  },
+  {
+    "id": "carbon-dot-spectral-data-checklist",
+    "lang": "en",
+    "translationKey": "cqd-export",
+    "series": "cqd",
+    "category": "knowledge",
+    "date": "2026-12-08",
+    "title": "A spectral data checklist for carbon dot evaluations",
+    "summary": "Data fields that make optical measurements usable by another team member.",
+    "body": [
+      "Store raw wavelength-intensity pairs with a sample identifier. Capture excitation, matrix, dilution, blank, date and the relevant instrument settings.",
+      "Share a short file manifest matching each spectrum to its sample and measurement. A trace with context is useful for comparisons across operators or sessions."
+    ],
+    "sources": [
+      {
+        "title": "IUPAC — Standards for photoluminescence quantum yield in solution",
+        "url": "https://publications.iupac.org/pac/pdf/2011/pdf/8312x2213.pdf"
+      },
+      {
+        "title": "ICH Q2(R2) — Validation of analytical procedures",
+        "url": "https://ich.org/guidelines/q2/"
+      }
+    ],
+    "status": "published"
+  },
+  {
+    "id": "yeu-cau-mau-cqds-cho-nghien-cuu-quang",
+    "lang": "vi",
+    "translationKey": "cqd-request",
+    "series": "cqd",
+    "category": "knowledge",
+    "date": "2026-12-08",
+    "title": "Yêu cầu mẫu CQDs cho thử nghiệm quang học",
+    "summary": "Những thông tin nên nêu về thiết bị, môi trường và mục tiêu đo khi hỏi mẫu.",
+    "body": [
+      "Nêu nguồn kích thích, khoảng bước sóng đầu thu, môi trường đo và mục tiêu của phép thử khi hỏi mẫu. Những thông tin này giúp xác định tài liệu nào cần để đánh giá sự phù hợp ban đầu.",
+      "Nếu dự kiến so nhiều mẫu, cho biết dung lượng tối thiểu và cấu hình phép đo chung. Khi cần dữ liệu riêng theo mẫu hoặc lô, gửi yêu cầu trực tiếp cho HIGEN."
+    ],
+    "sources": [
+      {
+        "title": "Advances in photoluminescence and quenching mechanisms of carbon dots — PubMed",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/42274692/"
+      },
+      {
+        "title": "IUPAC — Standards for photoluminescence quantum yield in solution",
+        "url": "https://publications.iupac.org/pac/pdf/2011/pdf/8312x2213.pdf"
+      }
+    ],
+    "status": "published"
+  },
+  {
+    "id": "request-carbon-quantum-dots-optical-research-sample",
+    "lang": "en",
+    "translationKey": "cqd-request",
+    "series": "cqd",
+    "category": "knowledge",
+    "date": "2026-12-08",
+    "title": "Requesting carbon quantum dots for optical research",
+    "summary": "What to tell a material supplier about your instrument, medium and optical endpoint.",
+    "body": [
+      "Share the excitation source, detector window, test medium and evaluation endpoint when requesting a sample. These details show which information would be useful for initial screening.",
+      "State the minimum volume and the common acquisition conditions for any side-by-side comparison. Contact HIGEN for documentation tied to the sample or lot under evaluation."
+    ],
+    "sources": [
+      {
+        "title": "Advances in photoluminescence and quenching mechanisms of carbon dots — PubMed",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/42274692/"
+      },
+      {
+        "title": "IUPAC — Standards for photoluminescence quantum yield in solution",
+        "url": "https://publications.iupac.org/pac/pdf/2011/pdf/8312x2213.pdf"
+      }
+    ],
+    "status": "published"
+  },
+  {
+    "id": "checklist-thu-mua-nguyen-lieu-nano",
+    "lang": "vi",
+    "translationKey": "buy-brief",
+    "series": "buy",
+    "category": "knowledge",
+    "date": "2026-12-08",
+    "title": "Checklist thu mua nguyên liệu nano cho doanh nghiệp",
+    "summary": "Thông tin cần chốt trước khi yêu cầu mẫu, báo giá và giao hàng.",
+    "body": [
+      "Bắt đầu với tên vật liệu, mục đích đánh giá, khối lượng, nơi nhận và mốc thử. Chỉ rõ đâu là tiêu chí bắt buộc, như hồ sơ theo lô, và đâu là thông tin bổ sung, như ảnh phổ phục vụ trao đổi ban đầu.",
+      "Khi có nhiều báo giá, so theo cùng cỡ đơn hàng, cơ sở định lượng và điều kiện giao. Ghi người phê duyệt mỗi đầu mục để hạn chế việc quyết định mua dựa vào một con số thiếu bối cảnh."
+    ],
+    "sources": [
+      {
+        "title": "OECD Test Guideline 125 — Particle size and size distribution",
+        "url": "https://www.oecd.org/en/publications/test-no-125-nanomaterial-particle-size-and-size-distribution-of-nanomaterials_af5f9bda-en.html"
+      }
+    ],
+    "status": "published"
+  },
+  {
+    "id": "nanomaterial-procurement-checklist",
+    "lang": "en",
+    "translationKey": "buy-brief",
+    "series": "buy",
+    "category": "knowledge",
+    "date": "2026-12-08",
+    "title": "A procurement checklist for nanomaterial buyers",
+    "summary": "The decisions to document before asking for a sample, quotation or shipment.",
+    "body": [
+      "Start with the identity, intended evaluation, quantity, destination and timing. Label mandatory requirements, such as lot-specific documentation, and request optional information separately.",
+      "Normalize quote quantity, assay basis and shipping terms. Assign responsibility for the specification, trial and purchasing decisions so each reviewer knows which evidence to assess."
+    ],
+    "sources": [
+      {
+        "title": "OECD Test Guideline 125 — Particle size and size distribution",
+        "url": "https://www.oecd.org/en/publications/test-no-125-nanomaterial-particle-size-and-size-distribution-of-nanomaterials_af5f9bda-en.html"
+      }
+    ],
+    "status": "published"
+  },
+  {
+    "id": "doc-coa-nguyen-lieu-nano-theo-lo",
+    "lang": "vi",
+    "translationKey": "buy-coa",
+    "series": "buy",
+    "category": "knowledge",
+    "date": "2026-12-08",
+    "title": "Đọc CoA nguyên liệu nano theo mã lô",
+    "summary": "Cách đối chiếu mã lô, giới hạn chấp nhận, kết quả và đơn vị.",
+    "body": [
+      "Trước hết so mã lô trên CoA với nhãn nhận hàng. Với từng chỉ tiêu, ghi rõ giới hạn chấp nhận, kết quả báo cáo, đơn vị và phương pháp nếu được cung cấp. Tách kết quả cụ thể khỏi hàm lượng danh định trên danh mục.",
+      "Nếu thông tin thiếu, liệt kê đúng chỉ tiêu cần làm rõ và gửi mã lô. Với mẫu HIGEN, hồ sơ được trao đổi trực tiếp theo yêu cầu."
+    ],
+    "sources": [
+      {
+        "title": "ICH Q2(R2) — Validation of analytical procedures",
+        "url": "https://ich.org/guidelines/q2/"
+      },
+      {
+        "title": "NIST RM 8017 — Reference material for silver nanoparticles",
+        "url": "https://tsapps.nist.gov/srmext/certificates/8017.pdf"
+      }
+    ],
+    "status": "published"
+  },
+  {
+    "id": "read-a-nanomaterial-certificate-of-analysis",
+    "lang": "en",
+    "translationKey": "buy-coa",
+    "series": "buy",
+    "category": "knowledge",
+    "date": "2026-12-08",
+    "title": "How to review a nanomaterial certificate of analysis",
+    "summary": "Connect the reported result, specification and lot identifier.",
+    "body": [
+      "Match the certificate to the received material’s lot identifier first. Review the specification, reported result, units and method where supplied. A nominal catalogue grade is a separate field from a lot result.",
+      "Request precise clarifications from the supplier using the lot code. HIGEN provides lot-specific documents privately upon request."
+    ],
+    "sources": [
+      {
+        "title": "ICH Q2(R2) — Validation of analytical procedures",
+        "url": "https://ich.org/guidelines/q2/"
+      },
+      {
+        "title": "NIST RM 8017 — Reference material for silver nanoparticles",
+        "url": "https://tsapps.nist.gov/srmext/certificates/8017.pdf"
+      }
+    ],
+    "status": "published"
+  },
+  {
+    "id": "tds-sds-coa-khac-nhau-the-nao",
+    "lang": "vi",
+    "translationKey": "buy-tds",
+    "series": "buy",
+    "category": "knowledge",
+    "date": "2026-12-08",
+    "title": "TDS, SDS và CoA khác nhau thế nào khi mua nguyên liệu?",
+    "summary": "Chọn đúng loại tài liệu theo câu hỏi kỹ thuật, an toàn hoặc kết quả lô.",
+    "body": [
+      "TDS thường hỗ trợ trao đổi các thông số kỹ thuật của dòng nguyên liệu. SDS truyền đạt thông tin về nguy cơ và cách xử lý an toàn. CoA phục vụ đối chiếu kết quả của một lô xác định.",
+      "Khi gửi yêu cầu, ghi rõ đang lập hồ sơ an toàn, đang đánh giá thông số danh định hay đang nghiệm thu một lô. Câu hỏi cụ thể giúp hai bên xác định đúng tài liệu theo phiên bản."
+    ],
+    "sources": [
+      {
+        "title": "ECHA — Guidance on compiling safety data sheets",
+        "url": "https://echa.europa.eu/-/guidance-on-the-compilation-of-safety-data-sheets"
+      },
+      {
+        "title": "ICH Q2(R2) — Validation of analytical procedures",
+        "url": "https://ich.org/guidelines/q2/"
+      }
+    ],
+    "status": "published"
+  },
+  {
+    "id": "tds-sds-and-coa-for-nanomaterials",
+    "lang": "en",
+    "translationKey": "buy-tds",
+    "series": "buy",
+    "category": "knowledge",
+    "date": "2026-12-08",
+    "title": "TDS, SDS and CoA: which document should you request?",
+    "summary": "Choose the document that matches a specification, safety or lot-release question.",
+    "body": [
+      "A technical data sheet usually helps describe a material grade. A safety data sheet communicates hazards and safe handling information. A certificate of analysis addresses analytical evidence tied to an identified lot.",
+      "Tell your supplier what decision the document will support. Request the applicable revision for the material and specify a lot code when the question concerns one shipment."
+    ],
+    "sources": [
+      {
+        "title": "ECHA — Guidance on compiling safety data sheets",
+        "url": "https://echa.europa.eu/-/guidance-on-the-compilation-of-safety-data-sheets"
+      },
+      {
+        "title": "ICH Q2(R2) — Validation of analytical procedures",
+        "url": "https://ich.org/guidelines/q2/"
+      }
+    ],
+    "status": "published"
+  },
+  {
+    "id": "quy-doi-ppm-mg-kg-mg-l-nguyen-lieu",
+    "lang": "vi",
+    "translationKey": "buy-ppm",
+    "series": "buy",
+    "category": "knowledge",
+    "date": "2026-12-08",
+    "title": "Đổi ppm, mg/kg và mg/L cho nguyên liệu dạng lỏng",
+    "summary": "Cách kiểm tra cơ sở biểu thị và dùng khối lượng riêng trong phép quy đổi.",
+    "body": [
+      "Với phần khối lượng, 1 ppm tương ứng 1 mg/kg. Để chuyển mg/kg sang mg/L, nhân với khối lượng riêng biểu thị bằng kg/L. Ví dụ lý thuyết, 1.000 mg/kg ở khối lượng riêng 1,10 kg/L cho 1.100 mg/L.",
+      "Đây là phép đổi đơn vị, không phải kết quả đo của bất kỳ lô HIGEN nào. Kiểm tra trước xem ppm trên báo giá được dùng theo khối lượng, thể tích hay theo cách ghi khác."
+    ],
+    "sources": [
+      {
+        "title": "NIST SP 811 — SI units and dimensionless quantities",
+        "url": "https://www.nist.gov/pml/special-publication-811/nist-guide-si-chapter-7-rules-and-style-conventions-expressing-values"
+      }
+    ],
+    "status": "published"
+  },
+  {
+    "id": "ppm-mg-kg-and-mg-l-conversion",
+    "lang": "en",
+    "translationKey": "buy-ppm",
+    "series": "buy",
+    "category": "knowledge",
+    "date": "2026-12-08",
+    "title": "Converting ppm, mg/kg and mg/L for liquid materials",
+    "summary": "Use density only after confirming the reported concentration basis.",
+    "body": [
+      "For a mass fraction, 1 ppm corresponds to 1 mg/kg. Multiply mg/kg by density in kg/L to obtain mg/L. For example, 1,000 mg/kg at 1.10 kg/L yields 1,100 mg/L.",
+      "The values are illustrative only. Confirm the analyte and whether ppm was originally used as a mass fraction before applying this conversion to a supplier specification."
+    ],
+    "sources": [
+      {
+        "title": "NIST SP 811 — SI units and dimensionless quantities",
+        "url": "https://www.nist.gov/pml/special-publication-811/nist-guide-si-chapter-7-rules-and-style-conventions-expressing-values"
+      }
+    ],
+    "status": "published"
+  },
+  {
+    "id": "doc-phan-bo-kich-thuoc-d10-d50-d90",
+    "lang": "vi",
+    "translationKey": "buy-range",
+    "series": "buy",
+    "category": "research",
+    "date": "2026-12-08",
+    "title": "D10, D50 và D90 nói gì về phân bố kích thước?",
+    "summary": "Cách so các phân vị khi hai báo cáo dùng cùng hoặc khác cơ sở phân bố.",
+    "body": [
+      "D50 là giá trị giữa của phân bố được báo cáo. D10 và D90 mô tả các phân vị khác của cùng phân bố. Cần biết báo cáo tính theo số lượng, khối lượng, thể tích hay một cơ sở cụ thể khác.",
+      "Khi mua nguyên liệu, hỏi liệu hai báo cáo có dùng cùng cơ sở và phương pháp hay không. Một D50 gần nhau có thể che khác biệt ở đuôi phân bố, nên xem thêm D10, D90 hoặc đồ thị đầy đủ nếu quyết định phụ thuộc vào phần hạt lớn."
+    ],
+    "sources": [
+      {
+        "title": "OECD Test Guideline 125 — Particle size and size distribution",
+        "url": "https://www.oecd.org/en/publications/test-no-125-nanomaterial-particle-size-and-size-distribution-of-nanomaterials_af5f9bda-en.html"
+      }
+    ],
+    "status": "published"
+  },
+  {
+    "id": "read-d10-d50-d90-particle-size",
+    "lang": "en",
+    "translationKey": "buy-range",
+    "series": "buy",
+    "category": "research",
+    "date": "2026-12-08",
+    "title": "How to read D10, D50 and D90 particle size values",
+    "summary": "Check the weighting basis before comparing percentiles between two reports.",
+    "body": [
+      "D50 is the median of the reported distribution. D10 and D90 describe lower and upper percentiles on the same basis. State the weighting basis before comparing numbers.",
+      "Compare like with like and inspect the full distribution if the tail matters. Similar medians can coexist with materially different populations at either end."
+    ],
+    "sources": [
+      {
+        "title": "OECD Test Guideline 125 — Particle size and size distribution",
+        "url": "https://www.oecd.org/en/publications/test-no-125-nanomaterial-particle-size-and-size-distribution-of-nanomaterials_af5f9bda-en.html"
+      }
+    ],
+    "status": "published"
+  },
+  {
+    "id": "pdi-trong-bao-cao-dls-la-gi",
+    "lang": "vi",
+    "translationKey": "buy-pdi",
+    "series": "buy",
+    "category": "research",
+    "date": "2026-12-08",
+    "title": "Chỉ số PDI trong báo cáo DLS là gì?",
+    "summary": "Cách dùng PDI khi theo dõi sự khác nhau giữa các mẫu phân tán.",
+    "body": [
+      "PDI trong báo cáo DLS hỗ trợ diễn giải mức độ phân tán rộng của kết quả theo cách phân tích tương ứng. Nên đọc cùng phương pháp, cường độ tín hiệu và thông tin môi trường đo.",
+      "Khi theo dõi giữa các lô, giữ cách pha và phép đo nhất quán. Với mẫu có nhiều nhóm hạt hay tín hiệu không ổn định, yêu cầu thêm phân bố và giới hạn diễn giải thay vì đặt kết luận dựa trên một giá trị PDI."
+    ],
+    "sources": [
+      {
+        "title": "OECD Test Guideline 125 — Particle size and size distribution",
+        "url": "https://www.oecd.org/en/publications/test-no-125-nanomaterial-particle-size-and-size-distribution-of-nanomaterials_af5f9bda-en.html"
+      }
+    ],
+    "status": "published"
+  },
+  {
+    "id": "what-pdi-means-in-dls",
+    "lang": "en",
+    "translationKey": "buy-pdi",
+    "series": "buy",
+    "category": "research",
+    "date": "2026-12-08",
+    "title": "What the DLS polydispersity index can tell you",
+    "summary": "A practical interpretation of PDI in comparable dispersion measurements.",
+    "body": [
+      "In DLS, the polydispersity index provides context for the breadth of the measured response under the analysis used. Review it together with signal quality, matrix and method details.",
+      "For lot trending, keep preparation and measurement settings comparable. Ask for the distribution and its interpretive limits when the sample seems to have several populations or unstable scattering."
+    ],
+    "sources": [
+      {
+        "title": "OECD Test Guideline 125 — Particle size and size distribution",
+        "url": "https://www.oecd.org/en/publications/test-no-125-nanomaterial-particle-size-and-size-distribution-of-nanomaterials_af5f9bda-en.html"
+      }
+    ],
+    "status": "published"
+  },
+  {
+    "id": "dien-the-zeta-can-doc-kem-gi",
+    "lang": "vi",
+    "translationKey": "buy-zeta",
+    "series": "buy",
+    "category": "research",
+    "date": "2026-12-08",
+    "title": "Đọc điện thế zeta trong báo cáo nguyên liệu phân tán",
+    "summary": "Vì sao cần đọc cùng môi trường, điều kiện phân tích và phép theo dõi ổn định.",
+    "body": [
+      "Điện thế zeta phản ánh tính chất điện động trong điều kiện đo và phụ thuộc môi trường. Khi đối chiếu số liệu, hỏi về chất pha, pH, nhiệt độ hoặc thông tin điện giải nếu chúng có ý nghĩa cho phép thử.",
+      "Nếu quyết định liên quan đến khả năng phân tán trong công thức, bổ sung dữ liệu quan sát hoặc đo kích thước theo thời gian trong nền đích. Nó trả lời trực tiếp hơn câu hỏi vật liệu thay đổi thế nào ở điều kiện dùng thực tế."
+    ],
+    "sources": [
+      {
+        "title": "ISO 13099-2:2025 — Methods for zeta-potential determination",
+        "url": "https://www.iso.org/standard/86762.html"
+      },
+      {
+        "title": "OECD Guidance 318 — Dissolution and dispersion stability",
+        "url": "https://doi.org/10.1787/f0539ec5-en"
+      }
+    ],
+    "status": "published"
+  },
+  {
+    "id": "interpreting-zeta-potential-in-material-comparisons",
+    "lang": "en",
+    "translationKey": "buy-zeta",
+    "series": "buy",
+    "category": "research",
+    "date": "2026-12-08",
+    "title": "How to interpret zeta potential in dispersion comparisons",
+    "summary": "Why medium details and direct stability observations belong next to a zeta result.",
+    "body": [
+      "Zeta potential is an electrokinetic property reported for a stated medium. Confirm the dispersant, pH and relevant electrolyte conditions before comparing values.",
+      "Add direct stability observations or time-resolved size measurements in the actual matrix when compatibility is important. Those results connect the measurements to conditions the application will encounter."
+    ],
+    "sources": [
+      {
+        "title": "ISO 13099-2:2025 — Methods for zeta-potential determination",
+        "url": "https://www.iso.org/standard/86762.html"
+      },
+      {
+        "title": "OECD Guidance 318 — Dissolution and dispersion stability",
+        "url": "https://doi.org/10.1787/f0539ec5-en"
+      }
+    ],
+    "status": "published"
+  },
+  {
+    "id": "doi-chung-mau-trang-khi-thu-nguyen-lieu-nano",
+    "lang": "vi",
+    "translationKey": "buy-blank",
+    "series": "buy",
+    "category": "research",
+    "date": "2026-12-08",
+    "title": "Chọn mẫu trắng và đối chứng khi thử nguyên liệu nano",
+    "summary": "Thiết kế đối chứng theo câu hỏi cần trả lời trong phép thử.",
+    "body": [
+      "Mẫu trắng giúp nhận ra đóng góp của nền hoặc phép đo. Mẫu đối chứng so sánh có thể là công thức hiện tại hoặc nền xử lý giống mẫu thử nhưng thiếu biến đang khảo sát.",
+      "Trước khi đo, ghi mỗi đối chứng dùng để giải thích điều gì và điều kiện nào được giữ giống nhau. Nếu không thể ghép điều kiện hoàn toàn, ghi điểm khác và giới hạn kết luận."
+    ],
+    "sources": [
+      {
+        "title": "ICH Q2(R2) — Validation of analytical procedures",
+        "url": "https://ich.org/guidelines/q2/"
+      },
+      {
+        "title": "OECD Guidance 318 — Dissolution and dispersion stability",
+        "url": "https://doi.org/10.1787/f0539ec5-en"
+      }
+    ],
+    "status": "published"
+  },
+  {
+    "id": "blank-and-control-design-for-material-evaluation",
+    "lang": "en",
+    "translationKey": "buy-blank",
+    "series": "buy",
+    "category": "research",
+    "date": "2026-12-08",
+    "title": "Choosing blanks and controls for a nanomaterial evaluation",
+    "summary": "Connect each control to the source of variation it is intended to isolate.",
+    "body": [
+      "A blank can capture signal introduced by the background or analytical setup. A comparison control can be an existing formulation or a matrix treated identically except for the variable under study.",
+      "Define the role of each control before collecting results. Document unavoidable differences and account for them when making an interpretation."
+    ],
+    "sources": [
+      {
+        "title": "ICH Q2(R2) — Validation of analytical procedures",
+        "url": "https://ich.org/guidelines/q2/"
+      },
+      {
+        "title": "OECD Guidance 318 — Dissolution and dispersion stability",
+        "url": "https://doi.org/10.1787/f0539ec5-en"
+      }
+    ],
+    "status": "published"
+  },
+  {
+    "id": "tieu-chi-dat-truoc-khi-thu-nguyen-lieu-nano",
+    "lang": "vi",
+    "translationKey": "buy-pilot",
+    "series": "buy",
+    "category": "knowledge",
+    "date": "2026-12-08",
+    "title": "Đặt tiêu chí đạt trước khi thử nguyên liệu nano",
+    "summary": "Biến mục tiêu chung thành phép kiểm có ngưỡng và người ra quyết định.",
+    "body": [
+      "Mỗi phép thử cần ghi rõ mục đích, chỉ tiêu chính, đối chứng và mốc nhận kết quả. Với tiêu chí định tính như ngoại quan, mô tả cách quan sát để tránh mỗi người chấm theo một cách.",
+      "Khi kết quả sát ngưỡng hoặc mâu thuẫn, đặt trước cách xác nhận, chẳng hạn đo lại bằng phương pháp đã chọn hoặc thực hiện phép đối chiếu. Ghi người chịu trách nhiệm quyết định thử tiếp."
+    ],
+    "sources": [
+      {
+        "title": "ICH Q2(R2) — Validation of analytical procedures",
+        "url": "https://ich.org/guidelines/q2/"
+      },
+      {
+        "title": "OECD Guidance 318 — Dissolution and dispersion stability",
+        "url": "https://doi.org/10.1787/f0539ec5-en"
+      }
+    ],
+    "status": "published"
+  },
+  {
+    "id": "define-go-no-go-criteria-for-material-pilots",
+    "lang": "en",
+    "translationKey": "buy-pilot",
+    "series": "buy",
+    "category": "knowledge",
+    "date": "2026-12-08",
+    "title": "Set go/no-go criteria before a material pilot",
+    "summary": "Translate a broad trial objective into a decision backed by evidence.",
+    "body": [
+      "State the primary endpoint, the control and when results will be reviewed. Define what an acceptable qualitative observation looks like before asking multiple reviewers to score it.",
+      "Agree how to handle borderline or inconsistent findings. Assign a decision owner so the trial produces a clear next step based on the selected evidence."
+    ],
+    "sources": [
+      {
+        "title": "ICH Q2(R2) — Validation of analytical procedures",
+        "url": "https://ich.org/guidelines/q2/"
+      },
+      {
+        "title": "OECD Guidance 318 — Dissolution and dispersion stability",
+        "url": "https://doi.org/10.1787/f0539ec5-en"
+      }
+    ],
+    "status": "published"
+  },
+  {
+    "id": "do-lap-lai-va-so-sanh-ket-qua-nguyen-lieu",
+    "lang": "vi",
+    "translationKey": "buy-repeat",
+    "series": "buy",
+    "category": "research",
+    "date": "2026-12-08",
+    "title": "Phân biệt độ lặp lại phép đo với khác biệt giữa các lô",
+    "summary": "Phân loại nguồn sai khác trước khi đánh giá chất lượng nguyên liệu.",
+    "body": [
+      "Đo một mẫu nhiều lần giúp thấy biến thiên ở những điều kiện được lặp lại. Nếu chỉ đọc lại cùng một dung dịch, phép thử chưa bao gồm biến thiên do chuẩn bị mẫu hoặc chênh lệch giữa các lô.",
+      "Thiết kế bảng ghi riêng phép đọc lặp, phần mẫu chuẩn bị độc lập và mã lô. Khi kết quả khác nhau, cách ghi này giúp xác định bước nào cần kiểm tra thêm."
+    ],
+    "sources": [
+      {
+        "title": "ICH Q2(R2) — Validation of analytical procedures",
+        "url": "https://ich.org/guidelines/q2/"
+      }
+    ],
+    "status": "published"
+  },
+  {
+    "id": "repeatability-vs-lot-variation-in-material-testing",
+    "lang": "en",
+    "translationKey": "buy-repeat",
+    "series": "buy",
+    "category": "research",
+    "date": "2026-12-08",
+    "title": "Distinguishing analytical repeatability from lot variation",
+    "summary": "Separate variation from measurement, preparation and material lots.",
+    "body": [
+      "Repeat measurements characterize the variability of the steps actually repeated. Rereading one prepared solution leaves preparation and between-lot differences outside the scope.",
+      "Record repeat readings, separately prepared aliquots and independent lots as distinct categories. That structure makes the source of an unexpected difference easier to investigate."
+    ],
+    "sources": [
+      {
+        "title": "ICH Q2(R2) — Validation of analytical procedures",
+        "url": "https://ich.org/guidelines/q2/"
+      }
+    ],
+    "status": "published"
+  },
+  {
+    "id": "mau-email-hoi-bao-gia-nguyen-lieu-nano",
+    "lang": "vi",
+    "translationKey": "buy-rfq",
+    "series": "buy",
+    "category": "knowledge",
+    "date": "2026-12-08",
+    "title": "Mẫu email hỏi báo giá nguyên liệu nano B2B",
+    "summary": "Một cấu trúc email ngắn để nhà cung cấp trả lời đúng nhu cầu.",
+    "body": [
+      "Email có thể viết: “Đơn vị tôi quan tâm [tên nguyên liệu]. Vui lòng cho biết quy cách, khối lượng đặt tối thiểu, thời gian giao đến [địa điểm] và khả năng cấp mẫu [số lượng].”",
+      "Nếu cần hồ sơ riêng, thêm tên tài liệu và mã lô khi có. Với đơn hàng quốc tế, ghi nước đến và điều kiện giao hàng muốn so sánh. Tránh dùng một giá trị giá chung để so hai phương án giao nhận khác nhau."
+    ],
+    "sources": [
+      {
+        "title": "ECHA — Guidance on compiling safety data sheets",
+        "url": "https://echa.europa.eu/-/guidance-on-the-compilation-of-safety-data-sheets"
+      }
+    ],
+    "status": "published"
+  },
+  {
+    "id": "nano-materials-request-for-quotation-template",
+    "lang": "en",
+    "translationKey": "buy-rfq",
+    "series": "buy",
+    "category": "knowledge",
+    "date": "2026-12-08",
+    "title": "A request-for-quotation template for nano materials",
+    "summary": "A concise brief that gives the supplier enough information to respond.",
+    "body": [
+      "Start with the material and quantity. Ask for available pack sizes, minimum order, sample availability, lead time and the basis of pricing for the named destination.",
+      "List any documents you need separately and include a lot identifier where relevant. A common destination and shipping basis make international offers easier to compare."
+    ],
+    "sources": [
+      {
+        "title": "ECHA — Guidance on compiling safety data sheets",
+        "url": "https://echa.europa.eu/-/guidance-on-the-compilation-of-safety-data-sheets"
+      }
+    ],
+    "status": "published"
+  },
+  {
+    "id": "doi-chieu-mau-thu-va-lo-dat-hang",
+    "lang": "vi",
+    "translationKey": "buy-lot-compare",
+    "series": "buy",
+    "category": "knowledge",
+    "date": "2026-12-08",
+    "title": "Đối chiếu mẫu thử và lô giao hàng sau khi đặt mua",
+    "summary": "Cách ghi tiêu chí và hồ sơ từ lúc đánh giá mẫu đến khi nhận lô sau.",
+    "body": [
+      "Khi hoàn thành thử nghiệm, lưu tên vật liệu, mã lô đã thử, nền thử cùng tiêu chí đã đạt. Trước khi đặt hàng, xác định chỉ tiêu nào phải kiểm cho lô tiếp theo, đặc biệt khi đơn hàng khác mã lô mẫu.",
+      "Nếu bên cung cấp thông báo thay đổi quy cách hoặc thông số, so tác động lên tiêu chí quan trọng và xác định phạm vi thử lại. Lưu quyết định cạnh hồ sơ mua hàng để dễ truy xuất."
+    ],
+    "sources": [
+      {
+        "title": "ICH Q2(R2) — Validation of analytical procedures",
+        "url": "https://ich.org/guidelines/q2/"
+      },
+      {
+        "title": "NIST RM 8017 — Reference material for silver nanoparticles",
+        "url": "https://tsapps.nist.gov/srmext/certificates/8017.pdf"
+      }
+    ],
+    "status": "published"
+  },
+  {
+    "id": "match-evaluation-samples-to-production-lots",
+    "lang": "en",
+    "translationKey": "buy-lot-compare",
+    "series": "buy",
+    "category": "knowledge",
+    "date": "2026-12-08",
+    "title": "Linking an evaluation sample to later deliveries",
+    "summary": "Transfer what you learned in a trial to a clear incoming-lot check.",
+    "body": [
+      "Keep the material grade, sample lot, test matrix and accepted criteria together when closing an evaluation. Decide which checks apply to the next lot before placing the order.",
+      "When a supplier announces a change, assess its relevance to the criteria that mattered in the trial. Keep any agreed retest or requalification decision with the purchasing record."
+    ],
+    "sources": [
+      {
+        "title": "ICH Q2(R2) — Validation of analytical procedures",
+        "url": "https://ich.org/guidelines/q2/"
+      },
+      {
+        "title": "NIST RM 8017 — Reference material for silver nanoparticles",
+        "url": "https://tsapps.nist.gov/srmext/certificates/8017.pdf"
+      }
+    ],
+    "status": "published"
+  },
+  {
+    "id": "chon-phong-thu-nghiem-cho-nguyen-lieu-nano",
+    "lang": "vi",
+    "translationKey": "buy-method",
+    "series": "buy",
+    "category": "knowledge",
+    "date": "2026-12-08",
+    "title": "Chọn phòng thử nghiệm cho mẫu nguyên liệu nano",
+    "summary": "Câu hỏi cần gửi phòng thử nghiệm về chỉ tiêu, nền và năng lực đo.",
+    "body": [
+      "Mô tả rõ chất cần đo, nền, khoảng kết quả dự kiến và mục đích sử dụng báo cáo. Với kích thước hạt, nói rõ muốn đo trong môi trường phân tán hay cần hình thái hạt trên ảnh.",
+      "Hỏi phòng thử nghiệm lượng mẫu, cách đóng gói, đơn vị báo cáo và phạm vi phương pháp. Nếu kết quả dùng cho nghiệm thu, thống nhất cách xử lý khi kết quả sát ngưỡng trước khi gửi mẫu."
+    ],
+    "sources": [
+      {
+        "title": "OECD Test Guideline 125 — Particle size and size distribution",
+        "url": "https://www.oecd.org/en/publications/test-no-125-nanomaterial-particle-size-and-size-distribution-of-nanomaterials_af5f9bda-en.html"
+      },
+      {
+        "title": "ICH Q2(R2) — Validation of analytical procedures",
+        "url": "https://ich.org/guidelines/q2/"
+      }
+    ],
+    "status": "published"
+  },
+  {
+    "id": "choosing-a-test-lab-for-nanomaterials",
+    "lang": "en",
+    "translationKey": "buy-method",
+    "series": "buy",
+    "category": "knowledge",
+    "date": "2026-12-08",
+    "title": "Choosing a testing laboratory for a nanomaterial sample",
+    "summary": "Questions to ask a laboratory before submitting your sample.",
+    "body": [
+      "Describe the analyte or property, matrix, expected range and decision the report will support. For sizing, clarify whether the question concerns particles as dispersed or morphology on a prepared specimen.",
+      "Confirm sample quantity, handling instructions, report units and method scope. Agree how borderline results will be handled when the report is part of an acceptance decision."
+    ],
+    "sources": [
+      {
+        "title": "OECD Test Guideline 125 — Particle size and size distribution",
+        "url": "https://www.oecd.org/en/publications/test-no-125-nanomaterial-particle-size-and-size-distribution-of-nanomaterials_af5f9bda-en.html"
+      },
+      {
+        "title": "ICH Q2(R2) — Validation of analytical procedures",
+        "url": "https://ich.org/guidelines/q2/"
+      }
+    ],
+    "status": "published"
+  },
+  {
+    "lang": "vi",
+    "id": "troi-tin-hieu-thiet-bi-khi-do-mau-nano",
+    "title": "Nhận biết trôi tín hiệu thiết bị khi đo mẫu nano",
+    "summary": "Dùng mẫu kiểm tra xen kẽ để phát hiện sai khác do thời gian chạy.",
+    "body": [
+      "Khi xử lý nhiều mẫu liên tiếp, kết quả có thể thay đổi theo thứ tự đo. Đặt một mẫu kiểm tra độc lập ở đầu và trong dãy chạy để theo dõi mức biến thiên ngay cả khi mẫu nghiên cứu được chia thành nhiều nhóm.",
+      "Nếu tín hiệu kiểm tra thay đổi, đối chiếu thời điểm và thứ tự đo trước khi quy khác biệt cho vật liệu. Khi có thể, xen kẽ các nhóm thay vì đo hết một nhóm rồi chuyển sang nhóm khác."
+    ],
+    "translationKey": "buy-drift",
+    "series": "buy",
+    "category": "research",
+    "date": "2026-12-08",
+    "sources": [
+      {
+        "title": "ICH Q2(R2) — Validation of analytical procedures",
+        "url": "https://ich.org/guidelines/q2/"
+      }
+    ],
+    "status": "published"
+  },
+  {
+    "lang": "en",
+    "id": "detecting-instrument-drift-during-material-testing",
+    "title": "Detecting instrument drift during material testing",
+    "summary": "Use interleaved checks to distinguish time effects from sample differences.",
+    "body": [
+      "Instrument response may drift during an extended sequence. Place an independent check at the start and among the study samples to see whether readings change as the sequence proceeds.",
+      "If the check moves outside the agreed range, review the affected sample order and time window. Interleaving sample groups can reduce the risk that a time-dependent change will be mistaken for a material difference."
+    ],
+    "translationKey": "buy-drift",
+    "series": "buy",
+    "category": "research",
+    "date": "2026-12-08",
+    "sources": [
+      {
+        "title": "ICH Q2(R2) — Validation of analytical procedures",
+        "url": "https://ich.org/guidelines/q2/"
+      }
+    ],
+    "status": "published"
+  }
+]

@@ -10,7 +10,7 @@ const copy = {
     empty: "Thư viện tiếng Việt chưa có bài viết.", catalog: "Xem danh mục nguyên liệu",
     nav: "Điều hướng chính", home: "Trang chủ HIGEN", skip: "Đến nội dung chính",
     topics: "Chuyên mục", sources: "Nguồn tham khảo", by: "HIGEN", other: "English",
-    contact: "Email HIGEN", whatsapp: "Nhắn HIGEN qua WhatsApp", dateLocale: "vi-VN"
+    contact: "Email HIGEN", dateLocale: "vi-VN"
   },
   en: {
     locale: "en_US", name: "HIGEN Insights", title: "Nano materials insights",
@@ -19,8 +19,14 @@ const copy = {
     empty: "There are no English articles yet.", catalog: "Browse materials (Vietnamese)",
     nav: "Main navigation", home: "HIGEN homepage in Vietnamese", skip: "Skip to content",
     topics: "Topics", sources: "References", by: "HIGEN", other: "Tiếng Việt",
-    contact: "Email HIGEN", whatsapp: "Message HIGEN on WhatsApp", dateLocale: "en-GB"
+    contact: "Email HIGEN", dateLocale: "en-GB"
   }
+};
+const seriesNames = {
+  ag: { vi: "Nano bạc", en: "Nano silver", product: "nano-silver" },
+  bbr: { vi: "Nano berberin", en: "Nano berberine", product: "nano-berberin" },
+  cqd: { vi: "Chấm lượng tử carbon", en: "Carbon quantum dots", product: "cqds" },
+  buy: { vi: "Thu mua và kiểm tra nguyên liệu", en: "Sourcing and material testing", product: "san-pham" }
 };
 const slug = /^[a-z0-9]+(?:-[a-z0-9]+)*$/;
 const hasText = value => typeof value === "string" && value.trim().length > 0;
@@ -32,10 +38,11 @@ const otherLang = lang => lang === "vi" ? "en" : "vi";
 function prepare(records) {
   assert.ok(Array.isArray(records), "Expected an array of published articles");
   const paths = new Set();
-  const translations = new Set();
+  const translations = new Map();
   const articles = records.map(record => {
     assert.ok(record && typeof record === "object", "Missing article");
-    const a = record;
+    const a = { ...record, series: record.series ?? "buy" };
+    assert.ok(Object.hasOwn(seriesNames, a.series), "Unknown article series");
     assert.ok(Object.hasOwn(hubs, a.lang) && typeof a.id === "string" && slug.test(a.id), "Invalid language or slug");
     const path = articlePath(a);
     assert.ok(!paths.has(path), "Duplicate article URL " + path);
@@ -55,11 +62,13 @@ function prepare(records) {
     assert.ok(typeof a.translationKey === "string" && slug.test(a.translationKey), "Invalid translation key for " + path);
     const key = a.lang + "/" + a.translationKey;
     assert.ok(!translations.has(key), "Duplicate translation for " + key);
-    translations.add(key);
+    translations.set(key, a);
     return a;
   });
   for (const a of articles) {
-    assert.ok(translations.has(otherLang(a.lang) + "/" + a.translationKey), "Missing Vietnamese or English version for " + a.translationKey);
+    const partner = translations.get(otherLang(a.lang) + "/" + a.translationKey);
+    assert.ok(partner, "Missing Vietnamese or English version for " + a.translationKey);
+    assert.equal(partner.series, a.series, "Mismatched series for " + a.translationKey);
   }
   return articles.sort((a, b) => b.date.localeCompare(a.date) || a.id.localeCompare(b.id));
 }
@@ -69,6 +78,15 @@ function dateTag(a) {
     day: "numeric", month: "long", year: "numeric", timeZone: "UTC"
   }).format(new Date(a.date));
   return `<time datetime="${a.date}">${display}</time>`;
+}
+
+function contactLinks(lang) {
+  const vi = lang === "vi";
+  const zalo = `<a href="https://zalo.me/0934660397"${vi ? ' class="quick-primary"' : ''}>Zalo</a>`;
+  const phone = `<a href="tel:+84934660397" aria-label="${vi ? 'Gọi HIGEN' : 'Call HIGEN'}">${vi ? "Gọi" : "Call"}</a>`;
+  const whatsApp = `<a href="https://wa.me/84934660397"${vi ? '' : ' class="quick-primary"'}>WhatsApp</a>`;
+  return `<div class="quick-contact" aria-label="${vi ? 'Liên hệ nhanh' : 'Contact options'}">
+    ${vi ? zalo + phone + whatsApp : whatsApp + phone + zalo}</div>`;
 }
 
 function layout({ lang, path, title, summary, links, intro, body, article }) {
@@ -90,6 +108,7 @@ function layout({ lang, path, title, summary, links, intro, body, article }) {
   <link rel="canonical" href="${origin}${path}">
 ${alternates}
   <meta property="og:type" content="${type}">
+${article ? `<meta property="article:published_time" content="${article.date}">` : ""}
   <meta property="og:locale" content="${t.locale}">
   <meta property="og:site_name" content="HIGEN Nano Materials">
   <meta property="og:title" content="${escape(title)}">
@@ -109,7 +128,7 @@ ${alternates}
     ${intro}
     <div class="wrap editorial-main">${body}</div>
   </main>
-  <footer class="footer"><div class="wrap"><span>© HIGEN Nano Materials</span><a href="mailto:admin.higen@gmail.com">${t.contact}</a><a href="https://wa.me/84934660397" aria-label="${t.whatsapp}">WhatsApp</a></div></footer>
+  <footer class="footer"><div class="wrap"><span>© HIGEN Nano Materials</span><a href="mailto:admin.higen@gmail.com">${t.contact}</a>${contactLinks(lang)}</div></footer>
 </body>
 </html>
 `;
@@ -117,8 +136,8 @@ ${alternates}
 
 function indexPage(lang, articles) {
   const t = copy[lang];
-  const groups = Object.entries(t.categories).map(([id, name]) => ({
-    id, name, entries: articles.filter(a => a.lang === lang && a.category === id)
+  const groups = Object.entries(seriesNames).map(([id, entry]) => ({
+    id, name: entry[lang], entries: articles.filter(a => a.lang === lang && a.series === id)
   })).filter(group => group.entries.length);
   const intro = `<div class="editorial-intro"><div class="wrap"><p class="eyebrow">${t.name}</p>
     <h1>${t.title}</h1><p class="article-lead">${t.intro}</p></div></div>`;
@@ -126,24 +145,29 @@ function indexPage(lang, articles) {
   if (groups.length) {
     const nav = groups.length > 1 ? `<nav class="section-links" aria-label="${t.topics}">${groups.map(g => `<a href="#${g.id}">${g.name}</a>`).join("")}</nav>` : "";
     body = nav + groups.map(g => `<section class="article-group" id="${g.id}"><h2>${g.name}</h2><div class="news">
-      ${g.entries.map(a => `<article class="news-card"><p class="category">${dateTag(a)}</p><h3><a href="${articlePath(a)}">${escape(a.title)}</a></h3><p>${escape(a.summary)}</p></article>`).join("\n")}
+      ${g.entries.map(a => `<article class="news-card"><p class="category">${t.categories[a.category]} · ${dateTag(a)}</p><h3><a href="${articlePath(a)}">${escape(a.title)}</a></h3><p>${escape(a.summary)}</p></article>`).join("\n")}
     </div></section>`).join("\n");
   }
   return layout({ lang, path: hubs[lang], title: t.title, summary: t.intro, links: hubs, intro, body });
 }
 
-function articlePage(a, translation) {
+function articlePage(a, translation, related) {
   const t = copy[a.lang];
   const path = articlePath(a);
   const links = { [a.lang]: path, [translation.lang]: articlePath(translation) };
-  const intro = `<header class="editorial-intro"><div class="wrap"><p class="eyebrow">${t.categories[a.category]}</p>
+  const intro = `<header class="editorial-intro"><div class="wrap"><p class="eyebrow">${seriesNames[a.series][a.lang]}</p>
     <h1>${escape(a.title)}</h1><p class="article-lead">${escape(a.summary)}</p>
     <p class="editorial-meta">${t.by} · ${dateTag(a)}</p></div></header>`;
   const references = a.sources.length ? `<section class="references"><h2>${t.sources}</h2>
     <ul>${a.sources.map(s => `<li><a href="${escape(s.url)}">${escape(s.title)}</a></li>`).join("")}</ul></section>` : "";
+  const vi = a.lang === "vi";
+  const relatedLinks = related.length ? `<section class="article-more"><h2>${vi ? "Đọc thêm về chủ đề này" : "Related reading"}</h2>
+    <ul>${related.map(record => `<li><a href="${articlePath(record)}">${escape(record.title)}</a></li>`).join("")}</ul></section>` : "";
+  const material = seriesNames[a.series];
+  const catalog = `<a class="text-link" href="/#${material.product}">${t.catalog} →</a>`;
   const body = `<div class="reading">${a.body.map(p => `<p>${escape(p)}</p>`).join("\n")}
-    ${references}<a class="text-link" href="${hubs[a.lang]}">← ${t.name}</a></div>`;
-  return layout({ lang: a.lang, path, title: a.title, summary: a.summary, links, intro, body, article: true });
+    ${references}${catalog}${relatedLinks}<br><a class="text-link" href="${hubs[a.lang]}#${a.series}">← ${t.name}</a></div>`;
+  return layout({ lang: a.lang, path, title: a.title, summary: a.summary, links, intro, body, article: a });
 }
 
 export function renderPublications(records) {
@@ -152,7 +176,10 @@ export function renderPublications(records) {
   const translations = new Map(articles.map(a => [a.lang + "/" + a.translationKey, a]));
   for (const a of articles) {
     const partner = translations.get(otherLang(a.lang) + "/" + a.translationKey);
-    pages.set(articlePath(a), articlePage(a, partner));
+    const group = articles.filter(candidate => candidate.lang === a.lang && candidate.series === a.series);
+    const index = group.indexOf(a);
+    const next = [...group.slice(index + 1), ...group.slice(0, index)].slice(0, 3);
+    pages.set(articlePath(a), articlePage(a, partner, next));
   }
   const urls = ["/", ...pages.keys()].map(path => `  <url><loc>${origin}${path}</loc></url>`);
   const sitemap = `<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n${urls.join("\n")}\n</urlset>\n`;
