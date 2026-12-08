@@ -1,5 +1,10 @@
 # Changelog
 
+## 2026-12-08 — bỏ kết quả đo theo lô khỏi bài ppm, tự đăng không chờ duyệt
+
+- Bài "Nano Silver 15.000 ppm nghĩa là gì? Cách đọc và quy đổi" (vi, en) không còn nêu khối lượng riêng đo được của một lô. Ví dụ quy đổi dùng khoảng yêu cầu công khai 1,05 – 1,15 g/mL: 15.750 – 17.250 mg/L hoặc 13.040 – 14.290 mg/kg, chênh 5 – 15 %.
+- DECISIONS.md ghi quyết định của chủ website: các lần chạy SEO tự đăng, tự sửa lỗi phát hiện ở bài đã đăng và ghi vào CHANGELOG; chủ website rà soát mỗi tuần một lần.
+
 ## 2026-12-08 — tối ưu ba bài nano bạc, gộp năm chủ đề mỏng
 
 - Viết lại song ngữ "Mua nano bạc 15.000 ppm làm nguyên liệu: doanh nghiệp cần kiểm tra gì?" (trước là "Nano bạc 15.000 ppm cho doanh nghiệp sản xuất"), "Nano bạc và ion bạc Ag⁺ khác nhau thế nào? Cách phân biệt và đo" và "Màu và phổ UV-Vis nói gì về nano bạc? Cách đọc đỉnh hấp thụ". Mỗi bản 950–1.340 chữ, 6 mục, nguồn NIST RM 8017, OECD, EUR-Lex và bài báo có DOI; thông số sản phẩm lấy từ `content/products.json`.
