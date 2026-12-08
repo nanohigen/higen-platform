@@ -10,7 +10,7 @@ const copy = {
     empty: "Thư viện tiếng Việt chưa có bài viết.", catalog: "Xem danh mục nguyên liệu",
     nav: "Điều hướng chính", home: "Trang chủ HIGEN", skip: "Đến nội dung chính",
     topics: "Chuyên mục", sources: "Nguồn tham khảo", by: "HIGEN", other: "English",
-    otherHub: "English library", contact: "Liên hệ HIGEN", dateLocale: "vi-VN"
+    otherHub: "English library", contact: "Email HIGEN", whatsapp: "Nhắn HIGEN qua WhatsApp", dateLocale: "vi-VN"
   },
   en: {
     locale: "en_US", name: "HIGEN Insights", title: "Nano materials insights",
@@ -19,7 +19,7 @@ const copy = {
     empty: "There are no English articles yet.", catalog: "Browse materials (Vietnamese)",
     nav: "Main navigation", home: "HIGEN homepage in Vietnamese", skip: "Skip to content",
     topics: "Topics", sources: "References", by: "HIGEN", other: "Tiếng Việt",
-    otherHub: "Thư viện tiếng Việt", contact: "Contact HIGEN", dateLocale: "en-GB"
+    otherHub: "Thư viện tiếng Việt", contact: "Email HIGEN", whatsapp: "Message HIGEN on WhatsApp", dateLocale: "en-GB"
   }
 };
 const slug = /^[a-z0-9]+(?:-[a-z0-9]+)*$/;
@@ -108,7 +108,7 @@ ${alternates}
     ${intro}
     <div class="wrap editorial-main">${body}</div>
   </main>
-  <footer class="footer"><div class="wrap"><span>© HIGEN Nano Materials</span><a href="mailto:nanogiaiphap@gmail.com">${t.contact}</a></div></footer>
+  <footer class="footer"><div class="wrap"><span>© HIGEN Nano Materials</span><a href="mailto:nanogiaiphap@gmail.com">${t.contact}</a><a href="https://wa.me/84934660397" aria-label="${t.whatsapp}">WhatsApp</a></div></footer>
 </body>
 </html>
 `;

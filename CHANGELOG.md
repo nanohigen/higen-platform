@@ -1,5 +1,9 @@
 # Changelog
 
+## 2026-12-08 — liên hệ qua WhatsApp
+
+- Thêm kênh liên hệ WhatsApp HIGEN trên trang chủ và thư viện bài viết tiếng Việt, tiếng Anh.
+
 ## 2026-12-08 — v1.2, nhận diện và thư viện song ngữ
 
 - Dùng logo Higen Biotechnology do chủ doanh nghiệp cung cấp trên trang chủ, thư viện và biểu tượng trang.
