@@ -10,15 +10,47 @@
       "description": "Dung dịch keo nano bạc 15.000 ppm: hàm lượng Ag 14.500–16.500 ppm, λmax 395–420 nm, kích thước hạt ≤ 100 nm (DLS), theo TCCS 01:2026/HIGEN.",
       "lead": "Dung dịch keo nano bạc nền nước, dùng làm nguyên liệu cho doanh nghiệp sản xuất và đơn vị nghiên cứu. Mỗi lô có phiếu kiểm nghiệm (CoA) theo tiêu chuẩn cơ sở TCCS 01:2026/HIGEN.",
       "specTitle": "Thông số theo tiêu chuẩn cơ sở",
-      "specHead": ["Chỉ tiêu", "Yêu cầu", "Phương pháp"],
+      "specHead": [
+        "Chỉ tiêu",
+        "Yêu cầu",
+        "Phương pháp"
+      ],
       "specs": [
-        ["Hàm lượng bạc (Ag)", "14.500 – 16.500 ppm", "ICP-OES / AAS"],
-        ["Ngoại quan", "Keo màu nâu đen, đồng nhất", "Cảm quan"],
-        ["Đỉnh hấp thụ (λmax)", "395 – 420 nm", "UV-Vis"],
-        ["Kích thước hạt (DLS)", "≤ 100 nm", "ISO 22412"],
-        ["Thế zeta (ζ)", "Ghi nhận theo lô (mV)", "ELS, ISO 13099-2"],
-        ["pH (25 °C)", "6,0 – 9,0", "Máy đo pH"],
-        ["Khối lượng riêng (25 °C)", "1,05 – 1,15 g/mL", "Picnomet"]
+        [
+          "Hàm lượng bạc (Ag)",
+          "14.500 – 16.500 ppm",
+          "ICP-OES / AAS"
+        ],
+        [
+          "Ngoại quan",
+          "Keo màu nâu đen, đồng nhất",
+          "Cảm quan"
+        ],
+        [
+          "Đỉnh hấp thụ (λmax)",
+          "395 – 420 nm",
+          "UV-Vis"
+        ],
+        [
+          "Kích thước hạt (DLS)",
+          "≤ 100 nm",
+          "ISO 22412"
+        ],
+        [
+          "Thế zeta (ζ)",
+          "Ghi nhận theo lô (mV)",
+          "ELS, ISO 13099-2"
+        ],
+        [
+          "pH (25 °C)",
+          "6,0 – 9,0",
+          "Máy đo pH"
+        ],
+        [
+          "Khối lượng riêng (25 °C)",
+          "1,05 – 1,15 g/mL",
+          "Picnomet"
+        ]
       ],
       "specNote": "Khoảng yêu cầu theo TCCS 01:2026/HIGEN. Kết quả đo của từng lô ghi trên CoA gửi kèm hàng.",
       "handling": [
@@ -34,15 +66,47 @@
       "description": "Colloidal nano silver 15,000 ppm: Ag 14,500–16,500 ppm, λmax 395–420 nm, particle size ≤ 100 nm (DLS), to manufacturer standard TCCS 01:2026/HIGEN.",
       "lead": "A water-based colloidal nano silver supplied as a raw material for manufacturers and research groups. Every lot ships with a certificate of analysis to the manufacturer's standard TCCS 01:2026/HIGEN.",
       "specTitle": "Specification",
-      "specHead": ["Parameter", "Requirement", "Method"],
+      "specHead": [
+        "Parameter",
+        "Requirement",
+        "Method"
+      ],
       "specs": [
-        ["Silver content (Ag)", "14,500 – 16,500 ppm", "ICP-OES / AAS"],
-        ["Appearance", "Dark brown, homogeneous colloid", "Visual"],
-        ["Absorption peak (λmax)", "395 – 420 nm", "UV-Vis"],
-        ["Particle size (DLS)", "≤ 100 nm", "ISO 22412"],
-        ["Zeta potential (ζ)", "Reported per lot (mV)", "ELS, ISO 13099-2"],
-        ["pH (25 °C)", "6.0 – 9.0", "pH meter"],
-        ["Density (25 °C)", "1.05 – 1.15 g/mL", "Pycnometer"]
+        [
+          "Silver content (Ag)",
+          "14,500 – 16,500 ppm",
+          "ICP-OES / AAS"
+        ],
+        [
+          "Appearance",
+          "Dark brown, homogeneous colloid",
+          "Visual"
+        ],
+        [
+          "Absorption peak (λmax)",
+          "395 – 420 nm",
+          "UV-Vis"
+        ],
+        [
+          "Particle size (DLS)",
+          "≤ 100 nm",
+          "ISO 22412"
+        ],
+        [
+          "Zeta potential (ζ)",
+          "Reported per lot (mV)",
+          "ELS, ISO 13099-2"
+        ],
+        [
+          "pH (25 °C)",
+          "6.0 – 9.0",
+          "pH meter"
+        ],
+        [
+          "Density (25 °C)",
+          "1.05 – 1.15 g/mL",
+          "Pycnometer"
+        ]
       ],
       "specNote": "Requirement ranges from TCCS 01:2026/HIGEN. Measured results for each lot appear on the CoA supplied with the goods.",
       "handling": [
@@ -62,16 +126,53 @@
       "short": "Nano berberin",
       "description": "Nano Berberin 10.000 ppm: berberin dạng nano phân tán trong nước, nguyên liệu cho doanh nghiệp đánh giá trong công thức. Hồ sơ kỹ thuật gửi theo yêu cầu.",
       "lead": "Berberin dạng nano phân tán trong nước với hàm lượng danh định 10.000 ppm. Berberin thường tan chậm trong nước; dạng phân tán nano giúp đưa hoạt chất vào nền nước thuận tiện hơn khi phối trộn.",
-      "specTitle": "Thông tin nguyên liệu",
-      "specHead": ["Mục", "Thông tin", ""],
-      "specs": [
-        ["Hàm lượng danh định", "10.000 ppm", ""],
-        ["Dạng", "Hệ phân tán nano, nền nước", ""],
-        ["Thông số chi tiết", "Gửi kèm hồ sơ kỹ thuật theo yêu cầu", ""]
+      "specTitle": "Chỉ tiêu kiểm nghiệm",
+      "specHead": [
+        "Chỉ tiêu",
+        "Yêu cầu",
+        "Phương pháp"
       ],
-      "specNote": "HIGEN gửi TDS, SDS và CoA theo lô khi doanh nghiệp yêu cầu.",
+      "specs": [
+        [
+          "Hàm lượng berberin (tính theo berberin clorid)",
+          "10.000 ppm (danh định)",
+          "HPLC"
+        ],
+        [
+          "Định tính",
+          "Phù hợp với chuẩn berberin",
+          "HPLC"
+        ],
+        [
+          "Ngoại quan",
+          "Hệ phân tán màu vàng, đồng nhất",
+          "Cảm quan"
+        ],
+        [
+          "Kích thước hạt và PDI",
+          "Ghi trên CoA theo lô",
+          "DLS, ISO 22412"
+        ],
+        [
+          "Thế zeta (ζ)",
+          "Ghi trên CoA theo lô",
+          "ELS, ISO 13099-2"
+        ],
+        [
+          "pH, khối lượng riêng",
+          "Ghi trên CoA theo lô",
+          "Máy đo pH, picnomet"
+        ],
+        [
+          "Độ ổn định phân tán",
+          "Ghi trên CoA theo lô",
+          "Ly tâm"
+        ]
+      ],
+      "specNote": "Mỗi lô có phiếu kiểm nghiệm (CoA). Khoảng yêu cầu chi tiết gửi kèm hồ sơ kỹ thuật theo yêu cầu.",
       "handling": [
-        "Đậy kín, để nơi khô mát, tránh ánh sáng.",
+        "Đậy kín, tránh ánh sáng, không để đông đá. Lắc đều trước khi lấy mẫu.",
+        "Pha loãng bằng nước khử ion hoặc nước cất.",
         "Thử tương thích trong đúng nền pha của công thức trước khi mở rộng quy mô."
       ]
     },
@@ -81,16 +182,53 @@
       "short": "Nano berberine",
       "description": "Nano Berberine 10,000 ppm: berberine dispersed at nano scale in water, a raw material for formulation evaluation. Technical dossier on request.",
       "lead": "Berberine dispersed at nano scale in water at a nominal 10,000 ppm. Conventional berberine dissolves slowly in water; a nano dispersion makes it easier to bring the active into water-based formulations.",
-      "specTitle": "Material information",
-      "specHead": ["Item", "Information", ""],
-      "specs": [
-        ["Nominal content", "10,000 ppm", ""],
-        ["Form", "Nano dispersion, water-based", ""],
-        ["Detailed specification", "Supplied with the technical dossier on request", ""]
+      "specTitle": "Test parameters",
+      "specHead": [
+        "Parameter",
+        "Requirement",
+        "Method"
       ],
-      "specNote": "HIGEN supplies the TDS, SDS and lot CoA on request.",
+      "specs": [
+        [
+          "Berberine content (as berberine chloride)",
+          "10,000 ppm (nominal)",
+          "HPLC"
+        ],
+        [
+          "Identification",
+          "Conforms to berberine reference",
+          "HPLC"
+        ],
+        [
+          "Appearance",
+          "Yellow homogeneous dispersion",
+          "Visual"
+        ],
+        [
+          "Particle size and PDI",
+          "Reported on the lot CoA",
+          "DLS, ISO 22412"
+        ],
+        [
+          "Zeta potential (ζ)",
+          "Reported on the lot CoA",
+          "ELS, ISO 13099-2"
+        ],
+        [
+          "pH, density",
+          "Reported on the lot CoA",
+          "pH meter, pycnometer"
+        ],
+        [
+          "Dispersion stability",
+          "Reported on the lot CoA",
+          "Centrifugation"
+        ]
+      ],
+      "specNote": "Every lot ships with a certificate of analysis. Detailed requirement ranges are supplied with the technical dossier on request.",
       "handling": [
-        "Keep tightly closed in a cool, dry place away from light.",
+        "Keep tightly closed, protected from light. Do not freeze. Shake well before sampling.",
+        "Dilute with deionized or distilled water.",
         "Screen compatibility in the actual formulation medium before scaling up."
       ]
     }
@@ -103,18 +241,60 @@
       "id": "carbon-quantum-dots",
       "name": "Carbon Quantum Dots 1.000 ppm",
       "short": "Chấm lượng tử carbon",
-      "description": "Carbon Quantum Dots (CQDs) 1.000 ppm: chấm lượng tử carbon phân tán trong nước cho nghiên cứu quang học, cảm biến và nông nghiệp. Hồ sơ theo yêu cầu.",
-      "lead": "Chấm lượng tử carbon phân tán trong nước với hàm lượng danh định 1.000 ppm, dành cho nghiên cứu quang học, cảm biến huỳnh quang và thử nghiệm ứng dụng trong nông nghiệp.",
-      "specTitle": "Thông tin nguyên liệu",
-      "specHead": ["Mục", "Thông tin", ""],
-      "specs": [
-        ["Hàm lượng danh định", "1.000 ppm", ""],
-        ["Dạng", "Dung dịch phân tán, nền nước", ""],
-        ["Thông số chi tiết", "Gửi kèm hồ sơ kỹ thuật theo yêu cầu", ""]
+      "description": "HiDots™ Carbon Quantum Dots ≥ 1.000 ppm: chấm lượng tử carbon phân tán trong nước, phát xạ 430–470 nm, kích thước 1–20 nm (DLS), QY ≥ 10 %.",
+      "lead": "HiDots™ là chấm lượng tử carbon phân tán trong nước với hàm lượng tối thiểu 1.000 ppm, dành cho nghiên cứu quang học, cảm biến huỳnh quang và thử nghiệm ứng dụng trong nông nghiệp. Mỗi lô có phiếu kiểm nghiệm (CoA).",
+      "specTitle": "Thông số theo tiêu chuẩn cơ sở",
+      "specHead": [
+        "Chỉ tiêu",
+        "Yêu cầu",
+        "Phương pháp"
       ],
-      "specNote": "HIGEN gửi TDS, SDS và CoA theo lô khi doanh nghiệp yêu cầu.",
+      "specs": [
+        [
+          "Hàm lượng CQD",
+          "≥ 1.000 ppm (≥ 1,0 mg/mL)",
+          "Khối lượng khô"
+        ],
+        [
+          "Ngoại quan",
+          "Trong, vàng nhạt đến nâu vàng",
+          "Cảm quan"
+        ],
+        [
+          "Đỉnh hấp thụ UV-Vis",
+          "Ghi nhận theo lô (nm)",
+          "UV-Vis"
+        ],
+        [
+          "Đỉnh phát xạ",
+          "430 – 470 nm",
+          "Quang phổ huỳnh quang (PL)"
+        ],
+        [
+          "Hiệu suất lượng tử (QY)",
+          "≥ 10 %",
+          "Phương pháp so sánh với quinine sulfate"
+        ],
+        [
+          "Kích thước hạt (DLS)",
+          "1 – 20 nm",
+          "DLS"
+        ],
+        [
+          "Thế zeta (ζ)",
+          "Ghi nhận theo lô (mV)",
+          "ELS, ISO 13099-2"
+        ],
+        [
+          "pH (25 °C)",
+          "4,0 – 8,0",
+          "Máy đo pH"
+        ]
+      ],
+      "specNote": "Khoảng yêu cầu theo tiêu chuẩn cơ sở của HIGEN. Kết quả đo của từng lô ghi trên CoA gửi kèm hàng.",
       "handling": [
-        "Đậy kín, để nơi khô mát, tránh ánh sáng.",
+        "Đậy kín, bảo quản nơi tối, không để đông đá.",
+        "Pha loãng bằng nước khử ion hoặc nước cất.",
         "Dung dịch gốc cần pha loãng; nồng độ sử dụng phải được tối ưu bằng thử nghiệm."
       ]
     },
@@ -122,18 +302,60 @@
       "id": "carbon-quantum-dots",
       "name": "Carbon Quantum Dots 1,000 ppm",
       "short": "Carbon quantum dots",
-      "description": "Carbon Quantum Dots (CQDs) 1,000 ppm: water-dispersed carbon dots for optical research, fluorescence sensing and agricultural trials. Dossier on request.",
-      "lead": "Carbon quantum dots dispersed in water at a nominal 1,000 ppm, for optical research, fluorescence sensing and application trials in agriculture.",
-      "specTitle": "Material information",
-      "specHead": ["Item", "Information", ""],
-      "specs": [
-        ["Nominal content", "1,000 ppm", ""],
-        ["Form", "Water-based dispersion", ""],
-        ["Detailed specification", "Supplied with the technical dossier on request", ""]
+      "description": "HiDots™ Carbon Quantum Dots ≥ 1,000 ppm: water-dispersed carbon dots, emission 430–470 nm, size 1–20 nm (DLS), quantum yield ≥ 10 %.",
+      "lead": "HiDots™ are carbon quantum dots dispersed in water at a minimum of 1,000 ppm, for optical research, fluorescence sensing and application trials in agriculture. Every lot ships with a certificate of analysis.",
+      "specTitle": "Specification",
+      "specHead": [
+        "Parameter",
+        "Requirement",
+        "Method"
       ],
-      "specNote": "HIGEN supplies the TDS, SDS and lot CoA on request.",
+      "specs": [
+        [
+          "CQD content",
+          "≥ 1,000 ppm (≥ 1.0 mg/mL)",
+          "Gravimetric"
+        ],
+        [
+          "Appearance",
+          "Clear, pale yellow to amber",
+          "Visual"
+        ],
+        [
+          "UV-Vis absorption peak",
+          "Reported per lot (nm)",
+          "UV-Vis"
+        ],
+        [
+          "Emission peak",
+          "430 – 470 nm",
+          "PL spectroscopy"
+        ],
+        [
+          "Quantum yield (QY)",
+          "≥ 10 %",
+          "Relative method, quinine sulfate"
+        ],
+        [
+          "Particle size (DLS)",
+          "1 – 20 nm",
+          "DLS"
+        ],
+        [
+          "Zeta potential (ζ)",
+          "Reported per lot (mV)",
+          "ELS, ISO 13099-2"
+        ],
+        [
+          "pH (25 °C)",
+          "4.0 – 8.0",
+          "pH meter"
+        ]
+      ],
+      "specNote": "Requirement ranges from HIGEN's manufacturer standard. Measured results for each lot appear on the CoA supplied with the goods.",
       "handling": [
-        "Keep tightly closed in a cool, dry place away from light.",
+        "Keep tightly closed in the dark. Do not freeze.",
+        "Dilute with deionized or distilled water.",
         "The stock must be diluted; working concentrations should be optimised by testing."
       ]
     }

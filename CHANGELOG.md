@@ -1,5 +1,10 @@
 # Changelog
 
+## 2026-12-08 — thông số CQDs và chỉ tiêu kiểm nghiệm Nano Berberin
+
+- Trang Carbon Quantum Dots công khai khoảng yêu cầu theo CoA HiDots™ do chủ sở hữu cung cấp: hàm lượng ≥ 1.000 ppm, phát xạ 430–470 nm, QY ≥ 10 %, DLS 1–20 nm, pH 4,0–8,0.
+- Trang Nano Berberin công khai danh mục chỉ tiêu và phương pháp kiểm nghiệm. Khoảng yêu cầu chi tiết chờ chủ sở hữu xác nhận nên chưa công khai.
+
 ## 2026-12-08 — trang sản phẩm, thông số công khai và dữ liệu cấu trúc
 
 - Thêm trang danh mục và trang riêng cho ba nguyên liệu bằng hai ngôn ngữ: `/san-pham/` và `/en/materials/`. Nano Silver công khai khoảng yêu cầu theo TCCS 01:2026/HIGEN (chủ sở hữu duyệt ngày 08/12/2026). Nano Berberin và CQDs chỉ công khai hàm lượng danh định; thông số chi tiết gửi theo yêu cầu.
