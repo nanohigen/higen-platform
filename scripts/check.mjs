@@ -17,7 +17,8 @@ const notFound = read("public/404.html");
 // Only these hand-authored public assets and the generated pages are deployed.
 const staticFiles = [
   "index.html", "404.html", "_headers", "site.css", "assets/higen-logo.png",
-  "assets/structure.svg", "assets/silver-cover.jpg", "assets/berberin-cover.jpg", "assets/cqds-cover.jpg"
+  "assets/structure.svg", "assets/silver-cover.jpg", "assets/berberin-cover.jpg", "assets/cqds-cover.jpg",
+  "favicon.ico", "assets/favicon-32.png", "assets/icon-192.png", "assets/apple-touch-icon.png"
 ];
 assert.equal(config.name, "higen-platform");
 assert.equal(config.assets.directory, "./dist");

@@ -140,7 +140,7 @@ ${article ? `<meta property="article:published_time" content="${article.date}">`
   <meta property="og:description" content="${escape(summary)}">
   <meta property="og:url" content="${origin}${path}">
   <meta property="og:image" content="${origin}/assets/higen-logo.png">
-  <link rel="icon" type="image/png" href="/assets/higen-logo.png">
+  <link rel="icon" href="/favicon.ico" sizes="48x48"><link rel="icon" type="image/png" sizes="32x32" href="/assets/favicon-32.png"><link rel="icon" type="image/png" sizes="192x192" href="/assets/icon-192.png"><link rel="apple-touch-icon" href="/assets/apple-touch-icon.png">
   <link rel="stylesheet" href="/site.css">
 ${schema.length ? jsonLd({ "@context": "https://schema.org", "@graph": [organization, ...schema] }) : ""}
 </head>

@@ -1,5 +1,9 @@
 # Changelog
 
+## 2026-12-08 — biểu tượng tab trình duyệt
+
+- Thay favicon bằng biểu tượng giọt nước và lá của logo trên nền tròn trắng, rõ trên tab sáng và tối. Thêm favicon.ico, icon 32/192 px và apple-touch-icon.
+
 ## 2026-12-08 — hỗ trợ gộp chủ đề
 
 - Trường `mergedInto` cho bài bị gộp: trang giữ nguyên URL, có noindex và canonical về bài chính, bị loại khỏi thư viện, sitemap và danh sách liên quan.
