@@ -156,9 +156,9 @@ Gộp: trước khi viết, xem cả bảng để tìm chủ đề cùng ý đ�
 | [x] gộp vào ag-total | ag-library-nano-bac-tam-quan-trong-cua-nen-icp | Nền mẫu và thử độ thu hồi khi đặt ICP cho nano bạc |
 | [x] | ag-library-nano-bac-tang-kich-thuoc-giam-ham-luong | Kích thước nano bạc tăng có làm bạc tổng giảm không? |
 | [x] | ag-library-nano-bac-thoi-gian-dau-va-sau-pha | Nano bạc trước và sau thời gian chờ sử dụng |
-| [~] | ag-library-nano-bac-thu-trong-nen-nhieu-mau | Đánh giá nano bạc trong nền đậm màu hoặc đục |
-| [~] | ag-library-nano-bac-vat-lieu-bao-bi-thu-mau | Chọn vật liệu chai để thử mẫu nano bạc |
-| [~] | ag-library-nano-bac-vat-lieu-soi-rd | Thiết kế thử nguyên liệu nano bạc trên vật liệu sợi |
+| [x] | ag-library-nano-bac-thu-trong-nen-nhieu-mau | Đánh giá nano bạc trong nền đậm màu hoặc đục |
+| [x] | ag-library-nano-bac-vat-lieu-bao-bi-thu-mau | Chọn vật liệu chai để thử mẫu nano bạc |
+| [x] | ag-library-nano-bac-vat-lieu-soi-rd | Thiết kế thử nguyên liệu nano bạc trên vật liệu sợi |
 | [ ] | ag-library-nano-bac-xu-ly-sai-khac-sau-van-chuyen | Điều tra mẫu nano bạc đổi ngoại quan khi nhận |
 | [ ] | ag-library-nano-bac-yeu-cau-du-lieu-xuat-khau | Hỏi thông tin xuất khẩu nguyên liệu nano bạc |
 | [x] gộp vào ag-library-nano-bac-doi-thung-chua-den-quy-mo-pilot | ag-pilot | Sàng lọc tương thích nano bạc trước thử quy mô lớn |

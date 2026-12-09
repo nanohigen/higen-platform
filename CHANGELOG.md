@@ -1,5 +1,10 @@
 # Changelog
 
+## 2026-12-09 — tối ưu bài nano bạc trong nền đậm màu, chọn chai đựng mẫu và thử trên vật liệu sợi
+
+- Viết lại song ngữ "Đánh giá nano bạc trong nền đậm màu hoặc đục: chọn phép đo, mẫu trắng và độ thu hồi" (trước là "Đánh giá nano bạc trong nền đậm màu hoặc đục"), "Chọn chai đựng mẫu nano bạc khi thử: vật liệu, ánh sáng, khoảng trống và cách so sánh" (trước là "Chọn vật liệu chai để thử mẫu nano bạc") và "Thử nano bạc trên vải và vật liệu sợi: thiết kế thí nghiệm, giặt và lượng bạc thôi ra" (trước là "Thiết kế thử nguyên liệu nano bạc trên vật liệu sợi"). Mỗi bản 850–1.120 chữ, 4 mục, nguồn gồm bài báo có DOI (Chalifoux 2023, Loeschner 2015, Laborda 2014, Sekine 2015, Kittler 2010, Benn & Westerhoff 2008, Geranio 2009, Mitrano 2014), ICH Q2(R2), ICH Q1 (mục 5, thay ICH Q1A(R2)), OECD GD 318, NIST RM 8017 và ISO 20743:2021; thông số Nano Silver lấy từ `content/products.json`.
+- Bỏ nguồn OECD TG 125 khỏi bài nền đậm màu vì không còn dùng trong nội dung. Không có chủ đề nào cùng ý định tìm kiếm để gộp.
+
 ## 2026-12-09 — tối ưu bài nano bạc trong nền chứa lưu huỳnh, kích thước tăng và bạc tổng, thời gian chờ sau pha
 
 - Viết lại song ngữ "Nano bạc trong nền chứa lưu huỳnh: sulfide hóa là gì, nhận biết và thử thế nào" (trước là "Nano bạc trong nền có hợp chất chứa lưu huỳnh"), "Kích thước nano bạc tăng có làm bạc tổng giảm không? Phân biệt kết tụ, hòa tan và thất thoát khi lấy mẫu" (trước là "Kích thước nano bạc tăng có làm bạc tổng giảm không?") và "Thời gian chờ sau khi pha nano bạc: chọn mốc 0, mốc kiểm tra và chỉ tiêu theo dõi" (trước là "Nano bạc trước và sau thời gian chờ sử dụng"). Mỗi bản 820–1.210 chữ, 5 mục, nguồn gồm bài báo có DOI (Levard 2011, 2012; Liu 2011; Kittler 2010; Huynh & Chen 2011; Izak-Nau 2015), OECD GD 318, OECD TG 125 và WHO TRS 992 Phụ lục 4 (hold-time); thông số Nano Silver lấy từ `content/products.json`.

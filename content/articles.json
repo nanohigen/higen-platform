@@ -4084,12 +4084,23 @@
   {
     "id": "nano-bac-thu-trong-nen-nhieu-mau",
     "lang": "vi",
-    "title": "Đánh giá nano bạc trong nền đậm màu hoặc đục",
-    "summary": "Nền đục làm quan sát trực tiếp kém nhạy, đặc biệt nếu mẫu trắng cũng tán xạ mạnh.",
-    "description": "Nền đục làm quan sát trực tiếp kém nhạy, đặc biệt nếu mẫu trắng cũng tán xạ mạnh.",
+    "title": "Đánh giá nano bạc trong nền đậm màu hoặc đục: chọn phép đo, mẫu trắng và độ thu hồi",
+    "summary": "Nền đậm màu hoặc đục có thể che mất thay đổi nhìn thấy và tự tạo tín hiệu hấp thụ, tán xạ. Bài giải thích vì sao phép đo quang trực tiếp dễ sai, khi nào chuyển sang đo bạc tổng, spICP-MS hay AF4-ICP-MS và cách dùng mẫu trắng, mẫu thêm chuẩn để kiểm tra độ thu hồi.",
+    "description": "Đánh giá nano bạc trong nền đậm màu hoặc đục: vì sao UV-Vis và DLS dễ sai, khi nào dùng ICP, spICP-MS, AF4 và cách kiểm tra độ thu hồi.",
     "body": [
-      "Trước khi dùng máy đo quang, hỏi nền trắng có tín hiệu ở vùng đo hay không. Khi mục tiêu là lượng bạc, chọn phép đo nguyên tố cùng quy trình chuẩn bị mẫu phù hợp. Khi mục tiêu là phân bố, trao đổi phương pháp có khả năng xử lý độ đục của nền.",
-      "Trong báo cáo, ghi chú xem tín hiệu đang phản ánh mẫu toàn phần, phần đã pha hay phần đã tách. Giữ cùng mô tả trên bảng so lô."
+      "Muốn đánh giá nano bạc trong nền đậm màu hoặc đục, trước hết phải xác định câu hỏi là lượng bạc, kích thước hạt hay dạng tồn tại, rồi chọn phép đo không bị nền che lấp. Với lượng bạc, phép đo nguyên tố sau phá mẫu (ICP-OES, ICP-MS hoặc AAS) ít bị ảnh hưởng bởi màu nền hơn phép đo quang. Với hạt, các nghiên cứu trên nền phức tạp như thịt xay dùng bước tách nền rồi đo bằng spICP-MS hoặc AF4-ICP-MS, kèm kiểm tra độ thu hồi. Trong mọi trường hợp, cần một mẫu trắng là chính nền đó không có nano bạc và một mẫu nền có thêm lượng nano bạc đã biết.",
+      "## Vì sao nền đậm màu hoặc đục làm sai phép đo trực tiếp",
+      "Nano bạc thường được theo dõi bằng màu và đỉnh hấp thụ UV-Vis. Tiêu chuẩn cơ sở TCCS 01:2026/HIGEN của Nano Silver 15.000 ppm đặt λmax trong khoảng 395–420 nm và kích thước hạt DLS ≤ 100 nm, nhưng các khoảng này áp dụng cho nguyên liệu pha trong nước, không áp dụng cho mẫu đã phối vào nền khác. Khi nền có màu, chất màu có thể hấp thụ ở cùng vùng bước sóng. Khi nền đục, các hạt nhũ tương, bột màu hay chất xơ tán xạ ánh sáng, làm đường nền dâng lên và che đỉnh của bạc. Kết quả là phổ thay đổi nhưng không biết thay đổi đến từ bạc hay từ nền.",
+      "DLS cũng gặp vấn đề tương tự: tín hiệu tán xạ đến từ mọi hạt trong mẫu, không riêng hạt bạc. Một nền có giọt dầu hoặc hạt polymer sẽ cho phân bố kích thước của chính nền. Cách đọc đỉnh hấp thụ và kích thước được trình bày trong bài \"Màu và phổ UV-Vis nói gì về nano bạc? Cách đọc đỉnh hấp thụ\" và bài \"Kích thước hạt nano bạc: đọc DLS và TEM thế nào, vì sao hai con số khác nhau?\". Trước khi dùng thêm phép đo quang, hãy đo nền trắng ở cùng độ pha loãng; nếu nền trắng đã cho tín hiệu mạnh ở vùng đo, kết quả trực tiếp trên mẫu thử không đủ tin cậy để so sánh.",
+      "## Khi câu hỏi là lượng bạc: đo bạc tổng sau phá mẫu",
+      "Nếu cần biết lượng bạc có đúng như dự tính hay có giảm theo thời gian không, chọn phép đo bạc tổng. Mẫu được phá bằng axit để chuyển toàn bộ bạc thành dạng hòa tan, rồi đo nguyên tố. Màu và độ đục của nền gần như không còn ý nghĩa sau bước này, nhưng nền vẫn có thể ảnh hưởng tới phá mẫu và tín hiệu trên máy. Vì vậy cần mẫu nền thêm chuẩn để tính độ thu hồi. Hướng dẫn ICH Q2(R2) coi độ đúng và độ đặc hiệu là các đặc tính cần chứng minh khi thẩm định quy trình phân tích; với nền phức tạp, độ thu hồi trên mẫu thêm chuẩn là cách thực tế để làm việc này. Chi tiết phá mẫu, pha loãng và nền mẫu có trong bài \"Đo bạc tổng bằng ICP cho nano bạc: phá mẫu, pha loãng, nền mẫu và độ thu hồi\".",
+      "Lưu ý rằng bạc tổng không cho biết bạc còn ở dạng hạt hay đã hòa tan. Nếu câu hỏi là dạng tồn tại, xem bài \"Nano bạc và ion bạc Ag⁺ khác nhau thế nào? Cách phân biệt và đo\".",
+      "## Khi câu hỏi là hạt: tách nền rồi đo spICP-MS hoặc AF4-ICP-MS",
+      "spICP-MS đếm từng hạt chứa bạc khi chúng đi qua plasma. Laborda và cộng sự (Anal Chem, 2014) nhận xét phương pháp này đạt giới hạn phát hiện thấp theo số hạt và có thể phát hiện cả dạng hòa tan lẫn dạng hạt của một nguyên tố. Vì chỉ nhìn thấy nguyên tố bạc, spICP-MS không bị nhầm với hạt nhũ tương hay bột màu như DLS. Tuy vậy, nền vẫn phải được làm lỏng hoặc phân hủy để hạt bạc đi vào máy mà không bị biến đổi.",
+      "Chalifoux và cộng sự (Molecules, 2023) đưa hạt bạc 40 nm vào thịt bò xay có mỡ rồi thử hai cách tách. Thủy phân kiềm bằng TMAH cho độ thu hồi trên 90 % nhưng mẫu sau xử lý kém bền hơn; thủy phân bằng enzyme (pancreatin và lipase) cho độ thu hồi khoảng 60 %. Nhóm tác giả cũng cho biết thất thoát hạt trong lúc chuẩn bị mẫu phụ thuộc lựa chọn enzyme hay hóa chất, chất hoạt động bề mặt, nồng độ và siêu âm. Loeschner và cộng sự (Food Chem, 2015) thẩm định nội bộ phương pháp AF4-ICP-MS cho nano bạc trong thịt gà sau xử lý enzyme, cho kết quả lặp lại về hàm lượng khối lượng và kích thước, nhưng ghi nhận việc xác định chính xác phân bố kích thước vẫn khó vì thiếu chuẩn kích thước được chứng nhận. Đây là nghiên cứu trên nền thực phẩm; nền công thức của bạn cần được thử riêng. Cách dùng spICP-MS được trình bày kỹ hơn trong bài \"spICP-MS cho nano bạc: khi nào hữu ích, đo được gì và giới hạn cần biết\".",
+      "## Mẫu trắng, mẫu thêm chuẩn và cách ghi báo cáo",
+      "Một bộ mẫu tối thiểu gồm: nền không có nano bạc (mẫu trắng), nano bạc pha trong nước khử ion hoặc nước cất ở cùng nồng độ, và nền có nano bạc. Khi cần độ thu hồi, thêm mẫu nền được thêm một lượng nano bạc đã biết ngay trước khi xử lý. Vật liệu tham chiếu như NIST RM 8017 có thể giúp phòng thử nghiệm kiểm tra phương pháp đo hạt bạc trước khi áp dụng lên mẫu thật. Dùng cùng mã lô nguyên liệu, cùng chai, cùng thời điểm đo cho cả bộ mẫu.",
+      "Trong báo cáo, ghi rõ kết quả phản ánh mẫu toàn phần, phần đã pha loãng hay phần đã tách, kèm phương pháp tách, độ thu hồi và giới hạn phát hiện. Giữ cùng mô tả này trên bảng so sánh giữa các lô. Không suy kết luận về hiệu quả của thành phẩm từ các phép đo này; bài viết không khẳng định công dụng của nano bạc hay của sản phẩm HIGEN. Khi nano bạc được dùng trong thành phẩm nông nghiệp, thủy sản, thú y hay mỹ phẩm, thành phẩm phải được đăng ký hoặc công bố theo quy định chuyên ngành, kèm dữ liệu kiểm nghiệm của chính thành phẩm đó."
     ],
     "relatedId": "do-ham-luong-bac-tong-icp",
     "translationKey": "ag-library-nano-bac-thu-trong-nen-nhieu-mau",
@@ -4098,29 +4109,49 @@
     "date": "2026-12-08",
     "sources": [
       {
+        "title": "Chalifoux A, Hadioui M, Amiri N, Wilkinson KJ (2023). Analysis of silver nanoparticles in ground beef by single particle inductively coupled plasma mass spectrometry (SP-ICP-MS). Molecules 28(11):4442",
+        "url": "https://doi.org/10.3390/molecules28114442"
+      },
+      {
+        "title": "Loeschner K, Navratilova J, Grombe R, et al. (2015). In-house validation of a method for determination of silver nanoparticles in chicken meat based on AF4 and ICP-MS detection. Food Chem 181:78–84",
+        "url": "https://doi.org/10.1016/j.foodchem.2015.02.033"
+      },
+      {
+        "title": "Laborda F, Bolea E, Jiménez-Lamana J (2014). Single particle inductively coupled plasma mass spectrometry: a powerful tool for nanoanalysis. Anal Chem 86(5):2270–2278",
+        "url": "https://doi.org/10.1021/ac402980q"
+      },
+      {
         "title": "ICH Q2(R2) — thẩm định phương pháp phân tích / validation of analytical procedures",
         "url": "https://ich.org/guidelines/q2/"
       },
       {
         "title": "NIST RM 8017 — hồ sơ vật liệu tham chiếu nano bạc / silver nanoparticle reference material",
         "url": "https://tsapps.nist.gov/srmext/certificates/8017.pdf"
-      },
-      {
-        "title": "OECD TG 125 — kích thước và phân bố hạt / particle size and size distribution",
-        "url": "https://doi.org/10.1787/af5f9bda-en"
       }
     ],
-    "status": "published"
+    "status": "published",
+    "updated": "2026-12-09"
   },
   {
     "id": "silver-testing-in-opaque-formulations",
     "lang": "en",
-    "title": "Evaluating nano silver in an opaque formulation",
-    "summary": "An opaque matrix can conceal visible changes and contribute substantial light scattering of its own.",
-    "description": "An opaque matrix can conceal visible changes and contribute substantial light scattering of its own.",
+    "title": "Testing nano silver in coloured or opaque matrices: choosing methods, blanks and recovery",
+    "summary": "A coloured or opaque matrix can hide visible changes and produce its own absorbance and scattering. This article explains why direct optical measurements mislead, when to move to total silver, spICP-MS or AF4-ICP-MS, and how to use blanks and spiked samples to check recovery.",
+    "description": "Testing nano silver in coloured or opaque matrices: why UV-Vis and DLS mislead, when to use ICP, spICP-MS or AF4, and how to check recovery.",
     "body": [
-      "Measure the blank before choosing a direct optical procedure. Consider elemental analysis when the endpoint is silver content, and discuss a method suited to the matrix if particle distribution is the endpoint.",
-      "Identify whether the result refers to the whole sample, a dilution or a separated fraction. Use the same description across lot comparisons."
+      "To test nano silver in a coloured or opaque matrix, first decide whether the question is silver content, particle size or chemical form, then choose a measurement the matrix cannot mask. For silver content, elemental analysis after digestion (ICP-OES, ICP-MS or AAS) is far less affected by colour than optical methods. For particles, studies in complex matrices such as ground meat separate the matrix first and then measure by spICP-MS or AF4-ICP-MS, with a recovery check. In every case you need a blank of the matrix without nano silver and a matrix sample spiked with a known amount of nano silver.",
+      "## Why coloured or opaque matrices distort direct measurements",
+      "Nano silver is usually followed by its colour and its UV-Vis absorption peak. HIGEN's manufacturer standard TCCS 01:2026/HIGEN for Nano Silver 15,000 ppm sets λmax at 395–420 nm and DLS particle size at ≤ 100 nm, but these ranges apply to the raw material diluted in water, not to a sample already mixed into another matrix. A coloured matrix may absorb in the same wavelength region. An opaque matrix contains emulsion droplets, pigments or fibres that scatter light, raising the baseline and hiding the silver peak. The spectrum changes, but you cannot tell whether the change comes from the silver or from the matrix.",
+      "DLS has the same problem: the scattering signal comes from every particle in the sample, not just silver. A matrix with oil droplets or polymer particles will report the size distribution of the matrix itself. How to read the absorption peak and particle size is covered in \"Nano silver UV-Vis spectrum: what colour and the absorption peak tell you\" and \"Nano silver particle size: how to read DLS and TEM, and why the two numbers differ\". Before relying on any optical method, measure the matrix blank at the same dilution. If the blank already gives a strong signal in the measurement region, direct results on the test sample are not reliable enough for comparison.",
+      "## When the question is silver content: total silver after digestion",
+      "If you need to know whether the silver content is as intended, or whether it falls over time, measure total silver. The sample is digested with acid so that all silver is converted to a dissolved form, then the element is measured. Colour and turbidity no longer matter after this step, but the matrix can still affect digestion and the instrument signal. A spiked matrix sample is therefore needed to calculate recovery. ICH Q2(R2) treats accuracy and specificity as characteristics to demonstrate when validating an analytical procedure; in a complex matrix, recovery from spiked samples is the practical way to do so. Digestion, dilution and matrix effects are covered in \"Total silver by ICP for nano silver: digestion, dilution, matrix and recovery\".",
+      "Remember that total silver does not tell you whether the silver is still particulate or has dissolved. For that question, see \"Silver nanoparticles vs silver ions: how they differ and how to measure them\".",
+      "## When the question is particles: separate the matrix, then spICP-MS or AF4-ICP-MS",
+      "spICP-MS counts individual silver-containing particles as they pass through the plasma. Laborda and co-workers (Anal Chem, 2014) note that the method reaches low detection levels in number concentration and can detect both dissolved and particulate forms of an element. Because it sees only silver, spICP-MS is not confused by emulsion droplets or pigments in the way DLS is. The matrix still has to be liquefied or broken down so that silver particles reach the instrument without being altered.",
+      "Chalifoux and co-workers (Molecules, 2023) added 40 nm silver particles to fatty ground beef and compared two extraction routes. Alkaline hydrolysis with TMAH gave recoveries above 90 % but the processed samples were less stable; enzymatic digestion with pancreatin and lipase gave about 60 % recovery. The authors reported that particle losses during preparation depended on the choice of enzymes or chemicals, surfactants, concentration and sonication. Loeschner and co-workers (Food Chem, 2015) carried out an in-house validation of AF4-ICP-MS for silver nanoparticles in chicken meat after enzymatic preparation. They obtained repeatable mass fraction and size results, but found that accurate size distribution remained difficult because certified size standards were lacking. These are food-matrix studies; your own formulation matrix needs its own test. spICP-MS is discussed further in \"spICP-MS for nano silver: when it helps, what it measures and its limits\".",
+      "## Blanks, spiked samples and how to report",
+      "A minimum sample set includes the matrix without nano silver (blank), nano silver diluted in deionised or distilled water at the same concentration, and the matrix with nano silver. When recovery is needed, add a matrix sample spiked with a known amount of nano silver just before processing. A reference material such as NIST RM 8017 can help a laboratory check its particle method before applying it to real samples. Use the same raw material lot, the same containers and the same measurement times across the whole set.",
+      "In the report, state whether a result refers to the whole sample, a dilution or a separated fraction, together with the separation method, recovery and detection limit. Keep the same description across lot comparisons. Do not draw conclusions about the performance of a finished product from these measurements; this article makes no claim about the effects of nano silver or of HIGEN products. Where nano silver is used in finished products for agriculture, aquaculture, veterinary use or cosmetics, the finished product must be registered or notified under the relevant sector regulations, with test data for that finished product."
     ],
     "relatedId": "total-silver-assay-icp",
     "translationKey": "ag-library-nano-bac-thu-trong-nen-nhieu-mau",
@@ -4129,19 +4160,28 @@
     "date": "2026-12-08",
     "sources": [
       {
+        "title": "Chalifoux A, Hadioui M, Amiri N, Wilkinson KJ (2023). Analysis of silver nanoparticles in ground beef by single particle inductively coupled plasma mass spectrometry (SP-ICP-MS). Molecules 28(11):4442",
+        "url": "https://doi.org/10.3390/molecules28114442"
+      },
+      {
+        "title": "Loeschner K, Navratilova J, Grombe R, et al. (2015). In-house validation of a method for determination of silver nanoparticles in chicken meat based on AF4 and ICP-MS detection. Food Chem 181:78–84",
+        "url": "https://doi.org/10.1016/j.foodchem.2015.02.033"
+      },
+      {
+        "title": "Laborda F, Bolea E, Jiménez-Lamana J (2014). Single particle inductively coupled plasma mass spectrometry: a powerful tool for nanoanalysis. Anal Chem 86(5):2270–2278",
+        "url": "https://doi.org/10.1021/ac402980q"
+      },
+      {
         "title": "ICH Q2(R2) — thẩm định phương pháp phân tích / validation of analytical procedures",
         "url": "https://ich.org/guidelines/q2/"
       },
       {
         "title": "NIST RM 8017 — hồ sơ vật liệu tham chiếu nano bạc / silver nanoparticle reference material",
         "url": "https://tsapps.nist.gov/srmext/certificates/8017.pdf"
-      },
-      {
-        "title": "OECD TG 125 — kích thước và phân bố hạt / particle size and size distribution",
-        "url": "https://doi.org/10.1787/af5f9bda-en"
       }
     ],
-    "status": "published"
+    "status": "published",
+    "updated": "2026-12-09"
   },
   {
     "id": "nano-bac-thoi-gian-dau-va-sau-pha",
@@ -4826,12 +4866,23 @@
   {
     "id": "nano-bac-vat-lieu-bao-bi-thu-mau",
     "lang": "vi",
-    "title": "Chọn vật liệu chai để thử mẫu nano bạc",
-    "summary": "Chai tiếp xúc với mẫu là một phần của hệ thử và có thể ảnh hưởng kết quả so sánh.",
-    "description": "Chai tiếp xúc với mẫu là một phần của hệ thử và có thể ảnh hưởng kết quả so sánh.",
+    "title": "Chọn chai đựng mẫu nano bạc khi thử: vật liệu, ánh sáng, khoảng trống và cách so sánh",
+    "summary": "Chai đựng là một phần của hệ thử: thành chai có thể hấp phụ bạc, ánh sáng có thể làm bạc biến đổi và khoảng trống trong chai ảnh hưởng tiếp xúc với không khí. Bài hướng dẫn cách chọn chai, thiết kế phép so sánh khi đổi bao bì và ghi nhận kết quả để không nhầm hiệu ứng chai với thay đổi của mẫu.",
+    "description": "Chọn chai đựng mẫu nano bạc: thành chai hấp phụ bạc, ánh sáng, khoảng trống và cách so sánh khi đổi bao bì để kết quả thử đáng tin.",
     "body": [
-      "Khi cân nhắc đổi chai, so hai loại vật liệu bao bì với cùng lô và cùng thời gian tiếp xúc. Ghi tỷ lệ khoảng trống, cách đóng và điều kiện ánh sáng. Nếu thay đổi song song cả ba yếu tố, rất khó truy nguyên khác biệt.",
-      "Chỉ định chỉ tiêu cần giữ khi đổi bao bì, chẳng hạn ngoại quan hoặc kết quả định lượng. Giữ một mẫu trong bao bì tham chiếu để phân biệt thay đổi chung với hiệu ứng chai."
+      "Chai đựng mẫu nano bạc nên được chọn như một phần của phương pháp thử, không phải chi tiết phụ. Thành chai có thể hấp phụ bạc, ánh sáng xuyên qua chai có thể làm bạc biến đổi, và khoảng trống trong chai quyết định lượng không khí tiếp xúc với mẫu. Sekine và cộng sự (Nanotoxicology, 2015) đo được bạc thất thoát khỏi dung dịch thử do hấp phụ lên thành bình, mức thất thoát phụ thuộc vật liệu, hình dạng bình và lớp bề mặt của hạt. Vì vậy, khi so sánh các mẫu hoặc khi đổi bao bì, hãy giữ cùng loại chai, hoặc thiết kế phép thử riêng để đo ảnh hưởng của chai.",
+      "## Vì sao chai đựng ảnh hưởng đến kết quả nano bạc",
+      "Bạc trong dung dịch là chất hoạt động: Sekine và cộng sự mô tả bạc có xu hướng vừa hấp phụ lên bề mặt vừa bị khử quang. Nhóm tác giả dùng đồng vị đánh dấu ¹¹⁰ᵐAg để theo dõi lượng bạc còn trong dung dịch khi thử độc tính sinh thái với nhiều loại bình có vật liệu và hình dạng khác nhau. Kết quả cho thấy nếu chỉ tính theo nồng độ ban đầu, độc tính của bạc hòa tan đối với tảo lục bị đánh giá thấp đáng kể, vì một phần bạc đã rời khỏi dung dịch. Với hạt nano bạc có lớp bề mặt khác nhau, thất thoát do hấp phụ lên thành bình cũng lớn và phụ thuộc lớp bề mặt của hạt.",
+      "Ý nghĩa thực tế: nồng độ ghi trên nhãn của mẫu pha loãng không chắc là nồng độ thật trong chai sau vài ngày, nhất là ở nồng độ thấp, nơi phần bạc bám lên thành chai chiếm tỷ lệ lớn so với tổng lượng bạc. Ngoài ra, Kittler và cộng sự (Chem Mater, 2010) cho thấy hạt nano bạc trong phân tán hòa tan chậm và giải phóng ion bạc trong thời gian lưu, nên mẫu cũ và mẫu mới pha không hoàn toàn giống nhau dù cùng chai. Ion bạc và hạt bạc khác nhau thế nào được trình bày trong bài \"Nano bạc và ion bạc Ag⁺ khác nhau thế nào? Cách phân biệt và đo\".",
+      "## Những yếu tố cần ghi khi chọn chai",
+      "Ghi lại vật liệu chai và nắp (thủy tinh, loại nhựa, lớp lót nắp), màu chai (trong suốt hay chắn sáng), thể tích chai và thể tích mẫu để biết khoảng trống, cách đóng nắp và việc chai đã được rửa, tráng hay dùng mới. Không suy đoán vật liệu nào luôn tốt hơn: nghiên cứu của Sekine cho thấy mức hấp phụ còn tùy lớp bề mặt của hạt, nên kết luận chỉ đúng cho tổ hợp chai và mẫu đã thử. Hướng dẫn công bố của Nano Silver 15.000 ppm là đậy kín, để nơi khô mát, tránh ánh nắng trực tiếp và không để đông đá; chai thử nên cho phép tuân thủ các điều kiện này.",
+      "Với mẫu đã pha loãng, tỷ lệ diện tích thành chai trên thể tích mẫu càng lớn thì phần bạc có thể bám lên thành càng đáng kể. Chai nhỏ đựng ít mẫu, ống ly tâm nhỏ hay giếng đĩa thử có tỷ lệ này cao. Khi phải dùng các dụng cụ này, đo nồng độ thực tế ở mốc đầu và mốc cuối thay vì chỉ dựa vào nồng độ danh nghĩa. Cách chọn mốc thời gian sau khi pha được trình bày trong bài \"Thời gian chờ sau khi pha nano bạc: chọn mốc 0, mốc kiểm tra và chỉ tiêu theo dõi\".",
+      "## Thiết kế phép so sánh khi đổi chai hoặc bao bì",
+      "Khi cân nhắc đổi chai, so hai loại bao bì với cùng lô nguyên liệu, cùng thể tích nạp, cùng cách đóng, cùng điều kiện lưu và cùng mốc đo. Nếu thay đổi song song vật liệu, khoảng trống và ánh sáng, rất khó truy nguyên khác biệt. Giữ một nhóm mẫu trong bao bì tham chiếu (bao bì đang dùng) để phân biệt thay đổi chung theo thời gian với hiệu ứng của chai mới.",
+      "Hướng dẫn ICH Q1 về độ ổn định trong ngành dược (bản cuối thông qua tháng 11/2026) khuyến nghị nghiên cứu độ ổn định chính thức dùng bao bì giống hoặc đại diện cho bao bì dự kiến lưu trữ, phân phối, và với thành phẩm thì nên dùng chính hệ bao bì dự kiến lưu hành. Nguyên tắc này hữu ích để tham khảo: kết quả độ ổn định gắn với bao bì đã dùng khi thử. Hướng dẫn OECD GD 318 về thử độ hòa tan và độ bền phân tán của vật liệu nano cũng nhấn mạnh việc mô tả đầy đủ điều kiện thử vì chúng ảnh hưởng đến kết quả. Ảnh hưởng của nhiệt độ và ánh sáng trong vận chuyển được trình bày trong bài \"Nhiệt độ vận chuyển và lưu tạm nano bạc: thử chu kỳ nhiệt, ánh sáng và đông đá thế nào?\".",
+      "## Chỉ tiêu theo dõi và cách đọc kết quả",
+      "Chỉ định trước chỉ tiêu phải giữ khi đổi bao bì: ngoại quan, phổ UV-Vis (λmax trong khoảng 395–420 nm theo TCCS 01:2026/HIGEN cho nguyên liệu), kích thước DLS, pH và bạc tổng. Khi nghi ngờ hấp phụ lên thành chai, có thể đo bạc tổng của dung dịch rồi so với lượng bạc thu hồi khi tráng thành chai bằng dung dịch phá mẫu phù hợp; phương pháp cụ thể nên thống nhất với phòng thử nghiệm. Cách đo bạc tổng có trong bài \"Đo bạc tổng bằng ICP cho nano bạc: phá mẫu, pha loãng, nền mẫu và độ thu hồi\".",
+      "Đọc kết quả theo nhóm: nếu mẫu trong chai mới và chai tham chiếu thay đổi giống nhau, thay đổi không do chai. Nếu chỉ chai mới khác biệt, ghi lại và thử lặp với lô khác trước khi kết luận. Mẫu lưu cho mỗi lô cũng nên dùng chai thống nhất, như hướng dẫn trong bài \"Mẫu lưu nano bạc và chuỗi bàn giao: nhận mẫu, ghi nhãn, lưu giữ và truy xuất theo lô\". Bài này không khẳng định công dụng của nano bạc hay của sản phẩm HIGEN. Khi nano bạc được dùng trong thành phẩm nông nghiệp, thủy sản, thú y hay mỹ phẩm, thành phẩm phải được đăng ký hoặc công bố theo quy định chuyên ngành, kèm dữ liệu độ ổn định trong chính bao bì thương mại."
     ],
     "relatedId": "nano-bac-lo-mau-luu-va-chuoi-ban-giao",
     "translationKey": "ag-library-nano-bac-vat-lieu-bao-bi-thu-mau",
@@ -4840,25 +4891,45 @@
     "date": "2026-12-08",
     "sources": [
       {
-        "title": "OECD GD 318 — độ hòa tan và độ ổn định phân tán / dissolution and dispersion stability",
+        "title": "Sekine R, Khurana K, Vasilev K, Lombi E, Donner E (2015). Quantifying the adsorption of ionic silver and functionalized nanoparticles during ecotoxicity testing: test container effects and recommendations. Nanotoxicology 9(8):1005–1012",
+        "url": "https://doi.org/10.3109/17435390.2014.994570"
+      },
+      {
+        "title": "Kittler S, Greulich C, Diendorf J, Köller M, Epple M (2010). Toxicity of silver nanoparticles increases during storage because of slow dissolution under release of silver ions. Chemistry of Materials",
+        "url": "https://doi.org/10.1021/cm100023p"
+      },
+      {
+        "title": "OECD (2020). Guidance Document No. 318 for the testing of dissolution and dispersion stability of nanomaterials",
         "url": "https://doi.org/10.1787/f0539ec5-en"
       },
       {
-        "title": "ICH Q1A(R2) — tham khảo về thiết kế nghiên cứu độ ổn định / stability study design reference",
-        "url": "https://www.fda.gov/regulatory-information/search-fda-guidance-documents/q1ar2-stability-testing-new-drug-substances-and-products"
+        "title": "ICH Q1 — Stability testing of drug substances and drug products (final guideline, adopted 17 November 2026), section 5 Container closure system",
+        "url": "https://database.ich.org/sites/default/files/ICH_Q1_Step4_FinalGuideline_2026_1711.pdf"
       }
     ],
-    "status": "published"
+    "status": "published",
+    "updated": "2026-12-09"
   },
   {
     "id": "container-material-screen-for-silver-dispersions",
     "lang": "en",
-    "title": "Screening container materials for nano silver samples",
-    "summary": "The contacting container is part of the test setup and may influence comparisons.",
-    "description": "The contacting container is part of the test setup and may influence comparisons.",
+    "title": "Choosing containers for nano silver samples: material, light, headspace and fair comparison",
+    "summary": "The container is part of the test system: its walls can adsorb silver, light can transform silver and headspace controls air contact. This article explains how to choose sample containers, design a comparison when changing packaging and record results so container effects are not mistaken for sample change.",
+    "description": "Choosing containers for nano silver samples: wall adsorption, light, headspace and how to compare packaging changes so test results hold up.",
     "body": [
-      "When screening a bottle change, use the same lot and contact time for both packages. Record headspace, closure and light conditions so the comparison isolates the container choice.",
-      "Name the endpoint that must be maintained and retain a reference package to distinguish general change from container effects."
+      "Containers for nano silver samples should be chosen as part of the test method, not as an afterthought. Container walls can adsorb silver, light passing through the container can transform silver, and headspace determines how much air the sample contacts. Sekine and co-workers (Nanotoxicology, 2015) measured silver lost from test solutions by adsorption to container walls, with the extent of loss depending on container material, geometry and particle surface chemistry. When comparing samples or changing packaging, keep the same container type, or design a dedicated test to measure the container effect.",
+      "## Why the container affects nano silver results",
+      "Silver in solution is reactive: Sekine and co-workers describe its tendency both to adsorb to surfaces and to undergo photoreduction. They used a ¹¹⁰ᵐAg isotope tracer to follow how much silver remained in solution during standard ecotoxicity tests in containers of different materials and geometries. When toxicity of dissolved silver to a green alga was calculated only from initial test concentrations, it was substantially underestimated, because part of the silver had left the solution. With surface-functionalised silver nanoparticles, losses to container walls were also extensive and depended on the particle surface.",
+      "The practical point: the concentration written on a diluted sample label is not necessarily the real concentration in the container a few days later, especially at low concentrations where wall-bound silver is a large share of the total. In addition, Kittler and co-workers (Chem Mater, 2010) showed that silver nanoparticles in dispersion dissolve slowly and release silver ions during storage, so an old sample and a freshly diluted one are not identical even in the same container. The difference between particles and ions is covered in \"Silver nanoparticles vs silver ions: how they differ and how to measure them\".",
+      "## What to record when choosing a container",
+      "Record the container and closure material (glass, plastic type, cap liner), its colour (clear or light-protective), container volume and fill volume to know the headspace, how it is closed, and whether it was new, rinsed or pre-conditioned. Do not assume one material is always better: Sekine's work shows that adsorption also depends on the particle surface, so a conclusion holds only for the container and sample combination tested. The published handling instructions for Nano Silver 15,000 ppm are to keep it tightly closed in a cool, dry place, away from direct sunlight and not frozen; test containers should allow these conditions to be met.",
+      "For diluted samples, the larger the wall area relative to sample volume, the more significant wall-bound silver can become. Small vials holding little liquid, small centrifuge tubes and multi-well plates have a high ratio. When such vessels must be used, measure the actual concentration at the first and last time points rather than relying on the nominal value. Choosing time points after dilution is covered in \"Hold time after diluting nano silver: setting time zero, check points and what to measure\".",
+      "## Designing a comparison when changing containers or packaging",
+      "When considering a container change, compare the two packages with the same raw material lot, fill volume, closure, storage conditions and time points. If material, headspace and light exposure all change at once, differences are hard to trace. Keep a group of samples in the reference package (the one currently in use) to separate general change over time from the effect of the new container.",
+      "ICH Q1, the pharmaceutical stability guideline finalised in November 2026, asks for formal stability studies in packaging that is the same as or representative of the packaging proposed for storage and distribution, and strongly recommends the marketed container closure system for drug products. The principle is a useful reference: stability results belong to the packaging used in the test. OECD Guidance Document 318 on dissolution and dispersion stability of nanomaterials likewise stresses describing test conditions fully because they influence results. Temperature and light during shipping are covered in \"Nano silver shipping and storage temperature: how to test temperature cycling, light and freezing\".",
+      "## What to measure and how to read the results",
+      "Name in advance the endpoints that must be maintained after a packaging change: appearance, UV-Vis spectrum (λmax 395–420 nm under TCCS 01:2026/HIGEN for the raw material), DLS size, pH and total silver. If wall adsorption is suspected, total silver in the liquid can be compared with silver recovered by rinsing the container wall with a suitable digestion solution; agree the exact method with the laboratory. Total silver measurement is covered in \"Total silver by ICP for nano silver: digestion, dilution, matrix and recovery\".",
+      "Read results by group. If samples in the new and reference containers change in the same way, the change is not due to the container. If only the new container differs, record it and repeat with another lot before concluding. Retained samples for each lot should also use a consistent container, as described in \"Nano silver retained samples and chain of custody: receiving, labelling, storage and lot traceability\". This article makes no claim about the effects of nano silver or of HIGEN products. Where nano silver is used in finished products for agriculture, aquaculture, veterinary use or cosmetics, the finished product must be registered or notified under the relevant sector regulations, with stability data in its own commercial packaging."
     ],
     "relatedId": "silver-retained-sample-chain-of-custody",
     "translationKey": "ag-library-nano-bac-vat-lieu-bao-bi-thu-mau",
@@ -4867,15 +4938,24 @@
     "date": "2026-12-08",
     "sources": [
       {
-        "title": "OECD GD 318 — độ hòa tan và độ ổn định phân tán / dissolution and dispersion stability",
+        "title": "Sekine R, Khurana K, Vasilev K, Lombi E, Donner E (2015). Quantifying the adsorption of ionic silver and functionalized nanoparticles during ecotoxicity testing: test container effects and recommendations. Nanotoxicology 9(8):1005–1012",
+        "url": "https://doi.org/10.3109/17435390.2014.994570"
+      },
+      {
+        "title": "Kittler S, Greulich C, Diendorf J, Köller M, Epple M (2010). Toxicity of silver nanoparticles increases during storage because of slow dissolution under release of silver ions. Chemistry of Materials",
+        "url": "https://doi.org/10.1021/cm100023p"
+      },
+      {
+        "title": "OECD (2020). Guidance Document No. 318 for the testing of dissolution and dispersion stability of nanomaterials",
         "url": "https://doi.org/10.1787/f0539ec5-en"
       },
       {
-        "title": "ICH Q1A(R2) — tham khảo về thiết kế nghiên cứu độ ổn định / stability study design reference",
-        "url": "https://www.fda.gov/regulatory-information/search-fda-guidance-documents/q1ar2-stability-testing-new-drug-substances-and-products"
+        "title": "ICH Q1 — Stability testing of drug substances and drug products (final guideline, adopted 17 November 2026), section 5 Container closure system",
+        "url": "https://database.ich.org/sites/default/files/ICH_Q1_Step4_FinalGuideline_2026_1711.pdf"
       }
     ],
-    "status": "published"
+    "status": "published",
+    "updated": "2026-12-09"
   },
   {
     "id": "nano-bac-chu-ky-nhiet-va-luu-tam",
@@ -5204,12 +5284,23 @@
   {
     "id": "nano-bac-vat-lieu-soi-rd",
     "lang": "vi",
-    "title": "Thiết kế thử nguyên liệu nano bạc trên vật liệu sợi",
-    "summary": "Đặc điểm sợi, lớp hoàn tất và cách xử lý sau thử có thể ảnh hưởng kết quả trên vật liệu cuối.",
-    "description": "Đặc điểm sợi, lớp hoàn tất và cách xử lý sau thử có thể ảnh hưởng kết quả trên vật liệu cuối.",
+    "title": "Thử nano bạc trên vải và vật liệu sợi: thiết kế thí nghiệm, giặt và lượng bạc thôi ra",
+    "summary": "Kết quả thử nano bạc trên vải phụ thuộc loại sợi, cách đưa bạc vào sợi, lớp hoàn tất và điều kiện giặt. Bài tóm tắt các nghiên cứu có DOI về lượng và dạng bạc thôi ra khi giặt, cách thiết kế thí nghiệm có đối chứng, phương pháp thử theo tiêu chuẩn và giới hạn của kết luận.",
+    "description": "Thử nano bạc trên vải và vật liệu sợi: thiết kế thí nghiệm có đối chứng, ảnh hưởng của giặt, lượng bạc thôi ra và tiêu chuẩn ISO 20743.",
     "body": [
-      "Chọn sợi đại diện và giữ cố định quy trình chuẩn bị giữa mẫu thử và mẫu đối chứng. Ghi sự thay đổi màu, bề mặt hay các chỉ tiêu kỹ thuật của vật liệu đã đặt trước. Khi cần đánh giá sau xử lý, chỉ định rõ số chu kỳ và điều kiện xử lý.",
-      "Trao đổi kết quả theo lô mẫu và nền sợi cụ thể. Mẫu trên một loại sợi chưa đại diện cho toàn bộ vật liệu dùng trong sản xuất."
+      "Thử nano bạc trên vải và vật liệu sợi cần bắt đầu bằng ba quyết định: dùng nền sợi nào, đưa bạc vào bằng cách nào (ngấm, phủ bề mặt hay đưa vào trong sợi) và đo chỉ tiêu gì sau bao nhiêu chu kỳ giặt. Các nghiên cứu trên vải chứa bạc cho thấy lượng bạc thôi ra khi giặt khác nhau rất nhiều giữa các sản phẩm và phụ thuộc cách đưa bạc vào vải. Vì vậy một kết quả chỉ có ý nghĩa với đúng nền sợi, quy trình xử lý và điều kiện giặt đã thử, và cần mẫu đối chứng xử lý song song.",
+      "## Vì sao loại sợi và cách đưa bạc vào quyết định kết quả",
+      "Benn và Westerhoff (Environ Sci Technol, 2008) khảo sát sáu loại tất thương mại có chứa bạc. Hàm lượng bạc cao nhất là 1.360 µg bạc trên mỗi gam tất, và có loại thôi ra tới 650 µg bạc trong 500 mL nước cất. Kính hiển vi cho thấy hạt bạc đường kính từ 10 đến 500 nm trong vật liệu và nước ngâm; cả dạng keo lẫn dạng ion đều thôi ra. Tốc độ thôi ra khác nhau giữa các loại tất, và nhóm tác giả cho rằng quy trình sản xuất tất có thể quyết định lượng bạc thoát ra.",
+      "Mitrano và cộng sự (ACS Nano, 2014) giặt mô phỏng nhiều loại vải được xử lý bằng bạc thông thường (ion bạc, AgCl, bạc kim loại) hoặc nano bạc. Phần lớn chất bạc thông thường cho nhiều bạc tổng và nhiều hạt cỡ nano trong nước giặt hơn các vải xử lý nano bạc. Đưa nano bạc vào bên trong sợi, thay vì xử lý bề mặt, cho ít bạc tổng hơn khi giặt. Nhóm tác giả kết luận mọi loại vải xử lý bạc, dù là \"thông thường\" hay \"nano\", đều có thể là nguồn hạt bạc trong nước giặt. Với người làm R&D, điều này có nghĩa là cần ghi rõ cách đưa bạc vào vải và so sánh với một đối chứng cùng nền sợi.",
+      "## Giặt và hóa chất giặt ảnh hưởng thế nào",
+      "Geranio, Heuberger và Nowack (Environ Sci Technol, 2009) đo lượng và dạng bạc thôi ra từ chín loại vải trong quá trình giặt. Ở pH 10, điều kiện gần với giặt, nano bạc hòa tan ít, nồng độ bạc hòa tan thấp hơn khoảng 10 lần so với ở pH 7. Tuy nhiên, chất tẩy như hydro peroxide hoặc axit peracetic (hình thành từ hệ perborate/TAED) có thể làm bạc hòa tan nhanh hơn nhiều. Phần trăm bạc tổng thoát ra trong một lần giặt dao động từ dưới 1 % đến 45 % tùy sản phẩm. Trong máy giặt, phần lớn bạc (ít nhất 50 %, thường trên 75 %) thoát ra ở phân đoạn kích thước lớn hơn 450 nm, cho thấy vai trò chủ đạo của tác động cơ học.",
+      "Từ đó, quy trình giặt thử cần được mô tả cụ thể: loại chất giặt, có chất tẩy oxy hóa hay không, nhiệt độ, thời gian, tỷ lệ vải trên nước và số chu kỳ. Nếu thay chất giặt giữa hai đợt thử, kết quả không còn so sánh được. Nước giặt có thể lọc qua các cỡ màng khác nhau như cách Mitrano và cộng sự đã làm (lớn hơn 0,45 µm, nhỏ hơn 0,45 µm, nhỏ hơn 0,1 µm và nhỏ hơn 10 kDa) để biết bạc thoát ra ở dạng hạt lớn, hạt nhỏ hay hòa tan. Cân bằng lượng bạc trước và sau lọc được trình bày trong bài \"Nano bạc và ion bạc Ag⁺ khác nhau thế nào? Cách phân biệt và đo\".",
+      "## Thiết kế thí nghiệm có đối chứng trên vật liệu sợi",
+      "Chọn nền sợi đại diện cho sản xuất và giữ cố định quy trình chuẩn bị giữa mẫu thử và mẫu đối chứng: cùng nền vải, cùng lớp hoàn tất, cùng cách sấy hoặc gia nhiệt. Mẫu đối chứng được xử lý giống hệt nhưng không có nano bạc. Pha nano bạc bằng nước khử ion hoặc nước cất theo hướng dẫn công bố của Nano Silver 15.000 ppm, ghi mã lô nguyên liệu, nồng độ bể xử lý và lượng dịch vải hấp thu. Hàm lượng bạc của nguyên liệu theo TCCS 01:2026/HIGEN là 14.500–16.500 ppm; lượng bạc trên vải thành phẩm phải được đo trên chính mẫu vải, không suy ra từ thông số nguyên liệu.",
+      "Đặt trước các chỉ tiêu: bạc tổng trên vải trước và sau giặt (đo bằng ICP sau phá mẫu, xem bài \"Đo bạc tổng bằng ICP cho nano bạc: phá mẫu, pha loãng, nền mẫu và độ thu hồi\"), màu và độ đổi màu của vải, cảm giác tay và các chỉ tiêu kỹ thuật của vật liệu. Nếu cần đánh giá hoạt tính kháng khuẩn của vải, tiêu chuẩn ISO 20743:2021 quy định các phương pháp định lượng cho mọi sản phẩm dệt kháng khuẩn, gồm ba cách cấy (hấp thu, chuyển và in) và hai cách đếm vi khuẩn (đếm khuẩn lạc và phát quang ATP). Phép thử này nên giao cho phòng thử nghiệm có năng lực phù hợp và báo cáo theo đúng phương pháp đã chọn.",
+      "Khi nâng quy mô từ mẫu thử sang dây chuyền, sàng lọc tương thích giữa nano bạc và các hóa chất hoàn tất trước, như hướng dẫn trong bài \"Nâng quy mô nano bạc từ chai thử lên bồn pilot: sàng lọc tương thích, trộn và lấy mẫu\". Nếu vật liệu đích là lớp phủ hoặc sơn trên vải, xem thêm bài \"Thử nano bạc trong lớp phủ và sơn: nhật ký mẫu, độ bám và lượng bạc thôi ra\".",
+      "## Giới hạn của kết luận và yêu cầu quy định",
+      "Các nghiên cứu nêu trên thực hiện trên sản phẩm và vải cụ thể, phần lớn nhằm đánh giá bạc thoát ra môi trường. Kết quả không chuyển nguyên sang mọi loại sợi, lớp hoàn tất hay quy trình giặt. Kết quả trên một loại sợi chưa đại diện cho toàn bộ vật liệu dùng trong sản xuất; báo cáo kết quả theo đúng lô nguyên liệu và nền sợi đã thử. Bài này không khẳng định công dụng của nano bạc hay của sản phẩm HIGEN. Thành phẩm dệt may hoặc thành phẩm nông nghiệp, thủy sản, thú y, mỹ phẩm có sử dụng nano bạc phải đáp ứng yêu cầu đăng ký hoặc công bố theo quy định chuyên ngành tại thị trường lưu hành, và mọi công bố về tính năng phải dựa trên dữ liệu thử của chính thành phẩm."
     ],
     "relatedId": "nano-bac-doi-thung-chua-den-quy-mo-pilot",
     "translationKey": "ag-library-nano-bac-vat-lieu-soi-rd",
@@ -5218,25 +5309,45 @@
     "date": "2026-12-08",
     "sources": [
       {
-        "title": "OECD GD 318 — độ hòa tan và độ ổn định phân tán / dissolution and dispersion stability",
-        "url": "https://doi.org/10.1787/f0539ec5-en"
+        "title": "Benn TM, Westerhoff P (2008). Nanoparticle silver released into water from commercially available sock fabrics. Environ Sci Technol 42(11):4133–4139",
+        "url": "https://doi.org/10.1021/es7032718"
       },
       {
-        "title": "ICH Q2(R2) — thẩm định phương pháp phân tích / validation of analytical procedures",
-        "url": "https://ich.org/guidelines/q2/"
+        "title": "Geranio L, Heuberger M, Nowack B (2009). The behavior of silver nanotextiles during washing. Environ Sci Technol 43(21):8113–8118",
+        "url": "https://doi.org/10.1021/es9018332"
+      },
+      {
+        "title": "Mitrano DM, Rimmele E, Wichser A, Erni R, Height M, Nowack B (2014). Presence of nanoparticles in wash water from conventional silver and nano-silver textiles. ACS Nano 8(7):7208–7219",
+        "url": "https://doi.org/10.1021/nn502228w"
+      },
+      {
+        "title": "ISO 20743:2021 — Textiles: determination of antibacterial activity of textile products",
+        "url": "https://www.iso.org/standard/79819.html"
       }
     ],
-    "status": "published"
+    "status": "published",
+    "updated": "2026-12-09"
   },
   {
     "id": "silver-dispersion-fibre-material-study",
     "lang": "en",
-    "title": "Designing a silver raw material trial for fibres",
-    "summary": "Fibre type, finish and post-treatment can all influence the result on the finished material.",
-    "description": "Fibre type, finish and post-treatment can all influence the result on the finished material.",
+    "title": "Testing nano silver on textiles and fibres: trial design, washing and silver release",
+    "summary": "Results for nano silver on textiles depend on fibre type, how silver is incorporated, finishing and washing conditions. This article summarises peer-reviewed studies with DOIs on the amount and form of silver released during washing, how to design a controlled trial, standard test methods and the limits of any conclusion.",
+    "description": "Testing nano silver on textiles and fibres: controlled trial design, effects of washing, silver release and the ISO 20743 test method.",
     "body": [
-      "Use a representative substrate and match preparation for the candidate and control. Record the predefined appearance and material endpoints. Specify the number and conditions of any post-treatment cycles.",
-      "Report results with the actual fibre and raw material lot. A result on one substrate cannot characterize all substrates."
+      "Testing nano silver on textiles and fibres starts with three decisions: which fibre substrate to use, how to incorporate the silver (padding, surface coating or inside the fibre), and which endpoints to measure after how many wash cycles. Studies of silver-containing textiles show that the silver released during washing varies widely between products and depends on how the silver was incorporated. A result is therefore meaningful only for the exact substrate, treatment process and washing conditions tested, and it needs a control treated in parallel.",
+      "## Why fibre type and incorporation method decide the result",
+      "Benn and Westerhoff (Environ Sci Technol, 2008) examined six types of commercial socks containing silver. The highest silver content was 1,360 µg per gram of sock, and one type leached as much as 650 µg of silver into 500 mL of distilled water. Microscopy showed silver particles of 10 to 500 nm diameter in the sock material and wash water; both colloidal and ionic silver leached. Leaching rates differed between sock types, and the authors suggested that the manufacturing process may control silver release.",
+      "Mitrano and co-workers (ACS Nano, 2014) used a laboratory washing machine on textiles treated with conventional silver (ionic silver, AgCl, metallic silver) or nano silver. Most conventional silver additives released more total silver and more nanoparticle-sized silver into the wash liquid than nano silver treatments. Incorporating nano silver into the fibre, rather than as a surface treatment, gave less total silver during washing. The authors concluded that all silver-treated textiles, whether \"conventional\" or \"nano\", can be a source of silver nanoparticles in wash water. For R&D teams, this means stating clearly how silver was applied and comparing against a control on the same substrate.",
+      "## How washing and detergent chemistry matter",
+      "Geranio, Heuberger and Nowack (Environ Sci Technol, 2009) measured the amount and form of silver released from nine fabrics during washing. At pH 10, close to washing conditions, little nano silver dissolved, with dissolved concentrations about 10 times lower than at pH 7. However, bleaching agents such as hydrogen peroxide or peracetic acid (formed by the perborate/TAED system) greatly accelerated silver dissolution. The share of total silver released in one wash ranged from less than 1 % to 45 % depending on the product. In the washing machine, most of the silver (at least 50 %, mostly over 75 %) was released in the size fraction above 450 nm, pointing to the dominant role of mechanical stress.",
+      "The washing protocol must therefore be described precisely: detergent type, presence of oxidising bleach, temperature, time, fabric-to-liquor ratio and number of cycles. If the detergent changes between test rounds, the results are no longer comparable. Wash water can be filtered through a series of pore sizes as Mitrano and co-workers did (above 0.45 µm, below 0.45 µm, below 0.1 µm and below 10 kDa) to see whether silver leaves as large particles, small particles or dissolved silver. Silver mass balance before and after filtration is covered in \"Silver nanoparticles vs silver ions: how they differ and how to measure them\".",
+      "## Designing a controlled trial on fibre materials",
+      "Choose a substrate representative of production and keep preparation identical between test and control samples: the same fabric, finish, and drying or curing step. The control is treated identically but without nano silver. Dilute nano silver with deionised or distilled water as stated in the published handling instructions for Nano Silver 15,000 ppm, and record the raw material lot, bath concentration and wet pick-up. Silver content of the raw material under TCCS 01:2026/HIGEN is 14,500–16,500 ppm; silver on the finished fabric must be measured on the fabric itself, not inferred from the raw material specification.",
+      "Set endpoints in advance: total silver on the fabric before and after washing (by ICP after digestion; see \"Total silver by ICP for nano silver: digestion, dilution, matrix and recovery\"), fabric colour and colour change, hand feel and the technical properties of the material. If antibacterial activity of the fabric must be assessed, ISO 20743:2021 specifies quantitative test methods for all antibacterial textile products, with three inoculation methods (absorption, transfer and printing) and two enumeration methods (colony plate count and ATP luminescence). This test should be performed by a competent laboratory and reported according to the chosen method.",
+      "When scaling from lab samples to a production line, screen compatibility between nano silver and finishing chemicals first, as described in \"Scaling nano silver from bench bottle to pilot vessel: compatibility screening, mixing and sampling\". If the target is a coating or print on fabric, see also \"Testing nano silver in coatings and paints: trial records, adhesion and silver release\".",
+      "## Limits of the conclusions and regulatory requirements",
+      "The studies above were carried out on specific products and fabrics, mostly to assess silver release to the environment. Their results do not transfer directly to every fibre, finish or washing process. A result on one substrate does not represent all materials used in production; report results with the actual raw material lot and substrate tested. This article makes no claim about the effects of nano silver or of HIGEN products. Finished textiles, or finished products for agriculture, aquaculture, veterinary use or cosmetics, that use nano silver must meet the registration or notification requirements of the relevant sector in the market where they are sold, and any performance claim must rest on test data for that finished product."
     ],
     "relatedId": "scale-up-mixing-checklist-for-silver-dispersions",
     "translationKey": "ag-library-nano-bac-vat-lieu-soi-rd",
@@ -5245,15 +5356,24 @@
     "date": "2026-12-08",
     "sources": [
       {
-        "title": "OECD GD 318 — độ hòa tan và độ ổn định phân tán / dissolution and dispersion stability",
-        "url": "https://doi.org/10.1787/f0539ec5-en"
+        "title": "Benn TM, Westerhoff P (2008). Nanoparticle silver released into water from commercially available sock fabrics. Environ Sci Technol 42(11):4133–4139",
+        "url": "https://doi.org/10.1021/es7032718"
       },
       {
-        "title": "ICH Q2(R2) — thẩm định phương pháp phân tích / validation of analytical procedures",
-        "url": "https://ich.org/guidelines/q2/"
+        "title": "Geranio L, Heuberger M, Nowack B (2009). The behavior of silver nanotextiles during washing. Environ Sci Technol 43(21):8113–8118",
+        "url": "https://doi.org/10.1021/es9018332"
+      },
+      {
+        "title": "Mitrano DM, Rimmele E, Wichser A, Erni R, Height M, Nowack B (2014). Presence of nanoparticles in wash water from conventional silver and nano-silver textiles. ACS Nano 8(7):7208–7219",
+        "url": "https://doi.org/10.1021/nn502228w"
+      },
+      {
+        "title": "ISO 20743:2021 — Textiles: determination of antibacterial activity of textile products",
+        "url": "https://www.iso.org/standard/79819.html"
       }
     ],
-    "status": "published"
+    "status": "published",
+    "updated": "2026-12-09"
   },
   {
     "id": "nano-bac-nen-bien-doi-gia-toc-va-thuc",
