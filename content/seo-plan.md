@@ -121,9 +121,9 @@ Gộp: trước khi viết, xem cả bảng để tìm chủ đề cùng ý đ�
 | [x] gộp vào cqd-library-cqds-ftir-va-xps-doc-tin-hieu-be-mat | cqd-library-cqds-thong-tin-pho-raman-va-cau-truc | Raman bổ sung gì cho hồ sơ đặc trưng chấm carbon? |
 | [x] | buy-coa | Đọc CoA nguyên liệu nano theo mã lô |
 | [x] | buy-ppm | Đổi ppm, mg/kg và mg/L cho nguyên liệu dạng lỏng |
-| [ ] | buy-tds | TDS, SDS và CoA khác nhau thế nào khi mua nguyên liệu? |
-| [ ] | buy-pdi | Chỉ số PDI trong báo cáo DLS là gì? |
-| [ ] | buy-zeta | Đọc điện thế zeta trong báo cáo nguyên liệu phân tán |
+| [~] | buy-tds | TDS, SDS và CoA khác nhau thế nào khi mua nguyên liệu? |
+| [~] | buy-pdi | Chỉ số PDI trong báo cáo DLS là gì? |
+| [~] | buy-zeta | Đọc điện thế zeta trong báo cáo nguyên liệu phân tán |
 | [ ] | buy-range | D10, D50 và D90 nói gì về phân bố kích thước? |
 | [ ] | buy-brief | Checklist thu mua nguyên liệu nano cho doanh nghiệp |
 | [ ] | buy-rfq | Mẫu email hỏi báo giá nguyên liệu nano B2B |
