@@ -331,6 +331,7 @@
       "Nếu z-average tăng ở một lần đo, xem lại các lần đo lặp, độ sạch của cuvet, nước pha và thời gian từ khi pha đến khi đo trước khi kết luận mẫu đã kết tụ. Có thể lọc nước pha để loại bụi, còn lọc chính mẫu nano bạc sẽ làm thay đổi mẫu nên chỉ làm khi đã thống nhất mục đích. Khi phát hiện đỉnh ngoài dự kiến, hỏi phòng thử nghiệm họ xác nhận lại bằng cách nào và mẫu gốc có được lưu để đo lại không.",
       "## Đọc ảnh TEM: thước tỷ lệ, số hạt và hình dạng",
       "Đo theo thanh tỷ lệ trên ảnh gốc hoặc ảnh xuất ra với tỷ lệ còn nguyên; không dùng ảnh chụp màn hình đã đổi kích thước. Yêu cầu ảnh ở vài trường nhìn, số hạt đã đo và quy tắc chọn hoặc loại hạt, như cách NIST loại hạt chạm nhau và hạt ở mép ảnh. Ảnh TEM là hình chiếu hai chiều: một hạt dẹt nhìn thẳng mặt và nhìn nghiêng cho đường viền khác nhau, nên nếu hình dạng quan trọng với ứng dụng, hãy thống nhất trước đại lượng mô tả như độ tròn hay tỷ lệ hai trục. Tách nhận định từ một ảnh đẹp khỏi thống kê nhiều hạt, và hỏi ảnh minh họa có thuộc đúng mã lô đang đánh giá không. Các hạt đứng sát nhau trên lưới có thể hình thành khi làm khô, nên không dùng ảnh TEM để kết luận trạng thái phân tán trong chất lỏng; đó là việc của DLS hay các phương pháp đo trong pha lỏng.",
+      "Michen và cộng sự (Scientific Reports, 2015) chỉ ra rằng cách chuẩn bị mẫu TEM thông thường phải loại bỏ hoàn toàn chất lỏng, và bước làm khô thường tạo ra hiện vật che mất trạng thái phân tán trước khi khô, đồng thời cản trở phân tích ảnh tự động để lập phân bố theo số hạt; nhóm tác giả đề xuất thêm một chất cao phân tử phù hợp vào huyền phù để hạn chế hiện vật này. Vì vậy, khi ảnh của mẫu đã làm khô có cụm hạt còn phép đo trong pha lỏng chưa thấy kết tụ, hãy coi đó là hai phép quan sát khác nhau cần đối chiếu: hỏi cách chuẩn bị lưới, độ pha loãng, chất pha và thời gian từ khi pha đến khi nhỏ mẫu, rồi mới kết luận về lô.",
       "## Chỉ tiêu kích thước của Nano Silver 15.000 ppm và cách so hai báo cáo",
       "Với Nano Silver 15.000 ppm của HIGEN, chỉ tiêu kích thước hạt công khai là ≤ 100 nm đo bằng DLS theo ISO 22412, cùng đỉnh hấp thụ λmax 395–420 nm đo UV-Vis và thế zeta ghi nhận theo lô. Đây là giá trị DLS, tức đường kính thủy động, không phải đường kính lõi từ TEM. Kết quả từng lô ghi trên CoA gửi kèm hàng. Nếu dự án cần thêm số liệu TEM, hãy thống nhất phương pháp, số hạt và đại lượng thống kê trước khi đặt đo. Phổ UV-Vis là cách kiểm tra nhanh bổ sung, được giải thích trong bài \"Màu và phổ UV-Vis nói gì về nano bạc? Cách đọc đỉnh hấp thụ\"; các giá trị D10, D50, D90 có trong bài \"D10, D50 và D90 là gì?\".",
       "Khi so hai báo cáo kích thước, kiểm tra các điểm sau: cùng phương pháp và góc đo; cùng nhiệt độ, độ pha loãng và nước pha; cùng trọng số (cường độ, thể tích hay số hạt); cùng đại lượng (z-average, đỉnh phân bố hay D50); số lần đo lặp; tuổi mẫu tính từ khi mở chai. Với TEM, thêm số hạt, số trường nhìn, quy tắc loại hạt và đại lượng mô tả. Kích thước hạt chỉ là một chỉ tiêu của nguyên liệu, không nói lên hiệu quả trong sản phẩm cuối. Khi dùng nano bạc trong thành phẩm nông nghiệp, thủy sản, thú y hay mỹ phẩm, thành phẩm phải được đăng ký hoặc công bố theo quy định chuyên ngành."
@@ -347,6 +348,10 @@
       {
         "title": "Stetefeld J, McKenna SA, Patel TR (2016). Dynamic light scattering: a practical guide and applications in biomedical sciences. Biophys Rev 8:409–427",
         "url": "https://doi.org/10.1007/s12551-016-0218-6"
+      },
+      {
+        "title": "Michen B, Geers C, Vanhecke D, et al. (2015). Avoiding drying-artifacts in transmission electron microscopy: characterizing the size and colloidal state of nanoparticles. Sci Rep 5:9793",
+        "url": "https://doi.org/10.1038/srep09793"
       }
     ],
     "status": "published",
@@ -376,6 +381,7 @@
       "If the z-average rises in one measurement, check the repeat runs, cuvette cleanliness, the diluent and the time between dilution and measurement before concluding that the sample has aggregated. Filtering the diluent removes dust; filtering the nano silver sample itself changes the sample, so do it only when the purpose is agreed. When an unexpected peak appears, ask the laboratory how it was confirmed and whether the original sample was retained for remeasurement.",
       "## Reading TEM images: scale bars, particle counts and shape",
       "Measure against the scale bar on the original image or an export that keeps the scale intact, not on a resized screenshot. Ask for images from several fields of view, the number of particles measured and the rules used to select or exclude particles, such as NIST excluding touching particles and particles at the image edge. A TEM image is a two-dimensional projection: a flat particle seen face-on and edge-on gives different outlines, so if shape matters for your application, agree in advance on a descriptor such as circularity or aspect ratio. Keep impressions from one attractive image separate from statistics on many particles, and ask whether an illustrative image comes from the lot under evaluation. Particles lying close together on the grid can form during drying, so do not use TEM to judge the dispersion state in liquid; that is the job of DLS and other liquid-phase methods.",
+      "Michen and co-workers (Scientific Reports, 2015) showed that standard TEM preparation requires complete removal of the liquid, and that drying often introduces artifacts which obscure the dispersion state before drying and prevent the automated image analysis used to build number-weighted size distributions; they proposed adding a suitable macromolecular agent to the suspension to prevent these artifacts. So when an image of a dried specimen shows clusters while a liquid-phase measurement shows no agglomeration, treat them as two different observations to reconcile: ask about grid preparation, dilution, diluent and the time between dilution and deposition before drawing a conclusion about the lot.",
       "## The size specification of Nano Silver 15,000 ppm and comparing two reports",
       "For HIGEN Nano Silver 15,000 ppm, the published particle size requirement is ≤ 100 nm by DLS to ISO 22412, together with an absorption peak λmax of 395–420 nm by UV-Vis and zeta potential reported per lot. This is a DLS value, a hydrodynamic diameter, not a TEM core diameter. Results for each lot appear on the CoA supplied with the goods. If your project also needs TEM data, agree on the method, particle count and statistic before ordering the measurement. UV-Vis is a useful quick complementary check, explained in \"Nano silver UV-Vis spectrum: what colour and the absorption peak tell you\"; D10, D50 and D90 values are covered in \"What are D10, D50 and D90?\".",
       "When comparing two size reports, check: the same method and scattering angle; the same temperature, dilution and diluent; the same weighting (intensity, volume or number); the same statistic (z-average, distribution peak or D50); the number of repeat runs; and sample age since the container was opened. For TEM, add the particle count, number of fields, exclusion rules and shape descriptor. Particle size is one property of the raw material and says nothing about performance in a finished product. When nano silver is used in finished products for agriculture, aquaculture, veterinary use or cosmetics, the finished product must be registered or notified under the relevant sector rules."
@@ -392,6 +398,10 @@
       {
         "title": "Stetefeld J, McKenna SA, Patel TR (2016). Dynamic light scattering: a practical guide and applications in biomedical sciences. Biophys Rev 8:409–427",
         "url": "https://doi.org/10.1007/s12551-016-0218-6"
+      },
+      {
+        "title": "Michen B, Geers C, Vanhecke D, et al. (2015). Avoiding drying-artifacts in transmission electron microscopy: characterizing the size and colloidal state of nanoparticles. Sci Rep 5:9793",
+        "url": "https://doi.org/10.1038/srep09793"
       }
     ],
     "status": "published",
@@ -824,7 +834,8 @@
         "url": "https://doi.org/10.1787/f0539ec5-en"
       }
     ],
-    "status": "published"
+    "status": "published",
+    "mergedInto": "ag-library-nano-bac-chu-ky-nhiet-va-luu-tam"
   },
   {
     "id": "shipping-temperature-nano-silver-samples",
@@ -845,7 +856,8 @@
         "url": "https://doi.org/10.1787/f0539ec5-en"
       }
     ],
-    "status": "published"
+    "status": "published",
+    "mergedInto": "ag-library-nano-bac-chu-ky-nhiet-va-luu-tam"
   },
   {
     "id": "so-bao-gia-nano-bac-theo-ham-luong",
@@ -3764,7 +3776,8 @@
         "url": "https://doi.org/10.1787/f0539ec5-en"
       }
     ],
-    "status": "published"
+    "status": "published",
+    "mergedInto": "ag-size"
   },
   {
     "id": "dry-versus-liquid-silver-nanoparticle-samples",
@@ -3791,7 +3804,8 @@
         "url": "https://doi.org/10.1787/f0539ec5-en"
       }
     ],
-    "status": "published"
+    "status": "published",
+    "mergedInto": "ag-size"
   },
   {
     "id": "nano-bac-pho-va-den-nen",
@@ -4527,7 +4541,7 @@
       "Giữ mẫu trong bao bì nhận, ghi mã lô, thời điểm mở và chụp ảnh theo điều kiện có thể lặp lại. Đối chiếu lịch sử vận chuyển với bên gửi, đồng thời hỏi có mẫu lưu cùng lô để so hay không.",
       "Nếu nghi mất đồng nhất, trao đổi trước khi chuẩn bị lại hoặc lấy một phần mẫu cho phép đo. Một phép lấy mẫu không đại diện có thể che kết quả đang điều tra."
     ],
-    "relatedId": "nhiet-do-van-chuyen-mau-nano-bac",
+    "relatedId": "nano-bac-chu-ky-nhiet-va-luu-tam",
     "translationKey": "ag-library-nano-bac-xu-ly-sai-khac-sau-van-chuyen",
     "series": "ag",
     "category": "research",
@@ -4554,7 +4568,7 @@
       "Record the lot, opening time and packaging condition. Take comparable photographs and ask whether a retained sample from the same lot is available.",
       "Agree on what to do before remixing or sampling. An unrepresentative aliquot can obscure part of the condition you are trying to investigate."
     ],
-    "relatedId": "shipping-temperature-nano-silver-samples",
+    "relatedId": "temperature-cycles-and-silver-dispersion-handling",
     "translationKey": "ag-library-nano-bac-xu-ly-sai-khac-sau-van-chuyen",
     "series": "ag",
     "category": "research",
@@ -4628,56 +4642,86 @@
   {
     "id": "nano-bac-chu-ky-nhiet-va-luu-tam",
     "lang": "vi",
-    "title": "Theo dõi nano bạc qua chu kỳ nhiệt khi lưu tạm",
-    "summary": "Lịch sử dao động nhiệt có thể khác nhiều với một phép lưu ở nhiệt độ cố định.",
-    "description": "Lịch sử dao động nhiệt có thể khác nhiều với một phép lưu ở nhiệt độ cố định.",
+    "title": "Nhiệt độ vận chuyển và lưu tạm nano bạc: thử chu kỳ nhiệt, ánh sáng và đông đá thế nào?",
+    "summary": "Nano bạc dạng keo có thể thay đổi theo nhiệt độ, ánh sáng và thời gian lưu, nên lịch sử vận chuyển và lưu tạm là một phần của kết quả thử. Bài tóm tắt nghiên cứu về điều kiện bảo quản nano bạc, điều kiện bảo quản công bố của Nano Silver 15.000 ppm, cách thiết kế phép thử chu kỳ nhiệt so với mẫu đối chứng, cách ghi điều kiện vận chuyển và giới hạn của kết luận.",
+    "description": "Nhiệt độ vận chuyển, lưu tạm nano bạc: ảnh hưởng của nhiệt, ánh sáng, đông đá và cách thử chu kỳ nhiệt so với mẫu đối chứng.",
     "body": [
-      "Nếu tuyến vận chuyển hoặc kho khách có dao động nhiệt, mô tả điều kiện dự kiến rồi so với mẫu đối chứng lưu ổn định. Theo dõi ngoại quan, khả năng phân tán và chỉ tiêu liên quan theo các mốc định trước.",
-      "Khi quan sát thay đổi, lưu diễn biến và ghi liệu sau khi trở về điều kiện tham chiếu mẫu có hồi phục hay không. Chỉ áp dụng kết luận cho chế độ đã thử."
+      "Nhiệt độ vận chuyển và lưu tạm có thể làm thay đổi nano bạc dạng keo, nên với mẫu đi qua tuyến vận chuyển nóng, kho không điều hòa hay có nguy cơ đông đá, cần ghi lại lịch sử nhiệt độ và thử lại một vài chỉ tiêu trước khi dùng mẫu cho so sánh. Cách làm thực tế là mô tả chế độ nhiệt dự kiến, cho một phần mẫu đi qua chế độ đó, đặt cạnh mẫu đối chứng lưu ổn định, theo dõi ngoại quan, phổ UV-Vis, kích thước DLS và thế zeta theo các mốc định trước, rồi kiểm tra mẫu có trở lại như ban đầu khi về điều kiện tham chiếu hay không. Kết luận chỉ áp dụng cho chế độ nhiệt đã thử.",
+      "## Nhiệt độ, ánh sáng và thời gian lưu ảnh hưởng thế nào đến nano bạc",
+      "Izak-Nau và cộng sự (RSC Advances, 2015) lưu sáu loại hạt nano bạc kích thước 5–10 nm với các chất bao khác nhau trong ba điều kiện: nhiệt độ phòng có ánh sáng ban ngày, nhiệt độ phòng trong tối, và 4 °C trong tối, rồi đo lại sau 1, 3 và 6 tháng. Nhóm tác giả kết luận nhiệt độ cao hơn và ánh sáng ban ngày là hai yếu tố làm mẫu biến đổi mạnh nhất. Ở điều kiện nhiệt độ phòng có ánh sáng, hạt mang điện âm và dương đều kết tụ; sau 6 tháng, hơn 90 % hạt bọc citrat và hơn 80 % hạt bọc SDS đã hòa tan, và mẫu bọc citrat không còn xác định được đỉnh hấp thụ UV-Vis. Hạt trung tính về điện tích bền nhất. Thế zeta là chỉ thị nhạy nhất cho thay đổi theo thời gian lưu.",
+      "Đây là thí nghiệm trên các hạt cụ thể trong phòng thí nghiệm, không phải dữ liệu của một nguyên liệu thương mại nào. Bài học chung là trạng thái nano bạc phụ thuộc vào lớp bao bề mặt và lịch sử bảo quản, nên hai chai cùng lô nhưng đi qua điều kiện khác nhau có thể cho kết quả khác nhau. Quan hệ giữa hạt nano và bạc ion hòa tan được giải thích trong bài \"Nano bạc và ion bạc Ag⁺ khác nhau thế nào? Cách phân biệt và đo\".",
+      "## Điều kiện bảo quản công bố của Nano Silver 15.000 ppm",
+      "Với Nano Silver 15.000 ppm của HIGEN, hướng dẫn công khai là đậy kín, để nơi khô mát, tránh ánh nắng trực tiếp, không để đông đá; hạn dùng 24 tháng kể từ ngày sản xuất; chỉ pha loãng bằng nước khử ion hoặc nước cất. Các chỉ tiêu công khai theo TCCS 01:2026/HIGEN gồm hàm lượng bạc 14.500–16.500 ppm, λmax 395–420 nm, kích thước hạt ≤ 100 nm (DLS) và thế zeta ghi nhận theo lô. Đây là căn cứ để thiết kế phép thử: chế độ nào nằm ngoài điều kiện bảo quản công bố, như đông đá hay phơi nắng, thì cần được đánh giá riêng trước khi dùng mẫu. Hỏi HIGEN về điều kiện vận chuyển phù hợp cho từng đơn hàng.",
+      "## Thiết kế phép thử chu kỳ nhiệt khi lưu tạm",
+      "Bắt đầu bằng việc mô tả chế độ nhiệt thực tế: nhiệt độ cao nhất và thấp nhất dự kiến, thời gian ở mỗi mức, số chu kỳ và có tiếp xúc ánh sáng hay không. Chia mẫu từ cùng một chai gốc vào các chai cùng loại, một phần đi qua chế độ nhiệt, một phần làm đối chứng ở điều kiện bảo quản công bố. Giữ cùng thể tích khoảng trống trong chai và cùng cách đóng nắp để khác biệt chỉ đến từ nhiệt độ.",
+      "Chọn chỉ tiêu theo mục đích: ngoại quan và cặn đáy chai; phổ UV-Vis, xem vị trí, chiều cao và độ rộng đỉnh như trong bài \"Màu và phổ UV-Vis nói gì về nano bạc? Cách đọc đỉnh hấp thụ\"; kích thước DLS và PDI; thế zeta cùng pH và độ dẫn; và nếu cần, bạc tổng hoặc phần bạc hòa tan. Đặt mốc đo trước khi bắt đầu, ví dụ lúc chia mẫu, sau mỗi vài chu kỳ và sau khi kết thúc. Đo mẫu thử và mẫu đối chứng trong cùng ngày, cùng độ pha loãng và cùng thiết bị, để trôi tín hiệu thiết bị không bị đọc thành thay đổi của mẫu.",
+      "Sau khi kết thúc chế độ nhiệt, để mẫu trở về điều kiện tham chiếu, lắc nhẹ theo cách đã thống nhất rồi đo lại. Ghi rõ thay đổi nào mất đi và thay đổi nào còn lại. Kết tụ không hồi phục, cặn không phân tán lại hay đỉnh UV-Vis dịch và tù đi là dấu hiệu cần cân nhắc trước khi dùng mẫu.",
+      "## Ghi điều kiện vận chuyển và xử lý bất thường khi nhận mẫu",
+      "Với mẫu phân tán, thời gian vận chuyển, tình trạng kiện lúc đến và lịch sử nhiệt độ giúp giải thích khác biệt giữa kết quả nhận hàng và mẫu lưu. Nếu điều kiện vận chuyển quan trọng với nghiên cứu, thống nhất trước với bên cung cấp cách đóng gói, có dùng thiết bị ghi nhiệt độ hay không và bằng chứng nào cần đi kèm. Khi nhận, ghi ngày giờ, nhiệt độ cảm nhận hoặc dữ liệu ghi nhiệt nếu có, tình trạng niêm phong và mã lô.",
+      "Khi có rò rỉ, mất niêm phong, chai đã đông đá hoặc lịch sử nhiệt độ khác kế hoạch, cách ly chai đó, chụp ảnh và ghi lại trước khi mở, rồi đối chiếu mã lô trước khi dùng cho nghiên cứu so sánh. Cách nhận mẫu và giữ truy xuất có trong bài \"Nhận mẫu nano bạc và truy xuất theo lô\".",
+      "## Đọc kết quả và giới hạn của kết luận",
+      "Hướng dẫn ICH Q1A(R2) về thử độ ổn định cho dược chất và thành phẩm, dù viết cho ngành dược, có hai ý hữu ích. Thứ nhất, dữ liệu ở điều kiện gia tốc có thể dùng để đánh giá ảnh hưởng của các đợt lệch ngắn hạn khỏi điều kiện bảo quản ghi trên nhãn, như có thể xảy ra khi vận chuyển. Thứ hai, điều kiện dài hạn và gia tốc là hai thiết kế khác nhau: điều kiện gia tốc chuẩn trong hướng dẫn là 40 °C ± 2 °C/75 % RH ± 5 % RH trong 6 tháng, còn hạn dùng dựa trên nghiên cứu ở điều kiện bảo quản khuyến nghị. Vì vậy một phép thử chu kỳ nhiệt cho biết mẫu chịu được chế độ đã thử hay không, nhưng không đủ để gán hạn dùng mới cho lô.",
+      "Ghi chế độ nhiệt, chỉ tiêu, mốc đo và kết quả của cả mẫu thử lẫn đối chứng trong cùng một bảng. Kết quả thử trên nguyên liệu không nói lên hiệu quả hay độ bền của thành phẩm; khi nano bạc được dùng trong thành phẩm nông nghiệp, thủy sản, thú y hay mỹ phẩm, thành phẩm phải được đăng ký hoặc công bố theo quy định chuyên ngành và có dữ liệu độ ổn định riêng."
     ],
-    "relatedId": "nhiet-do-van-chuyen-mau-nano-bac",
+    "relatedId": "nhan-mau-nano-bac-va-truy-xuat-lo",
     "translationKey": "ag-library-nano-bac-chu-ky-nhiet-va-luu-tam",
     "series": "ag",
     "category": "research",
     "date": "2026-12-08",
     "sources": [
       {
-        "title": "ICH Q1A(R2) — tham khảo về thiết kế nghiên cứu độ ổn định / stability study design reference",
-        "url": "https://www.fda.gov/regulatory-information/search-fda-guidance-documents/q1ar2-stability-testing-new-drug-substances-and-products"
+        "title": "Izak-Nau E, Huk A, Reidy B, et al. (2015). Impact of storage conditions and storage time on silver nanoparticles' physicochemical properties and implications for their biological effects. RSC Advances 5:84172–84185",
+        "url": "https://doi.org/10.1039/C5RA10187E"
       },
       {
-        "title": "OECD GD 318 — độ hòa tan và độ ổn định phân tán / dissolution and dispersion stability",
-        "url": "https://doi.org/10.1787/f0539ec5-en"
+        "title": "ICH Q1A(R2) — Stability testing of new drug substances and products (FDA guidance)",
+        "url": "https://www.fda.gov/media/71707/download"
       }
     ],
-    "status": "published"
+    "status": "published",
+    "updated": "2026-12-09"
   },
   {
     "id": "temperature-cycles-and-silver-dispersion-handling",
     "lang": "en",
-    "title": "Evaluating nano silver after temperature cycling",
-    "summary": "Temperature cycling and constant-temperature storage represent different sample histories.",
-    "description": "Temperature cycling and constant-temperature storage represent different sample histories.",
+    "title": "Nano silver shipping and storage temperature: how to test temperature cycling, light and freezing",
+    "summary": "Colloidal nano silver can change with temperature, light and storage time, so its shipping and interim storage history is part of any test result. This article summarises research on nano silver storage conditions, the published storage conditions of Nano Silver 15,000 ppm, how to design a temperature-cycling test against a stable control, how to record shipping conditions and the limits of the conclusion.",
+    "description": "Nano silver shipping and storage temperature: effects of heat, light and freezing, and how to test temperature cycling against a control.",
     "body": [
-      "Describe the expected excursion, compare it against a stable reference and record the selected endpoints at agreed times. Appearance and dispersibility are possible monitoring endpoints when relevant.",
-      "Check whether the observed change persists after return to reference conditions. Interpret the result only for the cycle evaluated."
+      "Shipping and interim storage temperature can change colloidal nano silver, so when a sample passes through a hot route, an unconditioned warehouse or a risk of freezing, record its temperature history and recheck a few properties before using it for comparisons. In practice, describe the expected temperature profile, expose part of the sample to it next to a control stored under stable conditions, follow appearance, UV-Vis spectrum, DLS size and zeta potential at agreed time points, and check whether the sample returns to its initial state once back at reference conditions. Conclusions apply only to the profile tested.",
+      "## How temperature, light and storage time affect nano silver",
+      "Izak-Nau and co-workers (RSC Advances, 2015) stored six types of 5–10 nm silver nanoparticles with different capping agents under three conditions: room temperature with daylight, room temperature in the dark, and 4 °C in the dark, and remeasured them after 1, 3 and 6 months. The authors concluded that higher temperature and daylight were the most influential ageing factors. At room temperature with daylight, both negatively and positively charged particles agglomerated; after 6 months more than 90 % of the citrate-coated particles and more than 80 % of the SDS-coated particles had dissolved, and no UV-Vis absorption maximum could be determined for the citrate sample. Charge-neutral particles were the most stable. Zeta potential was the most sensitive indicator of change with storage time.",
+      "This was a laboratory study on specific particles, not data for any commercial raw material. The general lesson is that the state of nano silver depends on its surface coating and storage history, so two bottles from the same lot that travelled under different conditions can give different results. The relationship between nanoparticles and dissolved silver ions is explained in \"Silver nanoparticles vs silver ions: how they differ and how to measure them\".",
+      "## Published storage conditions for Nano Silver 15,000 ppm",
+      "For HIGEN Nano Silver 15,000 ppm, the published guidance is to keep the container tightly closed in a cool, dry place away from direct sunlight and not to freeze it; shelf life is 24 months from the manufacturing date, and the product should be diluted only with deionized or distilled water. The published requirements under TCCS 01:2026/HIGEN include silver content 14,500–16,500 ppm, λmax 395–420 nm, particle size ≤ 100 nm (DLS) and zeta potential reported per lot. These are the basis for test design: any profile outside the published storage conditions, such as freezing or sun exposure, should be evaluated separately before the sample is used. Ask HIGEN about suitable shipping conditions for each order.",
+      "## Designing a temperature-cycling test for interim storage",
+      "Start by describing the real profile: the highest and lowest expected temperatures, the time at each, the number of cycles and whether light exposure is involved. Aliquot from one parent bottle into identical containers; expose some to the profile and keep others as controls under the published storage conditions. Keep the same headspace and closure so that temperature is the only difference.",
+      "Choose endpoints to suit the purpose: appearance and sediment; the UV-Vis spectrum, looking at peak position, height and width as described in \"Nano silver UV-Vis spectrum: what colour and the absorption peak tell you\"; DLS size and PDI; zeta potential with pH and conductivity; and, where needed, total or dissolved silver. Fix the time points before starting, for example at aliquoting, after every few cycles and at the end. Measure test and control samples on the same day, at the same dilution and on the same instrument, so that instrument drift is not read as a change in the sample.",
+      "At the end of the profile, let the samples return to reference conditions, mix them gently in the agreed way and measure again. Record which changes disappear and which persist. Irreversible agglomeration, sediment that will not redisperse, or a UV-Vis peak that shifts and broadens are signals to weigh before using the sample.",
+      "## Recording shipping conditions and handling anomalies on receipt",
+      "For dispersions, transit time, package condition on arrival and temperature history help explain differences between results on receipt and retained samples. If transport conditions matter to the study, agree in advance with the supplier on packaging, whether a temperature logger is used and what evidence accompanies the shipment. On receipt, record the date and time, the logger data if available, seal condition and lot number.",
+      "If you find a leak, a broken seal, a bottle that has frozen or a temperature history that departs from the plan, quarantine that bottle, photograph and document it before opening, and check the lot before using it for comparative work. Receiving and traceability are covered in \"Receiving nano silver and keeping lot traceability\".",
+      "## Reading the results and the limits of the conclusion",
+      "The ICH Q1A(R2) guideline on stability testing of drug substances and products, although written for pharmaceuticals, offers two useful points. First, data from accelerated conditions can be used to evaluate the effect of short-term excursions outside the label storage conditions, such as might occur during shipping. Second, long-term and accelerated studies are different designs: the standard accelerated condition in the guideline is 40 °C ± 2 °C/75 % RH ± 5 % RH for 6 months, while shelf life rests on studies at the recommended storage condition. A temperature-cycling test therefore tells you whether the sample tolerated the profile tested, but it is not enough to assign a new shelf life to a lot.",
+      "Record the profile, endpoints, time points and results for both test and control samples in one table. Results on the raw material say nothing about the performance or stability of a finished product; when nano silver is used in finished products for agriculture, aquaculture, veterinary use or cosmetics, the finished product must be registered or notified under the relevant sector rules and needs its own stability data."
     ],
-    "relatedId": "shipping-temperature-nano-silver-samples",
+    "relatedId": "receiving-and-tracing-nano-silver-lots",
     "translationKey": "ag-library-nano-bac-chu-ky-nhiet-va-luu-tam",
     "series": "ag",
     "category": "research",
     "date": "2026-12-08",
     "sources": [
       {
-        "title": "ICH Q1A(R2) — tham khảo về thiết kế nghiên cứu độ ổn định / stability study design reference",
-        "url": "https://www.fda.gov/regulatory-information/search-fda-guidance-documents/q1ar2-stability-testing-new-drug-substances-and-products"
+        "title": "Izak-Nau E, Huk A, Reidy B, et al. (2015). Impact of storage conditions and storage time on silver nanoparticles' physicochemical properties and implications for their biological effects. RSC Advances 5:84172–84185",
+        "url": "https://doi.org/10.1039/C5RA10187E"
       },
       {
-        "title": "OECD GD 318 — độ hòa tan và độ ổn định phân tán / dissolution and dispersion stability",
-        "url": "https://doi.org/10.1787/f0539ec5-en"
+        "title": "ICH Q1A(R2) — Stability testing of new drug substances and products (FDA guidance)",
+        "url": "https://www.fda.gov/media/71707/download"
       }
     ],
-    "status": "published"
+    "status": "published",
+    "updated": "2026-12-09"
   },
   {
     "id": "nano-bac-doi-thung-chua-den-quy-mo-pilot",
@@ -4905,7 +4949,7 @@
       "Một điều kiện mạnh có thể làm thay đổi cơ chế khác so với lưu thông thường. Khi lập kế hoạch, chọn mốc kiểm song song ở điều kiện dùng thực và ghi chỉ tiêu theo dõi ngay từ đầu. Nếu dùng mô hình dự báo, kiểm chứng giả định bằng dữ liệu phù hợp.",
       "Đừng gắn một số năm sử dụng cho lô chỉ từ một mẫu thử nóng. Yêu cầu dữ liệu gắn với nền, bao bì và điều kiện đã xác định."
     ],
-    "relatedId": "nhiet-do-van-chuyen-mau-nano-bac",
+    "relatedId": "nano-bac-chu-ky-nhiet-va-luu-tam",
     "translationKey": "ag-library-nano-bac-nen-bien-doi-gia-toc-va-thuc",
     "series": "ag",
     "category": "research",
@@ -4932,7 +4976,7 @@
       "A severe exposure can introduce a different mechanism from ordinary storage. Pair the screen with relevant real-time observations and define the endpoints first. Validate the assumptions behind any predictive model.",
       "Do not assign years of shelf life from one heated sample. Ask for conditions, packaging and supporting data before drawing a storage conclusion."
     ],
-    "relatedId": "shipping-temperature-nano-silver-samples",
+    "relatedId": "temperature-cycles-and-silver-dispersion-handling",
     "translationKey": "ag-library-nano-bac-nen-bien-doi-gia-toc-va-thuc",
     "series": "ag",
     "category": "research",
@@ -5008,12 +5052,26 @@
   {
     "id": "nano-bac-change-control-nha-cung-cap",
     "lang": "vi",
-    "title": "Kiểm soát thay đổi khi đặt lại nguyên liệu nano bạc",
-    "summary": "Cùng tên cấp hàm lượng, một thay đổi liên quan đến quy cách hoặc phương pháp báo cáo vẫn có thể tác động tới quyết định dùng.",
-    "description": "Cùng tên cấp hàm lượng, một thay đổi liên quan đến quy cách hoặc phương pháp báo cáo vẫn có thể tác động tới quyết định dùng.",
+    "title": "Kiểm soát thay đổi nhà cung cấp khi đặt lại nano bạc: phân loại thay đổi, thử lại và cập nhật hồ sơ",
+    "summary": "Khi đặt lại nguyên liệu nano bạc, một thay đổi về nguồn nguyên liệu, quy trình, bao bì hay phương pháp kiểm nghiệm có thể làm dữ liệu duyệt mẫu cũ không còn đủ. Bài giải thích kiểm soát thay đổi theo khung ICH Q7 và ICH Q10, những thay đổi nên được báo, cách phân loại tác động, khi nào cần thử lại và cách lưu hồ sơ theo mã lô.",
+    "description": "Kiểm soát thay đổi nhà cung cấp nano bạc: thay đổi nào cần báo, phân loại tác động, khi nào thử lại và lưu hồ sơ theo lô.",
     "body": [
-      "Lập danh sách các đặc tính từng dùng để duyệt mẫu. Khi nhận thông báo thay đổi, đối chiếu đúng đặc tính nào bị ảnh hưởng và xác định có cần thử lại, lấy mẫu bổ sung hay chỉ cập nhật hồ sơ. Người duyệt liên quan có thể khác giữa dữ liệu kỹ thuật và điều khoản đặt hàng.",
-      "Lưu mô tả thay đổi cùng mốc nhận và mã lô. Cách ghi này làm rõ kết quả nào vẫn áp dụng được."
+      "Kiểm soát thay đổi nhà cung cấp là quy trình để doanh nghiệp biết, đánh giá và ghi nhận mọi thay đổi có thể ảnh hưởng tới nguyên liệu đã được duyệt, trước khi dùng lô mới. Với nano bạc, cùng tên cấp hàm lượng như 15.000 ppm vẫn có thể đi kèm thay đổi về nguồn nguyên liệu đầu vào, chất ổn định, quy trình, bao bì hay phòng kiểm nghiệm. Cách làm thực tế là lập danh sách đặc tính đã dùng để duyệt mẫu, thống nhất với nhà cung cấp loại thay đổi nào phải báo trước, rồi với mỗi thông báo quyết định cần thử lại, lấy mẫu bổ sung hay chỉ cập nhật hồ sơ.",
+      "## Kiểm soát thay đổi là gì và vì sao cần khi đặt lại",
+      "Khái niệm này đến từ thực hành sản xuất tốt. Hướng dẫn ICH Q7 về GMP cho dược chất (bản FDA phát hành năm 2016) yêu cầu một hệ thống kiểm soát thay đổi chính thức để đánh giá mọi thay đổi có thể ảnh hưởng tới sản xuất và kiểm soát sản phẩm (mục 13.10), và nêu rõ việc đổi nguồn cung nguyên liệu trọng yếu phải được xử lý theo kiểm soát thay đổi (mục 7.14). ICH Q10 về hệ thống chất lượng dược phẩm bổ sung rằng nên dùng quản lý rủi ro chất lượng để đánh giá thay đổi đề xuất, để nhóm chuyên môn liên quan cùng xem xét, và đánh giá lại sau khi thay đổi đã áp dụng (mục 3.2.3). ICH Q10 cũng nhấn mạnh doanh nghiệp vẫn chịu trách nhiệm cuối cùng về nguyên liệu mua vào, kể cả việc theo dõi nguyên liệu đến từ nguồn đã duyệt (mục 2.7).",
+      "Nguyên liệu nano bạc dùng cho sơn, dệt, lớp phủ hay nông nghiệp không bắt buộc theo ICH Q7, nhưng khung này hữu ích vì nó trả lời đúng câu hỏi của người mua: dữ liệu đánh giá mẫu ban đầu còn đại diện cho lô đang đặt hay không. Kích thước hạt, lớp bao bề mặt và tỷ lệ bạc ion có thể thay đổi theo quy trình, nên một thay đổi tưởng nhỏ vẫn có thể ảnh hưởng tới độ bền phân tán trong nền công thức.",
+      "## Những thay đổi nào nên được nhà cung cấp báo trước",
+      "ICH Q7 liệt kê các nhóm thay đổi cần quy trình viết để nhận diện, ghi chép, xem xét và phê duyệt: nguyên liệu đầu vào, tiêu chuẩn chất lượng, phương pháp phân tích, cơ sở sản xuất, hệ thống hỗ trợ, thiết bị, quy trình, nhãn và bao bì (mục 13.11). Áp vào nano bạc, danh sách nên hỏi gồm: nguồn muối bạc hay chất khử, chất ổn định hoặc lớp bao bề mặt, quy trình hoặc quy mô mẻ, địa điểm sản xuất, vật liệu chai và nắp, phương pháp hay phòng thử nghiệm dùng cho CoA, khoảng yêu cầu trong tiêu chuẩn cơ sở và hạn dùng.",
+      "Một số thay đổi chỉ nằm trên giấy tờ, như đổi mẫu nhãn hay mẫu CoA, nhưng vẫn cần ghi vào hồ sơ để người đọc kết quả sau này không nhầm. Thay đổi phương pháp đo cũng quan trọng: kết quả kích thước DLS từ máy, góc đo hay độ pha loãng khác nhau có thể lệch mà nguyên liệu không đổi. Cách so hai báo cáo có trong bài \"Kích thước hạt nano bạc: đọc DLS và TEM thế nào, vì sao hai con số khác nhau?\".",
+      "## Phân loại thay đổi và đánh giá tác động",
+      "ICH Q7 cho phép phân loại thay đổi, ví dụ nhỏ hoặc lớn, tùy bản chất và mức độ ảnh hưởng tới chất lượng, để quyết định mức thử nghiệm, thẩm định và hồ sơ cần thiết (mục 13.13). Doanh nghiệp mua nguyên liệu có thể dùng cùng cách: đối chiếu thay đổi với từng đặc tính đã dùng khi duyệt mẫu. Với Nano Silver 15.000 ppm, các chỉ tiêu công khai theo TCCS 01:2026/HIGEN gồm hàm lượng bạc 14.500–16.500 ppm (ICP-OES/AAS), đỉnh hấp thụ λmax 395–420 nm (UV-Vis), kích thước hạt ≤ 100 nm (DLS, ISO 22412), thế zeta ghi nhận theo lô, pH 6,0–9,0 và khối lượng riêng 1,05–1,15 g/mL. Thay đổi bao bì có thể liên quan tới bảo quản và hạn dùng; thay đổi chất ổn định có thể liên quan tới zeta, kích thước và tương thích trong nền của bạn.",
+      "Ghi lại cả lý do phân loại. Một thay đổi được coi là nhỏ vì không chạm tới đặc tính nào trong danh sách duyệt mẫu là quyết định rõ ràng, dễ xem lại; còn một thay đổi được bỏ qua mà không có lý do thì khó bảo vệ khi lô sau có vấn đề. Người duyệt dữ liệu kỹ thuật và người duyệt điều khoản đặt hàng có thể khác nhau, nên thống nhất trước ai ký cho loại thay đổi nào.",
+      "## Khi nào cần thử lại và theo dõi lô đầu sau thay đổi",
+      "ICH Q7 yêu cầu đánh giá các lô đầu tiên sản xuất hoặc kiểm nghiệm sau thay đổi (mục 13.15), và xem xét liệu thay đổi trọng yếu có ảnh hưởng tới hạn dùng hay không; nếu cần, đưa mẫu vào chương trình theo dõi độ ổn định (mục 13.16). Với người mua nano bạc, điều này thường là: thử lô đầu sau thay đổi trong đúng nền công thức đã dùng khi duyệt mẫu, đặt cạnh mẫu lưu của lô đã duyệt nếu còn, và so với tiêu chí đạt đã thống nhất trước. Cách đặt tiêu chí có trong bài \"Tiêu chí đạt khi thử nguyên liệu nano: đặt trước chỉ tiêu, ngưỡng, quy tắc quyết định và kế hoạch xác nhận\".",
+      "Khi so lô mới với lô cũ, tách độ lặp lại của phép đo khỏi khác biệt thật giữa các lô, như hướng dẫn trong bài \"Đối chiếu mẫu thử với lô giao hàng: tách độ lặp lại phép đo khỏi khác biệt giữa các lô nguyên liệu nano\". Nếu thay đổi chạm tới bao bì hay chất ổn định, nên theo dõi thêm một vài mốc thời gian trong điều kiện bảo quản thực tế thay vì chỉ đo lúc nhận hàng.",
+      "## Thỏa thuận với nhà cung cấp và hồ sơ theo mã lô",
+      "ICH Q7 yêu cầu thông báo cho khách hàng hiện tại về những thay đổi so với quy trình đã thiết lập có thể ảnh hưởng tới chất lượng (mục 13.17). Khi đặt nguyên liệu định kỳ, hãy đưa vào thỏa thuận chất lượng hoặc đơn hàng: loại thay đổi phải báo, thời gian báo trước, tài liệu đi kèm và việc có cung cấp mẫu lô sau thay đổi để thử hay không. Hỏi HIGEN cách áp dụng cho từng mã lô; hồ sơ kỹ thuật được gửi riêng theo yêu cầu.",
+      "Lưu mỗi thông báo thay đổi cùng ngày nhận, ngày hiệu lực, mã lô đầu tiên chịu ảnh hưởng, kết luận phân loại và kết quả thử lại nếu có. Cách ghi này cho biết rõ kết quả cũ nào vẫn áp dụng được. Kiểm soát thay đổi nguyên liệu không thay cho trách nhiệm của nhà sản xuất thành phẩm: khi nano bạc được dùng trong thành phẩm nông nghiệp, thủy sản, thú y hay mỹ phẩm, thành phẩm phải được đăng ký hoặc công bố theo quy định chuyên ngành, và hồ sơ đó có thể cần cập nhật khi nguyên liệu thay đổi."
     ],
     "relatedId": "doi-chieu-mau-thu-va-lo-dat-hang",
     "translationKey": "ag-library-nano-bac-change-control-nha-cung-cap",
@@ -5022,25 +5080,40 @@
     "date": "2026-12-08",
     "sources": [
       {
-        "title": "ICH Q2(R2) — thẩm định phương pháp phân tích / validation of analytical procedures",
-        "url": "https://ich.org/guidelines/q2/"
+        "title": "ICH Q7 — Good Manufacturing Practice Guidance for Active Pharmaceutical Ingredients (FDA, 2016), sections 7 and 13",
+        "url": "https://www.fda.gov/media/71518/download"
       },
       {
-        "title": "NIST RM 8017 — hồ sơ vật liệu tham chiếu nano bạc / silver nanoparticle reference material",
-        "url": "https://tsapps.nist.gov/srmext/certificates/8017.pdf"
+        "title": "ICH Q10 — Pharmaceutical Quality System (FDA, 2009), sections 2.7 and 3.2.3",
+        "url": "https://www.fda.gov/media/71553/download"
       }
     ],
-    "status": "published"
+    "status": "published",
+    "updated": "2026-12-09"
   },
   {
     "id": "supplier-change-control-for-silver-dispersions",
     "lang": "en",
-    "title": "Supplier change control for repeat nano silver orders",
-    "summary": "The same nominal grade can still be affected by changes in packaging or analytical reporting.",
-    "description": "The same nominal grade can still be affected by changes in packaging or analytical reporting.",
+    "title": "Supplier change control for repeat nano silver orders: classifying changes, retesting and updating records",
+    "summary": "When you reorder nano silver, a change in raw material source, process, packaging or test method can leave your original sample approval incomplete. This article explains change control using the ICH Q7 and ICH Q10 framework, which changes suppliers should notify, how to classify their impact, when to retest and how to keep lot-linked records.",
+    "description": "Supplier change control for nano silver: which changes to notify, how to classify impact, when to retest and how to keep lot records.",
     "body": [
-      "List the characteristics used for initial qualification. When a change is announced, identify which acceptance decisions it affects and whether a retest, new sample or record update is justified.",
-      "Keep the change description with its effective date and lot details so the applicability of previous evidence remains clear."
+      "Supplier change control is the process that lets a buyer learn about, assess and record any change that could affect an approved raw material before a new lot is used. For nano silver, the same nominal grade, such as 15,000 ppm, can still come with changes in input materials, stabiliser, process, packaging or the testing laboratory. In practice you list the characteristics used to approve the sample, agree with the supplier which changes must be notified in advance, and for each notification decide whether a retest, an extra sample or only a record update is needed.",
+      "## What change control is and why it matters for repeat orders",
+      "The concept comes from good manufacturing practice. ICH Q7 on GMP for active pharmaceutical ingredients (FDA edition, 2016) calls for a formal change control system to evaluate all changes that may affect production and control (section 13.10), and states that changing the source of supply of critical raw materials should be handled under change control (section 7.14). ICH Q10 on pharmaceutical quality systems adds that quality risk management should be used to evaluate proposed changes, that expert teams from the relevant functions should review them, and that the change should be evaluated after implementation (section 3.2.3). ICH Q10 also stresses that the company remains ultimately responsible for purchased materials, including monitoring that incoming materials come from approved sources (section 2.7).",
+      "Nano silver used in coatings, textiles, paints or agriculture is not required to follow ICH Q7, but the framework is useful because it answers the buyer's real question: does the evidence from the original evaluation still represent the lot being ordered? Particle size, surface coating and the ionic silver fraction can depend on the process, so a change that looks minor can still affect dispersion stability in your formulation.",
+      "## Which changes a supplier should notify",
+      "ICH Q7 lists the areas that written procedures should cover for identifying, documenting, reviewing and approving changes: raw materials, specifications, analytical methods, facilities, support systems, equipment, processing steps, labelling and packaging materials (section 13.11). For nano silver, ask about: the source of the silver salt or reducing agent, the stabiliser or surface coating, process or batch scale, manufacturing site, bottle and closure material, the method or laboratory used for the CoA, the requirement ranges in the manufacturer's standard and the shelf life.",
+      "Some changes are purely documentary, such as a new label or CoA template, but they still belong in the record so that later readers do not misinterpret results. Method changes matter as well: DLS results from a different instrument, angle or dilution can shift while the material stays the same. How to compare two reports is covered in \"Nano silver particle size: how to read DLS and TEM, and why the two numbers differ\".",
+      "## Classifying a change and assessing its impact",
+      "ICH Q7 allows changes to be classified, for example as minor or major, depending on their nature and extent and their possible effect on quality, to decide the level of testing, validation and documentation needed (section 13.13). A buyer can use the same approach by mapping each change against the characteristics used for approval. For Nano Silver 15,000 ppm, the published requirements under TCCS 01:2026/HIGEN are silver content 14,500–16,500 ppm (ICP-OES/AAS), absorption peak λmax 395–420 nm (UV-Vis), particle size ≤ 100 nm (DLS, ISO 22412), zeta potential reported per lot, pH 6.0–9.0 and density 1.05–1.15 g/mL. A packaging change may bear on storage and shelf life; a stabiliser change may bear on zeta potential, size and compatibility in your matrix.",
+      "Record the reason for each classification. A change judged minor because it touches none of the approval characteristics is a clear decision that can be reviewed later; a change ignored without a reason is hard to defend if a later lot causes problems. The person who approves technical data and the person who approves commercial terms may differ, so agree in advance who signs off which type of change.",
+      "## When to retest and how to follow the first lots after a change",
+      "ICH Q7 calls for evaluation of the first batches produced or tested after a change (section 13.15) and for considering whether critical changes affect the expiry or retest date, adding samples to a stability programme where needed (section 13.16). For a nano silver buyer, this usually means testing the first post-change lot in the same matrix used for the original approval, next to a retained sample of the approved lot if one exists, against acceptance criteria agreed in advance. Setting those criteria is covered in \"Acceptance criteria for nanomaterial trials: set parameters, limits, decision rules and confirmation plans in advance\".",
+      "When comparing a new lot with an old one, separate measurement repeatability from genuine lot-to-lot differences, as described in \"Comparing an evaluation sample with delivered lots: separating measurement repeatability from lot-to-lot variation\". If the change involves packaging or stabiliser, follow a few time points under your real storage conditions instead of measuring only on receipt.",
+      "## Supplier agreements and lot-linked records",
+      "ICH Q7 states that current customers should be notified of changes from established procedures that may affect quality (section 13.17). For recurring orders, put the following into the quality agreement or purchase terms: which changes must be notified, how much notice is given, which documents accompany the notice, and whether a post-change sample will be supplied for testing. Ask HIGEN how this applies to each lot; technical documents are supplied privately on request.",
+      "File each change notice with its date of receipt, effective date, first affected lot number, classification decision and any retest results. That record shows which earlier results still apply. Raw material change control does not replace the finished-product manufacturer's obligations: when nano silver is used in finished products for agriculture, aquaculture, veterinary use or cosmetics, the finished product must be registered or notified under the relevant sector rules, and that dossier may need updating when a raw material changes."
     ],
     "relatedId": "match-evaluation-samples-to-production-lots",
     "translationKey": "ag-library-nano-bac-change-control-nha-cung-cap",
@@ -5049,15 +5122,16 @@
     "date": "2026-12-08",
     "sources": [
       {
-        "title": "ICH Q2(R2) — thẩm định phương pháp phân tích / validation of analytical procedures",
-        "url": "https://ich.org/guidelines/q2/"
+        "title": "ICH Q7 — Good Manufacturing Practice Guidance for Active Pharmaceutical Ingredients (FDA, 2016), sections 7 and 13",
+        "url": "https://www.fda.gov/media/71518/download"
       },
       {
-        "title": "NIST RM 8017 — hồ sơ vật liệu tham chiếu nano bạc / silver nanoparticle reference material",
-        "url": "https://tsapps.nist.gov/srmext/certificates/8017.pdf"
+        "title": "ICH Q10 — Pharmaceutical Quality System (FDA, 2009), sections 2.7 and 3.2.3",
+        "url": "https://www.fda.gov/media/71553/download"
       }
     ],
-    "status": "published"
+    "status": "published",
+    "updated": "2026-12-09"
   },
   {
     "id": "nano-bac-lo-mau-luu-va-chuoi-ban-giao",

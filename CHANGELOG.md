@@ -1,5 +1,10 @@
 # Changelog
 
+## 2026-12-09 — tối ưu bài kiểm soát thay đổi nhà cung cấp và nhiệt độ vận chuyển nano bạc, gộp hai chủ đề
+
+- Viết lại song ngữ "Kiểm soát thay đổi nhà cung cấp khi đặt lại nano bạc: phân loại thay đổi, thử lại và cập nhật hồ sơ" (trước là "Kiểm soát thay đổi khi đặt lại nguyên liệu nano bạc") và "Nhiệt độ vận chuyển và lưu tạm nano bạc: thử chu kỳ nhiệt, ánh sáng và đông đá thế nào?" (trước là "Theo dõi nano bạc qua chu kỳ nhiệt khi lưu tạm"). Mỗi bản 970–1.270 chữ, 5 mục, nguồn gồm ICH Q7 (mục 7 và 13), ICH Q10 (mục 2.7, 3.2.3), ICH Q1A(R2) và bài báo có DOI (Izak-Nau 2015); thông số và điều kiện bảo quản Nano Silver lấy từ `content/products.json`.
+- Gộp "Theo dõi điều kiện vận chuyển mẫu nano bạc" vào bài nhiệt độ vận chuyển và lưu tạm; gộp "Mẫu nano bạc đã làm khô và mẫu đang phân tán" vào bài kích thước hạt nano bạc (thêm một đoạn về hiện vật khi làm khô mẫu TEM, nguồn Michen 2015). Bài thử gia tốc và bài điều tra mẫu đổi ngoại quan chuyển liên kết liên quan sang bài nhiệt độ vận chuyển.
+
 ## 2026-12-09 — gỡ Nano Berberin khỏi website
 
 - Theo quyết định chủ sở hữu (rủi ro pháp lý vì berberin là thuốc), gỡ Nano Berberin khỏi trang chủ, danh mục sản phẩm, trang sản phẩm song ngữ, sitemap và schema. Danh mục công khai còn Nano Silver 15.000 ppm và HiDots™ Carbon Quantum Dots.
