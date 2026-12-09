@@ -159,8 +159,8 @@ Gộp: trước khi viết, xem cả bảng để tìm chủ đề cùng ý đ�
 | [x] | ag-library-nano-bac-thu-trong-nen-nhieu-mau | Đánh giá nano bạc trong nền đậm màu hoặc đục |
 | [x] | ag-library-nano-bac-vat-lieu-bao-bi-thu-mau | Chọn vật liệu chai để thử mẫu nano bạc |
 | [x] | ag-library-nano-bac-vat-lieu-soi-rd | Thiết kế thử nguyên liệu nano bạc trên vật liệu sợi |
-| [ ] | ag-library-nano-bac-xu-ly-sai-khac-sau-van-chuyen | Điều tra mẫu nano bạc đổi ngoại quan khi nhận |
-| [ ] | ag-library-nano-bac-yeu-cau-du-lieu-xuat-khau | Hỏi thông tin xuất khẩu nguyên liệu nano bạc |
+| [~] | ag-library-nano-bac-xu-ly-sai-khac-sau-van-chuyen | Điều tra mẫu nano bạc đổi ngoại quan khi nhận |
+| [~] | ag-library-nano-bac-yeu-cau-du-lieu-xuat-khau | Hỏi thông tin xuất khẩu nguyên liệu nano bạc |
 | [x] gộp vào ag-library-nano-bac-doi-thung-chua-den-quy-mo-pilot | ag-pilot | Sàng lọc tương thích nano bạc trước thử quy mô lớn |
 | [x] gộp vào ag-library-nano-bac-lo-mau-luu-va-chuoi-ban-giao | ag-receiving | Nhận mẫu nano bạc và truy xuất theo lô |
 | [x] gộp vào ag-library-nano-bac-15000-ppm-cho-doanh-nghiep | ag-sample | Yêu cầu mẫu Nano Silver cho R&D cần ghi gì? |
