@@ -946,23 +946,47 @@
     "series": "bbr",
     "category": "knowledge",
     "date": "2026-12-08",
-    "title": "Nano Berberin 10.000 ppm nghĩa là gì?",
-    "summary": "Cách đọc tên nguyên liệu và hỏi rõ chất được dùng để biểu thị hàm lượng.",
+    "title": "Nano Berberin 10.000 ppm nghĩa là gì? Cách đọc hàm lượng theo berberin clorid và quy đổi",
+    "summary": "10.000 ppm là hàm lượng danh định tính theo berberin clorid, đo bằng HPLC: khoảng 1 % theo khối lượng, tương đương khoảng 9.050 ppm ion berberin. Cách quy đổi, chọn chất chuẩn và ghi nhãn mẫu thử.",
     "body": [
-      "HIGEN dùng tên Nano Berberin 10.000 ppm để nhận diện dòng nguyên liệu. Khi đối chiếu báo giá hoặc mẫu, hãy hỏi chỉ tiêu tính theo berberin, theo dạng muối được nêu, hay theo một cơ sở quy đổi khác. Cùng con số nhưng khác cơ sở sẽ cho cách tính khác nhau.",
-      "Trước khi tính lượng nguyên liệu cho phép thử, xác nhận đơn vị mg/kg hoặc mg/L và tài liệu theo lô khi cần. Nếu lượng được đong theo thể tích mà chỉ tiêu dựa trên khối lượng, hỏi thêm dữ liệu khối lượng riêng phù hợp."
+      "Nano Berberin 10.000 ppm là berberin dạng nano phân tán trong nước, có hàm lượng danh định 10.000 phần triệu, tính theo berberin clorid và định lượng bằng HPLC. Nếu ppm hiểu theo khối lượng (mg/kg), con số này tương đương khoảng 1 %, tức khoảng 10 g berberin clorid trong 1 kg nguyên liệu. Bài này giải thích vì sao cần biết cơ sở tính, cách quy đổi sang ion berberin hoặc mg/L, và cách ghi nhãn mẫu để kết quả thử giữa các nhóm không bị lệch.",
+      "## 10.000 ppm tính theo chất nào",
+      "Berberin là một alkaloid isoquinolin mang điện dương. Trong thương mại và phòng thí nghiệm, nó thường có mặt dưới dạng muối, phổ biến nhất là berberin clorid. Theo cơ sở dữ liệu ChEMBL của EMBL-EBI, berberin clorid có công thức C20H18ClNO4, khối lượng phân tử 371,82; phần berberin không tính ion clorid có khối lượng 336,37.",
+      "Vì vậy cùng một lượng chất, con số hàm lượng sẽ khác nhau tùy cách biểu thị. Trên trang sản phẩm Nano Berberin 10.000 ppm, chỉ tiêu được ghi là “Hàm lượng berberin (tính theo berberin clorid)”, mức 10.000 ppm danh định, phương pháp HPLC, và định tính phù hợp với chuẩn berberin. Khi so sánh với nguyên liệu của nhà cung cấp khác, hãy hỏi họ tính theo berberin, theo berberin clorid hay theo một muối khác như sulfat, vì hai con số chỉ so được khi cùng cơ sở.",
+      "## Quy đổi sang ion berberin và sang phần trăm",
+      "Để đổi một kết quả tính theo berberin clorid sang ion berberin, nhân với tỷ lệ khối lượng phân tử 336,37 / 371,82 ≈ 0,905. Như vậy 10.000 ppm tính theo berberin clorid tương đương khoảng 9.050 ppm tính theo ion berberin. Chiều ngược lại, nhân với 371,82 / 336,37 ≈ 1,105.",
+      "Với phần trăm, 10.000 ppm = 10.000 × 10⁻⁶ = 1 × 10⁻². Nếu cơ sở là khối lượng, đó là 1 % khối lượng. Bài “ppm là gì? Đổi ppm sang mg/kg, mg/L và % cho nguyên liệu dạng lỏng” trình bày chi tiết các bước này cho mọi nguyên liệu lỏng.",
+      "Chất chuẩn đối chiếu cũng cần cùng cơ sở. Một số chất chuẩn berberin clorid được cung cấp ở dạng ngậm nước, ví dụ dihydrat, có khối lượng mol lớn hơn (khoảng 407,85 nếu tính thêm hai phân tử nước). Phòng thử nghiệm phải hiệu chỉnh theo hàm lượng và dạng ghi trên giấy chứng nhận chất chuẩn; nếu không, kết quả có thể lệch khoảng 9 % chỉ vì nước kết tinh. Bài “Berberin và berberin clorid khác nhau thế nào trên giấy tờ?” và bài “Hàm lượng berberin khác gì tổng chất khô?” bàn sâu hơn về dạng muối, độ ẩm và chất khô.",
+      "## ppm theo khối lượng hay theo thể tích",
+      "Hướng dẫn hệ SI của NIST (SP 811, mục 7.10.3) khuyên không dùng ppm để biểu thị giá trị đại lượng vì không rõ “phần” tính bằng khối lượng hay thể tích, và đề nghị ghi đơn vị rõ ràng như mg/kg hoặc mg/L. Trong thu mua nguyên liệu, ppm vẫn được dùng rộng rãi nên người mua cần hỏi thêm.",
+      "Nếu hàm lượng là mg/kg mà phòng thí nghiệm đong mẫu theo thể tích, cần khối lượng riêng của lô. Công thức: mg/L = mg/kg × khối lượng riêng (g/mL). Ví dụ giả định: một lô có khối lượng riêng 1,02 g/mL thì 10.000 mg/kg ứng với khoảng 10.200 mg/L. Với Nano Berberin của HIGEN, pH và khối lượng riêng được ghi trên phiếu kiểm nghiệm (CoA) theo từng lô, đo bằng máy đo pH và picnomet; hãy dùng số của đúng lô đang thử thay vì giá trị giả định.",
+      "Khi pha loãng để làm mẫu phân tích hoặc mẫu sàng lọc, tính theo khối lượng sẽ ít sai số hơn. Ví dụ: muốn 100 g mẫu 500 ppm (cùng cơ sở berberin clorid) từ nguyên liệu 10.000 ppm, cân 100 × 500 / 10.000 = 5 g nguyên liệu và bổ sung nước khử ion đến 100 g. Đây là phép tính pha mẫu trong phòng thí nghiệm, không phải liều dùng cho thành phẩm.",
+      "## Danh định khác giá trị đo theo lô",
+      "“Danh định” là mức mà dòng nguyên liệu hướng tới. Giá trị thực của từng lô được đo bằng HPLC và ghi trên CoA cùng các chỉ tiêu kích thước hạt và PDI (DLS, ISO 22412), thế zeta (ELS, ISO 13099-2), pH, khối lượng riêng và độ ổn định phân tán. Khoảng yêu cầu chi tiết của các chỉ tiêu này được gửi kèm hồ sơ kỹ thuật theo yêu cầu, không công bố trên website. Bài “Cách đọc CoA nguyên liệu nano theo mã lô” hướng dẫn đối chiếu giới hạn, kết quả và phương pháp.",
+      "Theo ICH Q2(R2), một quy trình định lượng cần được chứng minh phù hợp về độ đặc hiệu, độ đúng, độ chính xác và khoảng làm việc. Khi khách hàng tự định lượng lại, nên ghi rõ phương pháp, chất chuẩn và cơ sở tính để so sánh được với CoA.",
+      "## Ghi nhãn mẫu thử để không nhầm cơ sở",
+      "Khi đã chia nguyên liệu thành nhiều phần pha, hãy gắn mã riêng cho nguyên liệu gốc và cho từng phần pha. Trên nhãn nội bộ, ghi mã lô nguồn, môi trường pha, ngày pha và hàm lượng mục tiêu kèm cơ sở tính, ví dụ “500 ppm theo berberin clorid, w/w”. Trên bảng kỹ thuật, tách ba cột: giá trị đặt (theo phép tính pha), giá trị đo (theo HPLC) và cơ sở đơn vị.",
+      "Khi chuyển mẫu cho nhóm khác hoặc phòng thử nghiệm bên ngoài, gửi kèm bảng đối chiếu thay vì chỉ ảnh nhãn. Người đo sẽ biết đâu là nguyên liệu gốc, đâu là mẫu đã pha, và kết quả được tính theo chất nào. Bảo quản mẫu đậy kín, tránh ánh sáng, không để đông đá và lắc đều trước khi lấy mẫu, theo hướng dẫn trên trang sản phẩm.",
+      "Thông tin trong bài nhằm giúp đọc đúng thông số nguyên liệu. Thành phẩm chứa berberin dùng trong thức ăn chăn nuôi, thủy sản, thú y, mỹ phẩm hoặc thực phẩm phải đăng ký hoặc công bố theo quy định chuyên ngành. Khi chuẩn bị thử nghiệm, xem tiếp bài “Mua Nano Berberin 10.000 ppm làm nguyên liệu R&D: cần kiểm tra gì, hỏi mẫu và báo giá thế nào?”."
     ],
     "sources": [
       {
-        "title": "PubChem — Berberine, CID 2353",
-        "url": "https://pubchem.ncbi.nlm.nih.gov/compound/2353"
+        "title": "ChEMBL (EMBL-EBI) — Berberine chloride, CHEMBL12089: C20H18ClNO4, full MW 371.82, free-base MW 336.37",
+        "url": "https://www.ebi.ac.uk/chembl/explore/compound/CHEMBL12089"
       },
       {
-        "title": "NIST SP 811 — SI units and dimensionless quantities",
+        "title": "NIST SP 811, Chapter 7 — Rules and style conventions for expressing values of quantities (7.10.3)",
         "url": "https://www.nist.gov/pml/special-publication-811/nist-guide-si-chapter-7-rules-and-style-conventions-expressing-values"
+      },
+      {
+        "title": "ICH Q2(R2) — Validation of analytical procedures",
+        "url": "https://ich.org/guidelines/q2/"
       }
     ],
-    "status": "published"
+    "status": "published",
+    "description": "Nano Berberin 10.000 ppm là hàm lượng danh định tính theo berberin clorid (khoảng 1 %). Cách quy đổi sang berberin, mg/L và ghi nhãn mẫu thử.",
+    "relatedId": "nano-berberin-10000-ppm-cho-rd",
+    "updated": "2026-12-09"
   },
   {
     "id": "what-is-10000-ppm-nano-berberine",
@@ -971,23 +995,47 @@
     "series": "bbr",
     "category": "knowledge",
     "date": "2026-12-08",
-    "title": "What does 10,000 ppm nano berberine mean?",
-    "summary": "Read the grade name and confirm the concentration basis when sourcing.",
+    "title": "What does Nano Berberine 10,000 ppm mean? Reading the berberine chloride basis and converting units",
+    "summary": "10,000 ppm is a nominal content expressed as berberine chloride and assayed by HPLC: about 1% by mass, or roughly 9,050 ppm as the berberine cation. How to convert, choose a reference standard and label trial samples.",
     "body": [
-      "HIGEN uses Nano Berberine 10,000 ppm as a material grade name. For procurement comparisons, establish whether the result is expressed as berberine, as a named salt or on another explicitly defined basis.",
-      "Confirm whether the supplier expresses concentration per kilogram or per litre before calculating the material needed for a trial. If you dispense by volume against a mass-based assay, request the relevant density information."
+      "Nano Berberine 10,000 ppm is berberine dispersed at nano scale in water, with a nominal content of 10,000 parts per million expressed as berberine chloride and assayed by HPLC. If ppm is read on a mass basis (mg/kg), that is about 1%, or roughly 10 g of berberine chloride per kilogram of material. This article explains why the basis matters, how to convert to the berberine cation or to mg/L, and how to label trial samples so results from different teams stay comparable.",
+      "## Which substance the 10,000 ppm refers to",
+      "Berberine is a positively charged isoquinoline alkaloid. In trade and in the laboratory it usually appears as a salt, most often berberine chloride. According to EMBL-EBI's ChEMBL database, berberine chloride has the formula C20H18ClNO4 and a molecular weight of 371.82; the berberine part without the chloride ion weighs 336.37.",
+      "The same amount of substance therefore gives different numbers depending on how it is expressed. The Nano Berberine 10,000 ppm product page lists “Berberine content (as berberine chloride)” at 10,000 ppm nominal by HPLC, with identification against a berberine reference. When you compare with another supplier, ask whether their figure is expressed as berberine, as berberine chloride or as another salt such as the sulfate; two numbers are only comparable on the same basis.",
+      "## Converting to the berberine cation and to percent",
+      "To convert a result expressed as berberine chloride to the berberine cation, multiply by the molecular weight ratio 336.37 / 371.82 ≈ 0.905. So 10,000 ppm as berberine chloride corresponds to about 9,050 ppm as berberine cation. To go the other way, multiply by 371.82 / 336.37 ≈ 1.105.",
+      "For percent, 10,000 ppm = 10,000 × 10⁻⁶ = 1 × 10⁻². On a mass basis that is 1% w/w. The article “What is ppm? Converting ppm to mg/kg, mg/L and % for liquid raw materials” walks through these steps for any liquid material.",
+      "The reference standard must be on the same basis too. Some berberine chloride standards are supplied as hydrates, for example the dihydrate, which has a higher molar mass (about 407.85 including two water molecules). The laboratory has to correct for the content and form stated on the standard's certificate; otherwise results can be off by around 9% from water of crystallisation alone. The articles “Berberine vs berberine chloride on a material specification” and “Berberine assay vs total dry solids” cover salt forms, moisture and solids in more depth.",
+      "## ppm by mass or by volume",
+      "NIST's guide to the SI (SP 811, section 7.10.3) advises against using ppm to express the value of a quantity because it does not say whether the “parts” are by mass or by volume, and recommends explicit units such as mg/kg or mg/L. Procurement still uses ppm widely, so buyers need to ask.",
+      "If the content is in mg/kg but the laboratory dispenses by volume, you need the lot density. The relationship is mg/L = mg/kg × density (g/mL). Hypothetical example: a lot with a density of 1.02 g/mL gives about 10,200 mg/L for 10,000 mg/kg. For HIGEN Nano Berberine, pH and density are reported on the certificate of analysis (CoA) for each lot, measured by pH meter and pycnometer; use the figure for the lot you are testing rather than an assumed value.",
+      "When diluting for analysis or screening, working by mass reduces error. For example, to make 100 g of a 500 ppm sample (same berberine chloride basis) from 10,000 ppm material, weigh 100 × 500 / 10,000 = 5 g of material and make up to 100 g with deionised water. This is a laboratory dilution, not a use rate for a finished product.",
+      "## Nominal content vs the lot result",
+      "“Nominal” is the level the grade is designed to. The actual value for each lot is measured by HPLC and reported on the CoA, together with particle size and PDI (DLS, ISO 22412), zeta potential (ELS, ISO 13099-2), pH, density and dispersion stability. Detailed requirement ranges are supplied with the technical dossier on request and are not published on the website. The article “How to read a nanomaterial certificate of analysis (CoA)” explains how to check limits, results and methods.",
+      "Under ICH Q2(R2), an assay procedure must be shown to be fit for purpose in specificity, accuracy, precision and range. If you re-assay the material yourself, record the method, reference standard and basis of calculation so your result can be compared with the CoA.",
+      "## Labelling trial samples so the basis is never lost",
+      "Once the material is split into several dilutions, give the original material and each dilution its own code. On the internal label, record the source lot, diluent, preparation date and target content with its basis, for example “500 ppm as berberine chloride, w/w”. In the data sheet, keep three separate columns: the set value from the dilution calculation, the measured value by HPLC and the unit basis.",
+      "When you pass samples to another team or an external laboratory, send the cross-reference table rather than a photo of the label. The analyst will then know which sample is the original material, which is a dilution and which substance the result is expressed as. Keep samples tightly closed, protected from light and unfrozen, and shake well before sampling, as the product page advises.",
+      "This article is about reading material specifications correctly. Finished products containing berberine for feed, aquaculture, veterinary, cosmetic or food use must be registered or notified under the relevant sector regulations. When you are ready to plan a trial, continue with “Buying Nano Berberine 10,000 ppm for R&D: what to check, how to request samples and quotes”."
     ],
     "sources": [
       {
-        "title": "PubChem — Berberine, CID 2353",
-        "url": "https://pubchem.ncbi.nlm.nih.gov/compound/2353"
+        "title": "ChEMBL (EMBL-EBI) — Berberine chloride, CHEMBL12089: C20H18ClNO4, full MW 371.82, free-base MW 336.37",
+        "url": "https://www.ebi.ac.uk/chembl/explore/compound/CHEMBL12089"
       },
       {
-        "title": "NIST SP 811 — SI units and dimensionless quantities",
+        "title": "NIST SP 811, Chapter 7 — Rules and style conventions for expressing values of quantities (7.10.3)",
         "url": "https://www.nist.gov/pml/special-publication-811/nist-guide-si-chapter-7-rules-and-style-conventions-expressing-values"
+      },
+      {
+        "title": "ICH Q2(R2) — Validation of analytical procedures",
+        "url": "https://ich.org/guidelines/q2/"
       }
     ],
-    "status": "published"
+    "status": "published",
+    "description": "Nano Berberine 10,000 ppm is a nominal content expressed as berberine chloride (about 1%). How to convert to berberine, mg/L and label trial samples.",
+    "relatedId": "nano-berberine-10000-ppm-for-rd",
+    "updated": "2026-12-09"
   },
   {
     "id": "berberin-va-berberin-clorid-khac-nhau",
@@ -1046,23 +1094,53 @@
     "series": "bbr",
     "category": "research",
     "date": "2026-12-08",
-    "title": "Nano berberin hòa tan hay phân tán?",
-    "summary": "Phân biệt quan sát ngoại quan với phép đo phần hòa tan hoặc phần dạng hạt.",
+    "title": "Nano berberin hòa tan hay phân tán? Độ tan của berberin clorid và cách tách phân đoạn",
+    "summary": "Ở 10.000 ppm, phần lớn berberin không thể ở trạng thái hòa tan vì độ tan đo được của berberin clorid trong nước chỉ vài mM. Cách phân biệt phần hòa tan và phần phân tán bằng ly tâm, siêu lọc, thẩm tích và cân bằng khối lượng.",
     "body": [
-      "Một mẫu có thể nhìn đồng đều dù vẫn chứa đối tượng phân tán. Ngược lại, màu hoặc độ đục không chỉ ra tỷ lệ chất ở trạng thái hòa tan. Hãy tách câu hỏi ngoại quan khỏi câu hỏi định lượng.",
-      "Nếu sự phân bố giữa các pha ảnh hưởng quyết định, ghi rõ môi trường và thời điểm đo. Dùng định nghĩa thao tác đã thỏa thuận khi tách mẫu rồi xác nhận phép định lượng phù hợp với từng phân đoạn."
+      "Nano berberin ở hàm lượng 10.000 ppm chủ yếu là hệ phân tán, không phải dung dịch thật. Lý do nằm ở độ tan: trong một nghiên cứu đặc trưng hóa berberin clorid, độ tan trong nước cao nhất đo được là khoảng 4 mM ở 25 °C, tức khoảng 1,5 g/L, thấp hơn nhiều so với 10 g berberin clorid trong mỗi kg nguyên liệu. Tuy vậy, tỷ lệ giữa phần hòa tan và phần phân tán thay đổi khi pha loãng và khi đổi nền, nên cần đo bằng phương pháp tách phù hợp thay vì đoán từ màu hay độ trong.",
+      "## Độ tan của berberin clorid trong nước là bao nhiêu",
+      "Battu và cộng sự (2010, AAPS PharmSciTech) khảo sát độ tan của berberin clorid theo pH và nhiệt độ. Độ tan phụ thuộc nhiệt độ; giá trị cao nhất trong các môi trường được thử là 4,05 ± 0,09 mM trong đệm phosphat pH 7,0 ở 25 °C, và nhóm tác giả ghi nhận muối đệm ảnh hưởng đến độ tan. Chất hoạt động bề mặt ion như natri lauryl sulfat và CTAB làm độ tan giảm khi tăng nồng độ, còn 2-hydroxypropyl-β-cyclodextrin 20 % làm độ tan tăng gần 4,5 lần nhờ tạo phức bao 1:1. Cùng nghiên cứu cho thấy berberin clorid bền đến 6 tháng ở mọi điều kiện pH và nhiệt độ được thử.",
+      "Quy đổi với khối lượng phân tử 371,82 của berberin clorid (ChEMBL), 4,05 mM tương ứng khoảng 1.506 mg/L. Nano Berberin 10.000 ppm tính theo berberin clorid, nếu khối lượng riêng gần 1 g/mL, chứa khoảng 10.000 mg/L, tức cao hơn khoảng 6–7 lần mức độ tan đó. Phép so sánh này chỉ mang tính định hướng vì nền của nguyên liệu khác đệm phosphat trong nghiên cứu.",
+      "## Vì sao hai mẫu nhìn giống nhau vẫn có thể khác nhau",
+      "Một mẫu nhìn đồng nhất vẫn có thể chứa hạt phân tán, và màu vàng hay độ đục không cho biết tỷ lệ chất ở trạng thái hòa tan. Khi pha loãng nguyên liệu vào nước khử ion, một phần berberin có thể chuyển sang trạng thái hòa tan; khi pha vào nền chứa muối hoặc chất hoạt động bề mặt ion, kết quả của Battu và cộng sự gợi ý độ tan có thể thay đổi theo hướng khác. Vì vậy hãy tách câu hỏi ngoại quan khỏi câu hỏi định lượng, và ghi rõ môi trường, nồng độ pha và thời điểm đo.",
+      "Tổng quan của Khan và cộng sự (2023) liệt kê nhiều cách đưa berberin vào hệ mang nano như liposome, nhũ tương nano, hạt polymer và micelle. Với các hệ này, “phần không hòa tan” có thể là berberin nằm trong hệ mang chứ không chỉ là tinh thể berberin, nên định nghĩa phân đoạn càng cần rõ.",
+      "## Tách phần hòa tan và phần phân tán bằng cách nào",
+      "Hướng dẫn của OECD (2020) về thử tốc độ hòa tan và độ bền phân tán của vật liệu nano trong môi trường nước (GD 318) trình bày các phương pháp cho hai câu hỏi này và nhấn mạnh rằng điều kiện thí nghiệm ảnh hưởng đến kết quả. Trong thực hành, phần “hòa tan” được định nghĩa theo thao tác tách, chẳng hạn ly tâm, siêu lọc hoặc thẩm tích, rồi định lượng từng phân đoạn. Kết quả vì thế gắn với điều kiện tách, không phải một hằng số của vật liệu.",
+      "Khi đặt phép đo, yêu cầu phòng thử nghiệm ghi: loại màng và ngưỡng cắt (MWCO) hoặc lực ly tâm và thời gian, nhiệt độ, thể tích mẫu, thời gian từ lúc pha đến lúc tách. Trình bày số liệu dưới tên phân đoạn theo thao tác, ví dụ “phần qua màng 10 kDa”, và tránh gọi toàn bộ phần đi qua màng là berberin ở một trạng thái hóa học duy nhất.",
+      "Nên kiểm tra mất mát trên màng bằng cách cho dung dịch berberin chuẩn có nồng độ đã biết đi qua cùng loại màng. Nếu lượng thu được thấp hơn đáng kể, phần qua màng của mẫu thật sẽ bị đánh giá thấp.",
+      "## Định lượng từng phân đoạn và cân bằng khối lượng",
+      "Định lượng berberin trong mẫu tổng, phần qua màng và phần giữ lại bằng cùng phương pháp, thường là HPLC. Theo ICH Q2(R2), quy trình cần được chứng minh phù hợp về độ đặc hiệu, độ đúng và khoảng làm việc cho từng loại mẫu; nền của phần qua màng và phần giữ lại có thể khác nhau, nên cần kiểm tra độ thu hồi trong từng nền. Bài “Định lượng berberin bằng HPLC trong mẫu phân tán” đi sâu vào bước này.",
+      "Cộng các phân đoạn rồi so với mẫu tổng. Nếu tổng lệch nhiều so với mẫu tổng, cần xem lại mất mát trên màng, độ thu hồi hoặc thời gian chờ trước khi đo trước khi giải thích phân bố giữa các pha.",
+      "## Đọc kết quả cho nguyên liệu HIGEN",
+      "Trang sản phẩm Nano Berberin 10.000 ppm ghi ngoại quan là hệ phân tán màu vàng, đồng nhất; kích thước hạt và PDI (DLS, ISO 22412), thế zeta và độ ổn định phân tán (ly tâm) được ghi trên CoA theo lô. Các chỉ tiêu đó mô tả hệ phân tán, không thay cho phép đo phân đoạn hòa tan trong nền của bạn. Hãy lắc đều trước khi lấy mẫu, pha loãng bằng nước khử ion hoặc nước cất, và thử trong đúng nền công thức.",
+      "Bài viết chỉ bàn về phương pháp đo, không nêu hiệu quả sinh học của dạng hòa tan hay dạng phân tán. Thành phẩm chứa berberin dùng trong thủy sản, thú y, thức ăn chăn nuôi hoặc mỹ phẩm phải đăng ký hoặc công bố theo quy định chuyên ngành. Về cơ sở tính hàm lượng, xem bài “Nano Berberin 10.000 ppm nghĩa là gì?”."
     ],
     "sources": [
       {
-        "title": "OECD Guidance 318 — Dissolution and dispersion stability",
+        "title": "Battu SK et al. (2010) Physicochemical characterization of berberine chloride, AAPS PharmSciTech 11(3):1466–1475",
+        "url": "https://doi.org/10.1208/s12249-010-9520-y"
+      },
+      {
+        "title": "OECD (2020) Guidance document for the testing of dissolution and dispersion stability of nanomaterials (Series on Testing and Assessment No. 318)",
         "url": "https://doi.org/10.1787/f0539ec5-en"
       },
       {
         "title": "ICH Q2(R2) — Validation of analytical procedures",
         "url": "https://ich.org/guidelines/q2/"
+      },
+      {
+        "title": "ChEMBL (EMBL-EBI) — Berberine chloride, CHEMBL12089: C20H18ClNO4, full MW 371.82, free-base MW 336.37",
+        "url": "https://www.ebi.ac.uk/chembl/explore/compound/CHEMBL12089"
+      },
+      {
+        "title": "Khan MJ, Hafeez A, Siddiqui MA (2023) Nanocarrier based delivery of berberine: a critical review, Curr Pharm Biotechnol 24(11):1449–1464",
+        "url": "https://doi.org/10.2174/1389201024666230112141330"
       }
     ],
-    "status": "published"
+    "status": "published",
+    "description": "Nano berberin hòa tan hay phân tán? Độ tan berberin clorid chỉ vài mM; cách tách phần hòa tan và phân tán bằng ly tâm, màng lọc và cân bằng khối lượng.",
+    "relatedId": "dinh-luong-berberin-bang-hplc",
+    "updated": "2026-12-09"
   },
   {
     "id": "nano-berberine-dissolution-vs-dispersion",
@@ -1071,23 +1149,53 @@
     "series": "bbr",
     "category": "research",
     "date": "2026-12-08",
-    "title": "Nano berberine: dissolution and dispersion are different measurements",
-    "summary": "Assess dissolved and dispersed fractions with methods matched to the question.",
+    "title": "Is nano berberine dissolved or dispersed? Berberine chloride solubility and how to separate fractions",
+    "summary": "At 10,000 ppm most of the berberine cannot be in solution, because the measured aqueous solubility of berberine chloride is only a few mM. How to separate dissolved and dispersed fractions by centrifugation, ultrafiltration, dialysis and mass balance.",
     "body": [
-      "A visually uniform sample can still contain dispersed material. Colour and turbidity do not establish the dissolved fraction. Set separate criteria for appearance and for the analytical determination.",
-      "When the distribution matters, document the medium and sampling time. Define the separation operationally and establish that the assay is fit for each fraction before comparing samples."
+      "Nano berberine at 10,000 ppm is mainly a dispersion, not a true solution. The reason is solubility: in a physicochemical study of berberine chloride, the highest aqueous solubility measured was about 4 mM at 25 °C, or roughly 1.5 g/L, far below 10 g of berberine chloride per kilogram of material. The split between dissolved and dispersed fractions still changes on dilution and in different media, so it has to be measured with a defined separation rather than judged from colour or clarity.",
+      "## How soluble is berberine chloride in water?",
+      "Battu and colleagues (2010, AAPS PharmSciTech) studied berberine chloride solubility as a function of pH and temperature. Solubility was temperature dependent; the highest value among the media tested was 4.05 ± 0.09 mM in phosphate buffer at pH 7.0 and 25 °C, and the authors noted an effect of buffer salts. Ionic surfactants such as sodium lauryl sulfate and CTAB reduced solubility as their concentration increased, while 20% 2-hydroxypropyl-β-cyclodextrin improved it almost 4.5-fold through a 1:1 inclusion complex. The same study found berberine chloride stable for up to 6 months at all pH and temperature conditions tested.",
+      "Using the berberine chloride molecular weight of 371.82 (ChEMBL), 4.05 mM corresponds to about 1,506 mg/L. Nano Berberine 10,000 ppm, expressed as berberine chloride and with a density close to 1 g/mL, contains about 10,000 mg/L, roughly 6–7 times that solubility. The comparison is indicative only, because the material's medium is not the phosphate buffer used in the study.",
+      "## Why two samples that look alike can still differ",
+      "A visually uniform sample can contain dispersed particles, and a yellow colour or turbidity does not tell you the dissolved fraction. When the material is diluted into deionised water, part of the berberine may move into solution; in media containing salts or ionic surfactants, the Battu results suggest solubility can shift the other way. Keep the appearance question separate from the quantitative one, and record the medium, dilution and time of measurement.",
+      "The review by Khan and colleagues (2023) lists many ways of loading berberine into nanocarriers, including liposomes, nanoemulsions, polymeric nanoparticles and micelles. In such systems the “undissolved” part may be berberine held in a carrier, not only berberine crystals, which makes a clear fraction definition even more important.",
+      "## How to separate dissolved and dispersed fractions",
+      "The OECD (2020) guidance document on testing the dissolution rate and dispersion stability of nanomaterials in aqueous media (GD 318) sets out methods for both questions and stresses that experimental conditions influence the outcome. In practice, the “dissolved” fraction is defined by the separation step, such as centrifugation, ultrafiltration or dialysis, and each fraction is then quantified. The result is therefore tied to the separation conditions; it is not a constant of the material.",
+      "When ordering the measurement, ask the laboratory to record the membrane type and molecular weight cut-off (MWCO) or the centrifugal force and time, the temperature, sample volume and the time between dilution and separation. Report data under operational fraction names, such as “10 kDa filtrate”, and avoid describing everything that passes a membrane as berberine in a single chemical state.",
+      "Check for losses on the membrane by passing a berberine standard of known concentration through the same membrane type. If recovery is markedly low, the filtrate of real samples will be underestimated.",
+      "## Quantify each fraction and close the mass balance",
+      "Assay berberine in the total sample, the filtrate and the retained fraction with the same method, usually HPLC. Under ICH Q2(R2), the procedure must be shown fit for purpose in specificity, accuracy and range for each sample type; filtrate and retentate matrices can differ, so check recovery in each. The article “HPLC assay planning for berberine dispersions” covers this step in more detail.",
+      "Add the fractions and compare the sum with the total. If they disagree substantially, review membrane losses, recovery and holding time before interpreting the distribution between phases.",
+      "## Reading results for the HIGEN material",
+      "The Nano Berberine 10,000 ppm product page describes the appearance as a yellow homogeneous dispersion; particle size and PDI (DLS, ISO 22412), zeta potential and dispersion stability (centrifugation) are reported on the lot CoA. These parameters describe the dispersion; they do not replace a fraction measurement in your own matrix. Shake well before sampling, dilute with deionised or distilled water and test in the actual formulation medium.",
+      "This article deals with measurement only and makes no claim about the biological effect of dissolved or dispersed forms. Finished products containing berberine for aquaculture, veterinary, feed or cosmetic use must be registered or notified under the relevant sector regulations. For the content basis, see “What does Nano Berberine 10,000 ppm mean?”."
     ],
     "sources": [
       {
-        "title": "OECD Guidance 318 — Dissolution and dispersion stability",
+        "title": "Battu SK et al. (2010) Physicochemical characterization of berberine chloride, AAPS PharmSciTech 11(3):1466–1475",
+        "url": "https://doi.org/10.1208/s12249-010-9520-y"
+      },
+      {
+        "title": "OECD (2020) Guidance document for the testing of dissolution and dispersion stability of nanomaterials (Series on Testing and Assessment No. 318)",
         "url": "https://doi.org/10.1787/f0539ec5-en"
       },
       {
         "title": "ICH Q2(R2) — Validation of analytical procedures",
         "url": "https://ich.org/guidelines/q2/"
+      },
+      {
+        "title": "ChEMBL (EMBL-EBI) — Berberine chloride, CHEMBL12089: C20H18ClNO4, full MW 371.82, free-base MW 336.37",
+        "url": "https://www.ebi.ac.uk/chembl/explore/compound/CHEMBL12089"
+      },
+      {
+        "title": "Khan MJ, Hafeez A, Siddiqui MA (2023) Nanocarrier based delivery of berberine: a critical review, Curr Pharm Biotechnol 24(11):1449–1464",
+        "url": "https://doi.org/10.2174/1389201024666230112141330"
       }
     ],
-    "status": "published"
+    "status": "published",
+    "description": "Is nano berberine dissolved or dispersed? Berberine chloride dissolves only to a few mM; separate fractions by centrifugation, membranes and mass balance.",
+    "relatedId": "hplc-assay-for-berberine-dispersions",
+    "updated": "2026-12-09"
   },
   {
     "id": "dinh-luong-berberin-bang-hplc",
@@ -1384,7 +1492,8 @@
         "url": "https://ich.org/guidelines/q2/"
       }
     ],
-    "status": "published"
+    "status": "published",
+    "mergedInto": "bbr-library-nano-berberin-10000-ppm-cho-rd"
   },
   {
     "id": "request-nano-berberine-evaluation-sample",
@@ -1405,7 +1514,8 @@
         "url": "https://ich.org/guidelines/q2/"
       }
     ],
-    "status": "published"
+    "status": "published",
+    "mergedInto": "bbr-library-nano-berberin-10000-ppm-cho-rd"
   },
   {
     "id": "theo-doi-mau-berberin-theo-anh-sang",
@@ -5784,12 +5894,29 @@
   {
     "id": "nano-berberin-10000-ppm-cho-rd",
     "lang": "vi",
-    "title": "Nano Berberin 10.000 ppm cho R&D và thu mua",
-    "summary": "Nano Berberin 10.000 ppm là dòng nguyên liệu HIGEN dành cho đơn vị cần thử tương thích và xác định chỉ tiêu trước khi mở rộng quy mô.",
-    "description": "Nano Berberin 10.000 ppm là dòng nguyên liệu HIGEN dành cho đơn vị cần thử tương thích và xác định chỉ tiêu trước khi mở rộng quy mô.",
+    "title": "Mua Nano Berberin 10.000 ppm làm nguyên liệu R&D: cần kiểm tra gì, hỏi mẫu và báo giá thế nào?",
+    "summary": "Danh sách kiểm tra khi mua Nano Berberin 10.000 ppm cho R&D: thống nhất cơ sở hàm lượng, phương pháp, chỉ tiêu theo lô; cách viết yêu cầu mẫu, hỏi báo giá theo giai đoạn mẫu, pilot, lô sản xuất và hỏi mẫu quốc tế.",
+    "description": "Mua Nano Berberin 10.000 ppm cho R&D: kiểm tra cơ sở hàm lượng, CoA theo lô, cách hỏi mẫu, báo giá theo giai đoạn và hồ sơ khi gửi mẫu quốc tế.",
     "body": [
-      "Khâu đầu tiên là thống nhất chất định lượng, đơn vị và cơ sở quy đổi. Với mẫu thử trong nền có màu hoặc nhiều thành phần, hỏi trước cách phân biệt tín hiệu berberin với tín hiệu của nền. Sau đó ghi lịch thử, lượng cần dùng và tiêu chí chấp nhận. Thêm một dòng riêng cho các thông số phải xác nhận theo lô.",
-      "Khi trao đổi báo giá, ghi nơi nhận, khối lượng dự kiến và hồ sơ cần đối chiếu. HIGEN phản hồi riêng về quy cách và tài liệu phù hợp. Kết luận từ bài thử dùng cho đúng nền, thiết bị và điều kiện đã đánh giá."
+      "Khi mua Nano Berberin 10.000 ppm làm nguyên liệu R&D, doanh nghiệp cần kiểm tra bốn việc trước khi đặt hàng: hàm lượng được tính theo chất nào và đo bằng phương pháp gì, chỉ tiêu nào được ghi theo từng lô, nền thử của mình có làm nhiễu phép đo không, và tiêu chí nào quyết định chuyển sang pilot. Bài này gom các bước đó thành một quy trình, kèm cách viết yêu cầu mẫu, hỏi báo giá theo giai đoạn và hỏi mẫu từ nước ngoài.",
+      "## Kiểm tra thông số trước khi nhận mẫu",
+      "Trang sản phẩm Nano Berberin 10.000 ppm công bố: hàm lượng berberin 10.000 ppm danh định, tính theo berberin clorid, định lượng bằng HPLC; định tính phù hợp với chuẩn berberin bằng HPLC; ngoại quan là hệ phân tán màu vàng, đồng nhất. Kích thước hạt và PDI (DLS, ISO 22412), thế zeta (ELS, ISO 13099-2), pH, khối lượng riêng và độ ổn định phân tán (ly tâm) được ghi trên CoA theo lô; khoảng yêu cầu chi tiết gửi trong hồ sơ kỹ thuật theo yêu cầu.",
+      "Từ đó, câu hỏi đầu tiên là cơ sở tính. Berberin clorid có khối lượng phân tử 371,82 còn phần berberin là 336,37 (ChEMBL), nên cùng mẫu có thể ghi khoảng 10.000 ppm theo berberin clorid hoặc khoảng 9.050 ppm theo ion berberin. Bài “Nano Berberin 10.000 ppm nghĩa là gì?” trình bày cách quy đổi và chọn chất chuẩn. Câu hỏi thứ hai là đơn vị: mg/kg hay mg/L, và khối lượng riêng của lô nếu bạn đong theo thể tích.",
+      "Câu hỏi thứ ba là tính đặc hiệu trong nền của bạn. Nếu công thức có màu, có dịch chiết thực vật hoặc nhiều thành phần, hỏi trước phòng thử nghiệm sẽ tách tín hiệu berberin khỏi tín hiệu nền thế nào. ICH Q2(R2) yêu cầu chứng minh độ đặc hiệu, độ đúng, độ chính xác và khoảng làm việc của quy trình định lượng; bài “Định lượng berberin bằng HPLC trong mẫu phân tán” gợi ý cách đặt phép thử này.",
+      "Câu hỏi thứ tư là kích thước hạt thuộc về đâu. Tổng quan của Khan và cộng sự (2023) về hệ mang nano của berberin cho thấy berberin được đưa vào nhiều loại hệ mang như liposome, niosome, nhũ tương nano, hạt polymer và micelle, và các đặc tính dược học được so sánh gồm kích thước, hình dạng, hiệu suất nạp, thế zeta, giải phóng và thấm. Vì vậy, khi đọc kích thước DLS, hãy hỏi phép đo mô tả hạt nào và trong điều kiện pha loãng nào.",
+      "## Viết yêu cầu mẫu sao cho đủ thông tin",
+      "Một yêu cầu mẫu tốt ghi rõ: dòng Nano Berberin 10.000 ppm, số lượng mẫu, lịch thử, nơi nhận và mục tiêu thử. Mô tả ngắn loại nền, ví dụ “nền nước có màu” hoặc “nền chứa muối”, thường đủ để đặt đúng câu hỏi ban đầu mà vẫn giữ bí mật công thức. Nếu mục tiêu là xác nhận một chỉ tiêu, ghi tên chỉ tiêu và phương pháp dự kiến. Gửi mã lô nếu bạn hỏi tài liệu liên quan đến mẫu HIGEN đã cung cấp trước đó.",
+      "Lượng mẫu cần đủ cho số phép thử dự kiến, phép thử lặp và một phần mẫu lưu. Khi mẫu đến, gắn mã thử riêng, bảo quản đậy kín, tránh ánh sáng, không để đông đá, lắc đều trước khi lấy mẫu và pha loãng bằng nước khử ion hoặc nước cất như hướng dẫn trên trang sản phẩm.",
+      "## Hỏi báo giá theo giai đoạn mẫu, pilot và lô sản xuất",
+      "Ba giai đoạn có nhu cầu khác nhau, nên ghi riêng ba con số để tránh so giá nhầm. Giai đoạn mẫu cần đủ cho phép thử và mẫu lưu. Giai đoạn pilot cần khối lượng theo lệnh thử và lịch nhận hàng. Lô sản xuất cần xác nhận quy cách đóng gói, điều kiện giao nhận và yêu cầu hồ sơ trước khi đặt.",
+      "Khi so sánh báo giá giữa các nhà cung cấp, quy về cùng cơ sở hàm lượng và cùng điều kiện giao hàng. Incoterms là bộ quy tắc quốc tế xác định trách nhiệm, chi phí và rủi ro giữa bên mua và bên bán; trang “Know your Incoterms” của Cơ quan Thương mại Quốc tế Hoa Kỳ giải thích từng điều kiện. Bài “Checklist thu mua nguyên liệu nano cho doanh nghiệp” có mẫu email hỏi báo giá dùng được cho cả ba dòng nguyên liệu HIGEN.",
+      "## Hỏi mẫu và hồ sơ khi gửi ra nước ngoài",
+      "Với khách quốc tế, nêu nước đến, địa chỉ nhận, lượng mẫu, tiêu chí thử và ngôn ngữ hồ sơ cần có. Nếu bạn hỏi về phân loại hàng hóa hay khai báo, mô tả mục đích sử dụng và thị trường để người phụ trách phù hợp trả lời; không nên suy ra từ cách phân loại ở thị trường khác.",
+      "Nếu hàng đi châu Âu, Quy định (EU) 2020/878 sửa Phụ lục II của REACH yêu cầu phiếu an toàn (SDS) nêu tài liệu có áp dụng cho dạng nano hay không và các đặc tính hạt liên quan; hướng dẫn soạn SDS của ECHA giải thích cách áp dụng. Bài “TDS, SDS và CoA khác nhau thế nào?” giúp xác định tài liệu nào trả lời câu hỏi nào.",
+      "## Đặt tiêu chí trước khi thử và phạm vi kết luận",
+      "Trước khi thử, ghi lịch thử, lượng mẫu, tiêu chí chấp nhận và một dòng riêng cho các thông số phải xác nhận theo lô. Ví dụ: hàm lượng HPLC so với CoA, ngoại quan sau khi pha vào nền, và độ ổn định sau thời gian chờ đã định. Bài “Tiêu chí đạt khi thử nguyên liệu nano” hướng dẫn đặt ngưỡng và quy tắc quyết định.",
+      "Kết luận từ một bài thử chỉ áp dụng cho đúng nền, thiết bị và điều kiện đã đánh giá. HIGEN trao đổi riêng về quy cách và hồ sơ kỹ thuật cho từng khách; website không đưa ra hứa hẹn về hiệu quả của nguyên liệu trong thành phẩm. Thành phẩm chứa berberin dùng trong thức ăn chăn nuôi, thủy sản, thú y, mỹ phẩm hoặc thực phẩm phải đăng ký hoặc công bố theo quy định chuyên ngành trước khi lưu hành.",
+      "Nếu doanh nghiệp đang đánh giá nhiều nguyên liệu nano cùng lúc, có thể dùng cùng quy trình này cho HiDots™ Carbon Quantum Dots, dòng sản phẩm chủ lực của HIGEN, và Nano Silver 15.000 ppm."
     ],
     "relatedId": "nano-berberin-10000-ppm-la-gi",
     "translationKey": "bbr-library-nano-berberin-10000-ppm-cho-rd",
@@ -5798,29 +5925,59 @@
     "date": "2026-12-08",
     "sources": [
       {
-        "title": "PubChem — Berberine, CID 2353",
-        "url": "https://pubchem.ncbi.nlm.nih.gov/compound/2353"
-      },
-      {
-        "title": "PubChem — Berberine chloride, CID 12456",
-        "url": "https://pubchem.ncbi.nlm.nih.gov/compound/12456"
-      },
-      {
         "title": "ICH Q2(R2) — Validation of analytical procedures",
         "url": "https://ich.org/guidelines/q2/"
+      },
+      {
+        "title": "Khan MJ, Hafeez A, Siddiqui MA (2023) Nanocarrier based delivery of berberine: a critical review, Curr Pharm Biotechnol 24(11):1449–1464",
+        "url": "https://doi.org/10.2174/1389201024666230112141330"
+      },
+      {
+        "title": "ChEMBL (EMBL-EBI) — Berberine chloride, CHEMBL12089: C20H18ClNO4, full MW 371.82, free-base MW 336.37",
+        "url": "https://www.ebi.ac.uk/chembl/explore/compound/CHEMBL12089"
+      },
+      {
+        "title": "Commission Regulation (EU) 2020/878 amending Annex II to REACH (safety data sheets, nanoforms)",
+        "url": "https://eur-lex.europa.eu/eli/reg/2020/878/oj/eng"
+      },
+      {
+        "title": "ECHA — Guidance on compiling safety data sheets",
+        "url": "https://echa.europa.eu/-/guidance-on-the-compilation-of-safety-data-sheets"
+      },
+      {
+        "title": "U.S. International Trade Administration — Know your Incoterms",
+        "url": "https://www.trade.gov/know-your-incoterms"
       }
     ],
-    "status": "published"
+    "status": "published",
+    "updated": "2026-12-09"
   },
   {
     "id": "nano-berberine-10000-ppm-for-rd",
     "lang": "en",
-    "title": "Sourcing Nano Berberine 10,000 ppm for R&D",
-    "summary": "HIGEN Nano Berberine 10,000 ppm is a raw material grade for teams evaluating compatibility and defining acceptance criteria before scale-up.",
-    "description": "HIGEN Nano Berberine 10,000 ppm is a raw material grade for teams evaluating compatibility and defining acceptance criteria before scale-up.",
+    "title": "Buying Nano Berberine 10,000 ppm for R&D: what to check, how to request samples and quotes",
+    "summary": "A checklist for sourcing Nano Berberine 10,000 ppm for R&D: agree the content basis, method and lot parameters; write a sample request; request quotes by sample, pilot and production stage; and handle international enquiries.",
+    "description": "Buying Nano Berberine 10,000 ppm for R&D: check the content basis and lot CoA, request samples, compare quotes by stage and prepare export documents.",
     "body": [
-      "Agree on the analyte, units and assay basis. For coloured or multi-component matrices, ask how the laboratory will distinguish berberine from background signals. Then set test timing, sample quantity and decision criteria, including properties that need confirmation by lot.",
-      "Include destination, estimated volume and document needs when requesting a quotation. HIGEN handles technical documents privately. Trial conclusions apply to the matrix and conditions evaluated."
+      "When you buy Nano Berberine 10,000 ppm as an R&D raw material, check four things before ordering: which substance the content is expressed as and how it is measured, which parameters are reported per lot, whether your test matrix interferes with the measurement, and which criteria decide the move to a pilot. This article combines those steps into one workflow, with guidance on sample requests, stage-based quotations and international enquiries.",
+      "## Check the specification before the sample arrives",
+      "The Nano Berberine 10,000 ppm product page states: berberine content 10,000 ppm nominal, expressed as berberine chloride, assayed by HPLC; identification against a berberine reference by HPLC; appearance a yellow homogeneous dispersion. Particle size and PDI (DLS, ISO 22412), zeta potential (ELS, ISO 13099-2), pH, density and dispersion stability (centrifugation) are reported on the lot CoA; detailed requirement ranges come with the technical dossier on request.",
+      "The first question is therefore the basis. Berberine chloride has a molecular weight of 371.82 and the berberine part 336.37 (ChEMBL), so the same sample can read about 10,000 ppm as berberine chloride or about 9,050 ppm as berberine cation. The article “What does Nano Berberine 10,000 ppm mean?” explains the conversion and the choice of reference standard. The second question is units: mg/kg or mg/L, and the lot density if you dispense by volume.",
+      "The third question is specificity in your matrix. If your formulation is coloured, contains plant extracts or has many components, ask the laboratory up front how it will separate the berberine signal from the background. ICH Q2(R2) requires an assay to be shown fit for purpose in specificity, accuracy, precision and range; the article “HPLC assay planning for berberine dispersions” suggests how to set this up.",
+      "The fourth question is what the particle size describes. The review by Khan and colleagues (2023) on nanocarriers for berberine describes berberine loaded into liposomes, niosomes, nanoemulsions, polymeric nanoparticles and micelles, among others, compared on size, shape, entrapment efficiency, zeta potential, release and permeation. When you read a DLS size, ask which particles it describes and at what dilution.",
+      "## Write a sample request that answers the first questions",
+      "A good sample request states the grade (Nano Berberine 10,000 ppm), quantity, test schedule, delivery address and test objective. A short description of the matrix, such as “coloured aqueous base” or “salt-containing medium”, is usually enough to frame the first questions while keeping your formulation confidential. If the aim is to confirm a parameter, name the parameter and the intended method. Quote the lot number if you are asking about documents for a sample HIGEN has already supplied.",
+      "Ask for enough material for the planned tests, repeats and a retained portion. When the sample arrives, give it a trial code, keep it tightly closed, protected from light and unfrozen, shake well before sampling and dilute with deionised or distilled water, as the product page advises.",
+      "## Request quotes by sample, pilot and production stage",
+      "The three stages have different needs, so list three separate quantities to avoid comparing the wrong prices. The sample stage needs enough for testing and retention. The pilot stage needs the quantity for the trial batch and a delivery schedule. Production lots need confirmed pack sizes, delivery terms and documentation requirements before ordering.",
+      "When comparing suppliers, normalise to the same content basis and the same delivery terms. Incoterms are the international rules that allocate responsibilities, costs and risk between buyer and seller; the U.S. International Trade Administration's “Know your Incoterms” page explains each term. The article “Nanomaterial procurement checklist” includes a request-for-quotation email template that works for all three HIGEN materials.",
+      "## International sample requests and documents",
+      "For international enquiries, give the destination country, delivery address, sample quantity, test criteria and the language you need documents in. If you are asking about customs classification or notifications, describe the intended use and target market so the right person can answer; do not infer the outcome from how another market classifies the material.",
+      "For shipments into Europe, Commission Regulation (EU) 2020/878 amending Annex II to REACH requires safety data sheets to state whether they cover nanoforms and to give the relevant particle characteristics; ECHA's guidance on compiling safety data sheets explains how. The article “TDS vs SDS vs CoA” helps you decide which document answers which question.",
+      "## Set criteria before testing and limit the conclusions",
+      "Before testing, record the schedule, sample quantity, acceptance criteria and a separate line for parameters that must be confirmed per lot, for example HPLC content against the CoA, appearance after dilution into your matrix and stability after an agreed holding time. The article “Acceptance criteria for nanomaterial trials” explains how to set limits and decision rules.",
+      "Conclusions from a trial apply only to the matrix, equipment and conditions evaluated. HIGEN discusses pack sizes and technical documents privately with each customer, and the website makes no promise about how the material will perform in a finished product. Finished products containing berberine for feed, aquaculture, veterinary, cosmetic or food use must be registered or notified under the relevant sector regulations before they are placed on the market.",
+      "If you are evaluating several nanomaterials at once, the same workflow applies to HiDots™ Carbon Quantum Dots, HIGEN's flagship line, and Nano Silver 15,000 ppm."
     ],
     "relatedId": "what-is-10000-ppm-nano-berberine",
     "translationKey": "bbr-library-nano-berberin-10000-ppm-cho-rd",
@@ -5829,19 +5986,32 @@
     "date": "2026-12-08",
     "sources": [
       {
-        "title": "PubChem — Berberine, CID 2353",
-        "url": "https://pubchem.ncbi.nlm.nih.gov/compound/2353"
-      },
-      {
-        "title": "PubChem — Berberine chloride, CID 12456",
-        "url": "https://pubchem.ncbi.nlm.nih.gov/compound/12456"
-      },
-      {
         "title": "ICH Q2(R2) — Validation of analytical procedures",
         "url": "https://ich.org/guidelines/q2/"
+      },
+      {
+        "title": "Khan MJ, Hafeez A, Siddiqui MA (2023) Nanocarrier based delivery of berberine: a critical review, Curr Pharm Biotechnol 24(11):1449–1464",
+        "url": "https://doi.org/10.2174/1389201024666230112141330"
+      },
+      {
+        "title": "ChEMBL (EMBL-EBI) — Berberine chloride, CHEMBL12089: C20H18ClNO4, full MW 371.82, free-base MW 336.37",
+        "url": "https://www.ebi.ac.uk/chembl/explore/compound/CHEMBL12089"
+      },
+      {
+        "title": "Commission Regulation (EU) 2020/878 amending Annex II to REACH (safety data sheets, nanoforms)",
+        "url": "https://eur-lex.europa.eu/eli/reg/2020/878/oj/eng"
+      },
+      {
+        "title": "ECHA — Guidance on compiling safety data sheets",
+        "url": "https://echa.europa.eu/-/guidance-on-the-compilation-of-safety-data-sheets"
+      },
+      {
+        "title": "U.S. International Trade Administration — Know your Incoterms",
+        "url": "https://www.trade.gov/know-your-incoterms"
       }
     ],
-    "status": "published"
+    "status": "published",
+    "updated": "2026-12-09"
   },
   {
     "id": "nanoberberin-va-hat-mang",
@@ -6486,7 +6656,8 @@
         "url": "https://ich.org/guidelines/q2/"
       }
     ],
-    "status": "published"
+    "status": "published",
+    "mergedInto": "bbr-dispersion"
   },
   {
     "id": "berberine-dispersion-separation-membrane-checks",
@@ -6513,7 +6684,8 @@
         "url": "https://ich.org/guidelines/q2/"
       }
     ],
-    "status": "published"
+    "status": "published",
+    "mergedInto": "bbr-dispersion"
   },
   {
     "id": "nano-berberin-dung-moi-anh-huong-do-thu-hoi",
@@ -6903,7 +7075,7 @@
       "Ở mốc nhận, ghi ngoại quan, tình trạng chai, mã lô và khối lượng. Ở mốc thử, ghi nền sử dụng, thời gian sau pha và tiêu chí đã định. Không gộp ảnh trước pha và ảnh sau pha như bằng chứng của cùng một hiện tượng.",
       "Báo cáo theo hai mục riêng và dẫn lại ma trận thử. Cách này làm rõ phần thuộc điều kiện cung ứng và phần thuộc bài toán tương thích của khách."
     ],
-    "relatedId": "cach-yeu-cau-mau-nano-berberin",
+    "relatedId": "nano-berberin-10000-ppm-cho-rd",
     "translationKey": "bbr-library-nano-berberin-nghiem-thu-hai-moc-thoi-gian",
     "series": "bbr",
     "category": "research",
@@ -6930,7 +7102,7 @@
       "At receipt, document appearance, closure, lot and quantity. After preparation, record medium, elapsed time and agreed decision endpoints. Photographs taken before and after blending describe different conditions.",
       "Keep both records with the test matrix so supplier condition and trial compatibility can be reviewed separately."
     ],
-    "relatedId": "request-nano-berberine-evaluation-sample",
+    "relatedId": "nano-berberine-10000-ppm-for-rd",
     "translationKey": "bbr-library-nano-berberin-nghiem-thu-hai-moc-thoi-gian",
     "series": "bbr",
     "category": "research",
@@ -7026,7 +7198,8 @@
         "url": "https://pubchem.ncbi.nlm.nih.gov/compound/2353"
       }
     ],
-    "status": "published"
+    "status": "published",
+    "mergedInto": "bbr-library-nano-berberin-10000-ppm-cho-rd"
   },
   {
     "id": "berberine-quote-by-sample-and-lot-stage",
@@ -7053,7 +7226,8 @@
         "url": "https://pubchem.ncbi.nlm.nih.gov/compound/2353"
       }
     ],
-    "status": "published"
+    "status": "published",
+    "mergedInto": "bbr-library-nano-berberin-10000-ppm-cho-rd"
   },
   {
     "id": "nano-berberin-chi-phi-thu-sai-nen",
@@ -7134,7 +7308,8 @@
         "url": "https://ich.org/guidelines/q2/"
       }
     ],
-    "status": "published"
+    "status": "published",
+    "mergedInto": "bbr-name"
   },
   {
     "id": "nominal-berberine-grade-and-internal-sample-labels",
@@ -7161,7 +7336,8 @@
         "url": "https://ich.org/guidelines/q2/"
       }
     ],
-    "status": "published"
+    "status": "published",
+    "mergedInto": "bbr-name"
   },
   {
     "id": "nano-berberin-chap-nhan-thay-doi-ben-cung-cap",
@@ -7416,7 +7592,8 @@
         "url": "https://www.fda.gov/regulatory-information/search-fda-guidance-documents/considering-whether-fda-regulated-product-involves-application-nanotechnology"
       }
     ],
-    "status": "published"
+    "status": "published",
+    "mergedInto": "bbr-library-nano-berberin-10000-ppm-cho-rd"
   },
   {
     "id": "international-enquiry-for-berberine-rd-material",
@@ -7447,7 +7624,8 @@
         "url": "https://www.fda.gov/regulatory-information/search-fda-guidance-documents/considering-whether-fda-regulated-product-involves-application-nanotechnology"
       }
     ],
-    "status": "published"
+    "status": "published",
+    "mergedInto": "bbr-library-nano-berberin-10000-ppm-cho-rd"
   },
   {
     "id": "carbon-quantum-dots-nguyen-lieu-rd",
