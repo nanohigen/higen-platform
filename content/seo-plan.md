@@ -18,7 +18,7 @@
 | [x] gộp vào cqd-intro | carbon dots là gì, khác graphene quantum dots thế nào | cqd | Tìm hiểu tổng quan |
 | [x] gộp vào cqd-library-carbon-quantum-dots-nguyen-lieu-rd | HiDots™ carbon quantum dots cho doanh nghiệp | cqd | Thương mại, thương hiệu |
 | [x] | carbon quantum dots tăng quang hợp cây trồng | cqd | Ứng dụng nông nghiệp |
-| [~] | carbon dots giúp cây chống chịu hạn, mặn, nhiệt | cqd | Ứng dụng nông nghiệp |
+| [x] | carbon dots giúp cây chống chịu hạn, mặn, nhiệt | cqd | Ứng dụng nông nghiệp |
 | [ ] | carbon dots và phân bón lá, xử lý hạt giống | cqd | Ứng dụng nông nghiệp |
 | [ ] | cảm biến huỳnh quang carbon dots phát hiện kim loại nặng | cqd | Ứng dụng phân tích |
 | [ ] | carbon dots phát hiện dư lượng thuốc bảo vệ thực vật | cqd | Ứng dụng phân tích |
@@ -34,7 +34,7 @@
 | [x] gộp vào cqd-library-carbon-quantum-dots-nguyen-lieu-rd | đọc CoA carbon quantum dots: QY, phát xạ, DLS | cqd | Kỹ thuật thu mua |
 | [x] gộp vào cqd-intro | carbon quantum dots là gì | cqd | Tìm hiểu tổng quan |
 | [x] gộp vào cqd-photosynthesis | carbon dots tăng quang hợp cây trồng | cqd | Ứng dụng, nghiên cứu |
-| [ ] | carbon dots giúp cây chống chịu hạn mặn | cqd | Ứng dụng, nghiên cứu |
+| [x] gộp vào cqd-abiotic-stress | carbon dots giúp cây chống chịu hạn mặn | cqd | Ứng dụng, nghiên cứu |
 | [ ] | cảm biến huỳnh quang carbon dots | cqd | Ứng dụng phân tích |
 | [x] gộp vào cqd-library-cqds-mang-in-va-su-khac-biet-giua-nen | mực huỳnh quang chống hàng giả carbon dots | cqd | Ứng dụng vật liệu |
 | [ ] | độc tính và liều dùng carbon dots trên cây | cqd | Rủi ro, liều |

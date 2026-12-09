@@ -1,5 +1,10 @@
 # Changelog
 
+## 2026-12-09 — chủ đề mới: carbon dots giúp cây chống chịu hạn, mặn, nhiệt
+
+- Đăng cặp bài mới "Carbon dots giúp cây chống chịu hạn, mặn, nhiệt: cơ chế, bằng chứng và cách thử" / "Carbon dots for plant drought, salinity and heat stress tolerance: mechanisms, evidence and trials" (`cqd-abiotic-stress`, 1.120–1.450 chữ, 6 mục). Nguồn có DOI, đối chiếu qua PubMed: Jing 2023 (RSC Adv), Liu 2024 (ACS Nano), Gohari 2021 (Environ Sci Pollut Res), Ji 2023 (Sci Total Environ), Xu 2024 (ACS AMI), Minello 2026 (Plants, thí nghiệm đồng ruộng) và tổng quan Andleeb 2025 (Planta); thông số HiDots™ lấy từ `content/products.json`.
+- Dòng trùng ý định "carbon dots giúp cây chống chịu hạn mặn" được đánh dấu gộp vào `cqd-abiotic-stress`.
+
 ## 2026-12-09 — chủ đề mới: carbon quantum dots tăng quang hợp cây trồng
 
 - Đăng cặp bài mới "Carbon quantum dots tăng quang hợp cây trồng: cơ chế, bằng chứng và giới hạn" / "Carbon quantum dots and plant photosynthesis: mechanisms, evidence and limits" (`cqd-photosynthesis`, 930–1.220 chữ, 5 mục). Nguồn có DOI: Li Y 2021 (J Hazard Mater), Li D 2020 (ACS AMI), Santana 2022 (ACS Nano, kết quả bất lợi), tổng quan Guirguis 2023 (Small) và Chowmasundaram 2023 (RSC Adv); thông số HiDots™ lấy từ `content/products.json`.

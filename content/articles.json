@@ -8224,5 +8224,133 @@
     "status": "published",
     "relatedId": "what-are-carbon-quantum-dots",
     "updated": "2026-12-09"
+  },
+  {
+    "id": "carbon-dots-giup-cay-chong-chiu-han-man-nhiet",
+    "lang": "vi",
+    "translationKey": "cqd-abiotic-stress",
+    "series": "cqd",
+    "category": "research",
+    "date": "2026-12-09",
+    "title": "Carbon dots giúp cây chống chịu hạn, mặn, nhiệt: cơ chế, bằng chứng và cách thử",
+    "summary": "Carbon dots được nghiên cứu như chất giúp cây chống chịu hạn, mặn và nóng, chủ yếu nhờ khả năng dọn gốc oxy hóa hoạt động và kích hoạt tín hiệu phòng vệ. Bài tóm tắt số liệu trên lúa, đậu tương, đậu Hà Lan, nho và Arabidopsis, giới hạn của bằng chứng, cách thiết kế thử nghiệm R&D và yêu cầu công nhận phân bón.",
+    "description": "Carbon dots giúp cây chống chịu hạn, mặn, nhiệt thế nào? Cơ chế dọn ROS, số liệu trên lúa, đậu, nho, giới hạn bằng chứng và cách thử R&D.",
+    "body": [
+      "Carbon dots (carbon quantum dots, CQDs) đã giúp cây chống chịu hạn, mặn và nhiệt tốt hơn trong nhiều thí nghiệm có kiểm soát: cây được xử lý giữ sinh khối, diệp lục và hoạt động quang hợp tốt hơn cây không xử lý khi cùng chịu stress. Cơ chế được nêu nhiều nhất là carbon dots dọn bớt các gốc oxy hóa hoạt động (ROS) sinh ra khi cây bị stress và kích hoạt các đường tín hiệu phòng vệ của cây. Tuy vậy, phần lớn dữ liệu đến từ cây con trong phòng thí nghiệm hoặc nhà kính, với carbon dots do từng nhóm tự tổng hợp; mới có rất ít thí nghiệm ngoài đồng. Vì vậy carbon dots chống chịu hạn, mặn, nhiệt là hướng R&D có cơ sở, chưa phải công dụng đã được xác lập cho sản phẩm thương mại.",
+      "## Vì sao stress hạn, mặn, nhiệt làm cây suy yếu",
+      "Hạn, mặn và nóng tác động theo những đường khác nhau nhưng có điểm chung. Thiếu nước làm khí khổng đóng, giảm hấp thu CO₂; muối NaCl gây mất cân bằng ion, Na⁺ tích lũy còn K⁺ giảm; nhiệt độ cao làm tổn thương bộ máy quang hợp và cơ quan sinh sản. Cả ba đều khiến cây tích lũy ROS như H₂O₂ và gốc superoxide, gây oxy hóa màng tế bào, thể hiện qua malondialdehyde (MDA) và độ rò rỉ điện giải tăng. Đây là lý do các nghiên cứu về carbon dots thường đo cùng một nhóm chỉ tiêu: sinh khối, diệp lục, MDA, H₂O₂, hoạt tính enzyme chống oxy hóa và các thông số huỳnh quang diệp lục.",
+      "## Carbon dots giúp cây chống chịu theo những cơ chế nào",
+      "Cơ chế thứ nhất là dọn ROS trực tiếp. Bề mặt carbon dots giàu nhóm hydroxyl, carboxyl và các vùng thơm có thể phản ứng với gốc tự do. Xu và cộng sự (ACS Applied Materials & Interfaces, 2024) tổng hợp carbon dots phát xanh lam từ acid citric và acid ascorbic, rồi dùng tính toán DFT để chỉ ra các vị trí phản ứng với ROS trên cấu trúc vòng thơm giàu nhóm chứa oxy.",
+      "Cơ chế thứ hai là \"mồi\" (priming) cho cây: xử lý trước khi stress để kích hoạt hệ phòng vệ. Liu và cộng sự (ACS Nano, 2024) ghi nhận qua phân tích phiên mã rằng carbon dots pha tạp magie kích hoạt các đường tín hiệu stress, hormone và chống oxy hóa ở lúa. Một nghiên cứu trên ACS Nano năm 2022 còn cho thấy carbon dots từ đan sâm huy động tín hiệu Ca²⁺ ở rễ mà không cần bùng phát ROS. Ngoài ra, một số nghiên cứu ghi nhận carbon dots làm tăng biểu hiện gen aquaporin, liên quan đến hút nước. Các cơ chế này phụ thuộc mạnh vào bề mặt vật liệu; kết quả của một loại carbon dots không thể suy ra cho loại khác.",
+      "## Bằng chứng với stress mặn",
+      "Jing và cộng sự (RSC Advances, 2023) thử carbon dots pha tạp nitơ trên cây con Arabidopsis dưới 150 mM NaCl. Khi có ánh sáng kích thích, khối lượng tươi thân và rễ tăng lần lượt 43,29 % và 50,66 %, diệp lục tăng 22,59 %, MDA giảm 17,59 % và độ dẫn điện tương đối giảm 32,58 % so với đối chứng chịu mặn. Không có ánh sáng kích thích, tác dụng chống chịu mặn vẫn còn, dù khác về mức độ, cho thấy cơ chế chống chịu không chỉ đến từ tính chất quang học.",
+      "Trên lúa, Liu và cộng sự phun lá carbon dots pha tạp magie 150 μg/mL sau khi xử lý 100 mM NaCl. So với cây chỉ chịu mặn, chiều cao cây tăng 9,52 %, khối lượng tươi 22,41 %, khối lượng khô 33,33 %, K⁺ 21,46 % và diệp lục 36,21 %; Na⁺ giảm 25,75 % và H₂O₂ giảm 17,50 %. Trên nho, Gohari và cộng sự (Environmental Science and Pollution Research, 2021) xử lý CQDs và CQDs gắn proline ở 50 và 100 mg/L, 48 giờ trước khi tưới 100 mM NaCl trong một tháng; CQDs chỉ cho kết quả tích cực ở nồng độ thấp, và công thức tốt nhất là CQDs gắn proline 50 mg/L. Đây là lời nhắc rằng nồng độ cao hơn không đồng nghĩa với hiệu quả tốt hơn.",
+      "## Bằng chứng với stress hạn và nhiệt",
+      "Ji và cộng sự (Science of the Total Environment, 2023) phun lá carbon dots 5 mg/L cho đậu tương chịu hạn. Carbon dots làm giảm tích lũy ROS trong lá, hàm lượng nitơ trong thân và rễ tăng 13,2 % và 30,5 %, năng suất hạt tăng 21,5 % và protein trong hạt tăng 3,7 %. Nhóm tác giả cũng ghi nhận thay đổi dịch tiết rễ và hệ vi sinh vùng rễ. Xu và cộng sự thử trên cây con đậu Hà Lan chịu hạn: so với đối chứng không xử lý, khối lượng tươi thân và rễ tăng 39,5 % và 43,2 %, khối lượng khô tăng 121,0 % và 73,7 %. Các con số lớn này đến từ cây con trong điều kiện có kiểm soát.",
+      "Bằng chứng về stress nhiệt còn ít hơn. Minello và cộng sự (Plants, 2026) làm hai thí nghiệm đồng ruộng trên lúa, phun lá carbon dots từ tảo Spirulina 0,2 mg/mL ở các giai đoạn chính; stress nhiệt được tạo bằng nhà che tạm trong giai đoạn sinh sản, làm nhiệt độ tối đa ngày tăng 12,5 °C, có lúc vượt 45 °C. Dưới stress nhiệt, carbon dots giảm tỷ lệ hạt lép và tăng năng suất; trong điều kiện thuận lợi, chúng không cải thiện năng suất một cách nhất quán. Tác giả mô tả hiệu quả là \"phụ thuộc bối cảnh\", một kết luận nên áp dụng cho toàn bộ lĩnh vực.",
+      "## Giới hạn của bằng chứng và an toàn",
+      "Khi đọc một nghiên cứu về carbon dots chống chịu stress, nên kiểm tra: có đối chứng chịu stress không xử lý và đối chứng không stress; vật liệu được mô tả đến mức nào (tiền chất, kích thước, bề mặt); có đo sinh khối và năng suất hay chỉ đo chỉ tiêu sinh hóa; số lần lặp và số đợt thí nghiệm; và thí nghiệm là cây con, nhà kính hay đồng ruộng. Tổng quan của Andleeb và cộng sự (Planta, 2025) cho biết đa số nghiên cứu ghi nhận độc tính thấp ở nồng độ dưới 100 mg/L, nhưng cũng nhấn mạnh cần hiểu thêm rủi ro với cây, chuỗi thực phẩm và sức khỏe. Bài \"Carbon quantum dots tăng quang hợp cây trồng: cơ chế, bằng chứng và giới hạn\" có ví dụ một nghiên cứu ghi nhận tác động bất lợi trên lá.",
+      "## Thiết kế thử nghiệm R&D và yêu cầu pháp lý",
+      "Với đơn vị phát triển phân bón lá hay chế phẩm sinh học, nên bắt đầu bằng sàng lọc trong chậu: chọn một loại stress cụ thể và mức stress có thể lặp lại (ví dụ nồng độ NaCl hay mức tưới cố định); dải nồng độ rộng cùng đối chứng nước; thời điểm xử lý trước và sau stress; đo sinh khối, diệp lục, Fv/Fm, MDA hoặc rò rỉ điện giải; và lặp lại ít nhất hai đợt trước khi lên nhà lưới hay đồng ruộng. Nồng độ trong các bài báo chỉ là điểm tham khảo, không phải liều khuyến cáo.",
+      "HiDots™ Carbon Quantum Dots của HIGEN là nguyên liệu R&D phân tán trong nước, hàm lượng ≥ 1.000 ppm, đỉnh phát xạ 430–470 nm, kích thước 1–20 nm theo DLS và hiệu suất lượng tử ≥ 10 % theo tiêu chuẩn cơ sở. Đây là thông số nguyên liệu, không phải bằng chứng về khả năng giúp cây chống chịu; mức tác động, nếu có, phải được xác định bằng thử nghiệm của chính đơn vị sử dụng. Dung dịch gốc cần pha loãng và nồng độ sử dụng phải được tối ưu bằng thử nghiệm.",
+      "Tại Việt Nam, phân bón hoặc chế phẩm dùng cho cây trồng chứa carbon dots phải được công nhận lưu hành theo Luật Trồng trọt và các quy định về quản lý phân bón, với hồ sơ khảo nghiệm theo quy định, trước khi đưa ra thị trường; nhãn chỉ được nêu công dụng đã được công nhận. Trách nhiệm đăng ký thuộc đơn vị đứng tên thành phẩm. Khi chuẩn bị mua mẫu thử, bài \"Mua carbon quantum dots HiDots™ làm nguyên liệu R&D: cần kiểm tra gì?\" liệt kê các chỉ tiêu cần đối chiếu."
+    ],
+    "sources": [
+      {
+        "title": "Jing X, Liu Y, Liu X, et al. (2023) — Nitrogen-doped carbon dots enhanced seedling growth and salt tolerance with distinct requirements of excitation light. RSC Adv 13:12114–12122",
+        "url": "https://doi.org/10.1039/d3ra01514a"
+      },
+      {
+        "title": "Liu Y, Liu D, Han X, et al. (2024) — Magnesium-doped carbon quantum dot nanomaterials alleviate salt stress in rice by scavenging reactive oxygen species to increase photosynthesis. ACS Nano 18:31188–31203",
+        "url": "https://doi.org/10.1021/acsnano.4c09001"
+      },
+      {
+        "title": "Gohari G, Panahirad S, Sepehri N, et al. (2021) — Enhanced tolerance to salinity stress in grapevine plants through application of carbon quantum dots functionalized by proline. Environ Sci Pollut Res 28:42877–42890",
+        "url": "https://doi.org/10.1007/s11356-021-13794-w"
+      },
+      {
+        "title": "Ji Y, Yue L, Cao X, et al. (2023) — Carbon dots promoted soybean photosynthesis and amino acid biosynthesis under drought stress: reactive oxygen species scavenging and nitrogen metabolism. Sci Total Environ 856:159125",
+        "url": "https://doi.org/10.1016/j.scitotenv.2022.159125"
+      },
+      {
+        "title": "Xu Y, Liang L, Lisak G (2024) — Blue-emissive antioxidant carbon dots enhance drought resistance of pea (Pisum sativum L.). ACS Appl Mater Interfaces 16:39090–39103",
+        "url": "https://doi.org/10.1021/acsami.4c07607"
+      },
+      {
+        "title": "Minello LVP, Dos Santos SL, Longaray LB, et al. (2026) — Spirulina-derived carbon dots promote context-dependent effects on rice metabolism, yield, and grain quality under non-stress and heat stress conditions. Plants 15:1657",
+        "url": "https://doi.org/10.3390/plants15111657"
+      },
+      {
+        "title": "Andleeb N, Zafar S, Rahim Z, et al. (2025) — Carbon quantum dots as versatile nanomaterials for improving soil health and plant stress tolerance: a comprehensive review. Planta 262:44",
+        "url": "https://doi.org/10.1007/s00425-025-04758-2"
+      }
+    ],
+    "status": "published",
+    "relatedId": "carbon-dots-tang-quang-hop-cay-trong",
+    "updated": "2026-12-09"
+  },
+  {
+    "id": "carbon-dots-plant-drought-salinity-heat-stress",
+    "lang": "en",
+    "translationKey": "cqd-abiotic-stress",
+    "series": "cqd",
+    "category": "research",
+    "date": "2026-12-09",
+    "title": "Carbon dots for plant drought, salinity and heat stress tolerance: mechanisms, evidence and trials",
+    "summary": "Carbon dots are being studied as agents that help plants tolerate drought, salinity and heat, mainly by scavenging reactive oxygen species and priming defence signalling. This article reviews data on rice, soybean, pea, grapevine and Arabidopsis, the limits of the evidence, how to design an R&D trial and fertiliser registration requirements.",
+    "description": "How can carbon dots help plants tolerate drought, salinity and heat? ROS scavenging, data on rice, soybean, pea and grapevine, limits and R&D trials.",
+    "body": [
+      "Carbon dots (carbon quantum dots, CQDs) have improved plant tolerance to drought, salinity and heat in a number of controlled experiments: treated plants kept more biomass, chlorophyll and photosynthetic activity than untreated plants under the same stress. The most commonly cited mechanism is that carbon dots scavenge the reactive oxygen species (ROS) that build up under stress and activate the plant's own defence signalling. Most of the data, however, come from seedlings grown in the laboratory or greenhouse, using carbon dots that each research group synthesised itself, and very few field trials exist. Carbon dots for plant drought, salinity and heat stress are therefore a well-grounded R&D direction, not an established benefit for commercial products.",
+      "## Why drought, salinity and heat weaken plants",
+      "Drought, salt and heat act through different routes but share a common end point. Water shortage closes stomata and cuts CO₂ uptake; NaCl disturbs ion balance, with Na⁺ accumulating while K⁺ falls; high temperature damages the photosynthetic machinery and reproductive organs. All three cause ROS such as H₂O₂ and superoxide to accumulate, oxidising cell membranes, which shows up as higher malondialdehyde (MDA) and electrolyte leakage. That is why carbon dot studies tend to measure the same set of indicators: biomass, chlorophyll, MDA, H₂O₂, antioxidant enzyme activity and chlorophyll fluorescence parameters.",
+      "## How carbon dots may help plants tolerate stress",
+      "The first mechanism is direct ROS scavenging. Carbon dot surfaces rich in hydroxyl and carboxyl groups and aromatic domains can react with free radicals. Xu et al. (ACS Applied Materials & Interfaces, 2024) synthesised blue-emitting carbon dots from citric acid and ascorbic acid and used DFT calculations to identify ROS-reactive sites on aromatic structures rich in oxygen-containing groups.",
+      "The second mechanism is priming: treating plants before stress so that their defences are already active. Using transcriptome analysis, Liu et al. (ACS Nano, 2024) found that magnesium-doped carbon dots activated stress signalling, hormone and antioxidant pathways in rice. A 2022 ACS Nano study showed that carbon dots derived from Salvia miltiorrhiza mobilised Ca²⁺ signalling in roots without a ROS burst. Some studies also report higher expression of aquaporin genes, which are involved in water uptake. All of these mechanisms depend strongly on surface chemistry, so results for one carbon dot cannot be transferred to another.",
+      "## Evidence for salinity stress",
+      "Jing et al. (RSC Advances, 2023) tested nitrogen-doped carbon dots on Arabidopsis seedlings under 150 mM NaCl. With excitation light, shoot and root fresh weight rose by 43.29 % and 50.66 %, chlorophyll by 22.59 %, while MDA fell by 17.59 % and relative conductivity by 32.58 % compared with salt-stressed controls. Without excitation light the salt-tolerance effect remained, at different magnitudes, suggesting that tolerance does not depend only on optical properties.",
+      "In rice, Liu et al. sprayed magnesium-doped carbon dots at 150 μg/mL on leaves after 100 mM NaCl treatment. Compared with salt-only plants, height increased by 9.52 %, fresh weight by 22.41 %, dry weight by 33.33 %, K⁺ by 21.46 % and chlorophyll by 36.21 %, while Na⁺ fell by 25.75 % and H₂O₂ by 17.50 %. In grapevine, Gohari et al. (Environmental Science and Pollution Research, 2021) applied CQDs and proline-functionalised CQDs at 50 and 100 mg/L, 48 hours before a month of 100 mM NaCl; plain CQDs were beneficial only at the lower concentration, and the best treatment was proline-functionalised CQDs at 50 mg/L. Higher concentration does not mean a better result.",
+      "## Evidence for drought and heat stress",
+      "Ji et al. (Science of the Total Environment, 2023) sprayed carbon dots at 5 mg/L on drought-stressed soybean. The treatment reduced ROS accumulation in leaves, raised nitrogen content in shoots and roots by 13.2 % and 30.5 %, increased yield by 21.5 % and kernel protein by 3.7 %. The authors also reported changes in root exudates and rhizosphere microbes. Xu et al. tested drought-stressed pea seedlings: compared with untreated controls, shoot and root fresh weight rose by 39.5 % and 43.2 %, and dry weight by 121.0 % and 73.7 %. These large figures come from seedlings under controlled conditions.",
+      "Evidence on heat stress is thinner. Minello et al. (Plants, 2026) ran two field experiments on rice with foliar Spirulina-derived carbon dots at 0.2 mg/mL at key growth stages; heat stress was imposed with temporary greenhouse structures during the reproductive stage, raising the daily maximum temperature by 12.5 °C, with peaks above 45 °C. Under heat stress, carbon dots reduced spikelet sterility and increased grain yield; under favourable conditions they gave no consistent yield improvement. The authors describe the effects as context-dependent, a conclusion that applies to the field as a whole.",
+      "## Limits of the evidence and safety",
+      "When reading a carbon dot stress study, check whether it includes both a stressed untreated control and an unstressed control; how fully the material is described (precursors, size, surface); whether biomass and yield were measured or only biochemical markers; the number of replicates and experimental runs; and whether plants were seedlings, greenhouse-grown or field-grown. The review by Andleeb et al. (Planta, 2025) notes that most studies report low toxicity below 100 mg/L, while stressing the need to understand risks to plants, the food chain and human health. \"Carbon quantum dots and plant photosynthesis: mechanisms, evidence and limits\" describes a study that found adverse effects on leaves.",
+      "## Designing an R&D trial and regulatory requirements",
+      "For developers of foliar fertilisers or biological products, start with pot screening: pick one stress and a reproducible stress level (for example a fixed NaCl concentration or irrigation regime); use a wide concentration range with a water control; compare treatment before and after stress onset; measure biomass, chlorophyll, Fv/Fm, MDA or electrolyte leakage; and repeat in at least two runs before moving to net-house or field trials. Concentrations in published papers are design reference points, not recommended doses.",
+      "HIGEN HiDots™ Carbon Quantum Dots are a water-dispersed R&D material at ≥ 1,000 ppm, with an emission peak of 430–470 nm, size 1–20 nm by DLS and quantum yield ≥ 10 % under the manufacturer standard. These are material specifications, not evidence of any stress-tolerance effect; any effect must be established by the user's own trials. The stock must be diluted, and working concentrations should be optimised by testing.",
+      "In Vietnam, fertilisers or crop products containing carbon dots must be recognised for circulation under the Law on Crop Production and fertiliser management regulations, with the required field trial dossier, before they are placed on the market, and labels may state only recognised uses. Registration is the responsibility of the company that owns the finished product; other markets have their own requirements. When preparing to buy trial samples, \"Sourcing HiDots™ carbon quantum dots for R&D: what to check\" lists the parameters to compare."
+    ],
+    "sources": [
+      {
+        "title": "Jing X, Liu Y, Liu X, et al. (2023) — Nitrogen-doped carbon dots enhanced seedling growth and salt tolerance with distinct requirements of excitation light. RSC Adv 13:12114–12122",
+        "url": "https://doi.org/10.1039/d3ra01514a"
+      },
+      {
+        "title": "Liu Y, Liu D, Han X, et al. (2024) — Magnesium-doped carbon quantum dot nanomaterials alleviate salt stress in rice by scavenging reactive oxygen species to increase photosynthesis. ACS Nano 18:31188–31203",
+        "url": "https://doi.org/10.1021/acsnano.4c09001"
+      },
+      {
+        "title": "Gohari G, Panahirad S, Sepehri N, et al. (2021) — Enhanced tolerance to salinity stress in grapevine plants through application of carbon quantum dots functionalized by proline. Environ Sci Pollut Res 28:42877–42890",
+        "url": "https://doi.org/10.1007/s11356-021-13794-w"
+      },
+      {
+        "title": "Ji Y, Yue L, Cao X, et al. (2023) — Carbon dots promoted soybean photosynthesis and amino acid biosynthesis under drought stress: reactive oxygen species scavenging and nitrogen metabolism. Sci Total Environ 856:159125",
+        "url": "https://doi.org/10.1016/j.scitotenv.2022.159125"
+      },
+      {
+        "title": "Xu Y, Liang L, Lisak G (2024) — Blue-emissive antioxidant carbon dots enhance drought resistance of pea (Pisum sativum L.). ACS Appl Mater Interfaces 16:39090–39103",
+        "url": "https://doi.org/10.1021/acsami.4c07607"
+      },
+      {
+        "title": "Minello LVP, Dos Santos SL, Longaray LB, et al. (2026) — Spirulina-derived carbon dots promote context-dependent effects on rice metabolism, yield, and grain quality under non-stress and heat stress conditions. Plants 15:1657",
+        "url": "https://doi.org/10.3390/plants15111657"
+      },
+      {
+        "title": "Andleeb N, Zafar S, Rahim Z, et al. (2025) — Carbon quantum dots as versatile nanomaterials for improving soil health and plant stress tolerance: a comprehensive review. Planta 262:44",
+        "url": "https://doi.org/10.1007/s00425-025-04758-2"
+      }
+    ],
+    "status": "published",
+    "relatedId": "carbon-dots-plant-photosynthesis",
+    "updated": "2026-12-09"
   }
 ]
