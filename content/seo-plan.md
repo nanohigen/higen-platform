@@ -137,9 +137,9 @@ Gộp: trước khi viết, xem cả bảng để tìm chủ đề cùng ý đ�
 | [x] | ag-water | Nước pha ảnh hưởng thế nào đến nano bạc? |
 | [x] | ag-total | Đo bạc tổng bằng ICP cho mẫu nano bạc |
 | [x] | ag-comparison | So sánh báo giá nano bạc theo hàm lượng |
-| [ ] | bbr-name | Nano Berberin 10.000 ppm nghĩa là gì? |
-| [ ] | bbr-library-nano-berberin-10000-ppm-cho-rd | Nano Berberin 10.000 ppm cho R&D và thu mua |
-| [ ] | bbr-dispersion | Nano berberin hòa tan hay phân tán? |
+| [~] | bbr-name | Nano Berberin 10.000 ppm nghĩa là gì? |
+| [~] | bbr-library-nano-berberin-10000-ppm-cho-rd | Nano Berberin 10.000 ppm cho R&D và thu mua |
+| [~] | bbr-dispersion | Nano berberin hòa tan hay phân tán? |
 | [ ] | bbr-salt | Berberin và berberin clorid khác nhau thế nào trên giấy tờ? |
 | [ ] | bbr-hplc | Định lượng berberin bằng HPLC trong mẫu phân tán |
 | [ ] | bbr-light | Theo dõi mẫu berberin khi điều kiện ánh sáng khác nhau |
