@@ -124,9 +124,9 @@ Gộp: trước khi viết, xem cả bảng để tìm chủ đề cùng ý đ�
 | [x] | buy-tds | TDS, SDS và CoA khác nhau thế nào khi mua nguyên liệu? |
 | [x] | buy-pdi | Chỉ số PDI trong báo cáo DLS là gì? |
 | [x] | buy-zeta | Đọc điện thế zeta trong báo cáo nguyên liệu phân tán |
-| [ ] | buy-range | D10, D50 và D90 nói gì về phân bố kích thước? |
-| [ ] | buy-brief | Checklist thu mua nguyên liệu nano cho doanh nghiệp |
-| [ ] | buy-rfq | Mẫu email hỏi báo giá nguyên liệu nano B2B |
+| [~] | buy-range | D10, D50 và D90 nói gì về phân bố kích thước? |
+| [~] | buy-brief | Checklist thu mua nguyên liệu nano cho doanh nghiệp |
+| [~] | buy-rfq | Mẫu email hỏi báo giá nguyên liệu nano B2B |
 | [ ] | buy-blank | Chọn mẫu trắng và đối chứng khi thử nguyên liệu nano |
 | [ ] | buy-drift | Nhận biết trôi tín hiệu thiết bị khi đo mẫu nano |
 | [ ] | buy-lot-compare | Đối chiếu mẫu thử và lô giao hàng sau khi đặt mua |
