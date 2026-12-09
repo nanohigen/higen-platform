@@ -8116,5 +8116,113 @@
     ],
     "status": "published",
     "mergedInto": "cqd-library-carbon-quantum-dots-nguyen-lieu-rd"
+  },
+  {
+    "id": "carbon-dots-tang-quang-hop-cay-trong",
+    "lang": "vi",
+    "translationKey": "cqd-photosynthesis",
+    "series": "cqd",
+    "category": "research",
+    "date": "2026-12-09",
+    "title": "Carbon quantum dots tăng quang hợp cây trồng: cơ chế, bằng chứng và giới hạn",
+    "summary": "Carbon dots có thể chuyển tia UV thành ánh sáng diệp lục dùng được và tham gia chuyển điện tử trong lục lạp. Bài tóm tắt các nghiên cứu trên lúa và xà lách, kết quả ngược chiều, cách thiết kế thử nghiệm R&D và yêu cầu đăng ký phân bón.",
+    "description": "Carbon quantum dots tăng quang hợp cây trồng thế nào? Cơ chế chuyển đổi ánh sáng, số liệu trên lúa, xà lách, kết quả ngược chiều và cách thử R&D.",
+    "body": [
+      "Carbon quantum dots (CQDs, carbon dots) có thể làm tăng hoạt tính quang hợp của cây trồng trong một số thí nghiệm, nhưng đến nay bằng chứng chủ yếu đến từ lục lạp tách rời, cây con trong phòng thí nghiệm hoặc nhà kính, với loại carbon dots do từng nhóm nghiên cứu tự tổng hợp. Cơ chế được đề xuất nhiều nhất là carbon dots hấp thụ tia UV rồi phát lại ánh sáng mà diệp lục dùng được, hoặc tham gia chuyển điện tử trong lục lạp. Kết quả phụ thuộc mạnh vào cấu trúc bề mặt, nồng độ và cách đưa vào cây; cũng đã có nghiên cứu ghi nhận tác động bất lợi. Vì vậy, carbon dots tăng quang hợp cây trồng là một hướng nghiên cứu đáng thử, chưa phải công dụng đã được xác lập cho sản xuất đại trà.",
+      "## Carbon dots tác động lên quang hợp theo những cơ chế nào",
+      "Diệp lục hấp thụ mạnh ở vùng xanh lam và đỏ, còn tia UV trong ánh nắng gần như không được dùng cho quang hợp. Carbon dots có thể hấp thụ UV và phát huỳnh quang ở vùng khả kiến, nên được thử như một \"bộ chuyển đổi ánh sáng\" đặt ngay trên hoặc trong lá. Tổng quan phê bình của Guirguis và cộng sự (Small, 2023) mô tả carbon dots như các \"ăng-ten nano\" có thể chuyển đổi ánh sáng theo cả hai chiều (hạ và nâng năng lượng photon) để mở rộng dải phổ cây khai thác được.",
+      "Cơ chế thứ hai là chuyển điện tử. Một số nghiên cứu trên lục lạp tách rời cho thấy carbon dots bám lên màng thylakoid và làm tăng tốc độ phản ứng Hill hoặc lượng ATP tạo ra. Tổng quan của Chowmasundaram và cộng sự (RSC Advances, 2023) tóm tắt các hướng này cùng với sự hấp thu, vận chuyển carbon dots trong cây và các dữ liệu về độc tính. Hai cơ chế thường được đề xuất cùng lúc, và trong nhiều bài báo rất khó tách riêng phần đóng góp của từng cơ chế.",
+      "## Các nghiên cứu đã đo được gì",
+      "Nhóm Li Yadong (Journal of Hazardous Materials, 2021) tổng hợp một loạt carbon dots có hiệu suất lượng tử khác nhau và thử trên lục lạp tách rời và cây lúa. Loại có hiệu suất lượng tử trung bình 46,42 %, ở 300 μg/mL, làm tăng khả năng khử DCPIP và ferricyanide của lục lạp lần lượt 43,77 % và 25,45 %. Khi phun lên cây lúa con, tốc độ vận chuyển điện tử và hiệu suất quang hợp của quang hệ II tăng tối đa khoảng 29,8 %; hàm lượng diệp lục tăng 64,53 % và hoạt tính RuBisCO tăng 23,39 %; chiều dài thân và khối lượng khô thân, rễ cũng tăng so với đối chứng. Điểm đáng chú ý là loại có hiệu suất lượng tử cao nhất không cho kết quả tốt nhất, cho thấy độ sáng huỳnh quang không phải chỉ tiêu duy nhất cần xét.",
+      "Nhóm Li Dongna (ACS Applied Materials & Interfaces, 2020) dùng carbon dots phát xạ đỏ xa (625–800 nm) chuyển đổi tia UV-A. Trên xà lách Roman, tốc độ vận chuyển điện tử cao hơn đối chứng 28,00 %, khối lượng tươi và khô tăng lần lượt 51,14 % và 24,60 %. Cả hai nghiên cứu đều là thí nghiệm có kiểm soát, quy mô nhỏ, với vật liệu do tác giả tự chế tạo; con số không thể chuyển nguyên sang một loại carbon dots khác hay điều kiện đồng ruộng.",
+      "## Kết quả ngược chiều và giới hạn của bằng chứng",
+      "Không phải nghiên cứu nào cũng thấy lợi ích. Santana và cộng sự (ACS Nano, 2022) đưa carbon dots gắn peptide định hướng vào lục lạp ở 20 mg/L để thử khả năng vận chuyển hóa chất. Tỷ lệ tế bào chết thấp, tương tự đối chứng, nhưng H₂O₂ trong lá tăng tạm thời, hàm lượng diệp lục giảm 17 % và tốc độ đồng hóa carbon ở ánh sáng bão hòa giảm 32 %, dù hiệu suất lượng tử của quang hệ II không đổi. Kết quả này cho thấy cùng một nhóm vật liệu có thể vừa có ích vừa gây stress, tùy bề mặt, liều và cách đưa vào.",
+      "Tổng quan của Guirguis và cộng sự cũng chỉ ra rằng khó khăn chính nằm ở cách đưa vật liệu vào cây và ở thực hành đánh giá hiệu quả trong các hệ quang hợp được biến đổi. Khi đọc một bài báo, nên kiểm tra: có đối chứng phun nước hoặc dung môi tương ứng không; có đo trực tiếp trao đổi khí, huỳnh quang diệp lục và sinh khối, hay chỉ đo một chỉ tiêu; số lần lặp và số cây; điều kiện chiếu sáng có chứa UV như ánh nắng thật không; và đã đánh giá dư lượng, độc tính hay chưa.",
+      "## Thử carbon dots trên cây trồng: thiết kế thí nghiệm R&D",
+      "Với đơn vị R&D phân bón lá hay chế phẩm, bước hợp lý là thử sàng lọc có kiểm soát trước khi nghĩ đến công thức. Nên mô tả nguyên liệu bằng phổ hấp thụ và phát xạ, kích thước và hàm lượng; chọn một dải nồng độ rộng có đối chứng âm; đo các chỉ tiêu quang hợp (Fv/Fm, tốc độ vận chuyển điện tử, đồng hóa CO₂) cùng sinh khối; ghi lại dấu hiệu stress như cháy mép lá hay giảm diệp lục; và lặp lại ở ít nhất hai đợt trồng. Nồng độ trong các bài báo chỉ là điểm tham khảo cho thiết kế, không phải liều khuyến cáo.",
+      "HiDots™ Carbon Quantum Dots của HIGEN là nguyên liệu R&D phân tán trong nước, hàm lượng ≥ 1.000 ppm, đỉnh phát xạ 430–470 nm (vùng xanh lam), kích thước 1–20 nm theo DLS và hiệu suất lượng tử ≥ 10 % theo tiêu chuẩn cơ sở. Đây là thông số nguyên liệu, không phải bằng chứng về hiệu quả trên cây; mức tác động, nếu có, phải được xác định bằng thử nghiệm của chính đơn vị sử dụng. Dung dịch gốc cần pha loãng và nồng độ sử dụng phải được tối ưu bằng thử nghiệm.",
+      "## Quy định khi đưa vào phân bón, chế phẩm",
+      "Kết quả nghiên cứu không thay thế thủ tục pháp lý. Tại Việt Nam, sản phẩm phân bón hoặc chế phẩm dùng cho cây trồng chứa carbon dots phải được công nhận lưu hành theo Luật Trồng trọt và các quy định về quản lý phân bón trước khi đưa ra thị trường, với hồ sơ khảo nghiệm theo quy định. Nhãn và tài liệu quảng cáo chỉ được nêu công dụng đã được công nhận. Nguyên liệu như HiDots™ phục vụ nghiên cứu và phát triển công thức; trách nhiệm đăng ký thành phẩm thuộc đơn vị đứng tên sản phẩm.",
+      "Để hiểu nền tảng về vật liệu, xem bài \"Chấm lượng tử carbon (CQDs) là gì? Khác carbon dots và GQDs thế nào\". Khi chuẩn bị mua mẫu thử, bài \"Mua carbon quantum dots HiDots™ làm nguyên liệu R&D: cần kiểm tra gì?\" liệt kê các chỉ tiêu cần đối chiếu."
+    ],
+    "sources": [
+      {
+        "title": "Li Y, Pan X, Xu X, et al. (2021) — Carbon dots as light converter for plant photosynthesis: Augmenting light coverage and quantum yield effect. J Hazard Mater 410:124534",
+        "url": "https://doi.org/10.1016/j.jhazmat.2020.124534"
+      },
+      {
+        "title": "Li D, Li W, Zhang H, et al. (2020) — Far-red carbon dots as efficient light-harvesting agents for enhanced photosynthesis. ACS Appl Mater Interfaces 12:21009–21019",
+        "url": "https://doi.org/10.1021/acsami.9b21576"
+      },
+      {
+        "title": "Santana I, Jeon SJ, Kim HI, et al. (2022) — Targeted carbon nanostructures for chemical and gene delivery to plant chloroplasts. ACS Nano 16:12156–12173",
+        "url": "https://doi.org/10.1021/acsnano.2c02714"
+      },
+      {
+        "title": "Guirguis A, Yang W, Conlan XA, et al. (2023) — Boosting plant photosynthesis with carbon dots: a critical review of performance and prospects. Small 19:e2300671",
+        "url": "https://doi.org/10.1002/smll.202300671"
+      },
+      {
+        "title": "Chowmasundaram Y, Tan TL, Nulit R, Jusoh M, Rashid SA (2023) — Recent developments, applications and challenges for carbon quantum dots as a photosynthesis enhancer in agriculture. RSC Adv 13:25093–25117",
+        "url": "https://doi.org/10.1039/d3ra01217d"
+      }
+    ],
+    "status": "published",
+    "relatedId": "carbon-quantum-dots-la-gi",
+    "updated": "2026-12-09"
+  },
+  {
+    "id": "carbon-dots-plant-photosynthesis",
+    "lang": "en",
+    "translationKey": "cqd-photosynthesis",
+    "series": "cqd",
+    "category": "research",
+    "date": "2026-12-09",
+    "title": "Carbon quantum dots and plant photosynthesis: mechanisms, evidence and limits",
+    "summary": "Carbon dots can convert UV into light chlorophyll can use and take part in chloroplast electron transfer. This article reviews studies on rice and lettuce, contrary results, how to design an R&D trial and fertiliser registration requirements.",
+    "description": "Can carbon quantum dots boost plant photosynthesis? Light-conversion mechanisms, rice and lettuce data, contrary results and how to run an R&D trial.",
+    "body": [
+      "Carbon quantum dots (CQDs, carbon dots) can increase photosynthetic activity in some experiments, but so far the evidence comes mainly from isolated chloroplasts, seedlings grown in the laboratory or greenhouse, and carbon dots that each research group synthesised itself. The most commonly proposed mechanism is that carbon dots absorb ultraviolet light and re-emit light that chlorophyll can use, or take part in electron transfer inside the chloroplast. Results depend strongly on surface structure, concentration and the way the dots are delivered, and at least one study has reported adverse effects. Carbon dots for plant photosynthesis are therefore a research direction worth testing, not an established benefit for commercial crop production.",
+      "## How carbon dots may affect photosynthesis",
+      "Chlorophyll absorbs strongly in the blue and red, while the ultraviolet part of sunlight is barely used for photosynthesis. Carbon dots can absorb UV and fluoresce in the visible range, so they have been tested as light converters placed on or inside the leaf. The critical review by Guirguis and colleagues (Small, 2023) describes carbon dots as nano-antennas capable of both down- and up-conversion of light, which could widen the part of the solar spectrum a plant can harvest.",
+      "The second mechanism is electron transfer. Studies on isolated chloroplasts report carbon dots associating with thylakoid membranes and increasing Hill reaction rates or ATP production. The review by Chowmasundaram and colleagues (RSC Advances, 2023) summarises these lines of work together with carbon dot uptake and translocation in plants and the available toxicity data. The two mechanisms are often proposed together, and in many papers their separate contributions are hard to tell apart.",
+      "## What the studies have measured",
+      "Li Yadong and colleagues (Journal of Hazardous Materials, 2021) prepared carbon dots with a range of quantum yields and tested them on isolated chloroplasts and rice. The dots with a moderate quantum yield of 46.42 %, at 300 μg/mL, increased chloroplast reduction of DCPIP and ferricyanide by 43.77 % and 25.45 %. Sprayed on rice seedlings, they raised the electron transport rate and photosystem II efficiency by up to about 29.8 %, chlorophyll content by 64.53 % and RuBisCO activity by 23.39 %, and shoot length and shoot and root dry weight also increased over the control. Notably, the dots with the highest quantum yield did not give the best result, so fluorescence brightness is not the only property that matters.",
+      "Li Dongna and colleagues (ACS Applied Materials & Interfaces, 2020) used far-red emitting carbon dots (625–800 nm) that convert UV-A light. In Romaine lettuce the electron transfer rate was 28.00 % higher than the control, and fresh and dry weights rose by 51.14 % and 24.60 %. Both are small, controlled experiments with materials made by the authors; the figures cannot be transferred to a different carbon dot or to field conditions.",
+      "## Contrary results and the limits of the evidence",
+      "Not every study finds a benefit. Santana and colleagues (ACS Nano, 2022) delivered peptide-targeted carbon dots to chloroplasts at 20 mg/L to test chemical delivery. Cell death stayed low and similar to controls, but leaf H₂O₂ rose transiently, chlorophyll content fell by 17 % and carbon assimilation at saturating light fell by 32 %, although photosystem II quantum yield was unchanged. The same class of material can therefore help or stress a plant depending on its surface, dose and delivery route.",
+      "Guirguis and colleagues also point out that the main challenges lie in delivering the material and in how performance is evaluated in modified photosystems. When reading a paper, check whether there is a water or matched-solvent spray control; whether gas exchange, chlorophyll fluorescence and biomass were all measured or only one endpoint; the number of replicates and plants; whether the lighting contains UV like real sunlight; and whether residues or toxicity were assessed.",
+      "## Testing carbon dots on crops: designing an R&D trial",
+      "For teams developing foliar fertilisers or plant biostimulants, the sensible first step is a controlled screening trial before any formulation work. Characterise the material by absorption and emission spectra, size and content; use a wide concentration range with a negative control; measure photosynthetic endpoints (Fv/Fm, electron transport rate, CO₂ assimilation) together with biomass; record stress signs such as leaf-edge scorch or chlorophyll loss; and repeat in at least two growing cycles. Concentrations in published papers are reference points for trial design, not recommended doses.",
+      "HIGEN's HiDots™ Carbon Quantum Dots are a water-dispersed R&D material with a content of ≥ 1,000 ppm, an emission peak at 430–470 nm (blue), a DLS size of 1–20 nm and a quantum yield of ≥ 10 % under the manufacturer standard. These are material specifications, not evidence of an effect on plants; any effect has to be established by the user's own trials. The stock must be diluted, and working concentrations should be optimised by testing.",
+      "## Regulatory requirements for fertilisers and plant products",
+      "Research results do not replace registration. In Vietnam, a fertiliser or crop product containing carbon dots must be recognised for circulation under the Law on Crop Production and the fertiliser management regulations before it is marketed, supported by the required field trials; other markets have their own fertiliser and biostimulant rules. Labels and promotional material may only state approved claims. Materials such as HiDots™ are supplied for research and formulation development; registering the finished product is the responsibility of the company that markets it.",
+      "For background on the material, see \"What are carbon quantum dots (CQDs)? Carbon dots, GQDs and CPDs explained\". When preparing to buy trial samples, \"Sourcing HiDots™ carbon quantum dots for R&D: what to check\" lists the parameters to compare."
+    ],
+    "sources": [
+      {
+        "title": "Li Y, Pan X, Xu X, et al. (2021) — Carbon dots as light converter for plant photosynthesis: Augmenting light coverage and quantum yield effect. J Hazard Mater 410:124534",
+        "url": "https://doi.org/10.1016/j.jhazmat.2020.124534"
+      },
+      {
+        "title": "Li D, Li W, Zhang H, et al. (2020) — Far-red carbon dots as efficient light-harvesting agents for enhanced photosynthesis. ACS Appl Mater Interfaces 12:21009–21019",
+        "url": "https://doi.org/10.1021/acsami.9b21576"
+      },
+      {
+        "title": "Santana I, Jeon SJ, Kim HI, et al. (2022) — Targeted carbon nanostructures for chemical and gene delivery to plant chloroplasts. ACS Nano 16:12156–12173",
+        "url": "https://doi.org/10.1021/acsnano.2c02714"
+      },
+      {
+        "title": "Guirguis A, Yang W, Conlan XA, et al. (2023) — Boosting plant photosynthesis with carbon dots: a critical review of performance and prospects. Small 19:e2300671",
+        "url": "https://doi.org/10.1002/smll.202300671"
+      },
+      {
+        "title": "Chowmasundaram Y, Tan TL, Nulit R, Jusoh M, Rashid SA (2023) — Recent developments, applications and challenges for carbon quantum dots as a photosynthesis enhancer in agriculture. RSC Adv 13:25093–25117",
+        "url": "https://doi.org/10.1039/d3ra01217d"
+      }
+    ],
+    "status": "published",
+    "relatedId": "what-are-carbon-quantum-dots",
+    "updated": "2026-12-09"
   }
 ]

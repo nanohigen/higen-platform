@@ -1,5 +1,10 @@
 # Changelog
 
+## 2026-12-09 — chủ đề mới: carbon quantum dots tăng quang hợp cây trồng
+
+- Đăng cặp bài mới "Carbon quantum dots tăng quang hợp cây trồng: cơ chế, bằng chứng và giới hạn" / "Carbon quantum dots and plant photosynthesis: mechanisms, evidence and limits" (`cqd-photosynthesis`, 930–1.220 chữ, 5 mục). Nguồn có DOI: Li Y 2021 (J Hazard Mater), Li D 2020 (ACS AMI), Santana 2022 (ACS Nano, kết quả bất lợi), tổng quan Guirguis 2023 (Small) và Chowmasundaram 2023 (RSC Adv); thông số HiDots™ lấy từ `content/products.json`.
+- Hàng đợi tối ưu bài cũ đã hết; đây là chủ đề đầu tiên từ "Hàng đợi chủ đề". Dòng trùng ý định "carbon dots tăng quang hợp cây trồng" được đánh dấu gộp vào `cqd-photosynthesis`.
+
 ## 2026-12-09 — tối ưu bài mẫu nano bạc đổi ngoại quan khi nhận và hỏi mua nano bạc xuất khẩu; hoàn tất hàng đợi tối ưu bài cũ
 
 - Viết lại song ngữ "Mẫu nano bạc đổi màu, lắng hoặc vón khi nhận hàng: kiểm tra và ghi nhận thế nào?" (trước là "Điều tra mẫu nano bạc đổi ngoại quan khi nhận") và "Hỏi mua nano bạc xuất khẩu: mã HS, SDS và thông tin cần gửi nhà cung cấp" (trước là "Hỏi thông tin xuất khẩu nguyên liệu nano bạc"). Mỗi bản 840–1.240 chữ, 4–5 mục, nguồn gồm Izak-Nau 2015 (DOI), hồ sơ NIST RM 8017, OECD GD 318, WCO HS nhóm 28.43, Quy định (EU) 2020/878, hướng dẫn SDS của ECHA và hướng dẫn nano của FDA (2014); thông số Nano Silver lấy từ `content/products.json`.
