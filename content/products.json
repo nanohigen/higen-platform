@@ -246,13 +246,13 @@
   {
     "key": "bbr",
     "anchor": "nano-berberin",
-    "updated": "2026-12-08",
+    "updated": "2026-12-09",
     "vi": {
       "id": "nano-berberin",
-      "name": "Nano Berberin 10.000 ppm",
+      "name": "Nano Berberin 6.000 ppm",
       "short": "Nano berberin",
-      "description": "Nano Berberin 10.000 ppm: berberin dạng nano phân tán trong nước, nguyên liệu cho doanh nghiệp đánh giá trong công thức. Hồ sơ kỹ thuật gửi theo yêu cầu.",
-      "lead": "Berberin dạng nano phân tán trong nước với hàm lượng danh định 10.000 ppm. Berberin thường tan chậm trong nước; dạng phân tán nano giúp đưa hoạt chất vào nền nước thuận tiện hơn khi phối trộn.",
+      "description": "Nano Berberin 6.000 ppm: berberin dạng nano phân tán trong nước, nguyên liệu cho doanh nghiệp đánh giá trong công thức. Hồ sơ kỹ thuật gửi theo yêu cầu.",
+      "lead": "Berberin dạng nano phân tán trong nước với hàm lượng danh định 6.000 ppm. Berberin thường tan chậm trong nước; dạng phân tán nano giúp đưa hoạt chất vào nền nước thuận tiện hơn khi phối trộn.",
       "specTitle": "Chỉ tiêu kiểm nghiệm",
       "specHead": [
         "Chỉ tiêu",
@@ -262,7 +262,7 @@
       "specs": [
         [
           "Hàm lượng berberin (tính theo berberin clorid)",
-          "10.000 ppm (danh định)",
+          "6.000 ppm (danh định)",
           "HPLC"
         ],
         [
@@ -305,10 +305,10 @@
     },
     "en": {
       "id": "nano-berberine",
-      "name": "Nano Berberine 10,000 ppm",
+      "name": "Nano Berberine 6,000 ppm",
       "short": "Nano berberine",
-      "description": "Nano Berberine 10,000 ppm: berberine dispersed at nano scale in water, a raw material for formulation evaluation. Technical dossier on request.",
-      "lead": "Berberine dispersed at nano scale in water at a nominal 10,000 ppm. Conventional berberine dissolves slowly in water; a nano dispersion makes it easier to bring the active into water-based formulations.",
+      "description": "Nano Berberine 6,000 ppm: berberine dispersed at nano scale in water, a raw material for formulation evaluation. Technical dossier on request.",
+      "lead": "Berberine dispersed at nano scale in water at a nominal 6,000 ppm. Conventional berberine dissolves slowly in water; a nano dispersion makes it easier to bring the active into water-based formulations.",
       "specTitle": "Test parameters",
       "specHead": [
         "Parameter",
@@ -318,7 +318,7 @@
       "specs": [
         [
           "Berberine content (as berberine chloride)",
-          "10,000 ppm (nominal)",
+          "6,000 ppm (nominal)",
           "HPLC"
         ],
         [

@@ -16,7 +16,7 @@ const notFound = read("public/404.html");
 
 // Only these hand-authored public assets and the generated pages are deployed.
 const staticFiles = [
-  "index.html", "404.html", "_headers", "site.css", "assets/higen-logo.png",
+  "index.html", "404.html", "_headers", "_redirects", "site.css", "assets/higen-logo.png",
   "assets/structure.svg", "assets/silver-cover.jpg", "assets/berberin-cover.jpg", "assets/cqds-cover.jpg",
   "favicon.ico", "assets/favicon-32.png", "assets/icon-192.png", "assets/apple-touch-icon.png"
 ];
@@ -32,7 +32,7 @@ assert.ok(html.includes('href="' + productHubs.vi + '"'), "Homepage must link to
 for (const product of products) assert.ok(html.includes('href="' + productHubs.vi + product.vi.id + '/"'), "Homepage must link to " + product.vi.id);
 const catalog = new Map([
   ["nano-silver", ["Nano Silver", "15.000 ppm"]],
-  ["nano-berberin", ["Nano Berberin", "10.000 ppm"]],
+  ["nano-berberin", ["Nano Berberin", "6.000 ppm"]],
   ["cqds", ["Carbon Quantum Dots", "1.000 ppm"]],
 ]);
 const productCards = [...html.matchAll(/<article class="product" id="([^"]+)">([\s\S]*?)<\/article>/g)];
@@ -61,6 +61,14 @@ for (const [path, page] of allPages) {
     assert.ok(anchors.has(link.pathname) || publicPaths.has(link.pathname), "Broken internal link from " + path + " to " + href);
     if (link.hash) assert.ok(anchors.get(link.pathname)?.has(link.hash.slice(1)), "Broken anchor " + href);
   }
+}
+// Permanent redirects must point at a generated page and never shadow one.
+for (const line of read("public/_redirects").split("\n")) {
+  if (!line.trim() || line.startsWith("#")) continue;
+  const [from, to, status] = line.trim().split(/\s+/);
+  assert.equal(status, "301", "Redirects must be permanent: " + line);
+  assert.ok(allPages.has(to), "Redirect target is not a published page: " + line);
+  assert.ok(!allPages.has(from) && !allPages.has(from + "/"), "Redirect source still has a page: " + line);
 }
 for (const path of staticFiles) assert.ok(lstatSync(join(root, "public", path)).isFile(), "Missing regular public asset " + path);
 

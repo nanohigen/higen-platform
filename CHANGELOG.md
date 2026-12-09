@@ -1,5 +1,11 @@
 # Changelog
 
+## 2026-12-09 — chuyển Nano Berberin về 6.000 ppm
+
+- Theo yêu cầu chủ sở hữu, Nano Berberin đổi từ 10.000 ppm sang 6.000 ppm (danh định, tính theo berberin clorid, HPLC) trên trang chủ, trang sản phẩm song ngữ, mọi bài thư viện nhắc tên sản phẩm, `content/seo-plan.md`, README, TASKS và MASTER_PLAN.
+- Sửa phép quy đổi trong bài hàm lượng, mua nguyên liệu R&D và hòa tan hay phân tán: 6.000 ppm ≈ 0,6 % ≈ 6 g berberin clorid/kg ≈ 5.430 ppm ion berberin; ví dụ khối lượng riêng 1,02 g/mL cho khoảng 6.120 mg/L; pha 100 g mẫu 500 ppm cần khoảng 8,33 g nguyên liệu; 6.000 mg/L cao hơn khoảng 4 lần độ tan 1.506 mg/L.
+- Đổi slug bài: `nano-berberin-6000-ppm-la-gi`, `nano-berberin-6000-ppm-cho-rd`, `what-is-6000-ppm-nano-berberine`, `nano-berberine-6000-ppm-for-rd`. Slug cũ chứa 10000 chuyển hướng 301 qua `public/_redirects`; `scripts/check.mjs` kiểm tra đích chuyển hướng.
+
 ## 2026-12-09 — tối ưu ba bài Nano Berberin về hàm lượng 10.000 ppm, mua nguyên liệu R&D và hòa tan hay phân tán, gộp năm chủ đề
 
 - Viết lại song ngữ "Nano Berberin 10.000 ppm nghĩa là gì? Cách đọc hàm lượng theo berberin clorid và quy đổi" (trước là "Nano Berberin 10.000 ppm nghĩa là gì?"), "Mua Nano Berberin 10.000 ppm làm nguyên liệu R&D: cần kiểm tra gì, hỏi mẫu và báo giá thế nào?" (trước là "Nano Berberin 10.000 ppm cho R&D và thu mua") và "Nano berberin hòa tan hay phân tán? Độ tan của berberin clorid và cách tách phân đoạn" (trước là "Nano berberin hòa tan hay phân tán?"). Mỗi bản 770–1.110 chữ, 5 mục, nguồn gồm ChEMBL (berberin clorid, CHEMBL12089), NIST SP 811, ICH Q2(R2), OECD GD 318, Quy định (EU) 2020/878, hướng dẫn SDS của ECHA, trang Incoterms của ITA và bài báo có DOI (Battu 2010, Khan 2023); thông số lấy từ `content/products.json`, không nêu khoảng thông số chưa công bố cho Nano Berberin. Nguồn PubChem (trang bị chặn kiểm tra tự động) được thay bằng ChEMBL.

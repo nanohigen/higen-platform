@@ -137,8 +137,8 @@ Gộp: trước khi viết, xem cả bảng để tìm chủ đề cùng ý đ�
 | [x] | ag-water | Nước pha ảnh hưởng thế nào đến nano bạc? |
 | [x] | ag-total | Đo bạc tổng bằng ICP cho mẫu nano bạc |
 | [x] | ag-comparison | So sánh báo giá nano bạc theo hàm lượng |
-| [x] | bbr-name | Nano Berberin 10.000 ppm nghĩa là gì? |
-| [x] | bbr-library-nano-berberin-10000-ppm-cho-rd | Nano Berberin 10.000 ppm cho R&D và thu mua |
+| [x] | bbr-name | Nano Berberin 6.000 ppm nghĩa là gì? |
+| [x] | bbr-library-nano-berberin-10000-ppm-cho-rd | Nano Berberin 6.000 ppm cho R&D và thu mua |
 | [x] | bbr-dispersion | Nano berberin hòa tan hay phân tán? |
 | [ ] | bbr-salt | Berberin và berberin clorid khác nhau thế nào trên giấy tờ? |
 | [ ] | bbr-hplc | Định lượng berberin bằng HPLC trong mẫu phân tán |
@@ -190,7 +190,7 @@ Gộp: trước khi viết, xem cả bảng để tìm chủ đề cùng ý đ�
 | [ ] | bbr-library-nano-berberin-do-duc-va-ngoai-quan | Độ đục và ngoại quan trong hồ sơ thử nano berberin |
 | [ ] | bbr-library-nano-berberin-dung-moi-anh-huong-do-thu-hoi | Đọc ảnh hưởng của dung môi chuẩn bị mẫu đến độ thu hồi berberin |
 | [ ] | bbr-library-nano-berberin-giai-doan-cho-truoc-khi-do | Thời gian chờ trước khi phân tích mẫu nano berberin |
-| [x] gộp vào bbr-name | bbr-library-nano-berberin-ham-luong-danh-dinh-va-gan-nhan | Gắn nhãn nội bộ đúng khi thử Nano Berberin 10.000 ppm |
+| [x] gộp vào bbr-name | bbr-library-nano-berberin-ham-luong-danh-dinh-va-gan-nhan | Gắn nhãn nội bộ đúng khi thử Nano Berberin 6.000 ppm |
 | [x] gộp vào bbr-library-nano-berberin-10000-ppm-cho-rd | bbr-library-nano-berberin-ho-so-xuat-khau-mau-rd | Yêu cầu mẫu nano berberin quốc tế nên ghi gì? |
 | [ ] | bbr-library-nano-berberin-hplc-mau-nen-khong-chua-bbr | Mẫu nền không berberin trong phép thử HPLC |
 | [ ] | bbr-library-nano-berberin-hplc-tin-hieu-con-lai | Phân biệt nhiễm chéo và tín hiệu thật khi chạy HPLC berberin |
@@ -208,7 +208,7 @@ Gộp: trước khi viết, xem cả bảng để tìm chủ đề cùng ý đ�
 | [x] gộp vào bbr-dispersion | bbr-library-nano-berberin-vach-ngan-phan-tan | Đọc phân đoạn berberin sau tách màng |
 | [ ] | bbr-library-nano-berberin-vet-mau-va-cat-hap-thu | Vết màu và độ hấp thụ của nano berberin |
 | [ ] | bbr-library-nanoberberin-va-hat-mang | Kích thước đo được thuộc berberin hay thuộc hệ mang? |
-| [x] gộp vào bbr-library-nano-berberin-10000-ppm-cho-rd | bbr-request | Yêu cầu mẫu Nano Berberin 10.000 ppm để đánh giá |
+| [x] gộp vào bbr-library-nano-berberin-10000-ppm-cho-rd | bbr-request | Yêu cầu mẫu Nano Berberin 6.000 ppm để đánh giá |
 | [ ] | bbr-return | Độ thu hồi berberin trong nền mẫu cần hiểu thế nào? |
 | [ ] | bbr-sampling | Lấy mẫu nano berberin sao cho đại diện |
 | [ ] | bbr-uv | Đọc UV–Vis của berberin khi nền cũng có màu |
