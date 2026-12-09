@@ -133,10 +133,10 @@ Gộp: trước khi viết, xem cả bảng để tìm chủ đề cùng ý đ�
 | [x] | ag-comparison | So sánh báo giá nano bạc theo hàm lượng |
 | [x] gộp vào ag-forms | ag-filtration | Đọc kết quả bạc hòa tan sau tách lọc |
 | [x] gộp vào ag-size | ag-library-anh-tem-nano-bac-co-thuoc-do | Đọc thước tỷ lệ trên ảnh TEM của nano bạc |
-| [ ] | ag-library-mau-nano-bac-kho-va-long | Mẫu nano bạc đã làm khô và mẫu đang phân tán |
+| [~] | ag-library-mau-nano-bac-kho-va-long | Mẫu nano bạc đã làm khô và mẫu đang phân tán |
 | [x] gộp vào ag-size | ag-library-nano-bac-anh-tem-2d-hinh-dang | Ảnh TEM hai chiều cho biết gì về hình dạng nano bạc? |
-| [ ] | ag-library-nano-bac-change-control-nha-cung-cap | Kiểm soát thay đổi khi đặt lại nguyên liệu nano bạc |
-| [ ] | ag-library-nano-bac-chu-ky-nhiet-va-luu-tam | Theo dõi nano bạc qua chu kỳ nhiệt khi lưu tạm |
+| [~] | ag-library-nano-bac-change-control-nha-cung-cap | Kiểm soát thay đổi khi đặt lại nguyên liệu nano bạc |
+| [~] | ag-library-nano-bac-chu-ky-nhiet-va-luu-tam | Theo dõi nano bạc qua chu kỳ nhiệt khi lưu tạm |
 | [ ] | ag-library-nano-bac-coating-nhat-ky-thu-mau | Nhật ký thử nano bạc trong hệ lớp phủ |
 | [x] gộp vào buy-zeta | ag-library-nano-bac-dien-the-zeta-do-dan-doi-chieu | Đọc điện thế zeta của nano bạc cùng độ dẫn điện |
 | [x] gộp vào ag-water | ag-library-nano-bac-do-cung-va-do-man | Tách ảnh hưởng độ cứng và độ mặn khi thử nano bạc |
