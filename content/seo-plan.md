@@ -150,12 +150,12 @@ Gộp: trước khi viết, xem cả bảng để tìm chủ đề cùng ý đ�
 | [x] gộp vào ag-forms | ag-library-nano-bac-mang-loc-va-can-bang-khoi-luong | Cân bằng lượng bạc trước và sau màng lọc |
 | [x] gộp vào ag-library-nano-bac-ly-tam-va-do-ben-thuc | ag-library-nano-bac-nen-bien-doi-gia-toc-va-thuc | Dùng thử gia tốc cho nano bạc mà không suy quá hạn |
 | [x] gộp vào ag-water | ag-library-nano-bac-nen-chua-clorua | Nano bạc trong nền chứa clorua cần đánh giá gì? |
-| [ ] | ag-library-nano-bac-nen-chua-luu-huynh | Nano bạc trong nền có hợp chất chứa lưu huỳnh |
+| [~] | ag-library-nano-bac-nen-chua-luu-huynh | Nano bạc trong nền có hợp chất chứa lưu huỳnh |
 | [x] gộp vào ag-colour | ag-library-nano-bac-pho-va-den-nen | Khi ánh sáng nền làm sai lệch ảnh nano bạc |
 | [x] gộp vào ag-library-nano-bac-15000-ppm-cho-doanh-nghiep | ag-library-nano-bac-quy-cach-giai-doan-mau-va-pilot | Hỏi quy cách nano bạc theo từng giai đoạn thử |
 | [x] gộp vào ag-total | ag-library-nano-bac-tam-quan-trong-cua-nen-icp | Nền mẫu và thử độ thu hồi khi đặt ICP cho nano bạc |
-| [ ] | ag-library-nano-bac-tang-kich-thuoc-giam-ham-luong | Kích thước nano bạc tăng có làm bạc tổng giảm không? |
-| [ ] | ag-library-nano-bac-thoi-gian-dau-va-sau-pha | Nano bạc trước và sau thời gian chờ sử dụng |
+| [~] | ag-library-nano-bac-tang-kich-thuoc-giam-ham-luong | Kích thước nano bạc tăng có làm bạc tổng giảm không? |
+| [~] | ag-library-nano-bac-thoi-gian-dau-va-sau-pha | Nano bạc trước và sau thời gian chờ sử dụng |
 | [ ] | ag-library-nano-bac-thu-trong-nen-nhieu-mau | Đánh giá nano bạc trong nền đậm màu hoặc đục |
 | [ ] | ag-library-nano-bac-vat-lieu-bao-bi-thu-mau | Chọn vật liệu chai để thử mẫu nano bạc |
 | [ ] | ag-library-nano-bac-vat-lieu-soi-rd | Thiết kế thử nguyên liệu nano bạc trên vật liệu sợi |
