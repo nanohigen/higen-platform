@@ -18,7 +18,7 @@
 | [x] gộp vào cqd-intro | carbon dots là gì, khác graphene quantum dots thế nào | cqd | Tìm hiểu tổng quan |
 | [x] gộp vào cqd-library-carbon-quantum-dots-nguyen-lieu-rd | HiDots™ carbon quantum dots cho doanh nghiệp | cqd | Thương mại, thương hiệu |
 | [x] | carbon quantum dots tăng quang hợp cây trồng | cqd | Ứng dụng nông nghiệp |
-| [ ] | carbon dots giúp cây chống chịu hạn, mặn, nhiệt | cqd | Ứng dụng nông nghiệp |
+| [~] | carbon dots giúp cây chống chịu hạn, mặn, nhiệt | cqd | Ứng dụng nông nghiệp |
 | [ ] | carbon dots và phân bón lá, xử lý hạt giống | cqd | Ứng dụng nông nghiệp |
 | [ ] | cảm biến huỳnh quang carbon dots phát hiện kim loại nặng | cqd | Ứng dụng phân tích |
 | [ ] | carbon dots phát hiện dư lượng thuốc bảo vệ thực vật | cqd | Ứng dụng phân tích |
