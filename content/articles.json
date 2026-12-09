@@ -792,7 +792,8 @@
         "url": "https://doi.org/10.1787/f0539ec5-en"
       }
     ],
-    "status": "published"
+    "status": "published",
+    "mergedInto": "ag-library-nano-bac-doi-thung-chua-den-quy-mo-pilot"
   },
   {
     "id": "nano-silver-small-scale-compatibility-screen",
@@ -813,7 +814,8 @@
         "url": "https://doi.org/10.1787/f0539ec5-en"
       }
     ],
-    "status": "published"
+    "status": "published",
+    "mergedInto": "ag-library-nano-bac-doi-thung-chua-den-quy-mo-pilot"
   },
   {
     "id": "nhiet-do-van-chuyen-mau-nano-bac",
@@ -4105,7 +4107,7 @@
       "Chọn mốc ban đầu thống nhất, chẳng hạn ngay sau bước trộn đã định. Thêm một mốc tương ứng với thời gian chờ dài nhất trong quy trình. Đối chiếu chất lượng mẫu sau khoảng chờ thay vì chỉ ghi hình ở mốc vừa pha.",
       "Nếu cách lưu giữa hai mốc là để tĩnh hoặc khuấy, ghi rõ và áp dụng nhất quán. Từ đó xác định phát hiện thấy đến từ thời gian chờ hay từ cách thao tác."
     ],
-    "relatedId": "thu-tuong-thich-nano-bac-quy-mo-nho",
+    "relatedId": "nano-bac-doi-thung-chua-den-quy-mo-pilot",
     "translationKey": "ag-library-nano-bac-thoi-gian-dau-va-sau-pha",
     "series": "ag",
     "category": "research",
@@ -4128,7 +4130,7 @@
       "Define a consistent starting point and include the longest expected production hold. Compare at the end of the hold as well as after mixing.",
       "Specify whether material is stationary or agitated while waiting. Consistent handling makes the time comparison easier to interpret."
     ],
-    "relatedId": "nano-silver-small-scale-compatibility-screen",
+    "relatedId": "scale-up-mixing-checklist-for-silver-dispersions",
     "translationKey": "ag-library-nano-bac-thoi-gian-dau-va-sau-pha",
     "series": "ag",
     "category": "research",
@@ -4370,12 +4372,25 @@
   {
     "id": "nano-bac-icp-don-hat-khi-nao",
     "lang": "vi",
-    "title": "Khi nào spICP-MS hữu ích cho mẫu nano bạc?",
-    "summary": "spICP-MS có thể bổ sung thông tin về sự kiện hạt trong phạm vi phù hợp với quy trình đo.",
-    "description": "spICP-MS có thể bổ sung thông tin về sự kiện hạt trong phạm vi phù hợp với quy trình đo.",
+    "title": "spICP-MS cho nano bạc: khi nào hữu ích, đo được gì và giới hạn cần biết",
+    "summary": "spICP-MS (ICP-MS đơn hạt) đếm từng hạt nano bạc và quy đổi tín hiệu thành kích thước tương đương, đồng thời ước lượng phần bạc hòa tan. Bài giải thích khi nào nên đặt phép đo này, nguyên lý và các giả định quy đổi, ví dụ từ vật liệu tham chiếu NIST RM 8017, mức pha loãng cần cho nguyên liệu 15.000 ppm và cách đọc báo cáo.",
+    "description": "spICP-MS cho nano bạc: khi nào hữu ích, đo số hạt, kích thước tương đương, bạc hòa tan, các giả định quy đổi và giới hạn trong nền thực.",
     "body": [
-      "Đặt câu hỏi trước khi vào phòng thử nghiệm. Anh chị quan tâm số lượng hạt, kích thước tương đương, hay bạc tổng? Báo cáo spICP-MS cần mô tả giả định dùng cho việc quy kích thước và giới hạn của phương pháp trong nền thực.",
-      "Nếu công thức chứa nền phức tạp, hỏi khả năng pha loãng, nhiễu nền và kiểm chứng độc lập. Duy trì riêng kết quả bạc tổng nếu mục tiêu mua hàng yêu cầu định lượng nguyên tố toàn phần."
+      "spICP-MS (ICP-MS đơn hạt) hữu ích cho nano bạc khi câu hỏi là có bao nhiêu hạt, kích thước tương đương của chúng ra sao và bao nhiêu bạc đang ở dạng hòa tan, nhất là ở nồng độ rất thấp hoặc trong nền mà DLS khó đo. Phép đo không thay thế phép đo bạc tổng khi mục tiêu là định lượng toàn bộ bạc trong nguyên liệu. Trước khi gửi mẫu, nên xác định đại lượng cần biết, mức pha loãng, các giả định quy đổi kích thước và cách kiểm chứng kết quả trong nền thực.",
+      "## spICP-MS đo được gì",
+      "Ở chế độ đơn hạt, máy ICP-MS ghi tín hiệu theo thời gian với thời gian tích phân ngắn. Mẫu được pha loãng đủ để mỗi lần các hạt đi vào plasma tạo một xung tín hiệu riêng. Số xung cho biết số hạt, cường độ mỗi xung cho biết khối lượng bạc trong hạt đó, còn tín hiệu nền ổn định giữa các xung phản ánh phần bạc hòa tan. Mitrano và cộng sự (Environmental Toxicology and Chemistry, 2012) dùng các bước pha loãng nối tiếp, lọc và axit hóa để xác nhận phương pháp phát hiện đúng hạt, và cho thấy khả năng phân biệt bạc hòa tan với bạc dạng hạt là một đặc điểm của kỹ thuật. Trong nghiên cứu thử nghiệm của họ trên hai mẫu nước thải, nano bạc được tìm thấy ở 100–200 ng/L cùng với 50–500 ng/L bạc hòa tan.",
+      "Vì vậy spICP-MS phù hợp khi cần trả lời các câu hỏi như: mẫu sau khi pha vào nền còn ở dạng hạt hay đã hòa tan một phần; phân bố kích thước theo số hạt có đổi sau bảo quản hay không; hoặc bạc thôi ra từ vật liệu ở dạng hạt hay ion. Quan hệ giữa hạt và ion bạc được trình bày trong bài \"Nano bạc và ion bạc Ag⁺ khác nhau thế nào? Cách phân biệt và đo\".",
+      "## Các giả định khi quy đổi tín hiệu thành kích thước",
+      "Kích thước trong báo cáo spICP-MS là kích thước tương đương tính từ khối lượng bạc trong hạt. Pace và cộng sự (Analytical Chemistry, 2011) mô tả các bước quy đổi: hiệu chuẩn bằng dung dịch chuẩn bạc hòa tan, xác định hiệu suất vận chuyển (tỷ lệ chất phân tích đi tới plasma so với lượng được hút vào), rồi tính đường kính với giả định hạt hình cầu và dùng khối lượng riêng của bạc. Phương pháp còn giả định mỗi xung là một hạt hoặc một cụm, điều đòi hỏi thời gian tích phân ngắn, lưu lượng ổn định và nồng độ hạt thấp. Nhóm tác giả đề xuất hai cách đo hiệu suất vận chuyển dựa trên hạt chuẩn đã biết kích thước hoặc đã biết nồng độ số hạt, và thấy cách thu dịch thải cho giá trị cao hơn một cách hệ thống.",
+      "Hệ quả cho người đọc báo cáo: hạt không cầu, hạt lõi–vỏ hay cụm hạt vẫn được quy thành một đường kính cầu tương đương; hạt nhỏ hơn giới hạn phát hiện kích thước có thể bị tính vào phần hòa tan; và kết quả phụ thuộc vào vật liệu chuẩn dùng để xác định hiệu suất vận chuyển. Báo cáo tốt cần ghi rõ các giả định này, vật liệu chuẩn, thời gian tích phân và giới hạn phát hiện kích thước của lần đo. Vì DLS đo đường kính thủy động học theo cường độ tán xạ, con số spICP-MS và DLS thường khác nhau; xem bài \"Kích thước hạt nano bạc: đọc DLS và TEM thế nào, vì sao hai con số khác nhau?\".",
+      "## Ví dụ từ vật liệu tham chiếu NIST RM 8017",
+      "NIST RM 8017 là hạt nano bạc bọc PVP, kích thước danh định 75 nm, ở dạng đông khô. Theo hồ sơ của NIST, spICP-MS cho đường kính khối lượng trung bình 69,2 nm (độ lệch chuẩn 0,9 nm giữa bốn lọ) và phần bạc hòa tan 4,2 %, so với 3,0 % bằng phương pháp pha loãng đồng vị. Phép đo được làm ở nồng độ bạc 35–60 ng/L, cỡ 10⁷ hạt mỗi lít. Cùng vật liệu, TEM cho 74,6 nm, AFM 70,1 nm, USAXS 67,9 nm và DLS 105,6 nm. Murphy và cộng sự (NIST, 2014) cũng lưu ý kết quả spICP-MS cho nano bạc có thể bị sai lệch nếu để quá lâu giữa lúc pha loãng và lúc đo.",
+      "Ví dụ này cho thấy hai điều. Thứ nhất, các phương pháp kích thước đo những đại lượng khác nhau nên không cho cùng một con số, kể cả với vật liệu tham chiếu. Thứ hai, ở mức pha loãng rất cao, nano bạc có thể thay đổi theo thời gian, nên lịch pha và đo là một phần của phương pháp.",
+      "## Pha loãng nguyên liệu 15.000 ppm cho spICP-MS",
+      "Nano Silver 15.000 ppm có hàm lượng Ag theo tiêu chuẩn cơ sở 14.500–16.500 ppm. Nếu coi gần đúng 15.000 ppm tương ứng 15.000 mg/L, tức 1,5 × 10¹⁰ ng/L, thì để đưa về khoảng 50 ng/L như ví dụ của NIST cần pha loãng khoảng 3 × 10⁸ lần. Đây chỉ là phép tính đơn vị; mức pha thực tế do phòng thử nghiệm chọn theo thiết bị. Mức pha lớn như vậy thường làm qua nhiều bậc, mỗi bậc là một nguồn sai số và một khoảng thời gian để hạt có thể hòa tan hay bám thành ống. Nên hỏi phòng thử nghiệm nước pha, vật liệu ống, số bậc và thời gian từ bậc cuối đến lúc đo. Hồ sơ sản phẩm khuyến cáo chỉ pha loãng bằng nước khử ion hoặc nước cất.",
+      "## Khi nào nên đặt spICP-MS và cách đọc báo cáo",
+      "Nên đặt spICP-MS khi cần thông tin theo từng hạt hoặc cần tách bạc hạt với bạc hòa tan ở nồng độ thấp. Nếu mục tiêu là nghiệm thu hàm lượng bạc tổng theo CoA, phép đo phù hợp là ICP-OES hoặc AAS sau phá mẫu, trình bày trong bài \"Đo bạc tổng bằng ICP cho nano bạc: phá mẫu, pha loãng, nền mẫu và độ thu hồi\". Với nền phức tạp như nước thải, dịch rửa hay công thức chứa muối, hỏi thêm về nhiễu nền, khả năng pha loãng và cách kiểm chứng độc lập, chẳng hạn thêm chuẩn hạt vào nền để kiểm tra độ thu hồi số hạt.",
+      "Khi nhận báo cáo, kiểm tra: đại lượng báo cáo là số hạt, kích thước tương đương hay phần hòa tan; các giả định hình cầu, khối lượng riêng và hiệu suất vận chuyển; giới hạn phát hiện kích thước; mức pha loãng và thời gian chờ; và kết quả của mẫu trắng, mẫu chuẩn. Kết quả chỉ áp dụng cho mẫu và điều kiện đã đo, không phải kết luận về hiệu quả của thành phẩm. Thành phẩm có chứa nano bạc dùng trong các ngành chuyên ngành phải được đăng ký hoặc công bố theo quy định trước khi lưu hành."
     ],
     "relatedId": "do-ham-luong-bac-tong-icp",
     "translationKey": "ag-library-nano-bac-icp-don-hat-khi-nao",
@@ -4384,6 +4399,14 @@
     "date": "2026-12-08",
     "sources": [
       {
+        "title": "Pace HE, Rogers NJ, Jarolimek C, et al. (2011). Determining transport efficiency for the purpose of counting and sizing nanoparticles via single particle ICP-MS. Analytical Chemistry 83(24):9361–9369",
+        "url": "https://doi.org/10.1021/ac201952t"
+      },
+      {
+        "title": "Mitrano DM, Lesher EK, Bednar A, et al. (2012). Detecting nanoparticulate silver using single-particle ICP-MS. Environmental Toxicology and Chemistry 31(1):115–121",
+        "url": "https://doi.org/10.1002/etc.719"
+      },
+      {
         "title": "NIST — ứng dụng spICP-MS với vật liệu tham chiếu nano bạc / spICP-MS characterization of a silver nanoparticle reference material",
         "url": "https://www.nist.gov/publications/use-single-particle-inductively-coupled-plasma-mass-spectrometry-characterize-new"
       },
@@ -4392,17 +4415,31 @@
         "url": "https://tsapps.nist.gov/srmext/certificates/8017.pdf"
       }
     ],
-    "status": "published"
+    "status": "published",
+    "updated": "2026-12-09"
   },
   {
     "id": "when-single-particle-icp-ms-is-useful-for-silver",
     "lang": "en",
-    "title": "When single-particle ICP-MS is useful for nano silver",
-    "summary": "Single-particle ICP-MS can add particle-event information within the method's working range.",
-    "description": "Single-particle ICP-MS can add particle-event information within the method's working range.",
+    "title": "spICP-MS for nano silver: when it helps, what it measures and its limits",
+    "summary": "Single-particle ICP-MS counts individual silver nanoparticles, converts each signal into an equivalent size and estimates the dissolved silver fraction. This article explains when to order the method, how it works and the assumptions behind sizing, an example from NIST RM 8017, the dilution a 15,000 ppm raw material needs and how to read the report.",
+    "description": "spICP-MS for nano silver: when it helps, particle number, equivalent size, dissolved silver, sizing assumptions and limits in real matrices.",
     "body": [
-      "Define the endpoint first: particle number, equivalent size or total silver. Particle-sizing results need the assumptions used for conversion and the limitations of the method in the particular matrix.",
-      "Ask about matrix background and independent checks when the material is complex. Keep a total silver assay separate if that is an acceptance requirement."
+      "Single-particle ICP-MS (spICP-MS) is useful for nano silver when the question is how many particles there are, what their equivalent size is and how much silver is dissolved, especially at very low concentrations or in matrices where DLS is difficult. It does not replace a total silver assay when the goal is to quantify all the silver in a raw material. Before sending samples, define the quantity you need, the dilution, the assumptions used for sizing and how the result will be checked in the real matrix.",
+      "## What spICP-MS measures",
+      "In single-particle mode, the ICP-MS records signal over time with a short integration (dwell) time. The sample is diluted enough that each particle reaching the plasma produces its own pulse. The number of pulses gives particle number, the intensity of each pulse gives the silver mass in that particle, and the steady background between pulses reflects dissolved silver. Mitrano and colleagues (Environmental Toxicology and Chemistry, 2012) used serial dilution, filtration and acidification to confirm that the method detected particles, and showed that distinguishing dissolved from particulate silver is a feature of the technique. In their pilot study of two wastewater samples, nanoparticulate silver was found at 100–200 ng/L alongside 50–500 ng/L dissolved silver.",
+      "spICP-MS therefore fits questions such as whether a sample diluted into a matrix is still particulate or has partly dissolved, whether the number-based size distribution changes after storage, or whether silver released from a material leaves as particles or ions. The relationship between particles and silver ions is covered in \"Silver nanoparticles vs silver ions: how they differ and how to measure them\".",
+      "## The assumptions behind converting signal to size",
+      "The size in an spICP-MS report is an equivalent size calculated from the silver mass in each particle. Pace and colleagues (Analytical Chemistry, 2011) describe the conversion: calibrate with dissolved silver standards, determine the transport efficiency (the fraction of analyte reaching the plasma relative to the amount aspirated), then calculate diameter assuming a spherical particle and the density of silver. The method also assumes that each pulse is a single particle or aggregate, which requires short dwell times, constant flow and low particle number concentration. The authors proposed two ways to measure transport efficiency, using a reference particle of known size or known particle number concentration, and found that the waste collection approach consistently gave higher values.",
+      "For the reader of a report this means that non-spherical particles, core–shell particles and aggregates are all expressed as an equivalent sphere; particles below the size detection limit may be counted as dissolved; and the result depends on the reference material used for transport efficiency. A good report states these assumptions, the reference material, the dwell time and the size detection limit of the run. Because DLS measures intensity-weighted hydrodynamic diameter, spICP-MS and DLS numbers usually differ; see \"Nano silver particle size: how to read DLS and TEM, and why the two numbers differ\".",
+      "## An example from NIST RM 8017",
+      "NIST RM 8017 is a PVP-coated silver nanoparticle material with a nominal diameter of 75 nm, supplied freeze-dried. According to the NIST report, spICP-MS gave a mean mass diameter of 69.2 nm (standard deviation 0.9 nm across four vials) and a dissolved silver fraction of 4.2 %, compared with 3.0 % by isotope dilution. Measurements were made at 35–60 ng/L silver, on the order of 10⁷ particles per litre. For the same material, TEM gave 74.6 nm, AFM 70.1 nm, USAXS 67.9 nm and DLS 105.6 nm. Murphy and colleagues (NIST, 2014) also noted that spICP-MS results for silver nanoparticles can be biased if too much time passes between dilution and measurement.",
+      "The example shows two things. First, sizing methods measure different quantities and do not give the same number, even for a reference material. Second, at very high dilution nano silver can change with time, so the dilution and measurement schedule is part of the method.",
+      "## Diluting a 15,000 ppm raw material for spICP-MS",
+      "Nano Silver 15,000 ppm has an Ag requirement of 14,500–16,500 ppm under the manufacturer standard. Taking 15,000 ppm as roughly 15,000 mg/L, or 1.5 × 10¹⁰ ng/L, bringing it to around 50 ng/L as in the NIST example needs a dilution of about 3 × 10⁸. This is unit arithmetic only; the actual dilution is chosen by the laboratory for its instrument. Such a large dilution is usually made in several steps, and each step adds error and time during which particles may dissolve or adhere to tube walls. Ask the laboratory about the diluent, tube material, number of steps and the time from the last step to measurement. The product handling note advises dilution only with deionized or distilled water.",
+      "## When to order spICP-MS and how to read the report",
+      "Order spICP-MS when you need particle-by-particle information or need to separate particulate from dissolved silver at low concentration. If the goal is to accept total silver content against the CoA, the suitable method is ICP-OES or AAS after digestion, covered in \"Total silver by ICP for nano silver: digestion, dilution, matrix and recovery\". For complex matrices such as wastewater, wash liquids or salt-containing formulations, ask about matrix background, how far the sample can be diluted and how results will be checked independently, for example by spiking reference particles into the matrix to check particle number recovery.",
+      "When the report arrives, check whether the reported quantity is particle number, equivalent size or dissolved fraction; the assumptions on shape, density and transport efficiency; the size detection limit; the dilution and waiting time; and the results for blanks and reference samples. Results apply only to the sample and conditions measured and are not a conclusion about finished-product performance. Finished products containing nano silver for regulated sectors must be registered or notified under the relevant rules before they are placed on the market."
     ],
     "relatedId": "total-silver-assay-icp",
     "translationKey": "ag-library-nano-bac-icp-don-hat-khi-nao",
@@ -4411,6 +4448,14 @@
     "date": "2026-12-08",
     "sources": [
       {
+        "title": "Pace HE, Rogers NJ, Jarolimek C, et al. (2011). Determining transport efficiency for the purpose of counting and sizing nanoparticles via single particle ICP-MS. Analytical Chemistry 83(24):9361–9369",
+        "url": "https://doi.org/10.1021/ac201952t"
+      },
+      {
+        "title": "Mitrano DM, Lesher EK, Bednar A, et al. (2012). Detecting nanoparticulate silver using single-particle ICP-MS. Environmental Toxicology and Chemistry 31(1):115–121",
+        "url": "https://doi.org/10.1002/etc.719"
+      },
+      {
         "title": "NIST — ứng dụng spICP-MS với vật liệu tham chiếu nano bạc / spICP-MS characterization of a silver nanoparticle reference material",
         "url": "https://www.nist.gov/publications/use-single-particle-inductively-coupled-plasma-mass-spectrometry-characterize-new"
       },
@@ -4419,7 +4464,8 @@
         "url": "https://tsapps.nist.gov/srmext/certificates/8017.pdf"
       }
     ],
-    "status": "published"
+    "status": "published",
+    "updated": "2026-12-09"
   },
   {
     "id": "nano-bac-dien-the-zeta-do-dan-doi-chieu",
@@ -4487,7 +4533,7 @@
       "Dùng phép sàng lọc để xếp thứ tự các mẫu cùng một chương trình kiểm tra. Ghi lực ly tâm tương đối khi có, thời gian, loại mẫu và cách đánh giá. Nếu cần công bố thời gian ổn định, xây dữ liệu theo thời gian thực và điều kiện lưu phù hợp.",
       "Giữ kết quả thử nhanh và lưu mẫu trong hai cột. Như vậy quyết định chọn mẫu ban đầu không bị nhầm với bằng chứng hạn dùng."
     ],
-    "relatedId": "thu-tuong-thich-nano-bac-quy-mo-nho",
+    "relatedId": "nano-bac-doi-thung-chua-den-quy-mo-pilot",
     "translationKey": "ag-library-nano-bac-ly-tam-va-do-ben-thuc",
     "series": "ag",
     "category": "research",
@@ -4514,7 +4560,7 @@
       "Use it to compare samples tested under the same program and record relative force where available, elapsed time and evaluation method. A storage period calls for separate evidence under relevant conditions.",
       "File screening and real-time data separately so early comparisons are not mistaken for shelf-life evidence."
     ],
-    "relatedId": "nano-silver-small-scale-compatibility-screen",
+    "relatedId": "scale-up-mixing-checklist-for-silver-dispersions",
     "translationKey": "ag-library-nano-bac-ly-tam-va-do-ben-thuc",
     "series": "ag",
     "category": "research",
@@ -4726,14 +4772,28 @@
   {
     "id": "nano-bac-doi-thung-chua-den-quy-mo-pilot",
     "lang": "vi",
-    "title": "Từ chai thử đến bồn pilot với nguyên liệu nano bạc",
-    "summary": "Bước nâng quy mô cần xem lại cơ chế trộn, vị trí lấy mẫu và thời gian chờ.",
-    "description": "Bước nâng quy mô cần xem lại cơ chế trộn, vị trí lấy mẫu và thời gian chờ.",
+    "title": "Nâng quy mô nano bạc từ chai thử lên bồn pilot: sàng lọc tương thích, trộn và lấy mẫu",
+    "summary": "Trước khi đưa nano bạc từ chai thử lên bồn pilot, nên sàng lọc tương thích ở quy mô nhỏ với nền đại diện và mẫu đối chứng, đặt tiêu chí đạt trước, rồi xem lại những gì thay đổi khi tăng quy mô: điểm bổ sung, cách trộn, thời gian chờ và vị trí lấy mẫu. Bài trình bày từng bước, các chỉ tiêu theo dõi và giới hạn của kết luận.",
+    "description": "Nâng quy mô nano bạc từ chai thử lên bồn pilot: sàng lọc tương thích, đặt tiêu chí đạt, kiểm soát trộn, thời gian chờ và vị trí lấy mẫu.",
     "body": [
-      "Ghi các yếu tố thay đổi khi chuyển từ cốc sang bồn, như vị trí bổ sung và lịch lấy mẫu. Lấy mẫu theo kế hoạch ở những vị trí xác định để kiểm tra mức đồng đều. Giữ một đối chứng nhỏ cùng lô để phân biệt ảnh hưởng quy mô và ảnh hưởng vật liệu.",
-      "Đặt tiêu chí trước khi chạy. Nếu cần thay điều kiện trộn, lưu phiên bản kế hoạch thay đổi để có thể đối chiếu lần sau."
+      "Để nâng quy mô nano bạc từ chai thử lên bồn pilot mà vẫn so sánh được kết quả, nên đi theo ba bước: sàng lọc tương thích ở quy mô nhỏ với nền đại diện và mẫu đối chứng; đặt tiêu chí đạt trước khi chạy; rồi lập kế hoạch pilot nêu rõ những gì thay đổi khi tăng thể tích, gồm điểm và tốc độ bổ sung, cách trộn, thời gian chờ và vị trí lấy mẫu. Giữ một mẫu nhỏ cùng lô nguyên liệu chạy song song giúp tách ảnh hưởng của quy mô khỏi khác biệt của vật liệu.",
+      "## Bước 1: sàng lọc tương thích ở quy mô nhỏ",
+      "Chọn một nền đại diện cho công thức dự kiến và một mẫu đối chứng có cùng thành phần, cùng quy trình nhưng không có nano bạc. Ghi nồng độ đích, trình tự bổ sung theo quy trình dự kiến, nhiệt độ, pH sau bổ sung và thời điểm quan sát. Mọi mẫu dùng cùng điều kiện, để khác biệt quan sát được có thể gắn với biến đang xét.",
+      "Các chỉ tiêu sàng lọc thường dùng là ngoại quan (đổi màu, cặn, tách lớp), phổ UV-Vis để theo dõi đỉnh hấp thụ, và kích thước DLS nếu nền cho phép đo. Với Nano Silver 15.000 ppm, tiêu chuẩn cơ sở công bố đỉnh hấp thụ λmax 395–420 nm và kích thước hạt DLS ≤ 100 nm cho nguyên liệu; sau khi pha vào nền, các giá trị này có thể khác và cần so với mẫu nguyên liệu pha trong nước khử ion cùng ngày. Cách đọc phổ được trình bày trong bài \"Màu và phổ UV-Vis nói gì về nano bạc? Cách đọc đỉnh hấp thụ\". Một thay đổi ở mẫu sàng lọc là dữ liệu để khoanh vùng tương thích, chưa đủ để kết luận về hiệu quả trong ứng dụng cuối.",
+      "## Bước 2: đặt tiêu chí đạt trước khi chạy pilot",
+      "Viết ra trước khi thử: chỉ tiêu nào được theo dõi, đo bằng phương pháp nào, ở những mốc thời gian nào, và ngưỡng nào thì được chuyển sang bước tiếp theo. Ví dụ, ngoại quan không khác mẫu đối chứng sau thời gian chờ dự kiến, hoặc vị trí đỉnh UV-Vis lệch không quá một khoảng nhóm đã thống nhất. Tiêu chí đặt trước giúp tránh việc chọn ngưỡng sau khi đã thấy số liệu.",
+      "ISO/TR 13097 định nghĩa độ bền phân tán theo sự thay đổi của một hay nhiều tính chất vật lý trong một khoảng thời gian cho trước, và áp dụng cho cả kiểm soát quá trình. Cách nhìn này phù hợp với pilot: tiêu chí nên nêu tính chất nào, thay đổi bao nhiêu, trong bao lâu. ICH Q2(R2) là tài liệu tham khảo khi cần chứng minh phương pháp đo đủ độ lặp lại để phát hiện mức thay đổi đó. Cách đặt tiêu chí chi tiết có trong bài \"Tiêu chí đạt khi thử nguyên liệu nano: đặt trước chỉ tiêu, ngưỡng, quy tắc quyết định và kế hoạch xác nhận\".",
+      "## Bước 3: những gì thay đổi khi chuyển từ chai sang bồn",
+      "Trong chai thử, nguyên liệu thường được bổ sung nhanh vào một thể tích nhỏ và trộn đều gần như ngay lập tức. Trong bồn, cùng một tỷ lệ có thể được bổ sung trong nhiều phút, tại một điểm, vào vùng trộn mạnh hay yếu. Ở điểm bổ sung, nồng độ cục bộ có thể cao hơn nhiều so với nồng độ đích trong một khoảng thời gian ngắn, và nền chứa muối hay thành phần hoạt động bề mặt có thể tương tác với hạt trước khi phân bố đều. Vì vậy, kế hoạch pilot nên ghi:",
+      "Điểm bổ sung (bề mặt, gần cánh khuấy hay qua đường ống), tốc độ bổ sung, có pha loãng trước hay không và pha bằng nước gì. Hồ sơ Nano Silver 15.000 ppm khuyến cáo chỉ pha loãng bằng nước khử ion hoặc nước cất, nên nếu nhà máy dùng nước công nghệ khác cần thử trước ở quy mô nhỏ; xem bài \"Nước pha ảnh hưởng thế nào đến nano bạc? Độ cứng, độ mặn, clorua và cách thử\". Kiểu khuấy, tốc độ, thời gian khuấy sau bổ sung. Nhiệt độ của mẻ và vật liệu bồn, đường ống. Thời gian chờ từ khi phối đến khi đóng gói hoặc sử dụng, vì độ bền phân tán là tính chất theo thời gian.",
+      "## Lấy mẫu và mẫu đối chứng trong pilot",
+      "Lấy mẫu theo kế hoạch ở những vị trí xác định, ví dụ phần trên, giữa và dưới của bồn hoặc đầu, giữa, cuối dòng xả, để kiểm tra mức đồng đều. Lặp lại ở vài mốc thời gian trong giai đoạn chờ. Với mỗi mẫu, ghi vị trí, thời điểm, nhiệt độ và người lấy mẫu. Nếu cần định lượng bạc tổng để xác nhận mức đồng đều, xem bài \"Đo bạc tổng bằng ICP cho nano bạc: phá mẫu, pha loãng, nền mẫu và độ thu hồi\".",
+      "Chạy song song một mẫu nhỏ cùng lô nguyên liệu, cùng nền, theo đúng trình tự đã sàng lọc. Nếu bồn pilot cho kết quả khác mà mẫu nhỏ thì không, khác biệt nhiều khả năng đến từ quy mô hoặc quy trình. Nếu cả hai cùng khác so với lần sàng lọc trước, cần xem lại lô nguyên liệu, nước pha hoặc nền. Giữ lại mẫu chưa phối và mẫu đã phối của mỗi mẻ để đối chiếu khi cần.",
+      "## Ghi phiên bản kế hoạch và giới hạn của kết luận",
+      "Nếu phải thay đổi điều kiện trộn hay trình tự bổ sung giữa các mẻ, lưu kế hoạch thành phiên bản mới và ghi lý do, để lần sau so sánh đúng mẻ với mẻ. Thay đổi về nguyên liệu hay nhà cung cấp được trình bày trong bài \"Kiểm soát thay đổi nhà cung cấp khi đặt lại nano bạc: phân loại thay đổi, thử lại và cập nhật hồ sơ\".",
+      "Một pilot đạt tiêu chí cho biết công thức đã qua được các điều kiện đã thử, không chứng minh hiệu quả của thành phẩm. HIGEN không cam kết hiệu quả của nguyên liệu trong sản phẩm cuối. Thành phẩm dùng trong nông nghiệp, thủy sản, thú y, mỹ phẩm hay vật liệu có tuyên bố chức năng phải được đăng ký hoặc công bố theo quy định chuyên ngành trước khi lưu hành."
     ],
-    "relatedId": "thu-tuong-thich-nano-bac-quy-mo-nho",
+    "relatedId": "nano-bac-loi-tuong-thich-hoi-dap-rd",
     "translationKey": "ag-library-nano-bac-doi-thung-chua-den-quy-mo-pilot",
     "series": "ag",
     "category": "research",
@@ -4744,23 +4804,42 @@
         "url": "https://doi.org/10.1787/f0539ec5-en"
       },
       {
+        "title": "ISO/TR 13097:2013 — Guidelines for the characterization of dispersion stability",
+        "url": "https://www.iso.org/standard/52802.html"
+      },
+      {
         "title": "ICH Q2(R2) — thẩm định phương pháp phân tích / validation of analytical procedures",
         "url": "https://ich.org/guidelines/q2/"
       }
     ],
-    "status": "published"
+    "status": "published",
+    "updated": "2026-12-09"
   },
   {
     "id": "scale-up-mixing-checklist-for-silver-dispersions",
     "lang": "en",
-    "title": "From a trial bottle to a nano silver pilot vessel",
-    "summary": "Moving to a pilot vessel changes the mixing and sampling geometry as well as the hold time.",
-    "description": "Moving to a pilot vessel changes the mixing and sampling geometry as well as the hold time.",
+    "title": "Scaling nano silver from bench bottle to pilot vessel: compatibility screening, mixing and sampling",
+    "summary": "Before moving nano silver from a trial bottle to a pilot vessel, screen compatibility at small scale with a representative matrix and a matched control, set acceptance criteria in advance, then review what changes with scale: addition point, mixing, hold time and sampling locations. This article sets out each step, the parameters to follow and the limits of the conclusions.",
+    "description": "Scaling nano silver from bench bottle to pilot vessel: screen compatibility, set criteria, control mixing, hold time and sampling points.",
     "body": [
-      "Document the addition point and sampling locations. A reference trial with the same lot can help separate scale effects from differences between raw materials.",
-      "Specify what constitutes an acceptable pilot before running it. Track protocol changes to retain comparability with the next batch."
+      "To scale nano silver from a trial bottle to a pilot vessel and still compare results, work in three steps: screen compatibility at small scale with a representative matrix and a matched control; set acceptance criteria before the run; then write a pilot plan that states what changes with volume, including addition point and rate, mixing, hold time and sampling locations. Running a small reference batch from the same raw material lot alongside the pilot helps separate scale effects from material differences.",
+      "## Step 1: small-scale compatibility screening",
+      "Choose a matrix that represents the intended formulation and a matched control with the same components and procedure but no nano silver. Record the target concentration, the intended order of addition, temperature, pH after addition and observation times. Use the same conditions for every sample so that observed differences can be tied to the variable being studied.",
+      "Common screening parameters are appearance (colour change, sediment, separation), UV-Vis spectra to follow the absorption peak, and DLS size where the matrix allows it. For Nano Silver 15,000 ppm, the manufacturer standard gives λmax 395–420 nm and DLS particle size ≤ 100 nm for the raw material; once diluted into a matrix these values may differ and should be compared with the raw material diluted in deionized water on the same day. Reading spectra is covered in \"Nano silver UV-Vis spectrum: what colour and the absorption peak tell you\". A change in a screening sample is data that narrows down compatibility; it is not enough to conclude anything about end-use performance.",
+      "## Step 2: set acceptance criteria before the pilot",
+      "Write down before testing which parameters will be followed, by which method, at which time points, and which limits allow the next step. Examples are no visible difference from the control after the planned hold time, or a UV-Vis peak shift within a range the team has agreed. Criteria set in advance avoid choosing thresholds after the data are in.",
+      "ISO/TR 13097 defines dispersion stability in terms of the change in one or more physical properties over a given time period and covers process quality control as well as product design. That framing suits a pilot: the criterion should state which property, how much change and over what time. ICH Q2(R2) is a reference when you need to show that a measurement method is repeatable enough to detect that change. Setting criteria in detail is covered in \"Acceptance criteria for nanomaterial trials: set parameters, limits, decision rules and confirmation plans in advance\".",
+      "## Step 3: what changes between a bottle and a vessel",
+      "In a bottle, the raw material is usually added quickly to a small volume and mixed almost at once. In a vessel, the same ratio may be added over several minutes, at one point, into a zone of strong or weak mixing. Near the addition point, local concentration can be much higher than the target for a short time, and a matrix containing salts or surfactants can interact with the particles before they are evenly distributed. The pilot plan should therefore record the following.",
+      "Addition point (surface, near the impeller or through a line), addition rate, whether the material is pre-diluted and with what water. The Nano Silver 15,000 ppm handling note advises dilution only with deionized or distilled water, so if the plant uses other process water, test it at small scale first; see \"How dilution water affects nano silver: hardness, salinity, chloride and how to test\". Mixer type, speed and mixing time after addition. Batch temperature and vessel and line materials. Hold time from mixing to filling or use, since dispersion stability is a property that changes over time.",
+      "## Sampling and reference batches in the pilot",
+      "Sample to plan at defined locations, for example top, middle and bottom of the vessel or start, middle and end of discharge, to check uniformity. Repeat at several points during the hold period. For each sample, record location, time, temperature and who took it. If total silver is needed to confirm uniformity, see \"Total silver by ICP for nano silver: digestion, dilution, matrix and recovery\".",
+      "Run a small reference batch with the same raw material lot and matrix, following the screened sequence. If the pilot vessel gives a different result but the small batch does not, the difference most likely comes from scale or process. If both differ from the earlier screen, review the raw material lot, the dilution water or the matrix. Keep unmixed and mixed samples from each batch for later comparison.",
+      "## Versioning the plan and limits of the conclusions",
+      "If mixing conditions or the order of addition change between batches, save the plan as a new version and record why, so that later comparisons are batch-to-batch on the right basis. Raw material or supplier changes are covered in \"Supplier change control for repeat nano silver orders: classifying changes, retesting and updating records\".",
+      "A pilot that meets its criteria shows that the formulation passed the conditions tested; it does not demonstrate finished-product performance. HIGEN makes no claim about the performance of the raw material in an end product. Finished products for agriculture, aquaculture, veterinary use, cosmetics or materials with functional claims must be registered or notified under the relevant sector rules before they are placed on the market."
     ],
-    "relatedId": "nano-silver-small-scale-compatibility-screen",
+    "relatedId": "troubleshooting-silver-dispersion-incompatibility",
     "translationKey": "ag-library-nano-bac-doi-thung-chua-den-quy-mo-pilot",
     "series": "ag",
     "category": "research",
@@ -4771,65 +4850,108 @@
         "url": "https://doi.org/10.1787/f0539ec5-en"
       },
       {
+        "title": "ISO/TR 13097:2013 — Guidelines for the characterization of dispersion stability",
+        "url": "https://www.iso.org/standard/52802.html"
+      },
+      {
         "title": "ICH Q2(R2) — thẩm định phương pháp phân tích / validation of analytical procedures",
         "url": "https://ich.org/guidelines/q2/"
       }
     ],
-    "status": "published"
+    "status": "published",
+    "updated": "2026-12-09"
   },
   {
     "id": "nano-bac-coating-nhat-ky-thu-mau",
     "lang": "vi",
-    "title": "Nhật ký thử nano bạc trong hệ lớp phủ",
-    "summary": "Một mẫu lớp phủ cần được đánh giá với chất kết dính và bề mặt thực của khách.",
-    "description": "Một mẫu lớp phủ cần được đánh giá với chất kết dính và bề mặt thực của khách.",
+    "title": "Thử nano bạc trong lớp phủ và sơn: nhật ký mẫu, độ bám và lượng bạc thôi ra",
+    "summary": "Khi thử nano bạc trong lớp phủ hoặc sơn, cần một nhật ký mẫu đủ chi tiết, một mẫu đối chứng cùng nền và hai nhóm chỉ tiêu tách riêng: độ bám, ngoại quan của màng và lượng bạc thôi ra môi trường tiếp xúc. Bài tóm tắt nghiên cứu của Kaegi và cộng sự về bạc thôi ra từ sơn mặt tiền, cách ghi nhật ký, cách đặt phép thử và giới hạn của kết luận.",
+    "description": "Thử nano bạc trong lớp phủ, sơn: ghi nhật ký mẫu, đặt đối chứng, đánh giá độ bám và lượng bạc thôi ra như hai chỉ tiêu riêng.",
     "body": [
-      "Ghi mã nền, chất kết dính, độ dày mục tiêu và điều kiện làm khô. Đặt mẫu cùng nền và cùng quy trình nhưng không có nguyên liệu đang xét để nhìn rõ ảnh hưởng đến lớp phủ. Quan sát bề mặt trước và sau điều kiện sử dụng mô phỏng.",
-      "Nếu mục tiêu là một tính năng cụ thể của lớp phủ, thống nhất phép thử dành cho tính năng đó. Việc có bạc trong vật liệu chỉ xác nhận thành phần được đưa vào hệ."
+      "Thử nano bạc trong lớp phủ hoặc sơn cần ba thứ ngay từ đầu: một nhật ký mẫu ghi đủ nền, chất kết dính, độ dày và điều kiện khô; một mẫu đối chứng giống hệt nhưng không có nano bạc; và hai nhóm chỉ tiêu tách riêng. Nhóm thứ nhất là độ bám và ngoại quan của màng. Nhóm thứ hai là lượng bạc thôi ra môi trường tiếp xúc như nước mưa, nước rửa hay dung dịch thử. Một lớp phủ nhìn nguyên vẹn chưa trả lời được bao nhiêu bạc đã đi ra ngoài, và hàm lượng bạc ban đầu trong công thức cũng không cho biết điều đó.",
+      "## Vì sao độ bám và lượng bạc thôi ra là hai chỉ tiêu riêng",
+      "Độ bám, độ bóng, màu và vết nứt mô tả màng phủ như một vật liệu. Lượng bạc thôi ra mô tả phần bạc rời khỏi màng trong một điều kiện tiếp xúc cụ thể. Hai đại lượng này có thể đi ngược nhau: màng vẫn bám tốt trong khi bạc ở lớp bề mặt bị rửa trôi, hoặc màng đổi màu nhẹ mà lượng bạc đi ra rất thấp. Vì vậy mỗi chỉ tiêu cần phép thử và tiêu chí riêng, được ghi riêng trong báo cáo, và không suy chỉ tiêu này từ ảnh chụp hay kết quả của chỉ tiêu kia.",
+      "Hàm lượng bạc ban đầu là một chỉ tiêu thứ ba. Nó xác nhận lượng nguyên liệu đã đưa vào hệ, tính theo cơ sở khối lượng ghi rõ, chứ không mô tả độ bền của màng hay lượng bạc thôi ra. Cách đo bạc tổng được trình bày trong bài \"Đo bạc tổng bằng ICP cho nano bạc: phá mẫu, pha loãng, nền mẫu và độ thu hồi\".",
+      "## Nghiên cứu sơn mặt tiền cho thấy điều gì",
+      "Kaegi và cộng sự (Environmental Pollution, 2010) gắn một tấm ốp sơn có chứa hạt nano bạc kim loại lên mặt tiền một mô hình nhà và để ngoài trời trong một năm. Nhóm tác giả ghi thể tích nước chảy tràn của từng trận mưa và đo nồng độ bạc, titan ở 36 trong 65 lần chảy tràn. Bạc thôi ra mạnh nhất ở những trận mưa đầu, với nồng độ cao nhất 145 µg Ag/L. Sau một năm, hơn 30 % lượng hạt nano bạc đã đi ra môi trường. Các hạt được thải ra phần lớn nhỏ hơn 15 nm, ở dạng keo phức hợp bám vào chất kết dính hữu cơ của sơn, và kết quả hiển vi cho thấy chúng có thể đã chuyển thành dạng ít độc hơn như Ag₂S.",
+      "Đây là một thử nghiệm ngoài trời trên một loại sơn và một tấm ốp, không phải dữ liệu của nguyên liệu hay công thức thương mại nào khác. Bài học cho R&D là lượng bạc thôi ra phụ thuộc vào thời điểm, nên lịch lấy mẫu cần bao phủ giai đoạn đầu chứ không chỉ một điểm cuối. Bạc thôi ra cũng có thể ở nhiều dạng: hạt, bạc hòa tan hay hạt bám trên mảnh chất kết dính. Bài tổng quan của Levard và cộng sự (Environmental Science & Technology, 2012) giải thích rằng bạc liên kết mạnh với lưu huỳnh trong hệ tự nhiên, và quá trình sulfide hóa làm giảm độ tan của bạc. Cách phân biệt hạt và ion được trình bày trong bài \"Nano bạc và ion bạc Ag⁺ khác nhau thế nào? Cách phân biệt và đo\".",
+      "## Nhật ký mẫu cần ghi những gì",
+      "Một nhật ký tốt giúp lặp lại được phép thử và giúp nhà cung cấp hiểu đúng khi có bất thường. Nên ghi tối thiểu các mục sau cho mỗi mẫu và mẫu đối chứng:",
+      "Nền và chuẩn bị bề mặt: loại vật liệu, mã lô nền, cách làm sạch hoặc lót. Hệ phủ: mã chất kết dính, dung môi hay nước, phụ gia, thứ tự bổ sung nano bạc và thời điểm bổ sung so với các thành phần khác. Nguyên liệu: tên, mã lô, hàm lượng ghi trên CoA và tỷ lệ pha. Thi công: phương pháp, độ dày ướt hoặc khô mục tiêu, số lớp. Khô và đóng rắn: nhiệt độ, độ ẩm, thời gian. Điều kiện phơi nhiễm mô phỏng và lịch quan sát.",
+      "Với Nano Silver 15.000 ppm, hồ sơ công khai ghi hàm lượng Ag theo tiêu chuẩn cơ sở 14.500–16.500 ppm, pH 6,0–9,0 và khuyến cáo chỉ pha loãng bằng nước khử ion hoặc nước cất. Trong hệ phủ gốc nước, pH, muối và phụ gia của công thức có thể ảnh hưởng tới độ bền phân tán, nên nhật ký cần ghi cả pH của hệ sau khi bổ sung. Ảnh hưởng của nước pha được trình bày trong bài \"Nước pha ảnh hưởng thế nào đến nano bạc? Độ cứng, độ mặn, clorua và cách thử\".",
+      "## Cách đặt phép thử độ bám và lượng bạc thôi ra",
+      "Với độ bám và ngoại quan, chọn phương pháp thử màng phủ phù hợp với nền và ngành ứng dụng, ghi rõ tên phương pháp, và chụp ảnh mẫu thử cùng mẫu đối chứng trong cùng điều kiện ánh sáng trước và sau phơi nhiễm. Nếu mẫu có nano bạc khác mẫu đối chứng, ghi lại khác biệt như một dữ liệu về tương thích, chưa kết luận về nguyên nhân.",
+      "Với lượng bạc thôi ra, mô tả môi trường tiếp xúc (thành phần, thể tích, diện tích mẫu, nhiệt độ, thời gian), lịch lấy mẫu có các mốc sớm, và phương pháp phân tích bạc trong dung dịch thu được. Báo kết quả theo cả nồng độ và lượng bạc trên diện tích bề mặt để so sánh được giữa các mẫu. Nếu cần biết bạc đi ra ở dạng hạt hay hòa tan, cần thêm bước tách phân đoạn hoặc phương pháp đơn hạt; xem bài \"spICP-MS cho nano bạc: khi nào hữu ích, đo được gì và giới hạn cần biết\". OECD GD 318 là tài liệu tham khảo về cách thiết kế phép thử độ hòa tan và độ bền phân tán của vật liệu nano trong môi trường nước.",
+      "## Giới hạn của kết luận và yêu cầu pháp lý",
+      "Kết quả độ bám và lượng bạc thôi ra chỉ áp dụng cho hệ phủ, nền và điều kiện đã thử. Việc có bạc trong màng chỉ xác nhận thành phần, không chứng minh một tính năng như kháng khuẩn; tính năng nào cũng cần phép thử riêng trên thành phẩm. HIGEN không đưa ra cam kết về hiệu quả của nguyên liệu trong sản phẩm cuối. Thành phẩm sơn, lớp phủ hay vật liệu có tuyên bố chức năng phải được đăng ký hoặc công bố theo quy định chuyên ngành tại thị trường lưu hành. Khi chuyển từ tấm thử sang quy mô lớn hơn, tham khảo bài \"Nâng quy mô nano bạc từ chai thử lên bồn pilot: sàng lọc tương thích, trộn và lấy mẫu\"."
     ],
-    "relatedId": "thu-tuong-thich-nano-bac-quy-mo-nho",
+    "relatedId": "nano-bac-doi-thung-chua-den-quy-mo-pilot",
     "translationKey": "ag-library-nano-bac-coating-nhat-ky-thu-mau",
     "series": "ag",
     "category": "research",
     "date": "2026-12-08",
     "sources": [
       {
-        "title": "OECD GD 318 — độ hòa tan và độ ổn định phân tán / dissolution and dispersion stability",
-        "url": "https://doi.org/10.1787/f0539ec5-en"
+        "title": "Kaegi R, Sinnet B, Zuleeg S, et al. (2010). Release of silver nanoparticles from outdoor facades. Environmental Pollution 158(9):2900–2905",
+        "url": "https://doi.org/10.1016/j.envpol.2010.06.009"
       },
       {
-        "title": "Levard và cộng sự / et al. — biến đổi của nano bạc trong môi trường / environmental transformations of silver nanoparticles",
-        "url": "https://pubmed.ncbi.nlm.nih.gov/22339502/"
+        "title": "Levard C, Hotze EM, Lowry GV, Brown GE (2012). Environmental transformations of silver nanoparticles: impact on stability and toxicity. Environmental Science & Technology 46(13):6900–6914",
+        "url": "https://doi.org/10.1021/es2037405"
+      },
+      {
+        "title": "OECD GD 318 — độ hòa tan và độ ổn định phân tán / dissolution and dispersion stability",
+        "url": "https://doi.org/10.1787/f0539ec5-en"
       }
     ],
-    "status": "published"
+    "status": "published",
+    "updated": "2026-12-09"
   },
   {
     "id": "silver-dispersion-coating-trial-record",
     "lang": "en",
-    "title": "A trial record for nano silver in a coating system",
-    "summary": "A coating trial should use the binder and substrate intended for the application.",
-    "description": "A coating trial should use the binder and substrate intended for the application.",
+    "title": "Testing nano silver in coatings and paints: trial records, adhesion and silver release",
+    "summary": "A nano silver coating or paint trial needs a detailed trial record, a matched control on the same substrate and two separate groups of endpoints: adhesion and film appearance, and the silver released into a contact medium. This article summarises the Kaegi et al. study of silver release from facade paint, what to record, how to set up the tests and the limits of the conclusions.",
+    "description": "Testing nano silver in coatings and paints: keep a trial record, use a matched control, and treat adhesion and silver release as separate endpoints.",
     "body": [
-      "Record substrate, binder, target thickness and drying conditions. Compare against a matched coating without the candidate material and inspect the surface before and after the selected exposure.",
-      "For a functional claim, choose a relevant test on the finished coating. The presence of silver establishes composition on the stated basis, not downstream performance."
+      "Testing nano silver in a coating or paint needs three things from the start: a trial record that captures substrate, binder, thickness and drying conditions; a matched control made the same way without nano silver; and two separate groups of endpoints. The first is adhesion and film appearance. The second is the amount of silver released into a contact medium such as rain, wash water or a test solution. A coating that looks intact does not tell you how much silver has left it, and the silver loading of the formulation does not tell you either.",
+      "## Why adhesion and silver release are separate endpoints",
+      "Adhesion, gloss, colour and cracking describe the film as a material. Silver release describes the silver that leaves the film under a defined contact condition. The two can move in different directions: a film may keep good adhesion while silver near the surface is washed out, or it may discolour slightly while very little silver is released. Each endpoint therefore needs its own test and acceptance criterion, should be reported separately, and should not be inferred from photographs or from the other endpoint.",
+      "Initial silver content is a third endpoint. It confirms how much material went into the system on a stated mass basis; it does not describe film durability or release. Measuring total silver is covered in \"Total silver by ICP for nano silver: digestion, dilution, matrix and recovery\".",
+      "## What the facade paint study showed",
+      "Kaegi and colleagues (Environmental Pollution, 2010) mounted a facade panel painted with a paint containing metallic silver nanoparticles on a model house and exposed it outdoors for one year. They recorded the runoff volume of individual rain events and measured silver and titanium in 36 of 65 runoff events. Release was strongest in the first runoff events, with a maximum concentration of 145 µg Ag/L. After one year, more than 30 % of the silver nanoparticles had been released to the environment. Released particles were mostly smaller than 15 nm and occurred as composite colloids attached to the organic binder of the paint, and microscopy indicated that they were likely transformed into less toxic forms such as Ag₂S.",
+      "This was one outdoor experiment with one paint and one panel, not data for any other raw material or commercial formulation. The lesson for R&D is that release depends on time, so the sampling schedule should cover the early period rather than a single end point. Released silver can also take several forms: particles, dissolved silver or particles attached to binder fragments. The review by Levard and colleagues (Environmental Science & Technology, 2012) explains that silver binds strongly to sulfur in natural systems and that sulfidation lowers silver solubility. Distinguishing particles from ions is covered in \"Silver nanoparticles vs silver ions: how they differ and how to measure them\".",
+      "## What the trial record should capture",
+      "A good record makes the test repeatable and helps a supplier understand an unexpected result. For each sample and its control, record at least the following.",
+      "Substrate and surface preparation: material, substrate lot, cleaning or primer. Coating system: binder code, solvent or water, additives, the order in which nano silver is added and when, relative to other components. Raw material: name, lot, content stated on the CoA and dilution ratio. Application: method, target wet or dry thickness, number of coats. Drying and curing: temperature, humidity, time. Simulated exposure conditions and the observation schedule.",
+      "For Nano Silver 15,000 ppm, the public specification gives an Ag requirement of 14,500–16,500 ppm and pH 6.0–9.0 under the manufacturer standard, and advises dilution only with deionized or distilled water. In a water-based coating, the pH, salts and additives of the formulation can affect dispersion stability, so the record should include the pH of the system after addition. The effect of dilution water is covered in \"How dilution water affects nano silver: hardness, salinity, chloride and how to test\".",
+      "## How to set up the adhesion and release tests",
+      "For adhesion and appearance, choose a coating test method suited to the substrate and the application sector, name the method in the record, and photograph test and control panels under the same lighting before and after exposure. If the nano silver panel differs from the control, record the difference as compatibility data without drawing conclusions about the cause.",
+      "For silver release, describe the contact medium (composition, volume, sample area, temperature and time), include early sampling points, and name the analytical method used for silver in the collected liquid. Report results both as concentration and as silver per unit surface area so that samples can be compared. If you need to know whether silver leaves as particles or in dissolved form, add a fractionation step or a single-particle method; see \"spICP-MS for nano silver: when it helps, what it measures and its limits\". OECD GD 318 is a reference for designing dissolution and dispersion stability tests for nanomaterials in aqueous media.",
+      "## Limits of the conclusions and regulatory requirements",
+      "Adhesion and release results apply only to the coating system, substrate and conditions tested. The presence of silver in a film confirms composition; it does not demonstrate a function such as antimicrobial activity, which needs its own test on the finished product. HIGEN makes no claim about the performance of the raw material in an end product. Finished paints, coatings or treated materials that carry functional claims must be registered or notified under the sector rules of the market where they are sold. When moving from test panels to larger batches, see \"Scaling nano silver from bench bottle to pilot vessel: compatibility screening, mixing and sampling\"."
     ],
-    "relatedId": "nano-silver-small-scale-compatibility-screen",
+    "relatedId": "scale-up-mixing-checklist-for-silver-dispersions",
     "translationKey": "ag-library-nano-bac-coating-nhat-ky-thu-mau",
     "series": "ag",
     "category": "research",
     "date": "2026-12-08",
     "sources": [
       {
-        "title": "OECD GD 318 — độ hòa tan và độ ổn định phân tán / dissolution and dispersion stability",
-        "url": "https://doi.org/10.1787/f0539ec5-en"
+        "title": "Kaegi R, Sinnet B, Zuleeg S, et al. (2010). Release of silver nanoparticles from outdoor facades. Environmental Pollution 158(9):2900–2905",
+        "url": "https://doi.org/10.1016/j.envpol.2010.06.009"
       },
       {
-        "title": "Levard và cộng sự / et al. — biến đổi của nano bạc trong môi trường / environmental transformations of silver nanoparticles",
-        "url": "https://pubmed.ncbi.nlm.nih.gov/22339502/"
+        "title": "Levard C, Hotze EM, Lowry GV, Brown GE (2012). Environmental transformations of silver nanoparticles: impact on stability and toxicity. Environmental Science & Technology 46(13):6900–6914",
+        "url": "https://doi.org/10.1021/es2037405"
+      },
+      {
+        "title": "OECD GD 318 — độ hòa tan và độ ổn định phân tán / dissolution and dispersion stability",
+        "url": "https://doi.org/10.1787/f0539ec5-en"
       }
     ],
-    "status": "published"
+    "status": "published",
+    "updated": "2026-12-09"
   },
   {
     "id": "nano-bac-lop-phu-do-bam-va-di-chuyen",
@@ -4856,7 +4978,8 @@
         "url": "https://pubmed.ncbi.nlm.nih.gov/22339502/"
       }
     ],
-    "status": "published"
+    "status": "published",
+    "mergedInto": "ag-library-nano-bac-coating-nhat-ky-thu-mau"
   },
   {
     "id": "coating-adhesion-and-silver-migration-endpoints",
@@ -4883,7 +5006,8 @@
         "url": "https://pubmed.ncbi.nlm.nih.gov/22339502/"
       }
     ],
-    "status": "published"
+    "status": "published",
+    "mergedInto": "ag-library-nano-bac-coating-nhat-ky-thu-mau"
   },
   {
     "id": "nano-bac-vat-lieu-soi-rd",
@@ -4895,7 +5019,7 @@
       "Chọn sợi đại diện và giữ cố định quy trình chuẩn bị giữa mẫu thử và mẫu đối chứng. Ghi sự thay đổi màu, bề mặt hay các chỉ tiêu kỹ thuật của vật liệu đã đặt trước. Khi cần đánh giá sau xử lý, chỉ định rõ số chu kỳ và điều kiện xử lý.",
       "Trao đổi kết quả theo lô mẫu và nền sợi cụ thể. Mẫu trên một loại sợi chưa đại diện cho toàn bộ vật liệu dùng trong sản xuất."
     ],
-    "relatedId": "thu-tuong-thich-nano-bac-quy-mo-nho",
+    "relatedId": "nano-bac-doi-thung-chua-den-quy-mo-pilot",
     "translationKey": "ag-library-nano-bac-vat-lieu-soi-rd",
     "series": "ag",
     "category": "research",
@@ -4922,7 +5046,7 @@
       "Use a representative substrate and match preparation for the candidate and control. Record the predefined appearance and material endpoints. Specify the number and conditions of any post-treatment cycles.",
       "Report results with the actual fibre and raw material lot. A result on one substrate cannot characterize all substrates."
     ],
-    "relatedId": "nano-silver-small-scale-compatibility-screen",
+    "relatedId": "scale-up-mixing-checklist-for-silver-dispersions",
     "translationKey": "ag-library-nano-bac-vat-lieu-soi-rd",
     "series": "ag",
     "category": "research",

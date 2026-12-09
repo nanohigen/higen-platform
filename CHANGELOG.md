@@ -1,5 +1,10 @@
 # Changelog
 
+## 2026-12-09 — tối ưu bài lớp phủ, nâng quy mô pilot và spICP-MS cho nano bạc, gộp hai chủ đề
+
+- Viết lại song ngữ "Thử nano bạc trong lớp phủ và sơn: nhật ký mẫu, độ bám và lượng bạc thôi ra" (trước là "Nhật ký thử nano bạc trong hệ lớp phủ"), "Nâng quy mô nano bạc từ chai thử lên bồn pilot: sàng lọc tương thích, trộn và lấy mẫu" (trước là "Từ chai thử đến bồn pilot với nguyên liệu nano bạc") và "spICP-MS cho nano bạc: khi nào hữu ích, đo được gì và giới hạn cần biết" (trước là "Khi nào spICP-MS hữu ích cho mẫu nano bạc?"). Mỗi bản 870–1.190 chữ, 5 mục, nguồn gồm bài báo có DOI (Kaegi 2010, Levard 2012, Pace 2011, Mitrano 2012), OECD GD 318, ISO/TR 13097:2013, ICH Q2(R2), công bố NIST 2014 và hồ sơ NIST RM 8017; thông số Nano Silver lấy từ `content/products.json`.
+- Gộp "Độ bám lớp phủ và lượng bạc di chuyển là hai chỉ tiêu riêng" vào bài lớp phủ; gộp "Sàng lọc tương thích nano bạc trước thử quy mô lớn" vào bài nâng quy mô pilot. Các bài thời gian chờ sau pha, ly tâm sàng lọc và vật liệu sợi chuyển liên kết liên quan sang bài nâng quy mô pilot.
+
 ## 2026-12-09 — tối ưu bài kiểm soát thay đổi nhà cung cấp và nhiệt độ vận chuyển nano bạc, gộp hai chủ đề
 
 - Viết lại song ngữ "Kiểm soát thay đổi nhà cung cấp khi đặt lại nano bạc: phân loại thay đổi, thử lại và cập nhật hồ sơ" (trước là "Kiểm soát thay đổi khi đặt lại nguyên liệu nano bạc") và "Nhiệt độ vận chuyển và lưu tạm nano bạc: thử chu kỳ nhiệt, ánh sáng và đông đá thế nào?" (trước là "Theo dõi nano bạc qua chu kỳ nhiệt khi lưu tạm"). Mỗi bản 970–1.270 chữ, 5 mục, nguồn gồm ICH Q7 (mục 7 và 13), ICH Q10 (mục 2.7, 3.2.3), ICH Q1A(R2) và bài báo có DOI (Izak-Nau 2015); thông số và điều kiện bảo quản Nano Silver lấy từ `content/products.json`.

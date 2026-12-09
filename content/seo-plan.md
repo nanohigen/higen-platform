@@ -137,15 +137,15 @@ Gộp: trước khi viết, xem cả bảng để tìm chủ đề cùng ý đ�
 | [x] gộp vào ag-size | ag-library-nano-bac-anh-tem-2d-hinh-dang | Ảnh TEM hai chiều cho biết gì về hình dạng nano bạc? |
 | [x] | ag-library-nano-bac-change-control-nha-cung-cap | Kiểm soát thay đổi khi đặt lại nguyên liệu nano bạc |
 | [x] | ag-library-nano-bac-chu-ky-nhiet-va-luu-tam | Theo dõi nano bạc qua chu kỳ nhiệt khi lưu tạm |
-| [~] | ag-library-nano-bac-coating-nhat-ky-thu-mau | Nhật ký thử nano bạc trong hệ lớp phủ |
+| [x] | ag-library-nano-bac-coating-nhat-ky-thu-mau | Nhật ký thử nano bạc trong hệ lớp phủ |
 | [x] gộp vào buy-zeta | ag-library-nano-bac-dien-the-zeta-do-dan-doi-chieu | Đọc điện thế zeta của nano bạc cùng độ dẫn điện |
 | [x] gộp vào ag-water | ag-library-nano-bac-do-cung-va-do-man | Tách ảnh hưởng độ cứng và độ mặn khi thử nano bạc |
-| [~] | ag-library-nano-bac-doi-thung-chua-den-quy-mo-pilot | Từ chai thử đến bồn pilot với nguyên liệu nano bạc |
+| [x] | ag-library-nano-bac-doi-thung-chua-den-quy-mo-pilot | Từ chai thử đến bồn pilot với nguyên liệu nano bạc |
 | [x] gộp vào ag-size | ag-library-nano-bac-hat-it-anh-huong-dls | Một ít hạt lớn có thể chi phối tín hiệu DLS của nano bạc? |
-| [~] | ag-library-nano-bac-icp-don-hat-khi-nao | Khi nào spICP-MS hữu ích cho mẫu nano bạc? |
+| [x] | ag-library-nano-bac-icp-don-hat-khi-nao | Khi nào spICP-MS hữu ích cho mẫu nano bạc? |
 | [ ] | ag-library-nano-bac-lo-mau-luu-va-chuoi-ban-giao | Mẫu lưu và chuỗi bàn giao cho lô nano bạc |
 | [ ] | ag-library-nano-bac-loi-tuong-thich-hoi-dap-rd | Gửi báo cáo bất tương thích nano bạc sao cho dễ xử lý |
-| [ ] | ag-library-nano-bac-lop-phu-do-bam-va-di-chuyen | Độ bám lớp phủ và lượng bạc di chuyển là hai chỉ tiêu riêng |
+| [x] gộp vào ag-library-nano-bac-coating-nhat-ky-thu-mau | ag-library-nano-bac-lop-phu-do-bam-va-di-chuyen | Độ bám lớp phủ và lượng bạc di chuyển là hai chỉ tiêu riêng |
 | [ ] | ag-library-nano-bac-ly-tam-va-do-ben-thuc | Ly tâm sàng lọc và độ bền thực của nano bạc |
 | [x] gộp vào ag-forms | ag-library-nano-bac-mang-loc-va-can-bang-khoi-luong | Cân bằng lượng bạc trước và sau màng lọc |
 | [ ] | ag-library-nano-bac-nen-bien-doi-gia-toc-va-thuc | Dùng thử gia tốc cho nano bạc mà không suy quá hạn |
@@ -161,7 +161,7 @@ Gộp: trước khi viết, xem cả bảng để tìm chủ đề cùng ý đ�
 | [ ] | ag-library-nano-bac-vat-lieu-soi-rd | Thiết kế thử nguyên liệu nano bạc trên vật liệu sợi |
 | [ ] | ag-library-nano-bac-xu-ly-sai-khac-sau-van-chuyen | Điều tra mẫu nano bạc đổi ngoại quan khi nhận |
 | [ ] | ag-library-nano-bac-yeu-cau-du-lieu-xuat-khau | Hỏi thông tin xuất khẩu nguyên liệu nano bạc |
-| [ ] | ag-pilot | Sàng lọc tương thích nano bạc trước thử quy mô lớn |
+| [x] gộp vào ag-library-nano-bac-doi-thung-chua-den-quy-mo-pilot | ag-pilot | Sàng lọc tương thích nano bạc trước thử quy mô lớn |
 | [ ] | ag-receiving | Nhận mẫu nano bạc và truy xuất theo lô |
 | [x] gộp vào ag-library-nano-bac-15000-ppm-cho-doanh-nghiep | ag-sample | Yêu cầu mẫu Nano Silver cho R&D cần ghi gì? |
 | [x] gộp vào ag-library-nano-bac-chu-ky-nhiet-va-luu-tam | ag-transport | Theo dõi điều kiện vận chuyển mẫu nano bạc |
