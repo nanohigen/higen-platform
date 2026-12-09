@@ -137,12 +137,12 @@ Gộp: trước khi viết, xem cả bảng để tìm chủ đề cùng ý đ�
 | [x] gộp vào ag-size | ag-library-nano-bac-anh-tem-2d-hinh-dang | Ảnh TEM hai chiều cho biết gì về hình dạng nano bạc? |
 | [x] | ag-library-nano-bac-change-control-nha-cung-cap | Kiểm soát thay đổi khi đặt lại nguyên liệu nano bạc |
 | [x] | ag-library-nano-bac-chu-ky-nhiet-va-luu-tam | Theo dõi nano bạc qua chu kỳ nhiệt khi lưu tạm |
-| [ ] | ag-library-nano-bac-coating-nhat-ky-thu-mau | Nhật ký thử nano bạc trong hệ lớp phủ |
+| [~] | ag-library-nano-bac-coating-nhat-ky-thu-mau | Nhật ký thử nano bạc trong hệ lớp phủ |
 | [x] gộp vào buy-zeta | ag-library-nano-bac-dien-the-zeta-do-dan-doi-chieu | Đọc điện thế zeta của nano bạc cùng độ dẫn điện |
 | [x] gộp vào ag-water | ag-library-nano-bac-do-cung-va-do-man | Tách ảnh hưởng độ cứng và độ mặn khi thử nano bạc |
-| [ ] | ag-library-nano-bac-doi-thung-chua-den-quy-mo-pilot | Từ chai thử đến bồn pilot với nguyên liệu nano bạc |
+| [~] | ag-library-nano-bac-doi-thung-chua-den-quy-mo-pilot | Từ chai thử đến bồn pilot với nguyên liệu nano bạc |
 | [x] gộp vào ag-size | ag-library-nano-bac-hat-it-anh-huong-dls | Một ít hạt lớn có thể chi phối tín hiệu DLS của nano bạc? |
-| [ ] | ag-library-nano-bac-icp-don-hat-khi-nao | Khi nào spICP-MS hữu ích cho mẫu nano bạc? |
+| [~] | ag-library-nano-bac-icp-don-hat-khi-nao | Khi nào spICP-MS hữu ích cho mẫu nano bạc? |
 | [ ] | ag-library-nano-bac-lo-mau-luu-va-chuoi-ban-giao | Mẫu lưu và chuỗi bàn giao cho lô nano bạc |
 | [ ] | ag-library-nano-bac-loi-tuong-thich-hoi-dap-rd | Gửi báo cáo bất tương thích nano bạc sao cho dễ xử lý |
 | [ ] | ag-library-nano-bac-lop-phu-do-bam-va-di-chuyen | Độ bám lớp phủ và lượng bạc di chuyển là hai chỉ tiêu riêng |
