@@ -1,5 +1,10 @@
 # Changelog
 
+## 2026-12-09 — tối ưu bài mẫu lưu, ly tâm và thử gia tốc, báo cáo bất tương thích nano bạc, gộp hai chủ đề
+
+- Viết lại song ngữ "Mẫu lưu nano bạc và chuỗi bàn giao: nhận mẫu, ghi nhãn, lưu giữ và truy xuất theo lô" (trước là "Mẫu lưu và chuỗi bàn giao cho lô nano bạc"), "Ly tâm và thử gia tốc độ bền nano bạc: đọc kết quả sàng lọc thế nào, khi nào cần dữ liệu thời gian thực" (trước là "Ly tâm sàng lọc và độ bền thực của nano bạc") và "Nano bạc bất tương thích trong công thức: nhận biết, ghi nhận và gửi báo cáo cho nhà cung cấp" (trước là "Gửi báo cáo bất tương thích nano bạc sao cho dễ xử lý"). Mỗi bản 880–1.240 chữ, 4–5 mục, nguồn gồm ICH Q7 (mục 6.13, 7.35, 11.7), WHO TRS 1010 Phụ lục 3, ISO/TR 13097:2013, ICH Q1 (bản cuối thông qua 17/11/2026, thay ICH Q1A(R2)), bài báo có DOI (Lerche 2019, Izak-Nau 2015, El Badawy 2010, Huynh & Chen 2011) và OECD GD 318; thông số Nano Silver lấy từ `content/products.json`.
+- Gộp "Nhận mẫu nano bạc và truy xuất theo lô" vào bài mẫu lưu; gộp "Dùng thử gia tốc cho nano bạc mà không suy quá hạn" vào bài ly tâm và thử gia tốc. Bài vật liệu chai và bài nhiệt độ vận chuyển chuyển liên kết liên quan sang bài mẫu lưu; bài mua nano bạc 15.000 ppm và bài nhiệt độ vận chuyển cập nhật tên bài được nhắc.
+
 ## 2026-12-09 — tối ưu bài lớp phủ, nâng quy mô pilot và spICP-MS cho nano bạc, gộp hai chủ đề
 
 - Viết lại song ngữ "Thử nano bạc trong lớp phủ và sơn: nhật ký mẫu, độ bám và lượng bạc thôi ra" (trước là "Nhật ký thử nano bạc trong hệ lớp phủ"), "Nâng quy mô nano bạc từ chai thử lên bồn pilot: sàng lọc tương thích, trộn và lấy mẫu" (trước là "Từ chai thử đến bồn pilot với nguyên liệu nano bạc") và "spICP-MS cho nano bạc: khi nào hữu ích, đo được gì và giới hạn cần biết" (trước là "Khi nào spICP-MS hữu ích cho mẫu nano bạc?"). Mỗi bản 870–1.190 chữ, 5 mục, nguồn gồm bài báo có DOI (Kaegi 2010, Levard 2012, Pace 2011, Mitrano 2012), OECD GD 318, ISO/TR 13097:2013, ICH Q2(R2), công bố NIST 2014 và hồ sơ NIST RM 8017; thông số Nano Silver lấy từ `content/products.json`.
