@@ -2704,23 +2704,48 @@
     "series": "buy",
     "category": "knowledge",
     "date": "2026-12-08",
-    "title": "Đọc CoA nguyên liệu nano theo mã lô",
-    "summary": "Cách đối chiếu mã lô, giới hạn chấp nhận, kết quả và đơn vị.",
+    "title": "Cách đọc CoA nguyên liệu nano theo mã lô: chỉ tiêu, giới hạn, kết quả và phương pháp",
+    "summary": "Phiếu kiểm nghiệm (CoA) là bằng chứng phân tích cho một lô cụ thể. Bài hướng dẫn đối chiếu mã lô, đọc từng chỉ tiêu theo giới hạn, kết quả số, đơn vị và phương pháp, nhận ra chỗ thiếu, và kiểm tra CoA khi nhận hàng nguyên liệu nano.",
+    "description": "Cách đọc CoA nguyên liệu nano theo mã lô: trường bắt buộc, giới hạn và kết quả, đơn vị, phương pháp đo và kiểm tra khi nhận hàng.",
     "body": [
-      "Trước hết so mã lô trên CoA với nhãn nhận hàng. Với từng chỉ tiêu, ghi rõ giới hạn chấp nhận, kết quả báo cáo, đơn vị và phương pháp nếu được cung cấp. Tách kết quả cụ thể khỏi hàm lượng danh định trên danh mục.",
-      "Nếu thông tin thiếu, liệt kê đúng chỉ tiêu cần làm rõ và gửi mã lô. Với mẫu HIGEN, hồ sơ được trao đổi trực tiếp theo yêu cầu."
+      "Đọc CoA (certificate of analysis, phiếu kiểm nghiệm) nguyên liệu nano theo mã lô gồm hai bước. Trước hết xác nhận CoA thuộc đúng lô đang có trong kho: mã lô, tên sản phẩm, ngày sản xuất và hạn dùng phải khớp với nhãn. Sau đó, với từng chỉ tiêu, đọc bốn thông tin cạnh nhau: yêu cầu hoặc giới hạn chấp nhận, kết quả đo bằng số, đơn vị cùng cơ sở tính, và phương pháp. Một CoA chỉ ghi “đạt” mà không có kết quả số, hoặc chỉ nhắc lại hàm lượng danh định trên catalogue, chưa đủ để so sánh lô.",
+      "## CoA là gì và khác TDS, SDS thế nào",
+      "CoA là tài liệu nêu kết quả kiểm nghiệm của một lô đã xác định. Bảng dữ liệu kỹ thuật (TDS) mô tả cấp sản phẩm và các khoảng thông số chung; phiếu an toàn hóa chất (SDS) nói về nguy cơ và cách xử lý an toàn. Chỉ CoA gắn với một mã lô cụ thể. Vì vậy khi so hai nhà cung cấp hay hai lần giao hàng, số liệu cần so là kết quả trên CoA của từng lô, không phải khoảng thông số trên TDS. Bài “TDS, SDS và CoA khác nhau thế nào khi mua nguyên liệu?” so sánh ba loại tài liệu này.",
+      "## Các trường một CoA cần có",
+      "Mẫu CoA của Tổ chức Y tế Thế giới (WHO TRS số 1010, phụ lục 4, năm 2018) liệt kê các nhóm thông tin: tên và địa chỉ đơn vị phát hành, số hiệu CoA và số trang trên tổng số trang; thông tin mẫu (số đăng ký mẫu, ngày nhận, lượng nhận); tên sản phẩm, dạng, hàm lượng, quy cách và bao bì; số lô, ngày sản xuất và hạn dùng hoặc ngày kiểm tra lại; tên và địa chỉ nhà sản xuất gốc và đơn vị đóng gói lại hoặc thương mại nếu có; tiêu chuẩn áp dụng, phương pháp thử, tiêu chí chấp nhận và kết quả, ghi bằng số khi có thể, đánh dấu phép thử thuê ngoài; kết luận đạt hay không đạt; họ tên, chữ ký của người có thẩm quyền và ngày ký. WHO nói rõ đây là mẫu tham khảo, không bắt buộc đúng hình thức.",
+      "Hướng dẫn GMP cho dược chất ICH Q7 (mục 11.4) đưa ra yêu cầu tương tự: CoA được lập cho từng lô; ghi tên, cấp chất lượng nếu có, số lô và ngày xuất xưởng; liệt kê từng phép thử với giới hạn chấp nhận và kết quả số; được người có thẩm quyền của bộ phận chất lượng ký và ghi ngày; nêu tên, địa chỉ nhà sản xuất gốc. Q7 viết cho dược chất, nhưng là mốc tham khảo tốt khi doanh nghiệp đặt yêu cầu về CoA cho nguyên liệu nano.",
+      "## Đọc từng chỉ tiêu: giới hạn, kết quả, đơn vị và phương pháp",
+      "Giới hạn và kết quả là hai cột khác nhau. Ví dụ, tiêu chuẩn cơ sở TCCS 01:2026/HIGEN của Nano Silver 15.000 ppm yêu cầu hàm lượng bạc 14.500–16.500 ppm (ICP-OES hoặc AAS), đỉnh hấp thụ λmax 395–420 nm, kích thước hạt DLS ≤ 100 nm theo ISO 22412, pH 6,0–9,0 và khối lượng riêng 1,05–1,15 g/mL ở 25 °C; thế zeta được ghi nhận theo lô, không có giới hạn. 15.000 ppm là hàm lượng danh định, còn con số trên CoA là kết quả đo của lô đó. Với HiDots™ Carbon Quantum Dots, đỉnh hấp thụ UV-Vis và thế zeta cũng là chỉ tiêu ghi nhận theo lô. Với Nano Berberin 10.000 ppm, hàm lượng là danh định tính theo berberin clorid bằng HPLC, còn kích thước, PDI, thế zeta, pH, khối lượng riêng và độ ổn định phân tán được ghi trên CoA theo lô. Chỉ tiêu “ghi nhận” cho biết giá trị thực tế nhưng không phải tiêu chí đạt hay không đạt.",
+      "Đơn vị phải kèm cơ sở tính. Hàm lượng ghi ppm có thể là mg/kg hoặc gần với mg/L tùy cách nhà sản xuất tính, và chất được định lượng phải rõ: bạc tổng, CQDs theo khối lượng khô hay berberin tính theo dạng muối nào. Bài “ppm là gì? Đổi ppm sang mg/kg, mg/L và % cho nguyên liệu dạng lỏng” trình bày cách quy đổi.",
+      "Phương pháp quyết định ý nghĩa của con số, nhất là với kích thước hạt. Báo cáo của NIST cho vật liệu chuẩn RM 8017 (hạt nano bạc bọc PVP, danh định 75 nm) cho thấy cùng một vật liệu có kích thước 70,1 ± 6,0 nm theo AFM, 74,6 ± 3,8 nm theo TEM, 67,9 ± 0,8 nm theo USAXS và 105,6 ± 4,6 nm theo DLS; giá trị DLS lớn hơn vì đo kích thước thủy động, gồm cả lớp PVP. Vì vậy kích thước DLS trên CoA không so trực tiếp với ảnh TEM của phòng thí nghiệm khác. Báo cáo này còn phân biệt “giá trị tham khảo”, là ước lượng tốt nhất có độ không đảm bảo, với “giá trị thông tin”, không đủ dữ liệu đánh giá độ không đảm bảo và không dùng để thiết lập liên kết chuẩn đo lường. Khi đọc CoA, nên hỏi chỉ tiêu nào có phương pháp đã thẩm định; hướng dẫn ICH Q2(R2) mô tả các đặc tính cần thẩm định của một quy trình phân tích.",
+      "## Kiểm tra CoA khi nhận hàng",
+      "ICH Q7 (mục 7.30–7.31) yêu cầu ít nhất một phép thử định danh cho mỗi lô nguyên liệu nhận vào. CoA của nhà cung cấp có thể thay cho các phép thử khác nếu doanh nghiệp có hệ thống đánh giá nhà cung cấp; trước khi giảm phép thử nội bộ, nên phân tích đầy đủ ít nhất ba lô, và sau đó định kỳ phân tích đầy đủ để so với CoA, vì độ tin cậy của CoA cần được kiểm tra đều đặn. Với nguyên liệu nano, phép thử định danh đơn giản có thể là phổ UV-Vis cho nano bạc hoặc phổ huỳnh quang cho CQDs, so với khoảng trên CoA.",
+      "Kết quả CoA mô tả lô tại thời điểm và điều kiện kiểm nghiệm. Báo cáo NIST RM 8017 ghi giá trị tham chiếu chỉ còn hiệu lực khi vật liệu được bảo quản đúng hướng dẫn, và giá trị đo trên mẫu đã hoàn nguyên chỉ áp dụng khi phân tích trong 24 giờ. Tương tự, kết quả của bạn sau vận chuyển, lưu kho hay pha loãng có thể khác CoA vì lý do không liên quan đến chất lượng lô. Ghi lại ngày nhận, điều kiện bảo quản, cách pha và thiết bị khi tự đo; bài “Đối chiếu mẫu thử và lô giao hàng sau khi đặt mua” hướng dẫn so mẫu đánh giá với lô giao sau.",
+      "## Khi CoA thiếu thông tin",
+      "Lập danh sách đúng chỗ còn thiếu: chỉ tiêu không có kết quả số, đơn vị thiếu cơ sở tính, phương pháp không ghi, hạn dùng hoặc chữ ký vắng. Gửi danh sách này kèm mã lô cho nhà cung cấp thay vì hỏi chung chung. Với nguyên liệu HIGEN, CoA theo lô và các hồ sơ kỹ thuật khác được gửi trực tiếp cho khách theo yêu cầu, không đăng công khai.",
+      "CoA xác nhận nguyên liệu đáp ứng tiêu chuẩn đã công bố, không chứng minh hiệu quả của thành phẩm. Khi nguyên liệu nano được đưa vào sản phẩm nông nghiệp, thủy sản, thú y hay mỹ phẩm, thành phẩm phải đăng ký hoặc công bố theo quy định chuyên ngành trước khi lưu hành."
     ],
     "sources": [
+      {
+        "title": "WHO TRS No. 1010 (2018), Annex 4 — Model certificate of analysis",
+        "url": "https://cdn.who.int/media/docs/default-source/medicines/norms-and-standards/guidelines/quality-control/who-model-certificate-of-analysis.pdf"
+      },
+      {
+        "title": "ICH Q7 — Good manufacturing practice guidance for active pharmaceutical ingredients (FDA guidance edition), sections 7.3 and 11.4",
+        "url": "https://www.hhs.gov/guidance/sites/default/files/hhs-guidance-documents/FDA/Q7-Good-Manufacturing-Practice-Guidance-for-Active-Pharmaceutical-Ingredients-Guidance-for-Industry.pdf"
+      },
       {
         "title": "ICH Q2(R2) — Validation of analytical procedures",
         "url": "https://ich.org/guidelines/q2/"
       },
       {
-        "title": "NIST RM 8017 — Reference material for silver nanoparticles",
+        "title": "NIST RM 8017 — Report of Investigation, polyvinylpyrrolidone coated silver nanoparticles (nominal 75 nm)",
         "url": "https://tsapps.nist.gov/srmext/certificates/8017.pdf"
       }
     ],
-    "status": "published"
+    "status": "published",
+    "relatedId": "tds-sds-coa-khac-nhau-the-nao",
+    "updated": "2026-12-09"
   },
   {
     "id": "read-a-nanomaterial-certificate-of-analysis",
@@ -2729,23 +2754,48 @@
     "series": "buy",
     "category": "knowledge",
     "date": "2026-12-08",
-    "title": "How to review a nanomaterial certificate of analysis",
-    "summary": "Connect the reported result, specification and lot identifier.",
+    "title": "How to read a nanomaterial certificate of analysis (CoA): lot, limits, results and methods",
+    "summary": "A certificate of analysis (CoA) is the analytical evidence for one specific lot. This guide shows how to match the lot code, read each test against its limit, numerical result, unit and method, spot what is missing, and check CoAs when nanomaterial deliveries arrive.",
+    "description": "How to read a nanomaterial certificate of analysis by lot: required fields, limits and results, units, test methods and incoming checks.",
     "body": [
-      "Match the certificate to the received material’s lot identifier first. Review the specification, reported result, units and method where supplied. A nominal catalogue grade is a separate field from a lot result.",
-      "Request precise clarifications from the supplier using the lot code. HIGEN provides lot-specific documents privately upon request."
+      "Reading a nanomaterial certificate of analysis (CoA) by lot takes two steps. First confirm that the CoA belongs to the lot you actually hold: lot number, product name, manufacturing date and expiry must match the label. Then, for each test, read four things side by side: the requirement or acceptance limit, the numerical result, the unit with its basis, and the method. A CoA that only says “complies” without numbers, or that simply repeats the nominal catalogue grade, is not enough to compare lots.",
+      "## What a CoA is and how it differs from a TDS and SDS",
+      "A CoA reports the test results for an identified lot. A technical data sheet (TDS) describes the product grade and its general ranges; a safety data sheet (SDS) covers hazards and safe handling. Only the CoA is tied to a specific lot number. When you compare two suppliers or two deliveries, compare the lot results on each CoA, not the ranges on the TDS. “TDS, SDS and CoA: which document should you request?” compares the three documents.",
+      "## Fields a CoA should contain",
+      "The World Health Organization model certificate of analysis (WHO TRS No. 1010, Annex 4, 2018) lists these groups of information: the issuing laboratory's name and address, a CoA number and page X of Y; sample details (registration number, date received, quantity received); product name, form, strength, package size and packaging; batch number, manufacturing date and expiry or retest date; the original manufacturer's name and address and any repacker or trader; the specification, test method, acceptance criteria and results, numerical where applicable, with subcontracted tests identified; a conclusion on compliance; and the name, signature and date of the authorised person. WHO states that the model is an example and not prescriptive.",
+      "The ICH Q7 good manufacturing practice guide for active pharmaceutical ingredients (section 11.4) sets out similar expectations: a CoA for each batch; the name, grade where appropriate, batch number and release date; each test performed with its acceptance limits and numerical results; dating and signature by authorised quality personnel; and the original manufacturer's name and address. Q7 was written for drug substances, but it is a useful benchmark when a company sets CoA expectations for nanomaterial raw materials.",
+      "## Reading each test: limit, result, unit and method",
+      "The limit and the result are separate columns. For example, HIGEN's manufacturer standard TCCS 01:2026/HIGEN for Nano Silver 15,000 ppm requires silver content of 14,500–16,500 ppm (ICP-OES or AAS), an absorption peak λmax of 395–420 nm, DLS particle size ≤ 100 nm to ISO 22412, pH 6.0–9.0 and density 1.05–1.15 g/mL at 25 °C; zeta potential is reported per lot without a limit. 15,000 ppm is the nominal content, while the figure on the CoA is the measured result for that lot. For HiDots™ Carbon Quantum Dots, the UV-Vis absorption peak and zeta potential are also reported per lot. For Nano Berberine 10,000 ppm, content is nominal and expressed as berberine chloride by HPLC, while particle size, PDI, zeta potential, pH, density and dispersion stability are reported on the CoA per lot. A “reported” item tells you the actual value but is not a pass/fail criterion.",
+      "Units need their basis. Content given in ppm may mean mg/kg or something close to mg/L depending on how the manufacturer calculates it, and the analyte must be clear: total silver, CQDs by dry mass, or berberine expressed as a particular salt. “What is ppm? Converting ppm to mg/kg, mg/L and % for liquid raw materials” shows how to convert.",
+      "The method decides what a number means, especially for particle size. NIST's report for reference material RM 8017 (PVP-coated silver nanoparticles, nominal 75 nm) gives sizes for the same material of 70.1 ± 6.0 nm by AFM, 74.6 ± 3.8 nm by TEM, 67.9 ± 0.8 nm by USAXS and 105.6 ± 4.6 nm by DLS; the DLS value is larger because it measures hydrodynamic size, including the PVP coating. A DLS size on a CoA therefore cannot be compared directly with another laboratory's TEM images. The report also separates “reference values”, best estimates with stated uncertainty, from “information values”, which lack enough data to assess uncertainty and cannot establish metrological traceability. When reading a CoA, ask which tests use validated methods; ICH Q2(R2) describes the performance characteristics an analytical procedure should be validated for.",
+      "## Checking CoAs when goods arrive",
+      "ICH Q7 (sections 7.30–7.31) calls for at least one identity test on each incoming batch. A supplier's CoA can replace other tests if the company has a system to evaluate suppliers; before reducing in-house testing, a full analysis should be carried out on at least three batches, and full analyses should continue at appropriate intervals for comparison with the CoA, because the reliability of CoAs should be checked regularly. For nanomaterials, a simple identity test might be a UV-Vis spectrum for nano silver or a fluorescence spectrum for CQDs, compared with the range on the CoA.",
+      "CoA results describe the lot at the time and under the conditions of testing. The NIST RM 8017 report states that its reference values hold only when the material is stored as instructed, and that values for reconstituted material apply only to analysis within 24 hours. In the same way, your results after shipping, storage or dilution may differ from the CoA for reasons unrelated to lot quality. Record the receipt date, storage conditions, dilution and instrument when you test; “Linking an evaluation sample to later deliveries” explains how to compare an evaluation sample with later lots.",
+      "## When a CoA is missing information",
+      "List exactly what is missing: tests without numerical results, units without a basis, methods not stated, missing expiry or signature. Send that list with the lot number to the supplier rather than a general query. For HIGEN materials, lot CoAs and other technical documents are supplied directly to customers on request and are not published.",
+      "A CoA confirms that a raw material meets its stated specification; it does not demonstrate the performance of a finished product. When nanomaterials go into agricultural, aquaculture, veterinary or cosmetic products, the finished product must be registered or notified under the relevant sector rules before it is placed on the market."
     ],
     "sources": [
+      {
+        "title": "WHO TRS No. 1010 (2018), Annex 4 — Model certificate of analysis",
+        "url": "https://cdn.who.int/media/docs/default-source/medicines/norms-and-standards/guidelines/quality-control/who-model-certificate-of-analysis.pdf"
+      },
+      {
+        "title": "ICH Q7 — Good manufacturing practice guidance for active pharmaceutical ingredients (FDA guidance edition), sections 7.3 and 11.4",
+        "url": "https://www.hhs.gov/guidance/sites/default/files/hhs-guidance-documents/FDA/Q7-Good-Manufacturing-Practice-Guidance-for-Active-Pharmaceutical-Ingredients-Guidance-for-Industry.pdf"
+      },
       {
         "title": "ICH Q2(R2) — Validation of analytical procedures",
         "url": "https://ich.org/guidelines/q2/"
       },
       {
-        "title": "NIST RM 8017 — Reference material for silver nanoparticles",
+        "title": "NIST RM 8017 — Report of Investigation, polyvinylpyrrolidone coated silver nanoparticles (nominal 75 nm)",
         "url": "https://tsapps.nist.gov/srmext/certificates/8017.pdf"
       }
     ],
-    "status": "published"
+    "status": "published",
+    "relatedId": "tds-sds-and-coa-for-nanomaterials",
+    "updated": "2026-12-09"
   },
   {
     "id": "tds-sds-coa-khac-nhau-the-nao",
@@ -2804,19 +2854,40 @@
     "series": "buy",
     "category": "knowledge",
     "date": "2026-12-08",
-    "title": "Đổi ppm, mg/kg và mg/L cho nguyên liệu dạng lỏng",
-    "summary": "Cách kiểm tra cơ sở biểu thị và dùng khối lượng riêng trong phép quy đổi.",
+    "title": "ppm là gì? Đổi ppm sang mg/kg, mg/L và % cho nguyên liệu dạng lỏng",
+    "summary": "ppm là một phần triệu. Với nguyên liệu lỏng, 1 ppm theo khối lượng là 1 mg/kg, chỉ bằng 1 mg/L khi khối lượng riêng gần 1 kg/L, và 10.000 ppm là 1 %. Bài trình bày công thức quy đổi, ví dụ tính, cách pha loãng đúng cơ sở và cách ghi đơn vị trên báo giá, CoA.",
+    "description": "ppm là gì và cách đổi ppm sang mg/kg, mg/L, g/L và % cho nguyên liệu lỏng: công thức, khối lượng riêng, ví dụ và pha loãng đúng cơ sở.",
     "body": [
-      "Với phần khối lượng, 1 ppm tương ứng 1 mg/kg. Để chuyển mg/kg sang mg/L, nhân với khối lượng riêng biểu thị bằng kg/L. Ví dụ lý thuyết, 1.000 mg/kg ở khối lượng riêng 1,10 kg/L cho 1.100 mg/L.",
-      "Đây là phép đổi đơn vị, không phải kết quả đo của bất kỳ lô HIGEN nào. Kiểm tra trước xem ppm trên báo giá được dùng theo khối lượng, thể tích hay theo cách ghi khác."
+      "ppm (parts per million, phần triệu) là tỷ lệ 10⁻⁶. Với nguyên liệu dạng lỏng, 1 ppm theo khối lượng bằng 1 mg chất trong 1 kg dung dịch (1 mg/kg). Muốn đổi sang mg/L, nhân với khối lượng riêng tính bằng kg/L: mg/L = mg/kg × ρ. Muốn đổi sang phần trăm, chia cho 10.000: 10.000 ppm = 1 %, 15.000 ppm = 1,5 %. Hai con số mg/kg và mg/L chỉ gần bằng nhau khi khối lượng riêng gần 1 kg/L, nên trước khi tính phải biết ppm trên tài liệu được tính theo khối lượng hay theo thể tích, và đó là hàm lượng của chất nào.",
+      "## ppm là gì và vì sao dễ hiểu nhầm",
+      "Sách hướng dẫn hệ đơn vị SI của BIPM (ấn bản 9, 2019, mục 5.4.7) ghi nhận ppm được dùng với nghĩa giá trị tương đối 10⁻⁶. Nó không phải đơn vị SI, và bản thân nó không nói “phần” được tính bằng khối lượng, thể tích hay số mol. BIPM cũng khuyên tránh viết tắt ppb và ppt vì nghĩa của “billion” và “trillion” phụ thuộc ngôn ngữ. Hướng dẫn SP 811 của NIST (mục 7.10.3) đi xa hơn: không chấp nhận ppm, ppb, ppt để biểu thị giá trị đại lượng cùng hệ SI, và khuyên viết rõ dạng như 2 ng/kg.",
+      "Trong mua bán nguyên liệu, ppm vẫn rất phổ biến, nên người mua cần hỏi thêm hai điều: cơ sở tính (mg/kg hay mg/L) và chất được định lượng. Ví dụ, hàm lượng của Nano Silver 15.000 ppm là bạc tổng đo bằng ICP-OES hoặc AAS; hàm lượng HiDots™ Carbon Quantum Dots ≥ 1.000 ppm được xác định theo khối lượng khô và ghi kèm ≥ 1,0 mg/mL; hàm lượng Nano Berberin 10.000 ppm là danh định, tính theo berberin clorid bằng HPLC. Ba con số “ppm” này đo ba đại lượng khác nhau.",
+      "## Công thức đổi ppm sang mg/kg, mg/L, g/L và %",
+      "Theo khối lượng: 1 ppm = 1 mg/kg = 1 µg/g = 0,0001 %. Theo thể tích dung dịch: mg/L = mg/kg × ρ (kg/L), và ngược lại mg/kg = mg/L ÷ ρ. Ngoài ra 1 g/L = 1 mg/mL = 1.000 mg/L. Một vài mốc nhanh: 1.000 ppm = 0,1 %; 10.000 ppm = 1 %; 15.000 ppm = 1,5 %.",
+      "Ví dụ tính với khoảng khối lượng riêng đã công bố của Nano Silver 15.000 ppm là 1,05–1,15 g/mL ở 25 °C. Nếu 15.000 ppm hiểu là 15.000 mg/kg, mỗi lít chứa 15.000 × 1,05 = 15.750 mg đến 15.000 × 1,15 = 17.250 mg bạc, tức khoảng 15,8–17,3 g/L. Nếu 15.000 hiểu là mg/L, mỗi kilôgam chứa 15.000 ÷ 1,15 ≈ 13.040 mg đến 15.000 ÷ 1,05 ≈ 14.290 mg bạc. Chênh lệch giữa hai cách hiểu từ 5 % đến 15 %, đủ làm sai phép so sánh giá hay phép tính pha. Khi quy đổi cho một lô cụ thể, dùng khối lượng riêng ghi trên CoA của chính lô đó, không dùng giá trị giữa khoảng. Bài “Nano Silver 15.000 ppm nghĩa là gì? Cách đọc và quy đổi” phân tích riêng trường hợp nano bạc.",
+      "Với dung dịch loãng có khối lượng riêng gần 1,00 kg/L, mg/kg và mg/L gần như trùng nhau, nên sau khi pha loãng nhiều lần trong nước, sai khác thường nhỏ. Tuy vậy, nên ghi rõ đơn vị thay vì giả định.",
+      "## Phần trăm cũng cần ghi rõ cơ sở",
+      "BIPM chấp nhận ký hiệu % với nghĩa 0,01, nhưng nêu rằng các cụm như “phần trăm theo khối lượng” hay “phần trăm theo thể tích” không nên dùng; NIST khuyên viết “phân số khối lượng là 10 %” hoặc ghi trực tiếp w = 3 g/kg, φ = 6,7 mL/L thay vì gắn chú thích như % (m/m) vào ký hiệu. Trong thực tế thương mại, % w/w và % w/v vẫn xuất hiện trên báo giá và nhãn. Hai cách này khác nhau: 1 % tính theo khối lượng là 10 g/kg, còn 1 % tính theo khối lượng trên thể tích thường được hiểu là 10 g/L. Khi gặp %, hãy đổi về mg/kg hoặc mg/L có ghi rõ chất, rồi mới so.",
+      "## Pha loãng: giữ cùng một cơ sở khi tính",
+      "Phép pha loãng theo thể tích dùng C₁V₁ = C₂V₂, với C tính bằng mg/L. Phép pha loãng theo khối lượng dùng C₁m₁ = C₂m₂, với C tính bằng mg/kg và m là khối lượng cân. Lỗi thường gặp là lấy con số ppm theo mg/kg rồi đưa vào công thức thể tích, hoặc đong dung dịch đậm đặc bằng thể tích nhưng tính như thể khối lượng riêng bằng 1. Ví dụ số học thuần túy: lấy 1,00 mL dung dịch 1.000 mg/L pha thành 100 mL cho 10 mg/L. Đây chỉ là phép đổi đơn vị, không phải nồng độ khuyến nghị cho bất kỳ ứng dụng nào; nồng độ sử dụng phải được tối ưu bằng thử nghiệm và tuân thủ hồ sơ đăng ký của thành phẩm.",
+      "Với nguyên liệu đậm đặc hoặc nhớt, cân thường lặp lại tốt hơn đong, và cân cũng cho trực tiếp cơ sở mg/kg. Ghi lại khối lượng riêng, nhiệt độ và dụng cụ dùng để pha để người khác tính lại được.",
+      "## Ghi đơn vị trên báo giá, CoA và báo cáo thử nghiệm",
+      "Một dòng hàm lượng đủ thông tin nên có: chất được định lượng (bạc tổng, CQDs theo khối lượng khô, berberin tính theo dạng muối), con số, đơn vị có cơ sở (mg/kg hoặc mg/L), nhiệt độ nếu dùng khối lượng riêng, và phương pháp. Khi so báo giá giữa các nhà cung cấp, đổi tất cả về cùng một cơ sở, ví dụ gam chất trên kilôgam sản phẩm, rồi mới chia giá. Bài “Hàm lượng CQDs theo khối lượng khô: khác gì chất rắn tổng và cách quy đổi ppm, mg/mL” giải thích cơ sở khối lượng khô của CQDs, và bài “Berberin và berberin clorid khác nhau thế nào trên giấy tờ?” giải thích vì sao dạng muối làm thay đổi con số berberin.",
+      "Nếu báo giá hoặc CoA không ghi rõ cơ sở, hỏi nhà cung cấp trước khi tính. Bài “Cách đọc CoA nguyên liệu nano theo mã lô: chỉ tiêu, giới hạn, kết quả và phương pháp” liệt kê những thông tin khác nên kiểm tra trên phiếu kiểm nghiệm."
     ],
     "sources": [
       {
-        "title": "NIST SP 811 — SI units and dimensionless quantities",
+        "title": "BIPM — The International System of Units (SI Brochure), 9th edition 2019, section 5.4.7",
+        "url": "https://www.bipm.org/documents/d/guest/si-brochure-9-en-pdf"
+      },
+      {
+        "title": "NIST SP 811 — Guide for the use of the SI, chapter 7: rules and style conventions for expressing values of quantities (7.10.2–7.10.3)",
         "url": "https://www.nist.gov/pml/special-publication-811/nist-guide-si-chapter-7-rules-and-style-conventions-expressing-values"
       }
     ],
-    "status": "published"
+    "status": "published",
+    "relatedId": "nano-silver-15000-ppm-la-gi",
+    "updated": "2026-12-09"
   },
   {
     "id": "ppm-mg-kg-and-mg-l-conversion",
@@ -2825,19 +2896,40 @@
     "series": "buy",
     "category": "knowledge",
     "date": "2026-12-08",
-    "title": "Converting ppm, mg/kg and mg/L for liquid materials",
-    "summary": "Use density only after confirming the reported concentration basis.",
+    "title": "What is ppm? Converting ppm to mg/kg, mg/L and % for liquid raw materials",
+    "summary": "ppm means parts per million. For liquid raw materials, 1 ppm by mass is 1 mg/kg, equals 1 mg/L only when density is close to 1 kg/L, and 10,000 ppm is 1 %. This guide gives the conversion formulas, worked examples, how to dilute on a consistent basis and how to state units on quotes and CoAs.",
+    "description": "What ppm means and how to convert ppm to mg/kg, mg/L, g/L and % for liquid raw materials: formulas, density, worked examples and dilution.",
     "body": [
-      "For a mass fraction, 1 ppm corresponds to 1 mg/kg. Multiply mg/kg by density in kg/L to obtain mg/L. For example, 1,000 mg/kg at 1.10 kg/L yields 1,100 mg/L.",
-      "The values are illustrative only. Confirm the analyte and whether ppm was originally used as a mass fraction before applying this conversion to a supplier specification."
+      "ppm (parts per million) is the ratio 10⁻⁶. For a liquid raw material, 1 ppm by mass is 1 mg of substance per kg of solution (1 mg/kg). To convert to mg/L, multiply by the density in kg/L: mg/L = mg/kg × ρ. To convert to percent, divide by 10,000: 10,000 ppm = 1 % and 15,000 ppm = 1.5 %. The mg/kg and mg/L figures are only close when the density is near 1 kg/L, so before calculating you need to know whether the ppm on a document is by mass or by volume, and which substance it refers to.",
+      "## What ppm means and why it causes confusion",
+      "The BIPM SI Brochure (9th edition, 2019, section 5.4.7) notes that ppm is used to mean a relative value of 10⁻⁶. It is not an SI unit, and on its own it does not say whether the “parts” are counted by mass, volume or amount of substance. The BIPM also advises against the abbreviations ppb and ppt because the meanings of “billion” and “trillion” depend on language. NIST SP 811 (section 7.10.3) goes further: it does not accept ppm, ppb or ppt for expressing values of quantities with the SI and recommends explicit forms such as 2 ng/kg.",
+      "In raw material trade ppm remains common, so buyers should ask two more questions: the basis (mg/kg or mg/L) and the analyte. For example, the content of Nano Silver 15,000 ppm is total silver measured by ICP-OES or AAS; the content of HiDots™ Carbon Quantum Dots ≥ 1,000 ppm is determined gravimetrically and stated with ≥ 1.0 mg/mL; the content of Nano Berberine 10,000 ppm is nominal and expressed as berberine chloride by HPLC. These three “ppm” figures measure three different quantities.",
+      "## Formulas for converting ppm to mg/kg, mg/L, g/L and %",
+      "By mass: 1 ppm = 1 mg/kg = 1 µg/g = 0.0001 %. Per volume of solution: mg/L = mg/kg × ρ (kg/L), and conversely mg/kg = mg/L ÷ ρ. Also 1 g/L = 1 mg/mL = 1,000 mg/L. Quick reference points: 1,000 ppm = 0.1 %; 10,000 ppm = 1 %; 15,000 ppm = 1.5 %.",
+      "A worked example uses the published density range of Nano Silver 15,000 ppm, 1.05–1.15 g/mL at 25 °C. If 15,000 ppm means 15,000 mg/kg, each litre contains 15,000 × 1.05 = 15,750 mg to 15,000 × 1.15 = 17,250 mg of silver, or about 15.8–17.3 g/L. If 15,000 means mg/L, each kilogram contains 15,000 ÷ 1.15 ≈ 13,040 mg to 15,000 ÷ 1.05 ≈ 14,290 mg of silver. The two readings differ by 5 % to 15 %, enough to distort a price comparison or a dilution. For a specific lot, use the density on that lot's CoA, not the middle of the range. “What does 15,000 ppm nano silver mean? Reading and converting it” covers the nano silver case in detail.",
+      "For dilute solutions with a density close to 1.00 kg/L, mg/kg and mg/L are almost the same, so after several dilutions in water the difference is usually small. Even so, state the unit rather than assume it.",
+      "## Percent needs a stated basis too",
+      "The BIPM accepts the symbol % to mean 0.01 but says phrases such as “percentage by mass” or “percentage by volume” shall not be used; NIST recommends writing “the mass fraction is 10 %” or giving w = 3 g/kg or φ = 6.7 mL/L directly rather than attaching labels such as % (m/m) to the symbol. In commercial practice, % w/w and % w/v still appear on quotes and labels. They are different: 1 % by mass is 10 g/kg, while 1 % mass per volume is usually taken to mean 10 g/L. When you see %, convert it to mg/kg or mg/L with the analyte stated before comparing.",
+      "## Dilution: keep one basis throughout the calculation",
+      "Dilution by volume uses C₁V₁ = C₂V₂ with C in mg/L. Dilution by mass uses C₁m₁ = C₂m₂ with C in mg/kg and m as weighed mass. A common mistake is to put a mg/kg ppm figure into the volume formula, or to measure a concentrate by volume while calculating as though its density were 1. A purely arithmetic example: 1.00 mL of a 1,000 mg/L solution made up to 100 mL gives 10 mg/L. This is a unit conversion only, not a recommended concentration for any application; working concentrations must be optimised by testing and follow the registration dossier of the finished product.",
+      "For concentrated or viscous materials, weighing is usually more repeatable than measuring volume, and it gives the mg/kg basis directly. Record the density, temperature and equipment used so others can repeat the calculation.",
+      "## Stating units on quotes, CoAs and test reports",
+      "A complete content line states the analyte (total silver, CQDs by dry mass, berberine as a specified salt), the number, the unit with its basis (mg/kg or mg/L), the temperature if density was used, and the method. When comparing supplier quotes, convert everything to the same basis, for example grams of analyte per kilogram of product, before dividing the price. “Carbon dot content by dry mass: total solids versus CQD mass, and converting ppm to mg/mL” explains the dry-mass basis for CQDs, and “Berberine vs berberine chloride on a material specification” explains why the salt form changes the berberine figure.",
+      "If a quote or CoA does not state the basis, ask the supplier before calculating. “How to read a nanomaterial certificate of analysis (CoA): lot, limits, results and methods” lists the other details worth checking on a certificate."
     ],
     "sources": [
       {
-        "title": "NIST SP 811 — SI units and dimensionless quantities",
+        "title": "BIPM — The International System of Units (SI Brochure), 9th edition 2019, section 5.4.7",
+        "url": "https://www.bipm.org/documents/d/guest/si-brochure-9-en-pdf"
+      },
+      {
+        "title": "NIST SP 811 — Guide for the use of the SI, chapter 7: rules and style conventions for expressing values of quantities (7.10.2–7.10.3)",
         "url": "https://www.nist.gov/pml/special-publication-811/nist-guide-si-chapter-7-rules-and-style-conventions-expressing-values"
       }
     ],
-    "status": "published"
+    "status": "published",
+    "relatedId": "what-is-15000-ppm-nano-silver",
+    "updated": "2026-12-09"
   },
   {
     "id": "doc-phan-bo-kich-thuoc-d10-d50-d90",
@@ -7270,56 +7362,116 @@
   {
     "id": "cqds-thoi-gian-song-phat-quang",
     "lang": "vi",
-    "title": "Thời gian sống huỳnh quang giúp đọc gì về CQDs?",
-    "summary": "Thời gian sống mô tả cách tín hiệu giảm theo thời gian sau kích thích, khác với số đếm cường độ ở trạng thái ổn định.",
-    "description": "Thời gian sống mô tả cách tín hiệu giảm theo thời gian sau kích thích, khác với số đếm cường độ ở trạng thái ổn định.",
+    "title": "Thời gian sống huỳnh quang của CQDs là gì? Đo TCSPC, khớp đa hàm mũ và cách đọc kết quả",
+    "summary": "Thời gian sống huỳnh quang cho biết tín hiệu của chấm lượng tử carbon (CQDs) tắt nhanh đến đâu sau một xung kích thích. Bài giải thích khác biệt với cường độ, cách đo bằng TCSPC, cách đọc khớp nhiều thành phần và thời gian sống trung bình, và cách dùng nó để phân biệt kiểu dập tắt.",
+    "description": "Thời gian sống huỳnh quang CQDs: khác cường độ thế nào, đo TCSPC, khớp đa hàm mũ, thời gian sống trung bình và phân biệt dập tắt.",
     "body": [
-      "Khi gửi yêu cầu đo, ghi vùng bước sóng cần kích và vùng phát cần theo dõi. Yêu cầu mô tả hàm dùng để khớp và cung cấp đồ thị nếu kết luận phụ thuộc nhiều vào mô hình. Một mẫu có thể cho nhiều thành phần suy giảm trong mô tả thực nghiệm.",
-      "Cần đối chiếu dữ liệu khác nếu muốn gán phần suy giảm cho một loại cấu tử hay một cơ chế."
+      "Thời gian sống huỳnh quang (τ) của chấm lượng tử carbon (CQDs) là thời gian đặc trưng mà tín hiệu phát xạ giảm đi sau khi mẫu được kích thích bằng một xung sáng rất ngắn. Với carbon dots trong các nghiên cứu dẫn ở bài này, τ nằm cỡ vài nano giây. Khác với cường độ đo ở trạng thái ổn định, thời gian sống ít phụ thuộc nồng độ, hình học cuvet hay độ nhạy đầu dò, nên nó giúp tách những thay đổi thật của trạng thái kích thích khỏi các sai lệch do cách đo. Đổi lại, đường suy giảm của CQDs thường gồm nhiều thành phần, nên con số thời gian sống chỉ có nghĩa khi đi kèm mô hình khớp, cách lấy trung bình và điều kiện đo.",
+      "## Thời gian sống huỳnh quang khác cường độ thế nào",
+      "Cường độ huỳnh quang đổi theo nồng độ, độ hấp thụ của mẫu, độ rộng khe và tuổi đèn. Thời gian sống mô tả tốc độ trạng thái kích thích mất đi qua cả đường phát xạ và không phát xạ, nên hai mẫu khác cường độ vẫn có thể cùng τ.",
+      "Tổng quan của Xiong và cộng sự (Nanomaterials, 2026) nêu rằng hiệu ứng lọc trong là quá trình hấp thụ bức xạ, nên thời gian sống huỳnh quang của carbon dots gần như không bị ảnh hưởng; một ví dụ trong tổng quan ghi thời gian sống chỉ đổi từ 5,19 ns lên 5,41 ns. Kalytchuk và cộng sự (ACS Nano, 2017) cho thấy carbon dots pha tạp nitơ và lưu huỳnh có thời gian sống không đổi trong khoảng pH 5–12, nồng độ từ 1,5 × 10⁻⁵ đến 0,5 mg/mL và lực ion đến 0,7 mol/L NaCl. Đó là đặc tính của vật liệu trong nghiên cứu ấy, không phải của mọi CQDs; với một mẫu mới, độ ổn định của τ theo nồng độ và nền phải được kiểm tra lại.",
+      "## Đo thời gian sống: TCSPC và phương pháp miền tần số",
+      "Có hai cách đo phổ biến. Đếm đơn photon tương quan thời gian (TCSPC, còn gọi là single-photon timing) kích thích mẫu bằng xung laser hoặc LED ngắn và ghi biểu đồ thời gian đến của từng photon. Phương pháp miền tần số điều biến nguồn sáng và đo độ lệch pha cùng độ giảm biên độ của phát xạ. Boens và cộng sự (Analytical Chemistry, 2007) cho chín phòng thí nghiệm đo cùng một bộ chất màu bằng cả hai cách và thấy kết quả tương quan rất tốt, không có sai lệch hệ thống giữa các phòng.",
+      "Nghiên cứu đó cũng nêu những chi tiết mà một báo cáo đo thời gian sống nên có. Hàm đáp ứng thiết bị (IRF) thường được ghi bằng ánh sáng kích thích tán xạ và được tích chập với mô hình khi khớp. Phát xạ được thu qua kính phân cực đặt ở góc magic 54°44′ để loại ảnh hưởng của chuyển động quay; nếu không, đường suy giảm có thể trông như có ít nhất hai thành phần. Bộ chất chuẩn của nhóm có thời gian sống từ 89 ps đến 31,2 ns ở 20 °C, đo trong dung dịch đã khử oxy. Một số chất chuẩn tan trong nước là N-acetyl-L-tryptophanamide (NATA, 3,1 ± 0,1 ns), rhodamine B (1,74 ± 0,02 ns, cần giữ nồng độ thấp vì dễ kết tụ trong nước) và erythrosin B (0,089 ± 0,003 ns). Đo một chất chuẩn trong cùng phiên là cách đơn giản để biết thiết bị đang cho kết quả đúng.",
+      "## Khớp đa hàm mũ và thời gian sống trung bình",
+      "Đường suy giảm thường được khớp bằng tổng các hàm mũ, I(t) = Σ aᵢ·exp(−t/τᵢ), trong đó aᵢ là biên độ và τᵢ là thời gian sống của thành phần thứ i. Boens và cộng sự đánh giá chất lượng khớp bằng chi bình phương rút gọn (χ²ᵥ, gần 1 khi khớp tốt), phần dư có trọng số phân bố ngẫu nhiên quanh 0, hàm tự tương quan của phần dư, thống kê Durbin–Watson và kiểm định runs. Một báo cáo chỉ ghi “τ = x ns” mà không có các thông tin này thì khó đánh giá.",
+      "Xiong và cộng sự nêu rằng phép đo phân giải thời gian trên carbon dots thường cho thấy nhiều thành phần suy giảm, tương ứng với các tâm phát xạ khác nhau. Ví dụ, Santika và cộng sự (ACS Applied Bio Materials, 2025) báo cáo hai thành phần 1,8 ns và 6,1 ns cho carbon dots tổng hợp từ curcumin, và nhóm tác giả gán chúng cho các đường hồi phục khác nhau. Việc gán đó là diễn giải của nhóm tác giả; số thành phần trong một phép khớp là lựa chọn mô hình, không tự chứng minh rằng mẫu có đúng chừng ấy loại cấu tử. Bài “Huỳnh quang CQDs đến từ đâu? Lõi carbon, trạng thái bề mặt, phân tử phát quang và cách tách phân đoạn” trình bày cách đối chiếu bằng tách phân đoạn.",
+      "Khi có nhiều thành phần, người ta thường báo một thời gian sống trung bình, và có hai cách tính cho kết quả khác nhau. Trung bình theo biên độ là Σaᵢτᵢ / Σaᵢ; trung bình theo cường độ là Σaᵢτᵢ² / Σaᵢτᵢ, luôn nghiêng về thành phần dài hơn. Khi so hai mẫu, hai lô hay hai bài báo, cần biết họ dùng cách nào, cửa sổ thời gian bao nhiêu và có cố định số thành phần hay không.",
+      "## Dùng thời gian sống để phân biệt kiểu dập tắt và đọc nhiệt độ",
+      "Trong phân tích dập tắt, hằng số Stern–Volmer K_SV = k_q·τ₀, với τ₀ là thời gian sống khi chưa có chất dập tắt. Xiong và cộng sự nêu k_q của dập tắt động thường dưới 1,0 × 10¹⁰ M⁻¹ s⁻¹; ví dụ carbon dots pha tạp Mg có τ₀ = 5,17 ns cho k_q = 5,8 × 10¹² M⁻¹ s⁻¹, cao hơn nhiều giới hạn đó nên được xếp là dập tắt tĩnh. Theo tổng quan này, dập tắt động làm thời gian sống giảm, còn dập tắt tĩnh và hiệu ứng lọc trong hầu như không đổi thời gian sống. Đo τ song song với cường độ vì thế là một cách tách các cơ chế. Bài “Đồ thị Stern–Volmer khi nghiên cứu CQDs: đọc K_SV và phân biệt dập tắt động, tĩnh, FRET, lọc trong” trình bày chi tiết.",
+      "Thời gian sống cũng thay đổi theo nhiệt độ. Kalytchuk và cộng sự dùng thời gian sống của carbon dots làm nhiệt kế nano, với đường suy giảm đơn hàm mũ và đường suy giảm ở 15–45 °C không đổi qua bảy lần đo liên tiếp. Do đó cần ghi nhiệt độ mẫu cho mọi phép đo thời gian sống; bài “Nhiệt độ ảnh hưởng huỳnh quang CQDs thế nào? Dập tắt nhiệt, cách đo và đối chiếu” giải thích cách kiểm soát.",
+      "Cũng cần phân biệt huỳnh quang với lân quang. Koswatta và cộng sự (ACS Omega, 2026) gắn carbon dots trong nền SiO₂ cứng và đo được lân quang ở nhiệt độ phòng với thời gian sống 285 ms, phát sáng sau khi tắt đèn hơn 10 giây. Thang mili giây này khác hẳn thang nano giây của huỳnh quang, nên cửa sổ đo phải chọn theo hiện tượng cần đo.",
+      "## Yêu cầu và đọc báo cáo thời gian sống cho mẫu CQDs",
+      "Tiêu chuẩn cơ sở của HiDots™ Carbon Quantum Dots gồm hàm lượng ≥ 1.000 ppm, đỉnh phát xạ 430–470 nm, hiệu suất lượng tử ≥ 10 % (so sánh với quinine sulfate) và kích thước 1–20 nm theo DLS. Thời gian sống không phải chỉ tiêu nghiệm thu trong tiêu chuẩn này; đó là phép đo nghiên cứu, nên điều kiện phải được thống nhất trước khi so sánh.",
+      "Khi gửi yêu cầu đo, ghi bước sóng kích thích, bước sóng hoặc dải phát xạ thu, cửa sổ thời gian, độ hấp thụ của mẫu tại bước sóng kích thích, nhiệt độ, dung môi và mẫu có khử oxy hay không. Yêu cầu phòng thí nghiệm gửi kèm IRF, đường suy giảm thô, mô hình khớp, biên độ và thời gian sống của từng thành phần, χ²ᵥ, đồ thị phần dư, cách tính thời gian sống trung bình và kết quả đo chất chuẩn trong cùng phiên. Lưu cả dữ liệu thô để đối chiếu sau; bài “Lưu dữ liệu phổ CQDs: cần giữ gì để đối chiếu và chia sẻ được” liệt kê định dạng nên giữ.",
+      "Thời gian sống mô tả vật liệu trong điều kiện đo, không nói lên hiệu quả của một sản phẩm. Khi CQDs được thử trong cảm biến, vật liệu đánh dấu hay ứng dụng nông nghiệp, thành phẩm phải đăng ký hoặc công bố theo quy định chuyên ngành trước khi lưu hành."
     ],
-    "relatedId": "huynh-quang-cqds-va-phan-doan-phan-tu",
+    "relatedId": "cqds-duong-stern-volmer-quanh-nguyen-lieu",
     "translationKey": "cqd-library-cqds-thoi-gian-song-phat-quang",
     "series": "cqd",
     "category": "research",
     "date": "2026-12-08",
     "sources": [
       {
-        "title": "Nanomaterials — Photoluminescence and quenching of carbon dots",
-        "url": "https://pubmed.ncbi.nlm.nih.gov/42274692/"
+        "title": "Xiong Q et al. (2026) — Advances in photoluminescence and quenching mechanism of carbon dots. Nanomaterials 16(11):686",
+        "url": "https://doi.org/10.3390/nano16110686"
       },
       {
-        "title": "IUPAC Gold Book — Stern–Volmer kinetic relationships",
-        "url": "https://goldbook.iupac.org/terms/view/S06004"
+        "title": "Boens N et al. (2007) — Fluorescence lifetime standards for time and frequency domain fluorescence spectroscopy. Anal Chem 79(5):2137–2149",
+        "url": "https://doi.org/10.1021/ac062160k"
+      },
+      {
+        "title": "Kalytchuk S et al. (2017) — Carbon dot nanothermometry: intracellular photoluminescence lifetime thermal sensing. ACS Nano 11(2):1432–1442",
+        "url": "https://doi.org/10.1021/acsnano.6b06670"
+      },
+      {
+        "title": "Santika AS et al. (2025) — N, O-functionalized curcumin-derived carbon dots for reactive oxygen species regulation. ACS Appl Bio Mater 8(6):5194–5204",
+        "url": "https://doi.org/10.1021/acsabm.5c00524"
+      },
+      {
+        "title": "Koswatta ACWWMNP et al. (2026) — Enhanced room-temperature phosphorescence from carbon dots embedded in a robust SiO2 matrix. ACS Omega 11(33):49626–49636",
+        "url": "https://doi.org/10.1021/acsomega.6c03662"
       }
     ],
-    "status": "published"
+    "status": "published",
+    "updated": "2026-12-09"
   },
   {
     "id": "fluorescence-lifetime-in-carbon-dot-studies",
     "lang": "en",
-    "title": "What fluorescence lifetime adds to CQD characterization",
-    "summary": "Fluorescence lifetime measures decay after excitation rather than steady-state detector counts.",
-    "description": "Fluorescence lifetime measures decay after excitation rather than steady-state detector counts.",
+    "title": "Carbon dot fluorescence lifetime: what it is, how TCSPC measures it and how to read multi-exponential fits",
+    "summary": "Fluorescence lifetime tells you how fast carbon quantum dot (CQD) emission fades after a short excitation pulse. This guide explains how it differs from intensity, how TCSPC measures it, how to read multi-component fits and average lifetimes, and how lifetime helps separate quenching mechanisms.",
+    "description": "Carbon dot fluorescence lifetime: how it differs from intensity, TCSPC measurement, multi-exponential fits, average lifetimes and quenching.",
     "body": [
-      "Specify the excitation and detection windows and request the fitted model and decay trace when interpretation depends on them. Decays from heterogeneous samples may be described by more than one component.",
-      "Complement lifetime data with other evidence before assigning a fitted component to a particular species or mechanism."
+      "The fluorescence lifetime (τ) of carbon quantum dots (CQDs) is the characteristic time over which emission decays after the sample is excited by a very short light pulse. For the carbon dots in the studies cited here, τ is on the order of a few nanoseconds. Unlike steady-state intensity, lifetime depends little on concentration, cuvette geometry or detector sensitivity, so it helps separate real changes in the excited state from artefacts of the measurement. The catch is that CQD decays usually contain several components, so a lifetime value only means something together with the fitting model, the averaging method and the measurement conditions.",
+      "## How fluorescence lifetime differs from intensity",
+      "Fluorescence intensity from a spectrometer is the number of photons reaching the detector in a given time. It changes with concentration, sample absorbance, beam position, slit width and lamp age. Lifetime instead describes how fast the excited state is depopulated through both radiative and non-radiative pathways. Two samples with different intensities can therefore share the same τ, and the reverse is also possible.",
+      "The 2026 review by Xiong and co-workers in Nanomaterials notes that the inner filter effect is a radiative absorption process, so the fluorescence lifetime of carbon dots is largely unaffected by it; one example in the review shows the lifetime moving only from 5.19 ns to 5.41 ns. Kalytchuk and co-workers (ACS Nano, 2017) showed that nitrogen and sulfur co-doped carbon dots kept a constant lifetime across pH 5–12, concentrations from 1.5 × 10⁻⁵ to 0.5 mg/mL and ionic strength up to 0.7 mol/L NaCl. That is a property of the material in that study, not of all CQDs; for a new sample, the stability of τ against concentration and matrix has to be checked again.",
+      "## Measuring lifetime: TCSPC and frequency-domain methods",
+      "Two methods are common. Time-correlated single photon counting (TCSPC, also called single-photon timing) excites the sample with a short laser or LED pulse and builds a histogram of photon arrival times. Frequency-domain fluorometry modulates the light source and measures the phase shift and demodulation of the emission. Boens and co-workers (Analytical Chemistry, 2007) had nine laboratories measure the same set of dyes by both approaches and found excellent agreement between them, with no systematic laboratory bias.",
+      "The same study shows what a lifetime report should contain. The instrument response function (IRF) is usually recorded with scattered excitation light and convolved with the model during fitting. Emission is collected through a polariser at the magic angle of 54°44′ to remove rotational effects; without it, a decay can look at least biexponential. The group's lifetime standards range from 89 ps to 31.2 ns at 20 °C, measured in deoxygenated solution. Water-soluble examples include N-acetyl-L-tryptophanamide (NATA, 3.1 ± 0.1 ns), rhodamine B (1.74 ± 0.02 ns, kept at low concentration because it aggregates in water) and erythrosin B (0.089 ± 0.003 ns). Measuring a standard in the same session is a simple way to confirm the instrument is reading correctly.",
+      "## Multi-exponential fits and average lifetime",
+      "Decays are usually fitted with a sum of exponentials, I(t) = Σ aᵢ·exp(−t/τᵢ), where aᵢ is the amplitude and τᵢ the lifetime of component i. Boens and co-workers judged fit quality with the reduced chi-square (χ²ᵥ, close to 1 for a good fit), weighted residuals scattered randomly around zero, the autocorrelation of the residuals, the Durbin–Watson statistic and the runs test. A report that only says “τ = x ns” without this information is hard to assess.",
+      "Xiong and co-workers note that time-resolved measurements on carbon dots often reveal several decay components corresponding to different emissive centres. For example, Santika and co-workers (ACS Applied Bio Materials, 2025) reported two components of 1.8 ns and 6.1 ns for curcumin-derived carbon dots and assigned them to different relaxation pathways. That assignment is the authors' interpretation; the number of components in a fit is a modelling choice and does not by itself prove the sample contains that many species. “Where does carbon dot fluorescence come from? Core, surface states, molecular fluorophores and fractionation” explains how fractionation can test such assignments.",
+      "When there are several components, an average lifetime is usually reported, and the two common definitions give different numbers. The amplitude-weighted average is Σaᵢτᵢ / Σaᵢ; the intensity-weighted average is Σaᵢτᵢ² / Σaᵢτᵢ, which always leans towards the longer components. When comparing two samples, two lots or two papers, check which definition was used, the time window, and whether the number of components was fixed.",
+      "## Using lifetime to separate quenching mechanisms and read temperature",
+      "In quenching analysis the Stern–Volmer constant is K_SV = k_q·τ₀, where τ₀ is the lifetime without quencher. Xiong and co-workers state that k_q for dynamic quenching is typically below 1.0 × 10¹⁰ M⁻¹ s⁻¹; in one example, Mg-doped carbon dots with τ₀ = 5.17 ns gave k_q = 5.8 × 10¹² M⁻¹ s⁻¹, far above that limit, so the quenching was classed as static. According to the review, dynamic quenching shortens the lifetime while static quenching and the inner filter effect leave it nearly unchanged. Measuring τ alongside intensity is therefore one way to separate mechanisms. “Stern–Volmer plots for carbon dots: reading K_SV and telling dynamic, static, FRET and inner filter quenching apart” covers this in detail.",
+      "Lifetime also changes with temperature. Kalytchuk and co-workers used carbon dot lifetimes as a nanothermometer, with monoexponential decays whose curves between 15 and 45 °C stayed unchanged over seven sequential runs. Record the sample temperature for every lifetime measurement; “How temperature affects carbon dot fluorescence: thermal quenching, measurement and comparison” explains how to control it.",
+      "Fluorescence should also be kept apart from phosphorescence. Koswatta and co-workers (ACS Omega, 2026) embedded carbon dots in a rigid SiO₂ matrix and measured room-temperature phosphorescence with a lifetime of 285 ms and a visible afterglow of more than 10 seconds. That millisecond scale is far from the nanosecond scale of fluorescence, so the time window and pulse repetition rate must match the process being measured.",
+      "## Requesting and reading a lifetime report for CQD samples",
+      "The HiDots™ Carbon Quantum Dots specification covers content ≥ 1,000 ppm, an emission peak of 430–470 nm, quantum yield ≥ 10 % (relative to quinine sulfate) and DLS size of 1–20 nm. Lifetime is not an acceptance criterion in that specification; it is a research measurement, so conditions need to be agreed before results are compared.",
+      "When you request a measurement, state the excitation wavelength, the emission wavelength or band, the time window, the sample absorbance at the excitation wavelength, temperature, solvent and whether the sample was deoxygenated. Ask the laboratory for the IRF, the raw decay, the fitting model, the amplitude and lifetime of each component, χ²ᵥ, the residual plot, how the average lifetime was calculated and the result for a standard measured in the same session. Keep the raw data for later comparison; “Saving carbon dot spectral data: what to keep so results can be compared and shared” lists the formats worth keeping.",
+      "Lifetime describes the material under the measurement conditions, not the performance of any product. When CQDs are tested in sensors, marking materials or agricultural applications, the finished product must be registered or notified under the relevant sector rules before it is placed on the market."
     ],
-    "relatedId": "carbon-dot-emission-and-molecular-fractions",
+    "relatedId": "reading-stern-volmer-plots-for-carbon-dots",
     "translationKey": "cqd-library-cqds-thoi-gian-song-phat-quang",
     "series": "cqd",
     "category": "research",
     "date": "2026-12-08",
     "sources": [
       {
-        "title": "Nanomaterials — Photoluminescence and quenching of carbon dots",
-        "url": "https://pubmed.ncbi.nlm.nih.gov/42274692/"
+        "title": "Xiong Q et al. (2026) — Advances in photoluminescence and quenching mechanism of carbon dots. Nanomaterials 16(11):686",
+        "url": "https://doi.org/10.3390/nano16110686"
       },
       {
-        "title": "IUPAC Gold Book — Stern–Volmer kinetic relationships",
-        "url": "https://goldbook.iupac.org/terms/view/S06004"
+        "title": "Boens N et al. (2007) — Fluorescence lifetime standards for time and frequency domain fluorescence spectroscopy. Anal Chem 79(5):2137–2149",
+        "url": "https://doi.org/10.1021/ac062160k"
+      },
+      {
+        "title": "Kalytchuk S et al. (2017) — Carbon dot nanothermometry: intracellular photoluminescence lifetime thermal sensing. ACS Nano 11(2):1432–1442",
+        "url": "https://doi.org/10.1021/acsnano.6b06670"
+      },
+      {
+        "title": "Santika AS et al. (2025) — N, O-functionalized curcumin-derived carbon dots for reactive oxygen species regulation. ACS Appl Bio Mater 8(6):5194–5204",
+        "url": "https://doi.org/10.1021/acsabm.5c00524"
+      },
+      {
+        "title": "Koswatta ACWWMNP et al. (2026) — Enhanced room-temperature phosphorescence from carbon dots embedded in a robust SiO2 matrix. ACS Omega 11(33):49626–49636",
+        "url": "https://doi.org/10.1021/acsomega.6c03662"
       }
     ],
-    "status": "published"
+    "status": "published",
+    "updated": "2026-12-09"
   },
   {
     "id": "cqds-duong-stern-volmer-quanh-nguyen-lieu",
@@ -7331,7 +7483,7 @@
       "Đồ thị Stern–Volmer của chấm lượng tử carbon (CQDs) vẽ tỷ số cường độ huỳnh quang khi chưa có và khi có chất dập tắt (F₀/F) theo nồng độ chất dập tắt [Q]. Hệ số góc là hằng số Stern–Volmer K_SV, cho biết tín hiệu giảm nhanh đến đâu khi thêm chất đó. Đồ thị này mô tả mức giảm tín hiệu, nhưng một đường thẳng đẹp chưa đủ để kết luận cơ chế. Muốn nói tín hiệu giảm do va chạm, do tạo phức, do truyền năng lượng hay chỉ do chất thêm vào hấp thụ ánh sáng, cần đo thêm thời gian sống, phổ hấp thụ và thử ở nhiều nhiệt độ. Bài này gộp cả nội dung trước đây của bài kiểm tra giả thuyết truyền năng lượng trong nghiên cứu CQDs.",
       "## Phương trình Stern–Volmer và ý nghĩa của K_SV",
       "Sách thuật ngữ IUPAC (Gold Book) mô tả quan hệ Stern–Volmer trong trường hợp đơn giản nhất: đồ thị Φ⁰/Φ hoặc M⁰/M theo [Q] là đường thẳng, Φ⁰/Φ = M⁰/M = 1 + K_SV[Q], trong đó Φ là hiệu suất lượng tử và M là cường độ phát xạ, chỉ số ⁰ là khi không có chất dập tắt. Với dập tắt động (do va chạm), K_SV = k_q·τ⁰, với k_q là hằng số tốc độ dập tắt và τ⁰ là thời gian sống trạng thái kích thích khi chưa dập tắt. Cũng theo IUPAC, trong dập tắt động tỷ số thời gian sống tuân theo τ⁰/τ = 1 + k_q·τ⁰[Q].",
-      "Từ đó có một phép thử đơn giản. Nếu đo được τ⁰ của CQDs, có thể tính k_q = K_SV/τ⁰. Tổng quan của Xiong và cộng sự (Nanomaterials, 2026) về cơ chế phát quang và dập tắt của carbon dots nêu rằng k_q của dập tắt động thường dưới 1,0 × 10¹⁰ M⁻¹ s⁻¹, giới hạn do tốc độ khuếch tán. Một ví dụ trong tổng quan này là carbon dots pha tạp Mg với hematin cho k_q = 5,8 × 10¹² M⁻¹ s⁻¹, cao hơn nhiều so với giới hạn đó, nên tác giả gán cho dập tắt tĩnh. Khi tính k_q, ghi rõ τ⁰ lấy từ phép đo nào, vì CQDs thường có suy giảm nhiều thành phần và cách lấy thời gian sống trung bình ảnh hưởng trực tiếp đến kết quả; bài “Thời gian sống huỳnh quang giúp đọc gì về CQDs?” bàn về điểm này.",
+      "Từ đó có một phép thử đơn giản. Nếu đo được τ⁰ của CQDs, có thể tính k_q = K_SV/τ⁰. Tổng quan của Xiong và cộng sự (Nanomaterials, 2026) về cơ chế phát quang và dập tắt của carbon dots nêu rằng k_q của dập tắt động thường dưới 1,0 × 10¹⁰ M⁻¹ s⁻¹, giới hạn do tốc độ khuếch tán. Một ví dụ trong tổng quan này là carbon dots pha tạp Mg với hematin cho k_q = 5,8 × 10¹² M⁻¹ s⁻¹, cao hơn nhiều so với giới hạn đó, nên tác giả gán cho dập tắt tĩnh. Khi tính k_q, ghi rõ τ⁰ lấy từ phép đo nào, vì CQDs thường có suy giảm nhiều thành phần và cách lấy thời gian sống trung bình ảnh hưởng trực tiếp đến kết quả; bài “Thời gian sống huỳnh quang của CQDs là gì? Đo TCSPC, khớp đa hàm mũ và cách đọc kết quả” bàn về điểm này.",
       "## Năm cơ chế thường được nêu và dấu hiệu phân biệt",
       "Tổng quan của Xiong và cộng sự tóm tắt năm quá trình làm giảm huỳnh quang carbon dots trong các cảm biến: dập tắt động, dập tắt tĩnh, truyền năng lượng cộng hưởng Förster (FRET), truyền điện tử cảm ứng quang (PET) và hiệu ứng lọc trong (IFE). Các dấu hiệu thực nghiệm chính theo tổng quan này như sau.",
       "Dập tắt động làm thời gian sống giảm, phổ hấp thụ hầu như không đổi, đồ thị Stern–Volmer tuyến tính, và mức dập tắt tăng khi nhiệt độ tăng vì khuếch tán nhanh hơn. Dập tắt tĩnh do tạo phức ở trạng thái cơ bản nên thời gian sống ít thay đổi, phổ hấp thụ có thể xuất hiện thay đổi do phức, và mức dập tắt giảm khi nhiệt độ tăng vì phức kém bền hơn. FRET đòi hỏi phổ phát xạ của CQDs (chất cho) chồng lên phổ hấp thụ của chất nhận và khoảng cách cho – nhận thường trong 10–100 Å; thời gian sống của chất cho giảm. PET làm thời gian sống giảm, đồ thị Stern–Volmer thường không tuyến tính, và thường cần thế oxy hóa – khử hoặc đo điện hóa như quét thế vòng (CV) để củng cố. Hiệu ứng lọc trong là quá trình bức xạ: chất thêm vào hấp thụ ánh sáng kích thích hoặc ánh sáng phát xạ, nên thời gian sống không đổi, nhiệt độ không ảnh hưởng, nhưng đồ thị Stern–Volmer vẫn có thể trông tuyến tính.",
@@ -7376,7 +7528,7 @@
       "A Stern–Volmer plot for carbon quantum dots (CQDs) shows the ratio of fluorescence intensity without and with a quencher (F₀/F) against quencher concentration [Q]. The slope is the Stern–Volmer constant K_SV, which tells you how quickly the signal falls as the substance is added. The plot describes the size of the signal loss; a clean straight line does not by itself establish a mechanism. To say whether the loss comes from collisions, complex formation, energy transfer or simply light absorption by the added substance, you also need lifetime data, absorption spectra and measurements at more than one temperature. This article also absorbs the content of the former piece on reviewing energy-transfer claims in CQD studies.",
       "## The Stern–Volmer equation and what K_SV means",
       "The IUPAC Gold Book gives the simplest form of the Stern–Volmer relationship: a plot of Φ⁰/Φ or M⁰/M against [Q] is linear, Φ⁰/Φ = M⁰/M = 1 + K_SV[Q], where Φ is quantum yield, M is emission intensity and the superscript ⁰ denotes no quencher. For dynamic (collisional) quenching, K_SV = k_q·τ⁰, where k_q is the quenching rate constant and τ⁰ is the unquenched excited-state lifetime. IUPAC also gives the lifetime form for dynamic quenching, τ⁰/τ = 1 + k_q·τ⁰[Q].",
-      "This gives a simple test. If τ⁰ of the CQDs is known, k_q = K_SV/τ⁰. The 2026 review by Xiong and co-workers in Nanomaterials on photoluminescence and quenching of carbon dots states that k_q for dynamic quenching is typically below 1.0 × 10¹⁰ M⁻¹ s⁻¹, a limit set by diffusion. One example in that review is Mg-doped carbon dots with hematin, which gave k_q = 5.8 × 10¹² M⁻¹ s⁻¹, far above that limit, so the authors assign static quenching. When you calculate k_q, state where τ⁰ came from: CQDs often show multi-component decays, and the way an average lifetime is taken directly affects the result. “What fluorescence lifetime adds to CQD characterization” discusses this point.",
+      "This gives a simple test. If τ⁰ of the CQDs is known, k_q = K_SV/τ⁰. The 2026 review by Xiong and co-workers in Nanomaterials on photoluminescence and quenching of carbon dots states that k_q for dynamic quenching is typically below 1.0 × 10¹⁰ M⁻¹ s⁻¹, a limit set by diffusion. One example in that review is Mg-doped carbon dots with hematin, which gave k_q = 5.8 × 10¹² M⁻¹ s⁻¹, far above that limit, so the authors assign static quenching. When you calculate k_q, state where τ⁰ came from: CQDs often show multi-component decays, and the way an average lifetime is taken directly affects the result. “Carbon dot fluorescence lifetime: what it is, how TCSPC measures it and how to read multi-exponential fits” discusses this point.",
       "## Five commonly cited mechanisms and how to tell them apart",
       "The review by Xiong and co-workers summarises five processes that lower carbon dot fluorescence in sensing work: dynamic quenching, static quenching, Förster resonance energy transfer (FRET), photoinduced electron transfer (PET) and the inner filter effect (IFE). The main experimental signatures given in the review are as follows.",
       "Dynamic quenching shortens the lifetime, leaves the absorption spectrum essentially unchanged, gives a linear Stern–Volmer plot, and increases with temperature because diffusion speeds up. Static quenching comes from a ground-state complex, so the lifetime changes little, the absorption spectrum may show changes from the complex, and quenching decreases at higher temperature because the complex is less stable. FRET requires the emission spectrum of the CQDs (donor) to overlap the absorption spectrum of the acceptor, with donor–acceptor separation typically within 10–100 Å; the donor lifetime decreases. PET shortens the lifetime, often gives a non-linear Stern–Volmer plot, and usually needs redox potentials or electrochemistry such as cyclic voltammetry to support it. The inner filter effect is a radiative process: the added substance absorbs excitation or emitted light, so the lifetime is unchanged and temperature has no effect, yet the Stern–Volmer plot can still look linear.",
@@ -7686,7 +7838,7 @@
       "Tổng quan của Liu và Zhou (ACS Omega, 2026) cũng nêu cường độ huỳnh quang của CQDs có xu hướng giảm rõ ở nhiệt độ và độ ẩm cao, và lớp bọc hoặc nền bảo vệ cải thiện khả năng chịu nhiệt. Ngoài vật liệu, nhiệt độ còn tác động gián tiếp: nước bay hơi khỏi cuvet khi nóng, bọt khí hình thành trên thành cuvet, hơi nước ngưng tụ bên ngoài cuvet khi đo lạnh, pH của một số dung dịch đệm thay đổi theo nhiệt độ, và hệ keo có thể kết tụ nhanh hơn. Mỗi yếu tố này đều có thể làm tín hiệu đổi mà không phải do quang học của CQDs.",
       "## Nhiệt độ và thời gian sống huỳnh quang",
       "Kalytchuk và cộng sự (ACS Nano, 2017) cho thấy carbon dots pha tạp đồng thời nitơ và lưu huỳnh có thời gian sống huỳnh quang phụ thuộc rõ vào nhiệt độ, với đường suy giảm đơn hàm mũ, và dùng chúng làm nhiệt kế nano. Thời gian sống của vật liệu này giữ không đổi trong khoảng pH 5–12, nồng độ từ 1,5 × 10⁻⁵ đến 0,5 mg/mL và lực ion đến 0,7 mol/L NaCl; đường suy giảm ở 15–45 °C không đổi qua bảy lần đo liên tiếp. Đây là đặc tính của vật liệu trong nghiên cứu đó, không phải của mọi CQDs, nhưng minh họa hai điểm: thời gian sống có thể là chỉ số nhiệt độ ổn định hơn cường độ, và tính thuận nghịch cần được chứng minh bằng chu kỳ đo lặp lại.",
-      "Liu, Liang và Vetrone (Accounts of Chemical Research, 2024), khi tổng quan phép đo nhiệt độ bằng phát quang, nhận xét rằng cách dùng tỷ lệ cường độ cần hiệu chuẩn công phu và cường độ dao động theo nồng độ đầu dò, mật độ công suất kích thích và môi trường, còn cách dùng thời gian sống ít chịu các yếu tố thực nghiệm này hơn nhưng cần thiết bị phức tạp hơn. Bài “Thời gian sống huỳnh quang giúp đọc gì về CQDs?” trình bày cách yêu cầu và đọc phép đo thời gian sống.",
+      "Liu, Liang và Vetrone (Accounts of Chemical Research, 2024), khi tổng quan phép đo nhiệt độ bằng phát quang, nhận xét rằng cách dùng tỷ lệ cường độ cần hiệu chuẩn công phu và cường độ dao động theo nồng độ đầu dò, mật độ công suất kích thích và môi trường, còn cách dùng thời gian sống ít chịu các yếu tố thực nghiệm này hơn nhưng cần thiết bị phức tạp hơn. Bài “Thời gian sống huỳnh quang của CQDs là gì? Đo TCSPC, khớp đa hàm mũ và cách đọc kết quả” trình bày cách yêu cầu và đọc phép đo thời gian sống.",
       "## Kiểm soát nhiệt độ khi đo huỳnh quang CQDs",
       "Dùng giá giữ cuvet có điều nhiệt nếu thiết bị có, và đo nhiệt độ thực trong cuvet hoặc trong một cuvet đối chứng chứa nước, vì nhiệt độ cài đặt của bộ điều nhiệt không chắc là nhiệt độ của mẫu. Cho mẫu cân bằng nhiệt trước khi đọc và ghi thời gian cân bằng. Đậy nắp cuvet khi đo nóng để hạn chế bay hơi; khi đo lạnh, kiểm tra hơi nước đọng trên mặt ngoài. Đo mẫu trắng và mẫu tham chiếu ở cùng nhiệt độ, vì nền và tán xạ cũng có thể đổi. Giữ nồng độ trong vùng tuyến tính; bài “Hiệu ứng lọc trong (inner filter) khi đo huỳnh quang CQDs: nhận biết, pha loãng và hiệu chỉnh” giải thích vì sao.",
       "Với kiểm tra thường quy giữa hai phòng thí nghiệm, cách đơn giản nhất là thống nhất một nhiệt độ đo, ví dụ 25 °C, và ghi kèm mọi kết quả. Tiêu chuẩn cơ sở của HiDots™ ghi pH ở 25 °C; đỉnh phát xạ theo tiêu chuẩn cơ sở là 430–470 nm. Khi so với CoA, đo ở điều kiện gần nhất có thể với điều kiện ghi trên CoA.",
@@ -7733,7 +7885,7 @@
       "The review by Liu and Zhou (ACS Omega, 2026) also notes that CQD fluorescence intensity tends to fall markedly at high temperature and humidity, and that coatings or protective matrices improve thermal resistance. Beyond the material, temperature acts indirectly: water evaporates from a warm cuvette, bubbles form on the cuvette walls, condensation forms on the outside during cold measurements, the pH of some buffers shifts with temperature, and colloids may aggregate faster. Each of these can change the signal without any change in the optics of the CQDs.",
       "## Temperature and fluorescence lifetime",
       "Kalytchuk and colleagues (ACS Nano, 2017) showed that nitrogen and sulfur co-doped carbon dots have a strongly temperature-dependent fluorescence lifetime with monoexponential decay, and used them as nanothermometers. The lifetime of that material stayed constant across pH 5–12, concentrations from 1.5 × 10⁻⁵ to 0.5 mg/mL and ionic strength up to 0.7 mol/L NaCl; decay curves at 15–45 °C were unchanged over seven sequential experiments. This is a property of the material in that study, not of all CQDs, but it illustrates two points: lifetime can be a more robust temperature readout than intensity, and reversibility has to be shown with repeated cycles.",
-      "Liu, Liang and Vetrone (Accounts of Chemical Research, 2024), reviewing luminescence thermometry, note that intensity-ratio methods need careful calibration and that intensity fluctuates with probe concentration, excitation power density and surroundings, while lifetime-based methods are less affected by these factors but need more complex instrumentation. “What fluorescence lifetime adds to CQD characterization” explains how to request and read lifetime measurements.",
+      "Liu, Liang and Vetrone (Accounts of Chemical Research, 2024), reviewing luminescence thermometry, note that intensity-ratio methods need careful calibration and that intensity fluctuates with probe concentration, excitation power density and surroundings, while lifetime-based methods are less affected by these factors but need more complex instrumentation. “Carbon dot fluorescence lifetime: what it is, how TCSPC measures it and how to read multi-exponential fits” explains how to request and read lifetime measurements.",
       "## Controlling temperature when measuring CQD fluorescence",
       "Use a temperature-controlled cuvette holder if the instrument has one, and measure the actual temperature in the cuvette or in a companion cuvette filled with water, because the controller set point is not necessarily the sample temperature. Let the sample equilibrate before reading and record the equilibration time. Cap the cuvette for warm measurements to limit evaporation; for cold measurements, check for condensation on the outer windows. Measure blanks and reference samples at the same temperature, because background and scatter can change too. Keep the concentration in the linear range; “Inner filter effect in carbon dot fluorescence: how to spot it, dilute and correct” explains why.",
       "For routine comparisons between two laboratories, the simplest approach is to agree on one measurement temperature, for example 25 °C, and report it with every result. The HiDots™ manufacturer standard gives pH at 25 °C, and its emission peak specification is 430–470 nm. When comparing with a certificate of analysis, measure as close as possible to the conditions stated on it.",

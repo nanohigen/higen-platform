@@ -1,5 +1,10 @@
 # Changelog
 
+## 2026-12-09 — tối ưu bài thời gian sống huỳnh quang CQDs, đọc CoA và quy đổi ppm, gộp hai chủ đề
+
+- Viết lại song ngữ "Thời gian sống huỳnh quang của CQDs là gì? Đo TCSPC, khớp đa hàm mũ và cách đọc kết quả" (trước là "Thời gian sống huỳnh quang giúp đọc gì về CQDs?"), "Cách đọc CoA nguyên liệu nano theo mã lô: chỉ tiêu, giới hạn, kết quả và phương pháp" (trước là "Đọc CoA nguyên liệu nano theo mã lô") và "ppm là gì? Đổi ppm sang mg/kg, mg/L và % cho nguyên liệu dạng lỏng" (trước là "Đổi ppm, mg/kg và mg/L cho nguyên liệu dạng lỏng"). Mỗi bản 920–1.500 chữ, 5 mục, nguồn gồm WHO TRS 1010 phụ lục 4, ICH Q7, ICH Q2(R2), NIST RM 8017, BIPM SI Brochure, NIST SP 811 và bài báo có DOI (Xiong 2026, Boens 2007, Kalytchuk 2017, Santika 2025, Koswatta 2026); thông số sản phẩm lấy từ `content/products.json`. Nguồn IUPAC Stern–Volmer chung của bài thời gian sống được thay bằng tài liệu sát nội dung.
+- Gộp hai chủ đề trùng ý định trong hàng đợi chủ đề ("đọc CoA nguyên liệu nano", "ppm là gì, đổi ppm sang mg/L và %") vào hai bài tương ứng. Các bài Stern–Volmer và ảnh hưởng nhiệt độ của CQDs cập nhật tên bài thời gian sống mà chúng nhắc tới.
+
 ## 2026-12-09 — tối ưu ba bài CQDs về mực chống hàng giả, bảo quản sau khi mở chai và ảnh hưởng nhiệt độ, gộp hai chủ đề
 
 - Viết lại song ngữ "Mực huỳnh quang chống hàng giả từ carbon dots: thử CQDs trên giấy, nhựa và bề mặt in" (trước là "Thử CQDs trên nền in và bề mặt vật liệu"), "Bảo quản CQDs sau khi mở chai: so mẫu lưu kín và mẫu đã mở nhiều lần" (trước là "Mẫu lưu kín và mẫu CQDs đã mở nhiều lần") và "Nhiệt độ ảnh hưởng huỳnh quang CQDs thế nào? Dập tắt nhiệt, cách đo và đối chiếu" (trước là "Đối chiếu tín hiệu quang CQDs ở các nhiệt độ khác nhau"). Mỗi bản 810–1.310 chữ, 4–5 mục, nguồn gồm hướng dẫn thử độ ổn định khi sử dụng của EMA (CPMP/QWP/2934/99), ICH Q1A(R2) và bài báo có DOI (Liu & Zhou 2026, Coppel 2011, Shen 2024, Kalytchuk 2017, Liu, Liang & Vetrone 2024); thông số HiDots™ lấy từ `content/products.json`. Nguồn chung cũ (PubMed 42274692, IUPAC QY) được thay bằng tài liệu sát nội dung.

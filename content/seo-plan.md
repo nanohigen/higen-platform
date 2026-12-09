@@ -53,8 +53,8 @@
 | [ ] | berberin trong chăn nuôi | bbr | Ứng dụng, nghiên cứu |
 | [ ] | hoạt tính kháng khuẩn của berberin | bbr | Kiến thức khoa học |
 | [ ] | độ tan và sinh khả dụng berberin | bbr | Kiến thức khoa học |
-| [ ] | đọc CoA nguyên liệu nano | buy | Kỹ thuật thu mua |
-| [ ] | ppm là gì, đổi ppm sang mg/L và % | buy | Kiến thức cơ bản |
+| [x] gộp vào buy-coa | đọc CoA nguyên liệu nano | buy | Kỹ thuật thu mua |
+| [x] gộp vào buy-ppm | ppm là gì, đổi ppm sang mg/L và % | buy | Kiến thức cơ bản |
 | [ ] | DLS và TEM khác nhau thế nào | buy | Kỹ thuật phân tích |
 | [ ] | thế zeta và độ bền hệ keo | buy | Kỹ thuật phân tích |
 | [ ] | bảo quản nguyên liệu nano dạng lỏng | buy | Hướng dẫn kỹ thuật |
@@ -117,10 +117,10 @@ Gộp: trước khi viết, xem cả bảng để tìm chủ đề cùng ý đ�
 | [x] | cqd-library-cqds-pho-o-nhiet-do-khac-nhau | Đối chiếu tín hiệu quang CQDs ở các nhiệt độ khác nhau |
 | [x] gộp vào cqd-blank | cqd-library-cqds-phon-tan-xa-quang-pho | Nhận ra vệt tán xạ trong phổ CQDs |
 | [x] gộp vào cqd-fractions | cqd-library-cqds-sac-ky-phan-doan-va-pho | Đối chiếu phổ của các phân đoạn CQDs sau sắc ký |
-| [~] | cqd-library-cqds-thoi-gian-song-phat-quang | Thời gian sống huỳnh quang giúp đọc gì về CQDs? |
+| [x] | cqd-library-cqds-thoi-gian-song-phat-quang | Thời gian sống huỳnh quang giúp đọc gì về CQDs? |
 | [x] gộp vào cqd-library-cqds-ftir-va-xps-doc-tin-hieu-be-mat | cqd-library-cqds-thong-tin-pho-raman-va-cau-truc | Raman bổ sung gì cho hồ sơ đặc trưng chấm carbon? |
-| [~] | buy-coa | Đọc CoA nguyên liệu nano theo mã lô |
-| [~] | buy-ppm | Đổi ppm, mg/kg và mg/L cho nguyên liệu dạng lỏng |
+| [x] | buy-coa | Đọc CoA nguyên liệu nano theo mã lô |
+| [x] | buy-ppm | Đổi ppm, mg/kg và mg/L cho nguyên liệu dạng lỏng |
 | [ ] | buy-tds | TDS, SDS và CoA khác nhau thế nào khi mua nguyên liệu? |
 | [ ] | buy-pdi | Chỉ số PDI trong báo cáo DLS là gì? |
 | [ ] | buy-zeta | Đọc điện thế zeta trong báo cáo nguyên liệu phân tán |
