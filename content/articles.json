@@ -3928,12 +3928,25 @@
   {
     "id": "nano-bac-nen-chua-luu-huynh",
     "lang": "vi",
-    "title": "Nano bạc trong nền có hợp chất chứa lưu huỳnh",
-    "summary": "Thành phần chứa lưu huỳnh trong môi trường có thể ảnh hưởng trạng thái của bạc.",
-    "description": "Thành phần chứa lưu huỳnh trong môi trường có thể ảnh hưởng trạng thái của bạc.",
+    "title": "Nano bạc trong nền chứa lưu huỳnh: sulfide hóa là gì, nhận biết và thử thế nào",
+    "summary": "Bạc liên kết rất mạnh với lưu huỳnh, nên nano bạc trong nền có sulfide hoặc hợp chất lưu huỳnh hữu cơ có thể bị sulfide hóa thành bạc sulfide. Bài giải thích cơ chế theo các nghiên cứu có DOI, dấu hiệu cần để ý trong công thức và cách thiết kế phép thử có đối chứng.",
+    "description": "Nano bạc trong nền chứa lưu huỳnh có thể bị sulfide hóa thành Ag₂S. Cơ chế, dấu hiệu nhận biết và cách thử có đối chứng cho R&D.",
     "body": [
-      "Tài liệu về biến đổi nano bạc cho thấy phản ứng với các dạng lưu huỳnh đáng được xem xét. Khi rà công thức, nhận diện nguồn lưu huỳnh ở mức nhóm nguyên liệu và hỏi có thay đổi trong nền theo thời gian hay không. Ghi nhận điều kiện thực tế thay vì suy ra từ tên thương mại.",
-      "Với hiện tượng mới, giữ cả mẫu nền ban đầu và mẫu đã phối để phòng thử nghiệm có thể đối chiếu. Chọn phép đo theo câu hỏi về dạng tồn tại, hình thái hay chỉ tiêu của thành phẩm."
+      "Có. Trong nền có chứa lưu huỳnh, nano bạc có thể chuyển một phần hoặc phần lớn thành bạc sulfide (Ag₂S), quá trình thường gọi là sulfide hóa. Bài tổng quan của Levard và cộng sự (Environ Sci Technol, 2012) nêu rằng bạc liên kết rất mạnh với lưu huỳnh, cả dạng vô cơ lẫn hữu cơ, trong nước ngọt, nước biển và trong nhà máy xử lý nước thải. Với người làm công thức, điều này có nghĩa là bạc tổng có thể không đổi nhưng dạng tồn tại, bề mặt và tốc độ hòa tan của hạt đã khác. Vì vậy cần biết nguồn lưu huỳnh trong nền và thử có đối chứng trước khi rút ra kết luận về độ bền.",
+      "## Sulfide hóa nano bạc là gì",
+      "Sulfide hóa là phản ứng giữa bạc kim loại hoặc bạc đã bị oxy hóa với các dạng lưu huỳnh khử như sulfide hòa tan (H₂S, HS⁻), tạo ra Ag₂S. Liu, Pennell và Hurt (Environ Sci Technol, 2011) cho thấy trong điều kiện phòng thí nghiệm có kiểm soát, nano bạc phản ứng với sulfide hòa tan và tạo cấu trúc bạc sulfide tương tự những gì quan sát ở mẫu hiện trường. Phản ứng này cần oxy hòa tan và nhạy với pH cũng như chất hữu cơ tự nhiên. Ở nồng độ sulfide cao, phản ứng xảy ra trực tiếp giữa hạt và dung dịch; ở nồng độ sulfide thấp, nhóm tác giả cho rằng cơ chế chuyển sang hòa tan oxy hóa rồi kết tủa, trong đó ion Ag⁺ xuất hiện như một chất trung gian.",
+      "Levard và cộng sự (2011) nghiên cứu hạt nano bạc bọc PVP trong dung dịch nước và thay đổi tỉ lệ lưu huỳnh trên bạc. Tỉ lệ này càng cao thì lượng Ag₂S tạo thành càng nhiều. Ảnh TEM cho thấy Ag₂S tạo các cầu nối nano giữa các hạt, dẫn tới cấu trúc dạng chuỗi. Sulfide hóa cũng làm thay đổi điện tích bề mặt và làm giảm tốc độ hòa tan của hạt. Nói cách khác, cùng một lượng bạc tổng nhưng hạt sau sulfide hóa có thể kết khối khác và giải phóng ion chậm hơn. Sự khác nhau giữa hạt bạc và ion bạc được trình bày trong bài \"Nano bạc và ion bạc Ag⁺ khác nhau thế nào? Cách phân biệt và đo\".",
+      "## Nguồn lưu huỳnh thường gặp trong công thức",
+      "Khi rà công thức, liệt kê mọi thành phần có thể mang lưu huỳnh ở dạng khử: muối sulfide, thiosulfate, hợp chất có nhóm thiol (–SH) và một số chất phụ gia hay dịch chiết hữu cơ. Sulfat thường là dạng lưu huỳnh đã oxy hóa, không nên tự động xếp chung nhóm với sulfide; nhưng nước, nguyên liệu sinh học hoặc nền có vi sinh vật có thể chứa nhiều dạng lưu huỳnh khác nhau. Không suy ra thành phần từ tên thương mại. Hỏi nhà cung cấp từng thành phần về nhóm chất, ghi lại mã lô và kiểm tra xem nền có thay đổi theo thời gian hay không, ví dụ nền lên men hoặc nền có hoạt động vi sinh.",
+      "Nền nước pha cũng quan trọng. Clorua, độ cứng và độ mặn tác động lên nano bạc theo cơ chế khác với lưu huỳnh, nên tách riêng hai câu hỏi này. Ảnh hưởng của nước pha được trình bày trong bài \"Nước pha ảnh hưởng thế nào đến nano bạc? Độ cứng, độ mặn, clorua và cách thử\". Hướng dẫn OECD GD 318 về thử độ hòa tan và độ bền phân tán của vật liệu nano cũng nhấn mạnh rằng điều kiện môi trường thử ảnh hưởng tới kết quả, nên phải mô tả đầy đủ nền khi báo cáo.",
+      "## Dấu hiệu nhận biết khi thử nano bạc trong nền chứa lưu huỳnh",
+      "Không có một dấu hiệu duy nhất chứng minh sulfide hóa. Những thay đổi đáng ghi nhận gồm: màu mẫu khác đối chứng, đỉnh hấp thụ UV-Vis (λmax) giảm cường độ, dịch chuyển hoặc mở rộng, kích thước DLS tăng, thế zeta thay đổi và lượng bạc hòa tan khác với mẫu đối chứng. Các thay đổi này cũng có thể do kết tụ, do clorua hay do pH, nên chỉ dùng làm tín hiệu để điều tra. Cách đọc đỉnh hấp thụ được trình bày trong bài \"Màu và phổ UV-Vis nói gì về nano bạc? Cách đọc đỉnh hấp thụ\".",
+      "Muốn xác nhận dạng Ag₂S cần các kỹ thuật đặc trưng dạng tồn tại, như nhiễu xạ tia X hoặc phổ hấp thụ tia X mà Levard và cộng sự (2011) đã dùng, hoặc kính hiển vi điện tử kèm phân tích nguyên tố. Đây là các phép đo chuyên sâu; trước khi đặt, nêu rõ câu hỏi cần trả lời là dạng tồn tại, hình thái hay chỉ tiêu của thành phẩm.",
+      "## Thiết kế phép thử có đối chứng",
+      "Chuẩn bị ba nhóm mẫu từ cùng một lô nguyên liệu: nano bạc pha trong nước khử ion hoặc nước cất (theo hướng dẫn công bố của Nano Silver 15.000 ppm), nền công thức không có nano bạc, và nano bạc trong nền công thức. Dùng cùng loại chai, cùng thể tích, cùng điều kiện lưu và cùng mốc đo. Giữ mẫu nền ban đầu và mẫu đã phối để phòng thử nghiệm có thể đối chiếu khi có hiện tượng lạ. Theo dõi ngoại quan, phổ UV-Vis, DLS, pH và nếu cần bạc tổng cùng phần bạc hòa tan.",
+      "Ghi lại các yếu tố mà Liu và cộng sự cho là ảnh hưởng tới phản ứng: pH, khả năng tiếp xúc với không khí (khoảng trống trong chai, đậy kín hay mở) và có chất hữu cơ trong nền hay không. Đối chiếu kết quả với khoảng thông số công bố của nguyên liệu: hàm lượng bạc 14.500–16.500 ppm, λmax 395–420 nm và kích thước hạt DLS ≤ 100 nm theo TCCS 01:2026/HIGEN. Các khoảng này áp dụng cho nguyên liệu, không áp dụng cho mẫu đã phối trong nền khác. Nếu nghi ngờ bất tương thích, cách ghi nhận và báo cho nhà cung cấp có trong bài \"Nano bạc bất tương thích trong công thức: nhận biết, ghi nhận và gửi báo cáo cho nhà cung cấp\".",
+      "## Giới hạn của kết luận",
+      "Phần lớn dữ liệu về sulfide hóa đến từ nghiên cứu môi trường và hệ mô hình trong phòng thí nghiệm, với hạt có lớp bọc cụ thể. Kết quả không chuyển nguyên sang mọi nền công thức hay mọi loại nano bạc. Levard và cộng sự (2012) cũng lưu ý bạc sulfide có độ tan thấp, nên sulfide hóa làm giảm độc tính ngắn hạn trong môi trường; điều này không phải là bằng chứng về hiệu quả hay độ an toàn của một sản phẩm cụ thể. Bài này không khẳng định công dụng của nano bạc hay của sản phẩm HIGEN. Khi dùng nano bạc trong thành phẩm nông nghiệp, thủy sản, thú y hay mỹ phẩm, thành phẩm phải được đăng ký hoặc công bố theo quy định chuyên ngành, kèm dữ liệu độ ổn định của chính thành phẩm đó."
     ],
     "relatedId": "nano-bac-va-ion-bac-ag",
     "translationKey": "ag-library-nano-bac-nen-chua-luu-huynh",
@@ -3942,25 +3955,47 @@
     "date": "2026-12-08",
     "sources": [
       {
-        "title": "Levard và cộng sự / et al. — biến đổi của nano bạc trong môi trường / environmental transformations of silver nanoparticles",
-        "url": "https://pubmed.ncbi.nlm.nih.gov/22339502/"
+        "title": "Levard C, Hotze EM, Lowry GV, Brown GE (2012). Environmental transformations of silver nanoparticles: impact on stability and toxicity. Environ Sci Technol 46(13):6900–6914",
+        "url": "https://doi.org/10.1021/es2037405"
       },
       {
-        "title": "OECD GD 318 — độ hòa tan và độ ổn định phân tán / dissolution and dispersion stability",
+        "title": "Levard C, Reinsch BC, Michel FM, et al. (2011). Sulfidation processes of PVP-coated silver nanoparticles in aqueous solution: impact on dissolution rate. Environ Sci Technol 45(12):5260–5266",
+        "url": "https://doi.org/10.1021/es2007758"
+      },
+      {
+        "title": "Liu J, Pennell KG, Hurt RH (2011). Kinetics and mechanisms of nanosilver oxysulfidation. Environ Sci Technol 45(17):7345–7353",
+        "url": "https://doi.org/10.1021/es201539s"
+      },
+      {
+        "title": "OECD (2020). Guidance Document No. 318 for the testing of dissolution and dispersion stability of nanomaterials",
         "url": "https://doi.org/10.1787/f0539ec5-en"
       }
     ],
-    "status": "published"
+    "status": "published",
+    "updated": "2026-12-09"
   },
   {
     "id": "sulfur-bearing-matrices-and-nano-silver",
     "lang": "en",
-    "title": "Silver nanomaterials and sulfur-bearing matrices",
-    "summary": "Sulfur-bearing components can affect the form of silver in a matrix.",
-    "description": "Sulfur-bearing components can affect the form of silver in a matrix.",
+    "title": "Nano silver in sulfur-containing matrices: what sulfidation is and how to test for it",
+    "summary": "Silver binds strongly to sulfur, so nano silver in a matrix with sulfide or organic sulfur compounds can be converted to silver sulfide. This article explains the mechanism from DOI-referenced studies, the warning signs to look for in a formulation and how to design a controlled test.",
+    "description": "Nano silver in sulfur-containing matrices can sulfidise to Ag₂S. Mechanism, warning signs and how to run a controlled R&D test.",
     "body": [
-      "Research on silver nanomaterial transformations identifies interactions with sulfur species as relevant. Note where sulfur-bearing materials enter the process and whether the matrix changes over time.",
-      "Retain both the starting matrix and the combined sample when investigating an unexpected change. Choose a measurement based on whether the decision concerns speciation, morphology or a finished-material property."
+      "Yes. In a matrix that contains sulfur, nano silver can be converted partly or largely into silver sulfide (Ag₂S), a process called sulfidation. The review by Levard and colleagues (Environ Sci Technol, 2012) states that silver binds strongly to sulfur, both inorganic and organic, in fresh water, sea water and wastewater treatment plants. For a formulator, this means total silver may be unchanged while the form of the silver, the particle surface and the dissolution rate have changed. Identify the sulfur sources in the matrix and run a controlled test before drawing conclusions about stability.",
+      "## What sulfidation of nano silver is",
+      "Sulfidation is the reaction of metallic or oxidised silver with reduced sulfur species such as dissolved sulfide (H₂S, HS⁻) to form Ag₂S. Liu, Pennell and Hurt (Environ Sci Technol, 2011) showed under controlled laboratory conditions that silver nanoparticles react with dissolved sulfide and produce silver sulfide structures similar to those seen in field samples. The reaction requires dissolved oxygen and is sensitive to pH and natural organic matter. At high sulfide concentrations it proceeds as a direct particle–fluid reaction; at low sulfide concentrations the authors propose a switch to oxidative dissolution and precipitation, with the Ag⁺ ion formed as an intermediate.",
+      "Levard and colleagues (2011) studied PVP-coated silver nanoparticles in water while varying the sulfur-to-silver ratio. More Ag₂S formed as the ratio increased. TEM images showed Ag₂S forming nanobridges between particles, leading to chain-like structures. Sulfidation also changed surface charge and lowered the dissolution rate. In other words, the same total silver can, after sulfidation, agglomerate differently and release ions more slowly. The difference between silver particles and silver ions is covered in \"Silver nanoparticles vs silver ions: how they differ and how to measure them\".",
+      "## Common sulfur sources in a formulation",
+      "When reviewing a formulation, list every component that may carry reduced sulfur: sulfide salts, thiosulfate, compounds with thiol (–SH) groups and some organic additives or extracts. Sulfate is an oxidised form of sulfur and should not automatically be grouped with sulfide, but water, biological raw materials or matrices with microbial activity can contain several sulfur species. Do not infer composition from trade names. Ask each supplier for the chemical class, record lot numbers and check whether the matrix changes over time, for example in fermented or microbially active systems.",
+      "Dilution water matters too. Chloride, hardness and salinity act on nano silver through mechanisms that differ from sulfur, so keep these questions separate; see \"How dilution water affects nano silver: hardness, salinity, chloride and how to test\". OECD Guidance Document 318 on testing dissolution and dispersion stability of nanomaterials also stresses that the test medium influences the outcome, so the matrix must be fully described in any report.",
+      "## Warning signs when testing nano silver in a sulfur-containing matrix",
+      "No single observation proves sulfidation. Changes worth recording include a colour that differs from the control, a UV-Vis absorption peak (λmax) that loses intensity, shifts or broadens, a larger DLS size, a change in zeta potential and dissolved silver that differs from the control. The same changes can also come from agglomeration, chloride or pH, so treat them as triggers for investigation. Reading the absorption peak is covered in \"Nano silver UV-Vis spectrum: what colour and the absorption peak tell you\".",
+      "Confirming Ag₂S requires speciation techniques such as X-ray diffraction or X-ray absorption spectroscopy, as used by Levard and colleagues (2011), or electron microscopy with elemental analysis. These are specialist measurements; before ordering them, state whether the question is about speciation, morphology or a finished-product property.",
+      "## Designing a controlled test",
+      "Prepare three groups from the same raw-material lot: nano silver diluted in deionised or distilled water (as the published handling guidance for Nano Silver 15,000 ppm specifies), the formulation matrix without nano silver, and nano silver in the matrix. Use the same bottle type, fill volume, storage condition and time points. Keep both the starting matrix and the combined sample so a laboratory can compare them if something unexpected happens. Follow appearance, UV-Vis, DLS, pH and, where needed, total and dissolved silver.",
+      "Record the factors Liu and colleagues found to influence the reaction: pH, exposure to air (headspace, closed or opened bottles) and the presence of organic matter. Compare results with the published raw-material ranges: silver 14,500–16,500 ppm, λmax 395–420 nm and DLS particle size ≤ 100 nm to TCCS 01:2026/HIGEN. These ranges apply to the raw material, not to a sample mixed into another matrix. If you suspect incompatibility, how to record it and report it to the supplier is covered in \"Nano silver incompatibility in a formulation: recognising it, recording it and reporting it to the supplier\".",
+      "## Limits of the conclusions",
+      "Most sulfidation data come from environmental studies and laboratory model systems with specific particle coatings. The results do not transfer directly to every formulation or every nano silver. Levard and colleagues (2012) also note that silver sulfide has low solubility, so sulfidation lowers short-term toxicity in the environment; that is not evidence of the efficacy or safety of any particular product. This article makes no claim about the performance of nano silver or of HIGEN products. When nano silver is used in finished agricultural, aquaculture, veterinary or cosmetic products, the finished product must be registered or notified under the relevant sector rules, with stability data for that product."
     ],
     "relatedId": "silver-nanoparticles-vs-silver-ions",
     "translationKey": "ag-library-nano-bac-nen-chua-luu-huynh",
@@ -3969,15 +4004,24 @@
     "date": "2026-12-08",
     "sources": [
       {
-        "title": "Levard và cộng sự / et al. — biến đổi của nano bạc trong môi trường / environmental transformations of silver nanoparticles",
-        "url": "https://pubmed.ncbi.nlm.nih.gov/22339502/"
+        "title": "Levard C, Hotze EM, Lowry GV, Brown GE (2012). Environmental transformations of silver nanoparticles: impact on stability and toxicity. Environ Sci Technol 46(13):6900–6914",
+        "url": "https://doi.org/10.1021/es2037405"
       },
       {
-        "title": "OECD GD 318 — độ hòa tan và độ ổn định phân tán / dissolution and dispersion stability",
+        "title": "Levard C, Reinsch BC, Michel FM, et al. (2011). Sulfidation processes of PVP-coated silver nanoparticles in aqueous solution: impact on dissolution rate. Environ Sci Technol 45(12):5260–5266",
+        "url": "https://doi.org/10.1021/es2007758"
+      },
+      {
+        "title": "Liu J, Pennell KG, Hurt RH (2011). Kinetics and mechanisms of nanosilver oxysulfidation. Environ Sci Technol 45(17):7345–7353",
+        "url": "https://doi.org/10.1021/es201539s"
+      },
+      {
+        "title": "OECD (2020). Guidance Document No. 318 for the testing of dissolution and dispersion stability of nanomaterials",
         "url": "https://doi.org/10.1787/f0539ec5-en"
       }
     ],
-    "status": "published"
+    "status": "published",
+    "updated": "2026-12-09"
   },
   {
     "id": "nano-bac-do-cung-va-do-man",
@@ -4102,12 +4146,25 @@
   {
     "id": "nano-bac-thoi-gian-dau-va-sau-pha",
     "lang": "vi",
-    "title": "Nano bạc trước và sau thời gian chờ sử dụng",
-    "summary": "Quy trình thực tế có khoảng chờ giữa pha và sử dụng, cần đưa khoảng này vào kế hoạch đánh giá.",
-    "description": "Quy trình thực tế có khoảng chờ giữa pha và sử dụng, cần đưa khoảng này vào kế hoạch đánh giá.",
+    "title": "Thời gian chờ sau khi pha nano bạc: chọn mốc 0, mốc kiểm tra và chỉ tiêu theo dõi",
+    "summary": "Dung dịch nano bạc đã pha loãng thường phải chờ trước khi dùng, và khoảng chờ này cần được thử như một bước của quy trình. Bài hướng dẫn cách đặt mốc 0, chọn mốc kiểm tra theo thời gian chờ dài nhất, chọn chỉ tiêu và điều kiện lưu, dựa trên hướng dẫn hold-time của WHO và các nghiên cứu có DOI.",
+    "description": "Thời gian chờ sau khi pha nano bạc: cách đặt mốc 0, mốc kiểm tra, chỉ tiêu theo dõi và điều kiện lưu theo hướng dẫn hold-time.",
     "body": [
-      "Chọn mốc ban đầu thống nhất, chẳng hạn ngay sau bước trộn đã định. Thêm một mốc tương ứng với thời gian chờ dài nhất trong quy trình. Đối chiếu chất lượng mẫu sau khoảng chờ thay vì chỉ ghi hình ở mốc vừa pha.",
-      "Nếu cách lưu giữa hai mốc là để tĩnh hoặc khuấy, ghi rõ và áp dụng nhất quán. Từ đó xác định phát hiện thấy đến từ thời gian chờ hay từ cách thao tác."
+      "Thời gian chờ sau khi pha nano bạc nên được thử bằng chính quy trình thực tế: đặt mốc 0 ngay sau bước pha hoặc trộn đã định, thêm ít nhất một mốc ở thời gian chờ dài nhất có thể xảy ra, và so sánh cùng bộ chỉ tiêu ở các mốc đó. Nano bạc pha loãng có thể kết tụ, hòa tan một phần hoặc thay đổi lớp bọc theo thời gian, và tốc độ phụ thuộc vào nước pha, nhiệt độ, ánh sáng và vật chứa. Chỉ đánh giá mẫu vừa pha thì không biết mẫu thực sự được dùng có còn như vậy không.",
+      "## Vì sao thời gian chờ quan trọng với nano bạc",
+      "Kittler và cộng sự (Chem Mater, 2010) theo dõi nano bạc bọc citrate và bọc PVP trong nước bằng thẩm tích đến 125 ngày ở 5, 25 và 37 °C. Các hạt hòa tan chậm thành ion trong khoảng vài ngày, tốc độ và mức độ hòa tan phụ thuộc lớp bọc và nhiệt độ bảo quản. Izak-Nau và cộng sự (RSC Advances, 2015) kết luận rằng kết tụ, hòa tan, oxy hóa, suy giảm lớp bọc và sự bám lại của ion Ag⁺ đều góp phần làm nano bạc thay đổi theo thời gian và điều kiện bảo quản. Nước pha cũng ảnh hưởng: Huynh và Chen (Environ Sci Technol, 2011) cho thấy nano bạc bọc citrate kết tụ ở nồng độ CaCl₂ thấp hơn nhiều so với NaCl. Các nghiên cứu này dùng hạt và điều kiện cụ thể, nhưng cho thấy dung dịch pha loãng không đứng yên theo thời gian.",
+      "Nước pha ảnh hưởng thế nào được trình bày trong bài \"Nước pha ảnh hưởng thế nào đến nano bạc? Độ cứng, độ mặn, clorua và cách thử\". Với Nano Silver 15.000 ppm, hướng dẫn công bố là chỉ pha loãng bằng nước khử ion hoặc nước cất.",
+      "## Đặt mốc 0 và các mốc kiểm tra",
+      "Hướng dẫn chung về nghiên cứu thời gian chờ (hold-time) của WHO, Phụ lục 4 TRS 992 (2015), định nghĩa thời gian chờ là khoảng thời gian đã xác lập mà vật liệu được giữ ở điều kiện quy định và vẫn đạt tiêu chuẩn. Hướng dẫn đề nghị xem sơ đồ quy trình, chia các công đoạn theo khoảng lưu hoặc tạm dừng, và đặt mốc riêng cho từng công đoạn. Ví dụ trong tài liệu cho bước pha dịch dính là mốc ban đầu, 2, 5 và 8 giờ. Tài liệu viết cho sản xuất thuốc rắn, nhưng logic này dùng được cho bước pha loãng nguyên liệu nano.",
+      "Áp dụng vào thực tế: mốc 0 là ngay sau khi kết thúc bước pha hoặc trộn đã định trong quy trình, không phải lúc bắt đầu cho nguyên liệu vào. Mốc cuối là thời gian chờ dài nhất có thể xảy ra, kể cả ca nghỉ, cuối tuần hoặc chờ đóng gói. Thêm một hoặc hai mốc ở giữa để thấy xu hướng. Ghi giờ thực tế của từng mốc, không chỉ ghi ngày.",
+      "## Điều kiện lưu trong thời gian chờ",
+      "WHO TRS 992 Phụ lục 4 yêu cầu điều kiện lưu mẫu khi nghiên cứu thời gian chờ giống điều kiện tại khu vực hoặc công đoạn sản xuất, và dùng bao bì giống bao bì sản xuất hoặc tương đương nếu bao bì thật quá lớn. Với nano bạc, ghi rõ: vật chứa (vật liệu, thể tích, khoảng trống), đậy kín hay để hở, để tĩnh hay khuấy, nhiệt độ và ánh sáng. Áp dụng nhất quán cho mọi mốc; nếu không, sẽ không phân biệt được thay đổi đến từ thời gian hay từ cách thao tác. Trước khi lấy mẫu ở mỗi mốc, quy định rõ có trộn lại hay không, vì cụm lắng ở đáy có thể làm phần trên thiếu bạc.",
+      "Ảnh hưởng của dao động nhiệt khi vận chuyển và lưu tạm có trong bài \"Nhiệt độ vận chuyển và lưu tạm nano bạc: thử chu kỳ nhiệt, ánh sáng và đông đá thế nào?\"; còn cách đọc kết quả thử gia tốc có trong bài \"Ly tâm và thử gia tốc độ bền nano bạc: đọc kết quả sàng lọc thế nào, khi nào cần dữ liệu thời gian thực\".",
+      "## Chọn chỉ tiêu theo dõi",
+      "WHO TRS 992 Phụ lục 4 nêu ví dụ chỉ tiêu cho hệ phân tán: ngoại quan, tỉ trọng, độ nhớt, độ lắng, pH và vi sinh, và yêu cầu dùng phương pháp chỉ thị độ ổn định đã thẩm định. Với nano bạc pha loãng, bộ chỉ tiêu hợp lý gồm ngoại quan và cặn, phổ UV-Vis (vị trí, cường độ và độ rộng đỉnh λmax), kích thước DLS và PDI, pH, và nếu cần bạc tổng cùng phần bạc hòa tan. Hướng dẫn OECD GD 318 về thử độ hòa tan và độ bền phân tán là tài liệu tham chiếu khi cần đo phần hòa tan theo thời gian.",
+      "Đặt tiêu chí đạt trước khi thử, ví dụ mức thay đổi chấp nhận được của đỉnh UV-Vis hay kích thước DLS so với mốc 0. Khoảng thông số công bố của nguyên liệu (λmax 395–420 nm, DLS ≤ 100 nm, bạc 14.500–16.500 ppm theo TCCS 01:2026/HIGEN) áp dụng cho dung dịch gốc, không áp dụng trực tiếp cho dung dịch đã pha loãng. WHO cũng nêu có thể dùng một hoặc nhiều lô, số lô xác định theo đánh giá rủi ro, và phải đánh giá lại khi quy trình, thiết bị, điều kiện lưu hay vật liệu thay đổi.",
+      "## Ghi kết quả và giới hạn",
+      "Lập bảng với một hàng cho mỗi mốc và một cột cho mỗi chỉ tiêu, kèm mã lô nguyên liệu, nguồn nước pha, vật chứa và điều kiện lưu. Kết luận chỉ áp dụng cho nồng độ pha, nước pha, vật chứa và điều kiện đã thử. Khi nâng quy mô, thời gian chờ có thể dài hơn và cách trộn khác; xem bài \"Nâng quy mô nano bạc từ chai thử lên bồn pilot: sàng lọc tương thích, trộn và lấy mẫu\". Bài này không đưa nồng độ sử dụng hay khẳng định hiệu quả của nano bạc hoặc sản phẩm HIGEN. Khi nano bạc dùng trong thành phẩm nông nghiệp, thủy sản, thú y hay mỹ phẩm, thành phẩm phải được đăng ký hoặc công bố theo quy định chuyên ngành."
     ],
     "relatedId": "nano-bac-doi-thung-chua-den-quy-mo-pilot",
     "translationKey": "ag-library-nano-bac-thoi-gian-dau-va-sau-pha",
@@ -4116,21 +4173,51 @@
     "date": "2026-12-08",
     "sources": [
       {
-        "title": "OECD GD 318 — độ hòa tan và độ ổn định phân tán / dissolution and dispersion stability",
+        "title": "WHO Technical Report Series 992, Annex 4 (2015). General guidance on hold-time studies",
+        "url": "https://www.who.int/publications/m/item/trs992-annex4"
+      },
+      {
+        "title": "Kittler S, Greulich C, Diendorf J, Köller M, Epple M (2010). Toxicity of silver nanoparticles increases during storage because of slow dissolution under release of silver ions. Chem Mater 22(16):4548–4554",
+        "url": "https://doi.org/10.1021/cm100023p"
+      },
+      {
+        "title": "Izak-Nau E, Huk A, Reidy B, et al. (2015). Impact of storage conditions and storage time on silver nanoparticles' physicochemical properties and implications for their biological effects. RSC Advances 5:84172–84185",
+        "url": "https://doi.org/10.1039/C5RA10187E"
+      },
+      {
+        "title": "Huynh KA, Chen KL (2011). Aggregation kinetics of citrate and polyvinylpyrrolidone coated silver nanoparticles in monovalent and divalent electrolyte solutions. Environ Sci Technol 45(13):5564–5571",
+        "url": "https://doi.org/10.1021/es200157h"
+      },
+      {
+        "title": "OECD (2020). Guidance Document No. 318 for the testing of dissolution and dispersion stability of nanomaterials",
         "url": "https://doi.org/10.1787/f0539ec5-en"
       }
     ],
-    "status": "published"
+    "status": "published",
+    "updated": "2026-12-09"
   },
   {
     "id": "silver-dispersion-time-zero-and-hold-time",
     "lang": "en",
-    "title": "Defining time zero and hold time for nano silver trials",
-    "summary": "Production hold time belongs in the evaluation when a dilution is not used immediately.",
-    "description": "Production hold time belongs in the evaluation when a dilution is not used immediately.",
+    "title": "Hold time after diluting nano silver: setting time zero, check points and what to measure",
+    "summary": "Diluted nano silver often waits before use, and that wait should be tested as a process step. This article explains how to set time zero, choose check points up to the longest hold, and pick attributes and storage conditions, based on WHO hold-time guidance and DOI-referenced studies.",
+    "description": "Hold time after diluting nano silver: how to set time zero, check points, attributes to measure and storage conditions per hold-time guidance.",
     "body": [
-      "Define a consistent starting point and include the longest expected production hold. Compare at the end of the hold as well as after mixing.",
-      "Specify whether material is stationary or agitated while waiting. Consistent handling makes the time comparison easier to interpret."
+      "Test the hold time after diluting nano silver using the real process: set time zero immediately after the defined dilution or mixing step, add at least one check point at the longest hold that can occur, and compare the same set of attributes at each point. Diluted nano silver can agglomerate, partly dissolve or change its coating over time, and the rate depends on dilution water, temperature, light and container. Evaluating only freshly diluted material does not tell you whether the material actually used is still the same.",
+      "## Why hold time matters for nano silver",
+      "Kittler and colleagues (Chem Mater, 2010) followed citrate- and PVP-stabilised silver nanoparticles in water by dialysis for up to 125 days at 5, 25 and 37 °C. The particles dissolved slowly into ions over several days, with rate and extent depending on the coating and storage temperature. Izak-Nau and colleagues (RSC Advances, 2015) concluded that agglomeration, dissolution, oxidation, capping-agent degradation and re-attachment of Ag⁺ ions all contribute to changes in silver nanoparticles over storage time and conditions. Dilution water matters too: Huynh and Chen (Environ Sci Technol, 2011) showed citrate-coated silver nanoparticles aggregate at far lower CaCl₂ than NaCl concentrations. These studies used specific particles and conditions, but they show a dilution does not stand still.",
+      "How dilution water affects nano silver is covered in \"How dilution water affects nano silver: hardness, salinity, chloride and how to test\". For Nano Silver 15,000 ppm, the published guidance is to dilute only with deionised or distilled water.",
+      "## Setting time zero and check points",
+      "The WHO general guidance on hold-time studies, Annex 4 of TRS 992 (2015), defines hold time as the established period for which materials may be held under specified conditions and remain within defined specifications. It recommends reviewing the process flow, splitting stages by storage times and pauses, and setting time points for each stage. Its example for binder preparation uses initial, 2, 5 and 8 hours. The guidance was written for solid dosage manufacturing, but the logic carries over to diluting a nanomaterial raw material.",
+      "In practice, time zero is the end of the defined dilution or mixing step, not the moment raw material is first added. The last point is the longest hold that can occur, including shift breaks, weekends or waiting for filling. Add one or two intermediate points to see a trend. Record the actual clock time of each point, not just the date.",
+      "## Storage conditions during the hold",
+      "WHO TRS 992 Annex 4 asks that hold-time samples be stored under the same conditions as the quarantine area or manufacturing stage, in the production container or an equivalent if the real one is very large. For nano silver, record the container (material, volume, headspace), whether it is closed or open, stationary or stirred, and the temperature and light. Apply this consistently at every point; otherwise you cannot tell whether a change came from time or from handling. Define whether the sample is remixed before each sampling, because settled clusters can leave the upper layer short of silver.",
+      "Temperature swings during transport and temporary storage are covered in \"Nano silver shipping and storage temperature: how to test temperature cycling, light and freezing\", and reading accelerated results in \"Centrifugation and accelerated stability testing of nano silver: reading screening results and when real-time data are needed\".",
+      "## Choosing what to measure",
+      "WHO TRS 992 Annex 4 lists example tests for dispersions: physical appearance, specific gravity, viscosity, sedimentation, pH and microbial testing, using validated stability-indicating methods. For diluted nano silver a sensible set is appearance and sediment, UV-Vis (λmax position, intensity and width), DLS size and PDI, pH and, where needed, total and dissolved silver. OECD Guidance Document 318 on dissolution and dispersion stability is the reference when dissolved fraction must be followed over time.",
+      "Set acceptance criteria before testing, for example the acceptable change in UV-Vis peak or DLS size relative to time zero. The published raw-material ranges (λmax 395–420 nm, DLS ≤ 100 nm, silver 14,500–16,500 ppm to TCCS 01:2026/HIGEN) apply to the stock, not directly to a dilution. WHO also notes that one or more batches can be used, with the number set by risk assessment, and that hold times should be re-evaluated when the process, equipment, storage conditions or materials change.",
+      "## Recording results and limits",
+      "Build a table with one row per time point and one column per attribute, together with the raw-material lot, dilution water source, container and storage condition. Conclusions apply only to the dilution, water, container and conditions tested. At larger scale, holds may be longer and mixing different; see \"Scaling nano silver from bench bottle to pilot vessel: compatibility screening, mixing and sampling\". This article gives no use concentrations and makes no claim about the performance of nano silver or HIGEN products. When nano silver is used in finished agricultural, aquaculture, veterinary or cosmetic products, the finished product must be registered or notified under the relevant sector rules."
     ],
     "relatedId": "scale-up-mixing-checklist-for-silver-dispersions",
     "translationKey": "ag-library-nano-bac-thoi-gian-dau-va-sau-pha",
@@ -4139,21 +4226,50 @@
     "date": "2026-12-08",
     "sources": [
       {
-        "title": "OECD GD 318 — độ hòa tan và độ ổn định phân tán / dissolution and dispersion stability",
+        "title": "WHO Technical Report Series 992, Annex 4 (2015). General guidance on hold-time studies",
+        "url": "https://www.who.int/publications/m/item/trs992-annex4"
+      },
+      {
+        "title": "Kittler S, Greulich C, Diendorf J, Köller M, Epple M (2010). Toxicity of silver nanoparticles increases during storage because of slow dissolution under release of silver ions. Chem Mater 22(16):4548–4554",
+        "url": "https://doi.org/10.1021/cm100023p"
+      },
+      {
+        "title": "Izak-Nau E, Huk A, Reidy B, et al. (2015). Impact of storage conditions and storage time on silver nanoparticles' physicochemical properties and implications for their biological effects. RSC Advances 5:84172–84185",
+        "url": "https://doi.org/10.1039/C5RA10187E"
+      },
+      {
+        "title": "Huynh KA, Chen KL (2011). Aggregation kinetics of citrate and polyvinylpyrrolidone coated silver nanoparticles in monovalent and divalent electrolyte solutions. Environ Sci Technol 45(13):5564–5571",
+        "url": "https://doi.org/10.1021/es200157h"
+      },
+      {
+        "title": "OECD (2020). Guidance Document No. 318 for the testing of dissolution and dispersion stability of nanomaterials",
         "url": "https://doi.org/10.1787/f0539ec5-en"
       }
     ],
-    "status": "published"
+    "status": "published",
+    "updated": "2026-12-09"
   },
   {
     "id": "nano-bac-tang-kich-thuoc-giam-ham-luong",
     "lang": "vi",
-    "title": "Kích thước nano bạc tăng có làm bạc tổng giảm không?",
-    "summary": "Thay đổi kích thước và thay đổi lượng bạc tổng là hai câu hỏi phân tích riêng.",
-    "description": "Thay đổi kích thước và thay đổi lượng bạc tổng là hai câu hỏi phân tích riêng.",
+    "title": "Kích thước nano bạc tăng có làm bạc tổng giảm không? Phân biệt kết tụ, hòa tan và thất thoát khi lấy mẫu",
+    "summary": "Kích thước hạt tăng không tự làm bạc tổng giảm: kết tụ và hòa tan đổi dạng tồn tại của bạc nhưng bạc vẫn ở trong mẫu. Bạc tổng chỉ giảm khi bạc rời khỏi phần mẫu đem đo, do lắng, bám thành chai hoặc lấy mẫu không đại diện. Bài hướng dẫn tách ba nguyên nhân này.",
+    "description": "Kích thước nano bạc tăng có làm bạc tổng giảm? Phân biệt kết tụ, hòa tan và thất thoát khi lấy mẫu, kèm cách lấy mẫu đúng.",
     "body": [
-      "Một hệ có thể tạo cụm lớn hơn nhưng vẫn giữ lượng bạc toàn phần nếu bạc còn trong mẫu được xử lý. Ngược lại, bạc bám lên thiết bị lấy mẫu có thể làm phần mẫu đem đo thiếu đại diện dù ảnh hạt riêng lẻ không thay đổi rõ.",
-      "Nếu thấy DLS và kết quả bạc đi khác hướng, kiểm tra sơ đồ lấy mẫu. Hỏi phép đo đã lấy toàn mẫu hay chỉ lấy lớp phía trên và cách thu hồi được đánh giá ra sao."
+      "Không nhất thiết. Kích thước hạt tăng do kết tụ, hay hạt nhỏ đi do hòa tan, chỉ làm thay đổi dạng tồn tại của bạc; nếu toàn bộ mẫu được lấy và phá mẫu đúng cách, phép đo bạc tổng vẫn thu được cùng lượng bạc. Bạc tổng chỉ giảm thật sự khi bạc rời khỏi phần mẫu đem đo: cụm lớn lắng xuống đáy mà người lấy mẫu chỉ hút phần trên, bạc bám lên thành chai, đầu pipet hay màng lọc, hoặc phép phá mẫu không hòa tan hết bạc. Vì vậy khi thấy DLS tăng và kết quả bạc tổng giảm cùng lúc, nghi ngờ đầu tiên nên dành cho cách lấy mẫu.",
+      "## Kích thước và bạc tổng đo hai đại lượng khác nhau",
+      "DLS đo đường kính thủy động học từ dao động ánh sáng tán xạ, nhạy với cụm hạt và hạt lớn. Hướng dẫn thử nghiệm OECD TG 125 về kích thước và phân bố kích thước vật liệu nano nhấn mạnh mỗi phương pháp có khoảng đo, đại lượng đo và giới hạn riêng, nên các con số từ DLS, TEM hay phương pháp khác không thay thế nhau. Bạc tổng lại là phép đo nguyên tố, thường bằng ICP-OES, ICP-MS hoặc AAS sau khi phá mẫu, và không phân biệt bạc ở dạng hạt nhỏ, cụm lớn hay ion. Với Nano Silver 15.000 ppm, TCCS 01:2026/HIGEN công bố hàm lượng bạc 14.500–16.500 ppm (ICP-OES/AAS) và kích thước hạt DLS ≤ 100 nm; đây là hai chỉ tiêu riêng, mỗi chỉ tiêu có phương pháp riêng.",
+      "Cách đọc DLS cùng TEM được trình bày trong bài \"Kích thước hạt nano bạc: đọc DLS và TEM thế nào, vì sao hai con số khác nhau?\", còn quy trình phá mẫu và độ thu hồi có trong bài \"Đo bạc tổng bằng ICP cho nano bạc: phá mẫu, pha loãng, nền mẫu và độ thu hồi\".",
+      "## Kết tụ làm kích thước tăng nhưng không làm mất bạc",
+      "Huynh và Chen (Environ Sci Technol, 2011) dùng DLS theo thời gian để đo động học kết tụ của nano bạc bọc citrate và bọc PVP. Với hạt bọc citrate, nồng độ kết tụ tới hạn là 47,6 mM NaCl nhưng chỉ 2,1 mM CaCl₂ và 2,7 mM MgCl₂, tức ion hóa trị hai làm hạt mất ổn định mạnh hơn nhiều. Hạt bọc PVP bền hơn rõ rệt trong cả NaCl và CaCl₂. Khi hạt kết tụ, đường kính DLS tăng, nhưng bạc vẫn nằm trong chai. Vấn đề phát sinh khi cụm đủ lớn để lắng: nếu chỉ hút phần chất lỏng phía trên mà không lắc đều, phần mẫu đem đo sẽ thiếu bạc so với cả chai.",
+      "## Hòa tan làm hạt nhỏ đi nhưng bạc vẫn còn trong mẫu",
+      "Kittler và cộng sự (Chem Mater, 2010) theo dõi sự hòa tan của nano bạc bọc citrate và bọc PVP trong nước bằng thẩm tích đến 125 ngày ở 5, 25 và 37 °C. Các hạt hòa tan chậm thành ion trong vài ngày, đạt một giá trị giới hạn chứ không tan hết; trong một số trường hợp lượng bạc giải phóng lên tới 90 % khối lượng hạt. Tốc độ và mức độ hòa tan phụ thuộc lớp bọc và nhiệt độ bảo quản. Trong một chai kín, ion bạc tạo ra vẫn nằm trong mẫu, nên bạc tổng không đổi dù phần bạc ở dạng hạt giảm. Muốn biết tỉ lệ hạt và ion, cần phép tách phân đoạn như siêu lọc hoặc thẩm tích, như trình bày trong bài \"Nano bạc và ion bạc Ag⁺ khác nhau thế nào? Cách phân biệt và đo\".",
+      "Izak-Nau và cộng sự (RSC Advances, 2015) đánh giá nhiều thông số của nano bạc theo thời gian và điều kiện bảo quản, và kết luận rằng kết tụ, hòa tan, oxy hóa, suy giảm lớp bọc và sự bám lại của ion Ag⁺ đều đóng vai trò. Nghĩa là một mẫu có thể vừa có cụm lớn hơn vừa có nhiều ion hơn, trong khi bạc tổng không đổi.",
+      "## Khi nào bạc tổng giảm thật: lắng, bám bề mặt và lấy mẫu",
+      "Hướng dẫn OECD GD 318 về thử độ hòa tan và độ bền phân tán nêu rằng kết quả chịu ảnh hưởng của điều kiện thử, và cần cân bằng khối lượng để biết vật liệu đã đi đâu. Áp dụng vào thực tế, khi bạc tổng thấp hơn mong đợi, kiểm tra theo thứ tự: mẫu được lắc hoặc trộn đều trước khi lấy chưa; lấy từ toàn chai hay chỉ phần trên; có cặn ở đáy hay vết bám trên thành chai không; mẫu có đi qua màng lọc hoặc ống ly tâm trước khi đo không; và phép phá mẫu cùng mẫu thêm chuẩn có cho độ thu hồi chấp nhận được không.",
+      "Một cách đơn giản để tách nguyên nhân: đo bạc tổng của phần trên, phần đáy sau khi trộn lại và dịch rửa thành chai bằng axit, rồi cộng lại so với lượng bạc ban đầu. Nếu tổng khớp, bạc không mất mà chỉ phân bố lại. Chọn vật liệu chai phù hợp cũng giảm thất thoát do bám; xem bài \"Chọn vật liệu chai để thử mẫu nano bạc\".",
+      "## Báo cáo kết quả sao cho đọc đúng",
+      "Khi gửi kết quả cho nhà cung cấp hoặc phòng thử nghiệm, ghi rõ: mã lô, ngày mở chai, điều kiện lưu, cách trộn trước khi lấy mẫu, vị trí lấy mẫu, phương pháp kích thước (DLS hay TEM) và phương pháp bạc tổng (phá mẫu, thiết bị, độ thu hồi). Đặt kích thước và bạc tổng ở hai cột riêng, không suy cái này từ cái kia. Bài này chỉ bàn về phép đo nguyên liệu; nó không nói gì về hiệu quả của nano bạc hay sản phẩm HIGEN. Khi nano bạc được dùng trong thành phẩm nông nghiệp, thủy sản, thú y hay mỹ phẩm, thành phẩm phải được đăng ký hoặc công bố theo quy định chuyên ngành."
     ],
     "relatedId": "do-ham-luong-bac-tong-icp",
     "translationKey": "ag-library-nano-bac-tang-kich-thuoc-giam-ham-luong",
@@ -4162,29 +4278,50 @@
     "date": "2026-12-08",
     "sources": [
       {
-        "title": "OECD TG 125 — kích thước và phân bố hạt / particle size and size distribution",
+        "title": "OECD (2020). Guidance Document No. 318 for the testing of dissolution and dispersion stability of nanomaterials",
+        "url": "https://doi.org/10.1787/f0539ec5-en"
+      },
+      {
+        "title": "OECD (2022). Test No. 125: Nanomaterial particle size and size distribution of nanomaterials",
         "url": "https://doi.org/10.1787/af5f9bda-en"
       },
       {
-        "title": "NIST RM 8017 — hồ sơ vật liệu tham chiếu nano bạc / silver nanoparticle reference material",
-        "url": "https://tsapps.nist.gov/srmext/certificates/8017.pdf"
+        "title": "Kittler S, Greulich C, Diendorf J, Köller M, Epple M (2010). Toxicity of silver nanoparticles increases during storage because of slow dissolution under release of silver ions. Chem Mater 22(16):4548–4554",
+        "url": "https://doi.org/10.1021/cm100023p"
       },
       {
-        "title": "OECD GD 318 — độ hòa tan và độ ổn định phân tán / dissolution and dispersion stability",
-        "url": "https://doi.org/10.1787/f0539ec5-en"
+        "title": "Huynh KA, Chen KL (2011). Aggregation kinetics of citrate and polyvinylpyrrolidone coated silver nanoparticles in monovalent and divalent electrolyte solutions. Environ Sci Technol 45(13):5564–5571",
+        "url": "https://doi.org/10.1021/es200157h"
+      },
+      {
+        "title": "Izak-Nau E, Huk A, Reidy B, et al. (2015). Impact of storage conditions and storage time on silver nanoparticles' physicochemical properties and implications for their biological effects. RSC Advances 5:84172–84185",
+        "url": "https://doi.org/10.1039/C5RA10187E"
       }
     ],
-    "status": "published"
+    "status": "published",
+    "updated": "2026-12-09"
   },
   {
     "id": "size-growth-vs-silver-content-loss",
     "lang": "en",
-    "title": "Does particle growth imply loss of total silver?",
-    "summary": "Particle size and total silver measurements address separate questions.",
-    "description": "Particle size and total silver measurements address separate questions.",
+    "title": "Does nano silver particle growth mean less total silver? Separating agglomeration, dissolution and sampling loss",
+    "summary": "Particle growth does not by itself reduce total silver: agglomeration and dissolution change the form of silver but leave it in the sample. Total silver only falls when silver leaves the measured aliquot through settling, wall adsorption or unrepresentative sampling. This article shows how to separate the three causes.",
+    "description": "Does nano silver particle growth lower total silver? How to separate agglomeration, dissolution and sampling loss, and sample correctly.",
     "body": [
-      "Agglomeration may increase the measured size while the total silver remains in the sampled material. Loss to contacting surfaces, on the other hand, may affect the representativeness of the assay sample.",
-      "Investigate diverging results by checking where each aliquot came from and how the analytical recovery was assessed."
+      "Not necessarily. Particle growth through agglomeration, or shrinkage through dissolution, changes the form of the silver; if the whole sample is taken and digested properly, a total silver assay still recovers the same amount. Total silver only really falls when silver leaves the measured aliquot: large clusters settle and only the upper liquid is drawn off, silver adsorbs to bottle walls, pipette tips or filters, or the digestion does not dissolve all the silver. So when DLS size rises and total silver drops at the same time, look at sampling first.",
+      "## Size and total silver measure different things",
+      "DLS measures a hydrodynamic diameter from fluctuations in scattered light and is sensitive to clusters and large particles. OECD Test Guideline 125 on particle size and size distribution of nanomaterials stresses that each method has its own size range, measurand and limitations, so numbers from DLS, TEM or other methods are not interchangeable. Total silver is an elemental measurement, usually by ICP-OES, ICP-MS or AAS after digestion, and does not distinguish small particles, large clusters or ions. For Nano Silver 15,000 ppm, TCCS 01:2026/HIGEN publishes silver content 14,500–16,500 ppm (ICP-OES/AAS) and DLS particle size ≤ 100 nm; these are separate parameters with separate methods.",
+      "Reading DLS alongside TEM is covered in \"Nano silver particle size: how to read DLS and TEM, and why the two numbers differ\", and digestion and recovery in \"Total silver by ICP for nano silver: digestion, dilution, matrix and recovery\".",
+      "## Agglomeration increases size without losing silver",
+      "Huynh and Chen (Environ Sci Technol, 2011) used time-resolved DLS to measure aggregation kinetics of citrate- and PVP-coated silver nanoparticles. For citrate-coated particles the critical coagulation concentration was 47.6 mM NaCl but only 2.1 mM CaCl₂ and 2.7 mM MgCl₂, so divalent ions destabilised the particles far more. PVP-coated particles were markedly more stable in both NaCl and CaCl₂. When particles agglomerate, the DLS diameter rises but the silver stays in the bottle. The problem starts when clusters grow large enough to settle: if only the upper liquid is drawn off without mixing, the aliquot contains less silver than the bottle.",
+      "## Dissolution shrinks particles but the silver stays in the sample",
+      "Kittler and colleagues (Chem Mater, 2010) followed dissolution of citrate- and PVP-stabilised silver nanoparticles in water by dialysis for up to 125 days at 5, 25 and 37 °C. The particles dissolved slowly into ions over several days and reached a limiting value rather than dissolving completely; in some cases they released up to 90 % of their weight. Rate and extent depended on the coating and the storage temperature. In a closed bottle, the released ions remain in the sample, so total silver is unchanged while the particulate fraction falls. To know the particle-to-ion split you need a fractionation step such as ultrafiltration or dialysis, as described in \"Silver nanoparticles vs silver ions: how they differ and how to measure them\".",
+      "Izak-Nau and colleagues (RSC Advances, 2015) assessed many parameters of silver nanoparticles over storage time and conditions and concluded that agglomeration, dissolution, oxidation, capping-agent degradation and re-attachment of Ag⁺ ions all play a role. A sample can therefore contain both larger clusters and more ions while total silver is unchanged.",
+      "## When total silver really falls: settling, surface loss and sampling",
+      "OECD Guidance Document 318 on dissolution and dispersion stability notes that outcomes depend on test conditions and that a mass balance is needed to know where the material went. In practice, when total silver is lower than expected, check in this order: was the sample shaken or mixed before sampling; was it drawn from the whole bottle or only the top; is there sediment at the bottom or a film on the walls; did the sample pass through a filter or centrifuge tube before measurement; and do the digestion and spiked samples give acceptable recovery.",
+      "A simple way to separate the causes is to measure total silver in the upper portion, in the remixed bottom portion and in an acid rinse of the bottle walls, then add them up and compare with the starting silver. If the sum matches, silver has not been lost, only redistributed. Choosing a suitable bottle material also reduces adsorption losses; see \"Screening container materials for nano silver samples\".",
+      "## Reporting results so they are read correctly",
+      "When sending results to a supplier or laboratory, state the lot number, opening date, storage condition, how the sample was mixed before sampling, where the aliquot was taken, the size method (DLS or TEM) and the total silver method (digestion, instrument, recovery). Put size and total silver in separate columns and do not infer one from the other. This article covers raw-material measurement only and says nothing about the performance of nano silver or HIGEN products. When nano silver is used in finished agricultural, aquaculture, veterinary or cosmetic products, the finished product must be registered or notified under the relevant sector rules."
     ],
     "relatedId": "total-silver-assay-icp",
     "translationKey": "ag-library-nano-bac-tang-kich-thuoc-giam-ham-luong",
@@ -4193,19 +4330,28 @@
     "date": "2026-12-08",
     "sources": [
       {
-        "title": "OECD TG 125 — kích thước và phân bố hạt / particle size and size distribution",
+        "title": "OECD (2020). Guidance Document No. 318 for the testing of dissolution and dispersion stability of nanomaterials",
+        "url": "https://doi.org/10.1787/f0539ec5-en"
+      },
+      {
+        "title": "OECD (2022). Test No. 125: Nanomaterial particle size and size distribution of nanomaterials",
         "url": "https://doi.org/10.1787/af5f9bda-en"
       },
       {
-        "title": "NIST RM 8017 — hồ sơ vật liệu tham chiếu nano bạc / silver nanoparticle reference material",
-        "url": "https://tsapps.nist.gov/srmext/certificates/8017.pdf"
+        "title": "Kittler S, Greulich C, Diendorf J, Köller M, Epple M (2010). Toxicity of silver nanoparticles increases during storage because of slow dissolution under release of silver ions. Chem Mater 22(16):4548–4554",
+        "url": "https://doi.org/10.1021/cm100023p"
       },
       {
-        "title": "OECD GD 318 — độ hòa tan và độ ổn định phân tán / dissolution and dispersion stability",
-        "url": "https://doi.org/10.1787/f0539ec5-en"
+        "title": "Huynh KA, Chen KL (2011). Aggregation kinetics of citrate and polyvinylpyrrolidone coated silver nanoparticles in monovalent and divalent electrolyte solutions. Environ Sci Technol 45(13):5564–5571",
+        "url": "https://doi.org/10.1021/es200157h"
+      },
+      {
+        "title": "Izak-Nau E, Huk A, Reidy B, et al. (2015). Impact of storage conditions and storage time on silver nanoparticles' physicochemical properties and implications for their biological effects. RSC Advances 5:84172–84185",
+        "url": "https://doi.org/10.1039/C5RA10187E"
       }
     ],
-    "status": "published"
+    "status": "published",
+    "updated": "2026-12-09"
   },
   {
     "id": "nano-bac-hat-it-anh-huong-dls",

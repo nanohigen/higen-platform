@@ -1,5 +1,10 @@
 # Changelog
 
+## 2026-12-09 — tối ưu bài nano bạc trong nền chứa lưu huỳnh, kích thước tăng và bạc tổng, thời gian chờ sau pha
+
+- Viết lại song ngữ "Nano bạc trong nền chứa lưu huỳnh: sulfide hóa là gì, nhận biết và thử thế nào" (trước là "Nano bạc trong nền có hợp chất chứa lưu huỳnh"), "Kích thước nano bạc tăng có làm bạc tổng giảm không? Phân biệt kết tụ, hòa tan và thất thoát khi lấy mẫu" (trước là "Kích thước nano bạc tăng có làm bạc tổng giảm không?") và "Thời gian chờ sau khi pha nano bạc: chọn mốc 0, mốc kiểm tra và chỉ tiêu theo dõi" (trước là "Nano bạc trước và sau thời gian chờ sử dụng"). Mỗi bản 820–1.210 chữ, 5 mục, nguồn gồm bài báo có DOI (Levard 2011, 2012; Liu 2011; Kittler 2010; Huynh & Chen 2011; Izak-Nau 2015), OECD GD 318, OECD TG 125 và WHO TRS 992 Phụ lục 4 (hold-time); thông số Nano Silver lấy từ `content/products.json`.
+- Bỏ nguồn NIST RM 8017 khỏi bài kích thước tăng và bạc tổng vì không kiểm tra lại được tài liệu trong lần chạy này; thay bằng các bài báo có DOI đã kiểm tra. Không có chủ đề nào cùng ý định tìm kiếm để gộp.
+
 ## 2026-12-09 — tối ưu bài mẫu lưu, ly tâm và thử gia tốc, báo cáo bất tương thích nano bạc, gộp hai chủ đề
 
 - Viết lại song ngữ "Mẫu lưu nano bạc và chuỗi bàn giao: nhận mẫu, ghi nhãn, lưu giữ và truy xuất theo lô" (trước là "Mẫu lưu và chuỗi bàn giao cho lô nano bạc"), "Ly tâm và thử gia tốc độ bền nano bạc: đọc kết quả sàng lọc thế nào, khi nào cần dữ liệu thời gian thực" (trước là "Ly tâm sàng lọc và độ bền thực của nano bạc") và "Nano bạc bất tương thích trong công thức: nhận biết, ghi nhận và gửi báo cáo cho nhà cung cấp" (trước là "Gửi báo cáo bất tương thích nano bạc sao cho dễ xử lý"). Mỗi bản 880–1.240 chữ, 4–5 mục, nguồn gồm ICH Q7 (mục 6.13, 7.35, 11.7), WHO TRS 1010 Phụ lục 3, ISO/TR 13097:2013, ICH Q1 (bản cuối thông qua 17/11/2026, thay ICH Q1A(R2)), bài báo có DOI (Lerche 2019, Izak-Nau 2015, El Badawy 2010, Huynh & Chen 2011) và OECD GD 318; thông số Nano Silver lấy từ `content/products.json`.
