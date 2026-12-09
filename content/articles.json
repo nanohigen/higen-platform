@@ -274,23 +274,43 @@
     "series": "ag",
     "category": "research",
     "date": "2026-12-08",
-    "title": "Đọc kích thước hạt nano bạc qua DLS và TEM",
-    "summary": "Vì sao hai phương pháp có thể cho hai giá trị kích thước hữu ích khác nhau.",
+    "title": "Kích thước hạt nano bạc: đọc DLS và TEM thế nào, vì sao hai con số khác nhau?",
+    "summary": "DLS và TEM đo hai đại lượng khác nhau của cùng một mẫu nano bạc nên hiếm khi cho cùng một con số. Bài giải thích đường kính thủy động và đường kính lõi, ví dụ số liệu từ vật liệu tham chiếu NIST RM 8017, vì sao một ít hạt lớn có thể chi phối DLS, cách đọc thước tỷ lệ và hình dạng trên ảnh TEM, và cách so hai báo cáo kích thước cùng cơ sở.",
     "body": [
-      "DLS ước tính kích thước thủy động của các đối tượng tán xạ trong môi trường đo. TEM cho ảnh chiếu của hạt trên mẫu đã chuẩn bị. Lớp liên kết bề mặt, trạng thái phân tán và cách phân tích ảnh có thể làm các giá trị lệch nhau.",
-      "Muốn so hai lô, hãy giữ phương pháp và điều kiện đo nhất quán. Ghi cả cách biểu diễn phân bố và tình trạng mẫu, đồng thời hỏi phương pháp nào phục vụ câu hỏi của mình, chẳng hạn quan sát hình thái hay theo dõi trạng thái phân tán."
+      "Kích thước hạt nano bạc đo bằng DLS và bằng TEM là hai đại lượng khác nhau, nên hai con số thường không bằng nhau và cũng không cần bằng nhau. DLS (tán xạ ánh sáng động) ước tính đường kính thủy động của hạt đang chuyển động trong chất lỏng, gồm cả lớp bao bề mặt, và cho phân bố theo cường độ tán xạ. TEM (kính hiển vi điện tử truyền qua) đo hình chiếu hai chiều của lõi kim loại trên mẫu đã làm khô, rồi thống kê theo số hạt. Khi đọc báo cáo kích thước hạt nano bạc, hãy hỏi mỗi con số là đại lượng gì, tính theo trọng số nào và mẫu được chuẩn bị ra sao, trước khi so với chỉ tiêu hay với một lô khác.",
+      "## DLS và TEM đo hai đại lượng khác nhau",
+      "Hướng dẫn thử nghiệm OECD TG 125 về kích thước và phân bố kích thước hạt của vật liệu nano áp dụng cho khoảng 1 nm đến 1.000 nm và đưa vào tám phương pháp: AFM, ly tâm phân tích (CLS/AUC), DLS, phân tích độ linh động vi sai (DMAS), theo dõi hạt (PTA/NTA), SAXS, SEM và TEM. Việc có nhiều phương pháp cho thấy không có một kỹ thuật nào trả lời được mọi câu hỏi về kích thước. Hướng dẫn cũng nêu rằng với đường kính và chiều dài của sợi, kính hiển vi điện tử hiện là phương pháp duy nhất.",
+      "DLS ghi lại dao động của ánh sáng tán xạ khi hạt chuyển động Brown, suy ra hệ số khuếch tán rồi đổi sang đường kính thủy động. Đường kính này gồm lõi bạc, lớp polymer hay chất ổn định bám trên bề mặt và lớp dung môi đi cùng hạt. Kết quả thường báo dưới dạng z-average theo phân tích cumulant, kèm chỉ số đa phân tán PDI; cách đọc PDI có trong bài \"Chỉ số PDI trong DLS là gì? Cách đọc độ đa phân tán của nguyên liệu nano\". TEM thì chụp mẫu đã nhỏ lên lưới và làm khô; lõi bạc cho tương phản mạnh, còn lớp bao hữu cơ gần như không thấy. Phần mềm phân tích ảnh đo từng hạt rồi lập phân bố theo số hạt, thường dưới dạng đường kính tương đương.",
+      "## Ví dụ số liệu: vật liệu tham chiếu NIST RM 8017",
+      "Vật liệu tham chiếu NIST RM 8017 là hạt nano bạc bọc PVP, đường kính danh định 75 nm, được nhiều phương pháp đo trên cùng một lô. Giá trị tham chiếu (khoảng 95 %) là: AFM 70,1 ± 6,0 nm (chiều cao hạt lớn nhất, theo số hạt, mẫu khô); TEM 74,6 ± 3,8 nm (đường kính cầu tương đương, theo số hạt, mẫu khô); USAXS 67,9 ± 0,8 nm (theo thể tích, mẫu lỏng); và DLS 105,6 ± 4,6 nm (z-average theo cường độ, đo tán xạ ngược 173°, phân tích cumulant theo ISO 22412:2008). Như vậy DLS lớn hơn ba phương pháp kia khoảng 30–35 nm, và báo cáo của NIST giải thích chênh lệch này bằng việc DLS đo cả lớp vỏ PVP quanh lõi.",
+      "Báo cáo cũng cho thấy một phép đo TEM cẩn thận trông như thế nào: hơn 16.000 hạt từ 9 lọ được đo, hạt chạm nhau và hạt nằm ở mép khung ảnh bị loại; phân bố TEM trải từ 66,3 nm ở bách phân vị thứ 5 đến 81,3 nm ở bách phân vị thứ 95. Giá trị tham chiếu chỉ áp dụng cho mẫu phân tích trong 24 giờ sau khi hoàn nguyên, và hướng dẫn yêu cầu không đánh siêu âm. Bài học cho người mua là cùng một vật liệu, các phòng thử nghiệm làm cẩn thận vẫn ra bốn con số khác nhau; khác biệt nằm ở bản chất đại lượng đo, không phải sai số.",
+      "## Vì sao một ít hạt lớn có thể chi phối DLS",
+      "Trong vùng tán xạ Rayleigh, cường độ tán xạ tỷ lệ với lũy thừa sáu của kích thước hạt (Stetefeld và cộng sự, 2016). Theo quan hệ gần đúng này, một hạt 100 nm tán xạ mạnh gấp 2⁶ = 64 lần một hạt 50 nm. Vì thế các khối kết tụ hay bụi, dù rất ít về số lượng, có thể kéo z-average lên hoặc tạo một đỉnh riêng trên phân bố theo cường độ. Phân bố theo cường độ là dữ liệu gốc của DLS; có thể đổi sang phân bố theo thể tích hay theo số hạt bằng lý thuyết Mie, nhưng phép đổi cần giả định về hình dạng và tính chất quang của hạt. Vì vậy khi so hai báo cáo, hãy so cùng cơ sở: cường độ với cường độ, số hạt với số hạt.",
+      "Nếu z-average tăng ở một lần đo, xem lại các lần đo lặp, độ sạch của cuvet, nước pha và thời gian từ khi pha đến khi đo trước khi kết luận mẫu đã kết tụ. Có thể lọc nước pha để loại bụi, còn lọc chính mẫu nano bạc sẽ làm thay đổi mẫu nên chỉ làm khi đã thống nhất mục đích. Khi phát hiện đỉnh ngoài dự kiến, hỏi phòng thử nghiệm họ xác nhận lại bằng cách nào và mẫu gốc có được lưu để đo lại không.",
+      "## Đọc ảnh TEM: thước tỷ lệ, số hạt và hình dạng",
+      "Đo theo thanh tỷ lệ trên ảnh gốc hoặc ảnh xuất ra với tỷ lệ còn nguyên; không dùng ảnh chụp màn hình đã đổi kích thước. Yêu cầu ảnh ở vài trường nhìn, số hạt đã đo và quy tắc chọn hoặc loại hạt, như cách NIST loại hạt chạm nhau và hạt ở mép ảnh. Ảnh TEM là hình chiếu hai chiều: một hạt dẹt nhìn thẳng mặt và nhìn nghiêng cho đường viền khác nhau, nên nếu hình dạng quan trọng với ứng dụng, hãy thống nhất trước đại lượng mô tả như độ tròn hay tỷ lệ hai trục. Tách nhận định từ một ảnh đẹp khỏi thống kê nhiều hạt, và hỏi ảnh minh họa có thuộc đúng mã lô đang đánh giá không. Các hạt đứng sát nhau trên lưới có thể hình thành khi làm khô, nên không dùng ảnh TEM để kết luận trạng thái phân tán trong chất lỏng; đó là việc của DLS hay các phương pháp đo trong pha lỏng.",
+      "## Chỉ tiêu kích thước của Nano Silver 15.000 ppm và cách so hai báo cáo",
+      "Với Nano Silver 15.000 ppm của HIGEN, chỉ tiêu kích thước hạt công khai là ≤ 100 nm đo bằng DLS theo ISO 22412, cùng đỉnh hấp thụ λmax 395–420 nm đo UV-Vis và thế zeta ghi nhận theo lô. Đây là giá trị DLS, tức đường kính thủy động, không phải đường kính lõi từ TEM. Kết quả từng lô ghi trên CoA gửi kèm hàng. Nếu dự án cần thêm số liệu TEM, hãy thống nhất phương pháp, số hạt và đại lượng thống kê trước khi đặt đo. Phổ UV-Vis là cách kiểm tra nhanh bổ sung, được giải thích trong bài \"Màu và phổ UV-Vis nói gì về nano bạc? Cách đọc đỉnh hấp thụ\"; các giá trị D10, D50, D90 có trong bài \"D10, D50 và D90 là gì?\".",
+      "Khi so hai báo cáo kích thước, kiểm tra các điểm sau: cùng phương pháp và góc đo; cùng nhiệt độ, độ pha loãng và nước pha; cùng trọng số (cường độ, thể tích hay số hạt); cùng đại lượng (z-average, đỉnh phân bố hay D50); số lần đo lặp; tuổi mẫu tính từ khi mở chai. Với TEM, thêm số hạt, số trường nhìn, quy tắc loại hạt và đại lượng mô tả. Kích thước hạt chỉ là một chỉ tiêu của nguyên liệu, không nói lên hiệu quả trong sản phẩm cuối. Khi dùng nano bạc trong thành phẩm nông nghiệp, thủy sản, thú y hay mỹ phẩm, thành phẩm phải được đăng ký hoặc công bố theo quy định chuyên ngành."
     ],
     "sources": [
       {
-        "title": "OECD Test Guideline 125 — Particle size and size distribution",
-        "url": "https://www.oecd.org/en/publications/test-no-125-nanomaterial-particle-size-and-size-distribution-of-nanomaterials_af5f9bda-en.html"
+        "title": "OECD Test Guideline 125 — Nanomaterial particle size and size distribution of nanomaterials",
+        "url": "https://doi.org/10.1787/af5f9bda-en"
       },
       {
-        "title": "NIST RM 8017 — Reference material for silver nanoparticles",
+        "title": "NIST RM 8017 — Silver nanoparticles, nominal diameter 75 nm (report of investigation)",
         "url": "https://tsapps.nist.gov/srmext/certificates/8017.pdf"
+      },
+      {
+        "title": "Stetefeld J, McKenna SA, Patel TR (2016). Dynamic light scattering: a practical guide and applications in biomedical sciences. Biophys Rev 8:409–427",
+        "url": "https://doi.org/10.1007/s12551-016-0218-6"
       }
     ],
-    "status": "published"
+    "status": "published",
+    "description": "Kích thước hạt nano bạc qua DLS và TEM: vì sao DLS thường lớn hơn, hạt lớn chi phối tín hiệu, đọc thước tỷ lệ và hình dạng ảnh TEM.",
+    "relatedId": "pdi-trong-bao-cao-dls-la-gi",
+    "updated": "2026-12-09"
   },
   {
     "id": "nano-silver-particle-size-dls-tem",
@@ -299,23 +319,43 @@
     "series": "ag",
     "category": "research",
     "date": "2026-12-08",
-    "title": "Reading nano silver particle size from DLS and TEM",
-    "summary": "Why microscopy and light scattering can legitimately report different sizes.",
+    "title": "Nano silver particle size: how to read DLS and TEM, and why the two numbers differ",
+    "summary": "DLS and TEM measure different quantities of the same nano silver sample, so they rarely give the same number. This article explains hydrodynamic versus core diameter, worked figures from the NIST RM 8017 reference material, why a few large particles can dominate DLS, how to read scale bars and shape in TEM images, and how to compare two size reports on the same basis.",
     "body": [
-      "DLS estimates hydrodynamic size in the test medium. TEM measures projected images of particles on a prepared specimen. Surface layers, agglomeration and microscopy preparation can all affect the comparison.",
-      "Use the same protocol across lots and preserve the distribution basis and sample conditions. Choose microscopy for projected morphology and use dispersion measurements to address the behaviour of the material in a stated medium."
+      "Nano silver particle size measured by DLS and by TEM describes two different quantities, so the two numbers are usually not equal and do not need to be. Dynamic light scattering (DLS) estimates the hydrodynamic diameter of particles moving in a liquid, including their surface coating, and reports an intensity-weighted distribution. Transmission electron microscopy (TEM) measures the two-dimensional projection of the metal core on a dried specimen and counts particles by number. When you read a nano silver particle size report, ask what quantity each number is, which weighting it uses and how the sample was prepared before comparing it with a specification or with another lot.",
+      "## DLS and TEM measure different quantities",
+      "OECD Test Guideline 125 on particle size and size distribution of nanomaterials covers roughly 1 nm to 1,000 nm and includes eight methods: AFM, centrifugal liquid sedimentation or analytical ultracentrifugation (CLS/AUC), DLS, differential mobility analysis (DMAS), particle tracking analysis (PTA/NTA), SAXS, SEM and TEM. The fact that eight methods are needed shows that no single technique answers every size question. The guideline also notes that for the diameter and length of fibres, electron microscopy is currently the only method available.",
+      "DLS records fluctuations in scattered light as particles undergo Brownian motion, derives a diffusion coefficient and converts it into a hydrodynamic diameter. That diameter includes the silver core, the polymer or stabiliser layer on its surface and the solvent that moves with the particle. Results are usually reported as a z-average from cumulants analysis together with a polydispersity index; reading the PDI is covered in \"What is PDI in DLS? How to read the polydispersity index of nanomaterial dispersions\". TEM images a sample dropped onto a grid and dried; the silver core gives strong contrast while organic coatings are almost invisible. Image analysis measures each particle and builds a number-weighted distribution, usually as an equivalent diameter.",
+      "## Worked figures: the NIST RM 8017 reference material",
+      "NIST RM 8017 consists of PVP-coated silver nanoparticles with a nominal diameter of 75 nm, measured by several methods on the same lot. The reference values (95 % intervals) are: AFM 70.1 ± 6.0 nm (maximum particle height, number-weighted, dry); TEM 74.6 ± 3.8 nm (equivalent spherical diameter, number-weighted, dry); USAXS 67.9 ± 0.8 nm (volume-weighted, in liquid); and DLS 105.6 ± 4.6 nm (intensity-weighted z-average, 173° backscatter, cumulants analysis per ISO 22412:2008). DLS therefore reads about 30–35 nm larger than the other three methods, and the NIST report attributes the difference to DLS sensing the PVP corona around the core.",
+      "The report also shows what careful TEM work looks like: more than 16,000 particles from 9 vials were measured, and touching particles and particles at the frame edge were excluded; the TEM distribution runs from 66.3 nm at the 5th percentile to 81.3 nm at the 95th. The reference values apply to samples analysed within 24 hours of reconstitution, and the instructions say not to sonicate. The lesson for buyers is that the same material, measured carefully, still produced four different numbers; the differences come from what each method measures, not from error.",
+      "## Why a few large particles can dominate DLS",
+      "In the Rayleigh regime, scattered intensity depends on the sixth power of particle size (Stetefeld et al., 2016). On that approximate relation, a 100 nm particle scatters 2⁶ = 64 times more light than a 50 nm particle. Aggregates or dust, even when few in number, can therefore pull the z-average up or create a separate peak in the intensity distribution. The intensity distribution is the primary DLS output; it can be converted to volume- or number-weighted distributions using Mie theory, but the conversion relies on assumptions about particle shape and optical properties. When comparing two reports, compare like with like: intensity with intensity, number with number.",
+      "If the z-average rises in one measurement, check the repeat runs, cuvette cleanliness, the diluent and the time between dilution and measurement before concluding that the sample has aggregated. Filtering the diluent removes dust; filtering the nano silver sample itself changes the sample, so do it only when the purpose is agreed. When an unexpected peak appears, ask the laboratory how it was confirmed and whether the original sample was retained for remeasurement.",
+      "## Reading TEM images: scale bars, particle counts and shape",
+      "Measure against the scale bar on the original image or an export that keeps the scale intact, not on a resized screenshot. Ask for images from several fields of view, the number of particles measured and the rules used to select or exclude particles, such as NIST excluding touching particles and particles at the image edge. A TEM image is a two-dimensional projection: a flat particle seen face-on and edge-on gives different outlines, so if shape matters for your application, agree in advance on a descriptor such as circularity or aspect ratio. Keep impressions from one attractive image separate from statistics on many particles, and ask whether an illustrative image comes from the lot under evaluation. Particles lying close together on the grid can form during drying, so do not use TEM to judge the dispersion state in liquid; that is the job of DLS and other liquid-phase methods.",
+      "## The size specification of Nano Silver 15,000 ppm and comparing two reports",
+      "For HIGEN Nano Silver 15,000 ppm, the published particle size requirement is ≤ 100 nm by DLS to ISO 22412, together with an absorption peak λmax of 395–420 nm by UV-Vis and zeta potential reported per lot. This is a DLS value, a hydrodynamic diameter, not a TEM core diameter. Results for each lot appear on the CoA supplied with the goods. If your project also needs TEM data, agree on the method, particle count and statistic before ordering the measurement. UV-Vis is a useful quick complementary check, explained in \"Nano silver UV-Vis spectrum: what colour and the absorption peak tell you\"; D10, D50 and D90 values are covered in \"What are D10, D50 and D90?\".",
+      "When comparing two size reports, check: the same method and scattering angle; the same temperature, dilution and diluent; the same weighting (intensity, volume or number); the same statistic (z-average, distribution peak or D50); the number of repeat runs; and sample age since the container was opened. For TEM, add the particle count, number of fields, exclusion rules and shape descriptor. Particle size is one property of the raw material and says nothing about performance in a finished product. When nano silver is used in finished products for agriculture, aquaculture, veterinary use or cosmetics, the finished product must be registered or notified under the relevant sector rules."
     ],
     "sources": [
       {
-        "title": "OECD Test Guideline 125 — Particle size and size distribution",
-        "url": "https://www.oecd.org/en/publications/test-no-125-nanomaterial-particle-size-and-size-distribution-of-nanomaterials_af5f9bda-en.html"
+        "title": "OECD Test Guideline 125 — Nanomaterial particle size and size distribution of nanomaterials",
+        "url": "https://doi.org/10.1787/af5f9bda-en"
       },
       {
-        "title": "NIST RM 8017 — Reference material for silver nanoparticles",
+        "title": "NIST RM 8017 — Silver nanoparticles, nominal diameter 75 nm (report of investigation)",
         "url": "https://tsapps.nist.gov/srmext/certificates/8017.pdf"
+      },
+      {
+        "title": "Stetefeld J, McKenna SA, Patel TR (2016). Dynamic light scattering: a practical guide and applications in biomedical sciences. Biophys Rev 8:409–427",
+        "url": "https://doi.org/10.1007/s12551-016-0218-6"
       }
     ],
-    "status": "published"
+    "status": "published",
+    "description": "Nano silver particle size by DLS and TEM: why DLS reads larger, how large particles dominate the signal, and reading TEM scale bars and shape.",
+    "relatedId": "what-pdi-means-in-dls",
+    "updated": "2026-12-09"
   },
   {
     "id": "nuoc-pha-anh-huong-nano-bac",
@@ -376,7 +416,7 @@
       "## Vị trí đỉnh và kích thước hạt",
       "Đỉnh plasmon dịch về bước sóng dài khi hạt lớn lên. Bảng tham chiếu của Paramelle và cộng sự (2014) cho hạt bạc hình cầu bọc citrate trong nước, tính theo lý thuyết Mie và đối chiếu với dữ liệu thực nghiệm, cho các đỉnh khoảng 392 nm với hạt 10 nm, 401 nm với 20 nm, 412 nm với 40 nm, 421 nm với 50 nm, 432 nm với 60 nm, 458 nm với 80 nm và 493 nm với 100 nm. Vật liệu tham chiếu NIST RM 8017, hạt bọc PVP có kích thước TEM 74,6 nm, có đỉnh trung bình ở 457 nm, phù hợp với xu hướng này.",
       "Bảng trên dùng tốt nhất cho hạt cầu, đơn phân tán, bọc citrate. Nhóm tác giả lưu ý độ phân tán kích thước của mẫu thực có thể làm λmax lệch về bước sóng dài, hạt nhỏ hơn 20 nm có đỉnh thấp hơn mô phỏng, và thay lớp bọc sẽ làm đặc tính hấp thụ thay đổi. Kelly và cộng sự (2003) cũng chỉ ra tính chất quang của hạt kim loại phụ thuộc đồng thời vào kích thước, hình dạng và môi trường xung quanh. Vì vậy không nên suy ra kích thước chỉ từ một giá trị λmax.",
-      "Trong tiêu chuẩn cơ sở TCCS 01:2026/HIGEN, đỉnh hấp thụ 395 – 420 nm là một chỉ tiêu theo lô, đi cùng kích thước hạt theo DLS ≤ 100 nm đo theo ISO 22412. Hai chỉ tiêu bổ sung cho nhau: UV-Vis nhạy với thay đổi của quần thể hạt, còn DLS cho kích thước thủy động học. Bài “Đọc kích thước hạt nano bạc qua DLS và TEM” giải thích vì sao các phương pháp đo kích thước cho giá trị khác nhau.",
+      "Trong tiêu chuẩn cơ sở TCCS 01:2026/HIGEN, đỉnh hấp thụ 395 – 420 nm là một chỉ tiêu theo lô, đi cùng kích thước hạt theo DLS ≤ 100 nm đo theo ISO 22412. Hai chỉ tiêu bổ sung cho nhau: UV-Vis nhạy với thay đổi của quần thể hạt, còn DLS cho kích thước thủy động học. Bài “Kích thước hạt nano bạc: đọc DLS và TEM thế nào, vì sao hai con số khác nhau?” giải thích vì sao các phương pháp đo kích thước cho giá trị khác nhau.",
       "## Độ cao và hình dạng đỉnh: hòa tan và kết tụ",
       "Độ hấp thụ tăng theo lượng hạt trong đường đi của ánh sáng, nên khi hạt hòa tan thành ion, đỉnh thấp xuống. Zook và cộng sự đã dùng diện tích dưới dải hấp thụ plasmon để đo lượng bạc còn ở dạng hạt, đối chiếu với ICP-MS, mà không cần bước tách. Điều kiện quan trọng là trạng thái kết tụ không đổi, vì kết tụ cũng làm phổ thay đổi.",
       "Khi so hai mẫu, đỉnh thấp hơn có thể do hòa tan, do hạt lắng hoặc bám vào thành chai, hoặc do hệ số pha loãng khác nhau. Đỉnh rộng ra hoặc có vai ở bước sóng dài gợi ý phân bố kích thước rộng hơn hay kết tụ. Tejamaya và cộng sự (2012) theo dõi đồng thời cộng hưởng plasmon, kích thước, kết tụ và hình dạng của nano bạc trong môi trường thử độc sinh thái suốt 21 ngày và thấy hạt ổn định bằng điện tích (citrate) kém bền hơn hạt ổn định không gian (PVP, PEG). Một thay đổi trên phổ là tín hiệu cần kiểm tra thêm, chưa phải kết luận.",
@@ -440,7 +480,7 @@
       "## Peak position and particle size",
       "The plasmon peak moves to longer wavelengths as particles grow. The reference table of Paramelle et al. (2014) for citrate-capped spherical silver particles in water, calculated with Mie theory and checked against experimental data, gives peaks of about 392 nm for 10 nm particles, 401 nm for 20 nm, 412 nm for 40 nm, 421 nm for 50 nm, 432 nm for 60 nm, 458 nm for 80 nm and 493 nm for 100 nm. The reference material NIST RM 8017, PVP-coated particles measuring 74.6 nm by TEM, has an average peak at 457 nm, in line with that trend.",
       "The table works best for monodisperse, spherical, citrate-capped particles. The authors note that the size spread of real samples can bias λmax towards longer wavelengths, that particles below 20 nm show lower peaks than simulated, and that changing the capping layer changes the absorbance. Kelly et al. (2003) likewise show that the optical response of metal nanoparticles depends on size, shape and the surrounding medium together. Do not infer size from a single λmax value.",
-      "In the manufacturer standard TCCS 01:2026/HIGEN, an absorption peak of 395 – 420 nm is a lot parameter that sits alongside a DLS particle size of ≤ 100 nm measured to ISO 22412. The two complement each other: UV-Vis is sensitive to changes in the particle population, while DLS reports a hydrodynamic size. “Reading nano silver particle size from DLS and TEM” explains why sizing methods give different values.",
+      "In the manufacturer standard TCCS 01:2026/HIGEN, an absorption peak of 395 – 420 nm is a lot parameter that sits alongside a DLS particle size of ≤ 100 nm measured to ISO 22412. The two complement each other: UV-Vis is sensitive to changes in the particle population, while DLS reports a hydrodynamic size. “Nano silver particle size: how to read DLS and TEM, and why the two numbers differ” explains why sizing methods give different values.",
       "## Peak height and shape: dissolution and aggregation",
       "Absorbance rises with the amount of particles in the light path, so the peak falls when particles dissolve into ions. Zook et al. used the area under the plasmon band to measure silver remaining in particle form, validated against ICP-MS, without any separation step. The key condition is a constant agglomeration state, because agglomeration also changes the spectrum.",
       "When comparing two samples, a lower peak can mean dissolution, particles settling or sticking to the container, or a different dilution. A broader peak or a shoulder at longer wavelengths suggests a wider size distribution or aggregation. Tejamaya et al. (2012) tracked plasmon resonance, size, aggregation and shape of silver nanoparticles in ecotoxicology media for 21 days and found charge-stabilised (citrate) particles less stable than sterically stabilised (PVP, PEG) ones. A spectral change is a prompt for further checks, not a conclusion.",
@@ -2677,7 +2717,7 @@
       "Đưa mọi báo giá về cùng khối lượng đặt, cùng điều kiện giao và cùng địa điểm. Chuẩn hóa theo lượng hoạt chất, không chỉ theo thể tích dung dịch: hai sản phẩm cùng ghi “ppm” có thể khác cơ sở tính (khối lượng trên khối lượng hay khối lượng trên thể tích) hoặc khác dạng hóa học dùng để quy đổi. Ví dụ, Nano Berberin 10.000 ppm của HIGEN là hàm lượng danh định tính theo berberin clorid bằng HPLC. Bài “ppm là gì? Đổi ppm sang mg/kg, mg/L và % cho nguyên liệu dạng lỏng” hướng dẫn quy đổi.",
       "So thêm những gì đi kèm giá: tài liệu cấp theo lô, hạn dùng còn lại khi giao, điều kiện bảo quản trong vận chuyển, thời gian giao và chính sách cấp mẫu. Tránh dùng một con số giá chung để so hai phương án giao nhận khác nhau. Bài “TDS, SDS và CoA khác nhau thế nào? Chọn đúng tài liệu khi mua nguyên liệu nano” giúp xác định tài liệu nào trả lời câu hỏi nào.",
       "## Bước 4: thử mẫu, nghiệm thu lô và kiểm soát thay đổi",
-      "Đặt tiêu chí đạt trước khi thử mẫu, như trình bày trong bài “Đặt tiêu chí đạt trước khi thử nguyên liệu nano”. Khi chuyển sang mua lô, ICH Q7 gợi ý các nguyên tắc nghiệm thu: có quy trình bằng văn bản cho tiếp nhận, nhận dạng, biệt trữ và bảo quản (mục 7.10); kiểm tra bằng mắt từng bao bì khi nhận và giữ biệt trữ đến khi được chấp nhận (mục 7.20); thực hiện ít nhất một phép thử định danh cho mỗi lô, còn các chỉ tiêu khác có thể dựa vào CoA của nhà cung cấp đã được đánh giá (mục 7.30); phân tích đầy đủ ít nhất ba lô trước khi giảm phép thử nội bộ và định kỳ kiểm tra độ tin cậy của CoA (mục 7.31); mẫu lấy phải đại diện cho lô (mục 7.33).",
+      "Đặt tiêu chí đạt trước khi thử mẫu, như trình bày trong bài “Tiêu chí đạt khi thử nguyên liệu nano: đặt trước chỉ tiêu, ngưỡng, quy tắc quyết định và kế hoạch xác nhận”. Khi chuyển sang mua lô, ICH Q7 gợi ý các nguyên tắc nghiệm thu: có quy trình bằng văn bản cho tiếp nhận, nhận dạng, biệt trữ và bảo quản (mục 7.10); kiểm tra bằng mắt từng bao bì khi nhận và giữ biệt trữ đến khi được chấp nhận (mục 7.20); thực hiện ít nhất một phép thử định danh cho mỗi lô, còn các chỉ tiêu khác có thể dựa vào CoA của nhà cung cấp đã được đánh giá (mục 7.30); phân tích đầy đủ ít nhất ba lô trước khi giảm phép thử nội bộ và định kỳ kiểm tra độ tin cậy của CoA (mục 7.31); mẫu lấy phải đại diện cho lô (mục 7.33).",
       "Thay đổi nguồn cung nguyên liệu quan trọng nên được xử lý theo quy trình kiểm soát thay đổi (ICH Q7 mục 7.14). Lưu mẫu thử ban đầu và hồ sơ của nó để đối chiếu với lô giao sau, như bài “Đối chiếu mẫu thử với lô giao hàng” hướng dẫn.",
       "Với HIGEN, khách dùng nút “Yêu cầu hồ sơ” trên trang sản phẩm để nhận TDS, SDS, tiêu chuẩn cơ sở và CoA theo lô; các bài “Mua carbon quantum dots HiDots™ làm nguyên liệu R&D: cần kiểm tra gì?” và “Mua nano bạc 15.000 ppm làm nguyên liệu: doanh nghiệp cần kiểm tra gì?” đi sâu từng nguyên liệu. Hồ sơ nguyên liệu không chứng minh hiệu quả của thành phẩm; khi nguyên liệu nano được đưa vào sản phẩm nông nghiệp, thủy sản, thú y hay mỹ phẩm, thành phẩm phải đăng ký hoặc công bố theo quy định chuyên ngành trước khi lưu hành."
     ],
@@ -2730,7 +2770,7 @@
       "Bring every quote to the same order quantity, delivery terms and destination. Normalise to the amount of active material, not just volume of liquid: two products both labelled “ppm” may use different bases (mass per mass or mass per volume) or a different chemical form for the calculation. For example, HIGEN's Nano Berberine 10,000 ppm is a nominal content expressed as berberine chloride by HPLC. “What is ppm? Converting ppm to mg/kg, mg/L and % for liquid raw materials” shows the conversions.",
       "Also compare what comes with the price: lot documentation, remaining shelf life on delivery, transport conditions, lead time and sample policy. Avoid using a single headline price to compare two different delivery arrangements. “TDS vs SDS vs CoA: which document answers which question when buying nanomaterials” explains which document answers which question.",
       "## Step 4: trial samples, accept lots and control changes",
-      "Set pass criteria before testing a sample, as described in “Set go/no-go criteria before a material pilot”. Once you move to regular lots, ICH Q7 suggests acceptance principles: written procedures for receipt, identification, quarantine and storage (section 7.10); visual examination of each container on receipt and quarantine until release (section 7.20); at least one identity test for each batch, with other attributes taken from the CoA of an evaluated supplier (section 7.30); full analyses on at least three batches before reducing in-house testing, with periodic checks of CoA reliability (section 7.31); and representative sampling (section 7.33).",
+      "Set pass criteria before testing a sample, as described in “Acceptance criteria for nanomaterial trials: set parameters, limits, decision rules and confirmation plans in advance”. Once you move to regular lots, ICH Q7 suggests acceptance principles: written procedures for receipt, identification, quarantine and storage (section 7.10); visual examination of each container on receipt and quarantine until release (section 7.20); at least one identity test for each batch, with other attributes taken from the CoA of an evaluated supplier (section 7.30); full analyses on at least three batches before reducing in-house testing, with periodic checks of CoA reliability (section 7.31); and representative sampling (section 7.33).",
       "Changing the source of a critical material should go through change control (ICH Q7 section 7.14). Retain the original evaluation sample and its records so later deliveries can be compared, as explained in “Comparing an evaluation sample with delivered lots”.",
       "At HIGEN, customers use the “Request documents and a quote” button on each product page to receive the TDS, SDS, manufacturer standard and lot CoA; “Sourcing HiDots™ carbon quantum dots for R&D: what to check” and “Buying 15,000 ppm nano silver as a raw material: what to check” go deeper for each material. Raw-material documents do not demonstrate the performance of a finished product; when a nanomaterial goes into an agricultural, aquaculture, veterinary or cosmetic product, the finished product must be registered or notified under the applicable sector rules before it is marketed."
     ],
@@ -3360,7 +3400,7 @@
       "Bài tổng quan lưu ý rằng ly tâm không phải lúc nào cũng loại được hạt bạc rất nhỏ (dưới khoảng 4 nm), còn siêu lọc có thể làm mất ion bạc, nên đối chứng dịch lọc cần ghi rõ cách tách. Vật liệu nano cũng có thể hấp phụ thuốc thử và giả tín hiệu của các phép thử như MTT, LDH hay đỏ trung tính. Với nano bạc, bài “Nano bạc và ion bạc Ag⁺ khác nhau thế nào?” giải thích cách tách và đo hai dạng này.",
       "## Ghi hồ sơ đối chứng để so sánh được",
       "Trước khi đo, viết một bảng ngắn: mỗi mẫu trắng hoặc đối chứng dùng để loại trừ giả thuyết nào, được chuẩn bị ra sao, giữ điều kiện nào giống mẫu thử (nền, pH, thời gian chờ, nhiệt độ, dụng cụ chứa) và tiêu chí nào cho thấy đối chứng đạt. Nếu không thể giữ điều kiện giống hệt, ghi điểm khác và thu hẹp kết luận tương ứng. Lưu mã lô nguyên liệu, mã lô thuốc thử và ngày pha của từng mẫu trắng.",
-      "Bảng này nên đi cùng tiêu chí đạt đã thống nhất trước khi thử, như bài “Đặt tiêu chí đạt trước khi thử nguyên liệu nano” đề xuất. Khi thử HiDots™ Carbon Quantum Dots, sản phẩm chủ lực của HIGEN, mẫu trắng nước khử ion và mẫu trắng nền nên được đo cùng cuvet và cùng thiết lập khe với mẫu; thông số đỉnh phát xạ 430–470 nm và QY ≥ 10 % trên trang sản phẩm là yêu cầu theo tiêu chuẩn cơ sở của nhà sản xuất, kết quả từng lô ghi trên CoA.",
+      "Bảng này nên đi cùng tiêu chí đạt đã thống nhất trước khi thử, như bài “Tiêu chí đạt khi thử nguyên liệu nano: đặt trước chỉ tiêu, ngưỡng, quy tắc quyết định và kế hoạch xác nhận” đề xuất. Khi thử HiDots™ Carbon Quantum Dots, sản phẩm chủ lực của HIGEN, mẫu trắng nước khử ion và mẫu trắng nền nên được đo cùng cuvet và cùng thiết lập khe với mẫu; thông số đỉnh phát xạ 430–470 nm và QY ≥ 10 % trên trang sản phẩm là yêu cầu theo tiêu chuẩn cơ sở của nhà sản xuất, kết quả từng lô ghi trên CoA.",
       "Kết quả thử nghiệm với nguyên liệu chỉ là dữ liệu đánh giá nguyên liệu, không phải bằng chứng hiệu quả của thành phẩm. Thành phẩm dùng trong nông nghiệp, thủy sản, thú y hay mỹ phẩm phải được đăng ký hoặc công bố theo quy định chuyên ngành trước khi lưu hành."
     ],
     "sources": [
@@ -3406,7 +3446,7 @@
       "The review notes that centrifugation does not always remove the smallest silver particles (below about 4 nm), while ultrafiltration can lose silver ions, so a filtrate control must state how separation was done. Nanomaterials can also adsorb reagents and mimic the signal of assays such as MTT, LDH or neutral red. For silver, the article “Silver nanoparticles vs silver ions” explains how to separate and measure the two forms.",
       "## Recording controls so results stay comparable",
       "Before measuring, write a short table: which hypothesis each blank or control rules out, how it is prepared, which conditions it shares with the test sample (matrix, pH, waiting time, temperature, container) and what result shows that the control passed. If conditions cannot be matched exactly, record the difference and narrow the conclusion accordingly. Keep the material lot, reagent lots and preparation date of each blank.",
-      "That table belongs next to the pass criteria agreed before testing, as described in “Set go/no-go criteria before a material pilot”. When evaluating HiDots™ Carbon Quantum Dots, HIGEN's flagship material, measure the deionised-water blank and the matrix blank in the same cuvette and with the same slit settings as the sample. The 430–470 nm emission peak and QY ≥ 10 % on the product page are requirement ranges from the manufacturer standard; each lot's results appear on its CoA.",
+      "That table belongs next to the pass criteria agreed before testing, as described in “Acceptance criteria for nanomaterial trials: set parameters, limits, decision rules and confirmation plans in advance”. When evaluating HiDots™ Carbon Quantum Dots, HIGEN's flagship material, measure the deionised-water blank and the matrix blank in the same cuvette and with the same slit settings as the sample. The 430–470 nm emission peak and QY ≥ 10 % on the product page are requirement ranges from the manufacturer standard; each lot's results appear on its CoA.",
       "Results obtained on a raw material are evaluation data for that material, not evidence of finished-product performance. Finished products for agriculture, aquaculture, veterinary or cosmetic use must be registered or notified under the relevant sector rules before they are placed on the market."
     ],
     "sources": [
@@ -3434,13 +3474,30 @@
     "series": "buy",
     "category": "knowledge",
     "date": "2026-12-08",
-    "title": "Đặt tiêu chí đạt trước khi thử nguyên liệu nano",
-    "summary": "Biến mục tiêu chung thành phép kiểm có ngưỡng và người ra quyết định.",
+    "title": "Tiêu chí đạt khi thử nguyên liệu nano: đặt trước chỉ tiêu, ngưỡng, quy tắc quyết định và kế hoạch xác nhận",
+    "summary": "Tiêu chí đạt cần được viết xong trước khi thử nguyên liệu nano, không phải sau khi thấy kết quả. Bài hướng dẫn chọn chỉ tiêu chính và mốc đo, mô tả tiêu chí định tính, dùng khái niệm giới hạn, vùng bảo vệ và quy tắc quyết định theo JCGM 106 khi kết quả sát ngưỡng, đặt đối chứng và kế hoạch xác nhận, cùng một mẫu bảng tiêu chí.",
     "body": [
-      "Mỗi phép thử cần ghi rõ mục đích, chỉ tiêu chính, đối chứng và mốc nhận kết quả. Với tiêu chí định tính như ngoại quan, mô tả cách quan sát để tránh mỗi người chấm theo một cách.",
-      "Khi kết quả sát ngưỡng hoặc mâu thuẫn, đặt trước cách xác nhận, chẳng hạn đo lại bằng phương pháp đã chọn hoặc thực hiện phép đối chiếu. Ghi người chịu trách nhiệm quyết định thử tiếp."
+      "Tiêu chí đạt khi thử nguyên liệu nano phải được viết xong và thống nhất trước khi bắt đầu thử. Một bộ tiêu chí đủ dùng gồm: mục đích của phép thử, chỉ tiêu chính và phụ, phương pháp đo, ngưỡng chấp nhận, đối chứng, mốc thời gian đo, quy tắc quyết định khi kết quả sát ngưỡng, cách xác nhận khi kết quả mâu thuẫn, và người có quyền quyết định thử tiếp. Tiêu chí đặt sau khi đã thấy dữ liệu dễ bị điều chỉnh cho vừa kết quả, và khi đó phép thử không còn trả lời được câu hỏi ban đầu.",
+      "## Vì sao phải đặt tiêu chí trước",
+      "Hướng dẫn JCGM 106:2012 về vai trò của độ không đảm bảo đo trong đánh giá sự phù hợp mô tả việc so kết quả đo với yêu cầu và ra quyết định theo một quy tắc quyết định đã được thiết lập và nêu rõ từ trước. Quy tắc đó phụ thuộc vào kết quả đo, yêu cầu cần đáp ứng và hậu quả của một quyết định sai. Áp vào thử nguyên liệu, điều này có nghĩa là trước khi pha mẫu, nhóm dự án cần biết kết quả nào thì đi tiếp, kết quả nào thì dừng và kết quả nào cần đo xác nhận.",
+      "Viết trước còn giúp các bên cùng hiểu một cách. Nhà cung cấp biết chỉ tiêu nào quan trọng để gửi đúng hồ sơ; phòng thử nghiệm biết cần độ chụm đến đâu; bộ phận mua hàng biết thời điểm có thể ra quyết định. Cách chọn phòng thử nghiệm phù hợp được trình bày trong bài \"Chọn phòng thử nghiệm cho nguyên liệu nano: phạm vi công nhận ISO/IEC 17025, phương pháp và thông tin gửi mẫu\".",
+      "## Chọn chỉ tiêu, phương pháp và mốc đo",
+      "Chọn một hoặc hai chỉ tiêu chính gắn trực tiếp với câu hỏi, các chỉ tiêu còn lại là phụ để giải thích. Ví dụ khi sàng lọc độ tương thích của nano bạc trong một nền, chỉ tiêu chính có thể là ngoại quan và kích thước hạt theo DLS sau thời gian lưu định trước; đỉnh hấp thụ UV-Vis và pH là chỉ tiêu phụ. Phương pháp phải phù hợp mục đích: ICH Q2(R2) yêu cầu chứng minh quy trình phân tích phù hợp với mục đích sử dụng, qua các đặc tính như tính đặc hiệu, khoảng làm việc, độ đúng và độ chụm. Nếu chưa biết độ chụm của phép đo trên nền của mình, thì chưa thể biết một chênh lệch có ý nghĩa hay không.",
+      "Định trước các mốc đo, chẳng hạn ngay sau khi pha và sau một số ngày lưu ở điều kiện xác định, vì độ bền phân tán là thuộc tính thay đổi theo thời gian. Hướng dẫn OECD số 318 mô tả cách thử độ tan và độ bền phân tán của vật liệu nano trong môi trường nước, và là tài liệu tham khảo khi thiết kế phép thử loại này. Ghi lại nồng độ đích, trình tự bổ sung, nhiệt độ, loại chai và điều kiện ánh sáng chung cho mọi mẫu.",
+      "## Mô tả tiêu chí định tính sao cho chấm được",
+      "Ngoại quan, độ đục, cặn hay đổi màu là tiêu chí hữu ích nhưng dễ mỗi người chấm một kiểu. Mô tả cách quan sát: loại chai, thể tích, nền phía sau, nguồn sáng, khoảng cách và thời điểm quan sát. Dùng thang điểm có mô tả cho từng mức, ví dụ \"đồng nhất, không thấy cặn\", \"có vệt cặn nhẹ ở đáy, lắc lại được\", \"cặn không phân tán lại\". Chụp ảnh mọi mẫu trong cùng điều kiện, và nếu có thể, cho hai người chấm độc lập mà không biết mã mẫu.",
+      "## Giới hạn, vùng bảo vệ và quy tắc quyết định",
+      "JCGM 106 phân biệt giới hạn dung sai (giới hạn trên hoặc dưới của giá trị cho phép của thuộc tính) với giới hạn chấp nhận (giới hạn của giá trị đo được cho phép). Khoảng giữa hai giới hạn này gọi là vùng bảo vệ (guard band). Quy tắc quyết định là quy tắc được ghi thành văn bản, mô tả cách tính đến độ không đảm bảo đo khi chấp nhận hay từ chối. Hướng dẫn nêu rủi ro riêng của bên mua là xác suất một mẫu đã được chấp nhận thực ra không phù hợp, và rủi ro riêng của bên sản xuất là xác suất một mẫu bị từ chối thực ra phù hợp.",
+      "Điểm thực tế quan trọng nhất: với quy tắc chấp nhận đơn giản (chỉ so giá trị đo với giới hạn), khi giá trị đo nằm rất sát giới hạn, xác suất quyết định sai có thể lên tới khoảng 50 %. Vùng bảo vệ giúp đổi bớt loại rủi ro này lấy loại rủi ro kia. Vì vậy, nếu một chỉ tiêu quan trọng, hãy ghi trước: dùng chấp nhận đơn giản hay có vùng bảo vệ; độ không đảm bảo được ước tính thế nào; và nếu kết quả rơi vào vùng sát ngưỡng thì đo xác nhận bằng phần mẫu chuẩn bị độc lập, với số lần đo định trước. Không đo lại liên tục cho đến khi đạt.",
+      "## Đối chứng, kết quả mâu thuẫn và người quyết định",
+      "Mỗi phép thử cần đối chứng có cùng thành phần, trừ biến đang xét, và mẫu trắng phù hợp; cách chọn có trong bài \"Mẫu trắng và mẫu đối chứng khi thử nguyên liệu nano: chọn loại nào và đặt ở đâu\". Khi hai chỉ tiêu mâu thuẫn, ví dụ ngoại quan đạt nhưng kích thước DLS tăng, kế hoạch nên nói trước chỉ tiêu nào ưu tiên và phép đo nào dùng để làm rõ. Ghi tên người chịu trách nhiệm quyết định đi tiếp, dừng hay thử lại, và mốc thời gian ra quyết định.",
+      "Một kết quả đạt ở bước sàng lọc chỉ cho biết nguyên liệu đáp ứng tiêu chí đã đặt trong điều kiện đã thử; nó chưa đủ để kết luận về hiệu quả trong sản phẩm cuối. Bài \"Sàng lọc tương thích nano bạc trước thử quy mô lớn\" mô tả bước tiếp theo. Với thông số của nguyên liệu HIGEN, chỉ dùng các khoảng đã công khai trên trang sản phẩm và kết quả trên CoA của từng lô. Khi thành phẩm dùng trong nông nghiệp, thủy sản, thú y hay mỹ phẩm, thành phẩm phải được đăng ký hoặc công bố theo quy định chuyên ngành; tiêu chí đạt của phép thử nội bộ không thay cho yêu cầu đó."
     ],
     "sources": [
+      {
+        "title": "JCGM 106:2012 (OIML G 1-106) — Evaluation of measurement data: the role of measurement uncertainty in conformity assessment",
+        "url": "https://www.oiml.org/en/files/pdf_g/g001-106-e12.pdf"
+      },
       {
         "title": "ICH Q2(R2) — Validation of analytical procedures",
         "url": "https://ich.org/guidelines/q2/"
@@ -3450,7 +3507,10 @@
         "url": "https://doi.org/10.1787/f0539ec5-en"
       }
     ],
-    "status": "published"
+    "status": "published",
+    "description": "Tiêu chí đạt khi thử nguyên liệu nano: chọn chỉ tiêu, ngưỡng, đối chứng và quy tắc quyết định đặt trước cho kết quả sát giới hạn.",
+    "relatedId": "doi-chung-mau-trang-khi-thu-nguyen-lieu-nano",
+    "updated": "2026-12-09"
   },
   {
     "id": "define-go-no-go-criteria-for-material-pilots",
@@ -3459,13 +3519,30 @@
     "series": "buy",
     "category": "knowledge",
     "date": "2026-12-08",
-    "title": "Set go/no-go criteria before a material pilot",
-    "summary": "Translate a broad trial objective into a decision backed by evidence.",
+    "title": "Acceptance criteria for nanomaterial trials: set parameters, limits, decision rules and confirmation plans in advance",
+    "summary": "Acceptance criteria for a nanomaterial trial must be written before testing, not after seeing the results. This article covers choosing primary parameters and time points, describing qualitative criteria, using the JCGM 106 concepts of tolerance limits, guard bands and decision rules for results near a limit, setting controls and a confirmation plan, and a template for the criteria sheet.",
     "body": [
-      "State the primary endpoint, the control and when results will be reviewed. Define what an acceptable qualitative observation looks like before asking multiple reviewers to score it.",
-      "Agree how to handle borderline or inconsistent findings. Assign a decision owner so the trial produces a clear next step based on the selected evidence."
+      "Acceptance criteria for a nanomaterial trial must be written and agreed before testing starts. A workable set includes: the purpose of the test, primary and secondary parameters, measurement methods, acceptance limits, controls, measurement time points, a decision rule for results near a limit, how conflicting results will be confirmed, and who has authority to decide whether to continue. Criteria written after seeing the data tend to be adjusted to fit the result, and the test then no longer answers its original question.",
+      "## Why criteria must be set in advance",
+      "JCGM 106:2012, on the role of measurement uncertainty in conformity assessment, describes comparing a measurement result with a requirement and deciding according to a previously established and stated decision rule. That rule depends on the measurement result, the requirement and the consequences of an incorrect decision. Applied to a raw material trial, it means that before preparing the first sample, the team should know which results lead forward, which stop the work and which require a confirmation measurement.",
+      "Writing criteria first also gives every party the same picture. The supplier knows which parameters matter and which documents to send; the laboratory knows the precision required; purchasing knows when a decision can be made. Choosing a suitable laboratory is covered in \"Choosing a testing laboratory for nanomaterials: ISO/IEC 17025 accreditation scope, methods and sample submission\".",
+      "## Choosing parameters, methods and time points",
+      "Choose one or two primary parameters tied directly to the question, and treat the rest as secondary parameters that help explain results. When screening nano silver compatibility in a formulation, for example, the primary parameters might be appearance and DLS particle size after a set storage period, with the UV-Vis absorption peak and pH as secondary. Methods must be fit for purpose: ICH Q2(R2) expects an analytical procedure to be shown suitable for its intended use through characteristics such as specificity, working range, accuracy and precision. If you do not know the precision of the measurement in your own matrix, you cannot tell whether a difference matters.",
+      "Fix the time points in advance, for example immediately after mixing and after a number of days under defined storage conditions, because dispersion stability changes over time. OECD Guidance Document 318 describes testing the dissolution and dispersion stability of nanomaterials in aqueous media and is a useful reference when designing such tests. Record the target concentration, order of addition, temperature, container type and lighting conditions common to all samples.",
+      "## Describing qualitative criteria so they can be scored",
+      "Appearance, turbidity, sediment and colour change are useful criteria, but each person may score them differently. Describe how to observe: container type, fill volume, background, light source, viewing distance and time of observation. Use a scale with a description for each level, for example \"homogeneous, no visible sediment\", \"slight sediment at the bottom, redisperses on shaking\" and \"sediment that does not redisperse\". Photograph every sample under the same conditions and, where possible, have two people score independently without knowing the sample codes.",
+      "## Limits, guard bands and decision rules",
+      "JCGM 106 distinguishes a tolerance limit (the specified upper or lower bound of permissible values of a property) from an acceptance limit (the specified bound of permissible measured values). The interval between the two is the guard band. A decision rule is a documented rule describing how measurement uncertainty is accounted for when accepting or rejecting an item. The guide defines the specific consumer's risk as the probability that a particular accepted item is non-conforming, and the specific producer's risk as the probability that a particular rejected item is conforming.",
+      "The most important practical point: with simple acceptance, where the measured value is simply compared with the limit, the probability of a wrong decision can approach 50 % when the measured value lies very close to the tolerance limit. A guard band trades one type of risk against the other. So for any parameter that matters, write down in advance whether you will use simple acceptance or a guard band, how uncertainty will be estimated, and that a result in the zone near the limit will be confirmed with independently prepared portions and a predefined number of measurements. Do not keep remeasuring until the result passes.",
+      "## Controls, conflicting results and who decides",
+      "Every test needs a control identical except for the variable under study, plus suitable blanks; choosing them is covered in \"Blanks and controls in nanomaterial testing: which ones to use and where they fit\". When two parameters disagree, for example appearance passes but DLS size increases, the plan should state in advance which parameter takes priority and which measurement will be used to resolve the conflict. Name the person responsible for deciding to continue, stop or retest, and the date by which the decision will be made.",
+      "A pass at the screening stage only shows that the material met the stated criteria under the conditions tested; it is not enough to conclude anything about performance in the final product. \"Screen nano silver compatibility before a larger pilot\" describes the next step. For HIGEN raw materials, use only the ranges published on the product pages and the results on each lot's CoA. When a finished product is intended for agriculture, aquaculture, veterinary use or cosmetics, it must be registered or notified under the relevant sector rules; internal trial acceptance criteria do not replace that requirement."
     ],
     "sources": [
+      {
+        "title": "JCGM 106:2012 (OIML G 1-106) — Evaluation of measurement data: the role of measurement uncertainty in conformity assessment",
+        "url": "https://www.oiml.org/en/files/pdf_g/g001-106-e12.pdf"
+      },
       {
         "title": "ICH Q2(R2) — Validation of analytical procedures",
         "url": "https://ich.org/guidelines/q2/"
@@ -3475,7 +3552,10 @@
         "url": "https://doi.org/10.1787/f0539ec5-en"
       }
     ],
-    "status": "published"
+    "status": "published",
+    "description": "Acceptance criteria for nanomaterial trials: choose parameters, limits, controls and a decision rule in advance for results near a limit.",
+    "relatedId": "blank-and-control-design-for-material-evaluation",
+    "updated": "2026-12-09"
   },
   {
     "id": "do-lap-lai-va-so-sanh-ket-qua-nguyen-lieu",
@@ -3666,23 +3746,47 @@
     "series": "buy",
     "category": "knowledge",
     "date": "2026-12-08",
-    "title": "Chọn phòng thử nghiệm cho mẫu nguyên liệu nano",
-    "summary": "Câu hỏi cần gửi phòng thử nghiệm về chỉ tiêu, nền và năng lực đo.",
+    "title": "Chọn phòng thử nghiệm cho nguyên liệu nano: phạm vi công nhận ISO/IEC 17025, phương pháp và thông tin gửi mẫu",
+    "summary": "Chọn phòng thử nghiệm cho nguyên liệu nano không chỉ là tìm nơi có chứng chỉ. Bài hướng dẫn bắt đầu từ câu hỏi cần trả lời, kiểm tra phạm vi công nhận ISO/IEC 17025 của đúng phép thử, những điều cần hỏi về phương pháp và mẫu trước khi gửi, thông tin nên ghi trên phiếu gửi mẫu và cách đọc báo cáo khi kết quả sát ngưỡng.",
     "body": [
-      "Mô tả rõ chất cần đo, nền, khoảng kết quả dự kiến và mục đích sử dụng báo cáo. Với kích thước hạt, nói rõ muốn đo trong môi trường phân tán hay cần hình thái hạt trên ảnh.",
-      "Hỏi phòng thử nghiệm lượng mẫu, cách đóng gói, đơn vị báo cáo và phạm vi phương pháp. Nếu kết quả dùng cho nghiệm thu, thống nhất cách xử lý khi kết quả sát ngưỡng trước khi gửi mẫu."
+      "Để chọn phòng thử nghiệm cho nguyên liệu nano, hãy trả lời ba câu hỏi theo thứ tự: mình cần đo đại lượng gì và để làm gì; phòng có năng lực được công nhận cho đúng phép thử đó, trên nền mẫu tương tự hay không; và báo cáo của phòng có dùng được cho mục đích của mình không. Một chứng chỉ ISO/IEC 17025 chung chưa đủ: công nhận gắn với từng phép thử trong phạm vi công nhận. Trước khi gửi mẫu, viết rõ chất cần đo, nền, khoảng kết quả dự kiến, đơn vị báo cáo, và thống nhất cách xử lý khi kết quả sát ngưỡng.",
+      "## Bắt đầu từ câu hỏi cần trả lời",
+      "Cùng một mẫu nano bạc có thể cần những phép đo rất khác nhau. Bạc tổng được đo bằng ICP-OES hoặc AAS sau khi phá mẫu. Phân biệt hạt nano với ion bạc hòa tan cần bước tách và phép đo riêng, được trình bày trong bài \"Nano bạc và ion bạc Ag⁺ khác nhau thế nào? Cách phân biệt và đo\". Kích thước trong chất lỏng thường đo bằng DLS, còn hình thái hạt cần kính hiển vi điện tử. Hướng dẫn OECD TG 125 liệt kê tám phương pháp đo kích thước cho khoảng 1–1.000 nm (AFM, CLS/AUC, DLS, DMAS, PTA/NTA, SAXS, SEM, TEM), và mỗi phương pháp đo một đại lượng khác nhau; bài \"Kích thước hạt nano bạc: đọc DLS và TEM thế nào, vì sao hai con số khác nhau?\" cho ví dụ cụ thể.",
+      "Vì vậy, trong yêu cầu gửi phòng thử nghiệm, nói rõ mục đích: nghiệm thu lô theo chỉ tiêu, so sánh hai nhà cung cấp, điều tra một sai lệch hay hồ sơ đăng ký sản phẩm. Mục đích quyết định mức độ nghiêm ngặt cần có. Một phép sàng lọc nội bộ có thể chấp nhận phương pháp chưa được công nhận; còn kết quả dùng để từ chối lô hàng hay nộp cơ quan quản lý thì nên do phòng được công nhận cho đúng phép thử thực hiện.",
+      "## Công nhận ISO/IEC 17025 và phạm vi công nhận",
+      "ISO/IEC 17025:2017 đặt ra yêu cầu về năng lực, tính khách quan và hoạt động nhất quán của phòng thử nghiệm và hiệu chuẩn, áp dụng cho phòng ở mọi quy mô. Các tổ chức công nhận dùng tiêu chuẩn này làm chuẩn mực để đánh giá và công nhận phòng. Theo ISO, tiêu chuẩn giúp tăng độ tin cậy của kết quả trong nước và quốc tế, và giúp kết quả được chấp nhận rộng hơn giữa các bên.",
+      "Tài liệu \"Why use an accredited laboratory?\" của ILAC giải thích rằng công nhận dùng các tiêu chí và quy trình xây dựng riêng để xác định năng lực kỹ thuật. Những phép thử, phép đo, khoảng đo hay độ không đảm bảo mà phòng được công nhận thường ghi trong phạm vi công nhận (scope of accreditation), và phòng có thể cung cấp khi được hỏi. Phòng được công nhận thường in ký hiệu hoặc dấu công nhận trên báo cáo. Danh sách các tổ chức công nhận tham gia thỏa thuận thừa nhận lẫn nhau của ILAC có trên trang ilac.org. Việc cần làm: xin phạm vi công nhận, tìm đúng dòng có chất cần đo, nền mẫu và phương pháp, rồi kiểm tra tổ chức công nhận có trong danh sách ILAC nếu kết quả cần dùng ở nước ngoài.",
+      "## Những điều cần hỏi về phương pháp và mẫu",
+      "Hỏi phòng thử nghiệm phương pháp đã được thẩm định hay xác nhận cho nền mẫu tương tự chưa. ICH Q2(R2) liệt kê các đặc tính thẩm định như tính đặc hiệu, khoảng làm việc, độ đúng và độ chụm; riêng độ lặp lại được đánh giá bằng ít nhất 9 lần xác định phủ khoảng báo cáo (ví dụ 3 nồng độ, mỗi nồng độ 3 lần) hoặc ít nhất 6 lần xác định ở 100 % nồng độ thử. Với nguyên liệu đậm đặc như 15.000 ppm, hỏi thêm hệ số pha loãng, giới hạn định lượng sau pha và độ không đảm bảo đo nếu cần dùng cho quyết định đạt hay không đạt.",
+      "Hỏi về mẫu: lượng cần gửi, loại chai, điều kiện vận chuyển và bảo quản, thời gian tối đa từ khi lấy mẫu đến khi đo, phòng hay khách tự pha loãng, số lần đo lặp, mẫu có được lưu sau phân tích không và trong bao lâu. Hỏi đơn vị báo cáo (mg/L hay mg/kg, cách quy đổi có trong bài \"ppm là gì? Đổi ppm sang mg/kg, mg/L và % cho nguyên liệu dạng lỏng\") và thời gian trả kết quả.",
+      "## Thông tin nên ghi trên phiếu gửi mẫu",
+      "Một phiếu gửi mẫu tốt giúp phòng chọn đúng phương pháp và giúp bạn truy xuất kết quả về sau. Nên có: tên nguyên liệu và mã lô; ngày sản xuất và ngày mở chai; hàm lượng danh định; thành phần nền ở mức cần thiết để chọn phương pháp, không cần gửi công thức bí mật; phiếu an toàn SDS; chỉ tiêu cần đo kèm phương pháp mong muốn; đơn vị và cơ sở báo cáo; khoảng kết quả dự kiến; và người liên hệ kỹ thuật. Nếu gửi cùng lúc mẫu của nhiều lô hoặc nhiều nhà cung cấp, đặt mã mẫu trung tính để tránh thiên lệch, và giữ một phần mẫu lưu của mỗi mã.",
+      "## Đọc báo cáo và xử lý kết quả sát ngưỡng",
+      "Khi nhận báo cáo, kiểm tra mã mẫu, ngày nhận và ngày phân tích, phương pháp, đơn vị, số lần đo, độ không đảm bảo nếu đã yêu cầu, và dấu công nhận cho từng chỉ tiêu (một báo cáo có thể gồm cả phép thử được công nhận và chưa được công nhận). Khi kết quả nằm sát giới hạn, đừng tự ý đo lại cho đến khi đạt; quy tắc quyết định và cách xác nhận nên được thống nhất từ trước, như hướng dẫn trong bài \"Tiêu chí đạt khi thử nguyên liệu nano: đặt trước chỉ tiêu, ngưỡng, quy tắc quyết định và kế hoạch xác nhận\".",
+      "Với Nano Silver 15.000 ppm của HIGEN, các phương pháp ghi trong thông số công khai là ICP-OES/AAS cho hàm lượng bạc, UV-Vis cho đỉnh hấp thụ, DLS theo ISO 22412 cho kích thước hạt và ELS theo ISO 13099-2 cho thế zeta; mỗi lô có CoA. Khi kiểm tra đối chiếu ở phòng bên ngoài, chọn cùng phương pháp để so được với CoA. Kết quả thử nguyên liệu không thay cho hồ sơ của thành phẩm: sản phẩm dùng trong nông nghiệp, thủy sản, thú y hay mỹ phẩm phải được đăng ký hoặc công bố theo quy định chuyên ngành, và có thể cần phòng thử nghiệm được chỉ định theo quy định đó."
     ],
     "sources": [
       {
-        "title": "OECD Test Guideline 125 — Particle size and size distribution",
-        "url": "https://www.oecd.org/en/publications/test-no-125-nanomaterial-particle-size-and-size-distribution-of-nanomaterials_af5f9bda-en.html"
+        "title": "ISO/IEC 17025:2017 — General requirements for the competence of testing and calibration laboratories",
+        "url": "https://www.iso.org/standard/66912.html"
+      },
+      {
+        "title": "ILAC (2015). Why use an accredited laboratory?",
+        "url": "https://www.nist.gov/document/ilacwhyuseanal2015pdf"
+      },
+      {
+        "title": "OECD Test Guideline 125 — Nanomaterial particle size and size distribution of nanomaterials",
+        "url": "https://doi.org/10.1787/af5f9bda-en"
       },
       {
         "title": "ICH Q2(R2) — Validation of analytical procedures",
         "url": "https://ich.org/guidelines/q2/"
       }
     ],
-    "status": "published"
+    "status": "published",
+    "description": "Chọn phòng thử nghiệm cho nguyên liệu nano: kiểm tra phạm vi công nhận ISO/IEC 17025, chọn phương pháp đúng câu hỏi, chuẩn bị mẫu và đọc báo cáo.",
+    "relatedId": "doc-coa-nguyen-lieu-nano-theo-lo",
+    "updated": "2026-12-09"
   },
   {
     "id": "choosing-a-test-lab-for-nanomaterials",
@@ -3691,23 +3795,47 @@
     "series": "buy",
     "category": "knowledge",
     "date": "2026-12-08",
-    "title": "Choosing a testing laboratory for a nanomaterial sample",
-    "summary": "Questions to ask a laboratory before submitting your sample.",
+    "title": "Choosing a testing laboratory for nanomaterials: ISO/IEC 17025 accreditation scope, methods and sample submission",
+    "summary": "Choosing a testing laboratory for a nanomaterial is more than finding one with a certificate. This article starts from the question you need answered, shows how to check the ISO/IEC 17025 accreditation scope for the specific test, what to ask about the method and sample before shipping, what to put on the submission form and how to read the report when results sit near a limit.",
     "body": [
-      "Describe the analyte or property, matrix, expected range and decision the report will support. For sizing, clarify whether the question concerns particles as dispersed or morphology on a prepared specimen.",
-      "Confirm sample quantity, handling instructions, report units and method scope. Agree how borderline results will be handled when the report is part of an acceptance decision."
+      "To choose a testing laboratory for a nanomaterial, answer three questions in order: what quantity you need measured and why; whether the laboratory is accredited for that specific test on a similar sample matrix; and whether its report will serve your purpose. A general ISO/IEC 17025 certificate is not enough, because accreditation applies to individual tests listed in the scope of accreditation. Before shipping a sample, write down the analyte, the matrix, the expected result range and the reporting units, and agree on how results close to a limit will be handled.",
+      "## Start from the question you need answered",
+      "One nano silver sample can need very different measurements. Total silver is measured by ICP-OES or AAS after digestion. Separating nanoparticles from dissolved silver ions needs a separation step and its own measurement, covered in \"Silver nanoparticles vs silver ions: how they differ and how to measure them\". Size in liquid is usually measured by DLS, while particle morphology requires electron microscopy. OECD Test Guideline 125 lists eight size methods for roughly 1–1,000 nm (AFM, CLS/AUC, DLS, DMAS, PTA/NTA, SAXS, SEM, TEM), each measuring a different quantity; \"Nano silver particle size: how to read DLS and TEM, and why the two numbers differ\" gives a worked example.",
+      "State the purpose in your request: lot acceptance against a specification, comparing two suppliers, investigating a deviation or a registration dossier. The purpose sets how rigorous the work must be. An internal screening test can accept a method that is not accredited, while a result used to reject a delivery or submitted to a regulator should come from a laboratory accredited for that exact test.",
+      "## ISO/IEC 17025 accreditation and the scope of accreditation",
+      "ISO/IEC 17025:2017 sets out requirements for the competence, impartiality and consistent operation of testing and calibration laboratories of any size. Accreditation bodies use it as the criteria for assessing and accrediting laboratories. According to ISO, it enhances confidence in results domestically and internationally and supports wider acceptance of results between organisations.",
+      "ILAC's leaflet \"Why use an accredited laboratory?\" explains that accreditation uses criteria and procedures developed specifically to determine technical competence. The tests, measurements, ranges or uncertainties a laboratory is accredited for are normally specified in its scope of accreditation, which it may supply on request. Accredited laboratories usually issue reports carrying a symbol or endorsement showing their accreditation, and the list of accreditation bodies in the ILAC arrangement is on ilac.org. In practice: ask for the scope, find the line covering your analyte, matrix and method, and check that the accreditation body is an ILAC signatory if the result will be used in another country.",
+      "## Questions to ask about the method and the sample",
+      "Ask whether the method has been validated or verified for a matrix like yours. ICH Q2(R2) lists validation characteristics such as specificity, working range, accuracy and precision; repeatability is assessed with a minimum of 9 determinations covering the reportable range (for example 3 concentrations with 3 replicates each) or a minimum of 6 determinations at 100 % of the test concentration. For concentrated materials such as a 15,000 ppm dispersion, also ask about the dilution factor, the limit of quantitation after dilution and the measurement uncertainty if the result will support a pass or fail decision.",
+      "Ask about the sample: how much to send, container type, transport and storage conditions, the maximum time from sampling to analysis, whether the laboratory or you will dilute it, the number of replicate measurements, and whether and for how long the sample is retained afterwards. Ask for the reporting units (mg/L or mg/kg; conversions are covered in \"What is ppm? Converting ppm to mg/kg, mg/L and % for liquid raw materials\") and the turnaround time.",
+      "## What to put on the sample submission form",
+      "A good submission form helps the laboratory choose the right method and helps you trace results later. Include the material name and lot number; production date and date opened; nominal concentration; matrix composition only to the extent needed to choose a method, without disclosing a confidential formula; the safety data sheet; the tests required and preferred methods; the reporting units and basis; the expected result range; and a technical contact. When sending samples from several lots or suppliers at once, use neutral sample codes to avoid bias and keep a retained portion of each.",
+      "## Reading the report and handling results near a limit",
+      "When the report arrives, check the sample code, dates of receipt and analysis, method, units, number of measurements, uncertainty if you asked for it, and the accreditation mark for each test, since one report can include accredited and non-accredited tests. When a result sits close to a limit, do not keep retesting until it passes; the decision rule and confirmation plan should be agreed beforehand, as described in \"Acceptance criteria for nanomaterial trials: set parameters, limits, decision rules and confirmation plans in advance\".",
+      "For HIGEN Nano Silver 15,000 ppm, the published specification lists ICP-OES/AAS for silver content, UV-Vis for the absorption peak, DLS to ISO 22412 for particle size and ELS to ISO 13099-2 for zeta potential, and every lot has a CoA. For external cross-checks, use the same methods so results can be compared with the CoA. Raw material test results do not replace the dossier for a finished product: products for agriculture, aquaculture, veterinary use or cosmetics must be registered or notified under the relevant sector rules, which may also require a designated testing laboratory."
     ],
     "sources": [
       {
-        "title": "OECD Test Guideline 125 — Particle size and size distribution",
-        "url": "https://www.oecd.org/en/publications/test-no-125-nanomaterial-particle-size-and-size-distribution-of-nanomaterials_af5f9bda-en.html"
+        "title": "ISO/IEC 17025:2017 — General requirements for the competence of testing and calibration laboratories",
+        "url": "https://www.iso.org/standard/66912.html"
+      },
+      {
+        "title": "ILAC (2015). Why use an accredited laboratory?",
+        "url": "https://www.nist.gov/document/ilacwhyuseanal2015pdf"
+      },
+      {
+        "title": "OECD Test Guideline 125 — Nanomaterial particle size and size distribution of nanomaterials",
+        "url": "https://doi.org/10.1787/af5f9bda-en"
       },
       {
         "title": "ICH Q2(R2) — Validation of analytical procedures",
         "url": "https://ich.org/guidelines/q2/"
       }
     ],
-    "status": "published"
+    "status": "published",
+    "description": "Choosing a testing laboratory for nanomaterials: check ISO/IEC 17025 accreditation scope, match the method to your question, prepare samples, read reports.",
+    "relatedId": "read-a-nanomaterial-certificate-of-analysis",
+    "updated": "2026-12-09"
   },
   {
     "id": "troi-tin-hieu-thiet-bi-khi-do-mau-nano",
@@ -3821,7 +3949,7 @@
       "Khi so với nhà cung cấp khác, đặt các chỉ tiêu cạnh nhau theo cùng phương pháp và cùng đơn vị. Hàm lượng ppm cần ghi rõ tính theo mg/kg hay mg/L; bài “Nano Silver 15.000 ppm nghĩa là gì? Cách đọc và quy đổi” hướng dẫn quy đổi bằng khối lượng riêng, còn bài “So sánh báo giá nano bạc theo hàm lượng” hướng dẫn quy giá về cùng một lượng bạc. Ngoài CoA, hãy yêu cầu bảng dữ liệu kỹ thuật (TDS) và phiếu an toàn hóa chất (SDS); HIGEN gửi các tài liệu này trực tiếp cho doanh nghiệp theo yêu cầu.",
       "## Dữ liệu nào chứng minh “nano”",
       "Chữ “nano” trên nhãn chưa phải bằng chứng. Khuyến nghị ngày 10/06/2022 của Ủy ban châu Âu định nghĩa vật liệu nano là vật liệu gồm các hạt rắn, trong đó từ 50 % số hạt trở lên trong phân bố kích thước theo số lượng có ít nhất một kích thước ngoài nằm trong khoảng 1 – 100 nm; hạt dạng que, sợi và dạng tấm có điều kiện riêng. Định nghĩa này dựa trên phân bố theo số lượng hạt, thường lấy từ ảnh hiển vi điện tử, trong khi DLS cho đường kính thủy động học tính theo cường độ tán xạ.",
-      "Hai cách đo có thể chênh nhau đáng kể trên cùng một vật liệu. Với vật liệu tham chiếu NIST RM 8017 (hạt nano bạc bọc PVP, danh định 75 nm), TEM cho 74,6 nm còn DLS cho 105,6 nm. Vì vậy chỉ so kích thước giữa hai nguồn khi cùng phương pháp. Nếu thành phẩm sẽ bán ở thị trường có quy định riêng cho vật liệu nano, hãy hỏi sớm về dữ liệu phân bố theo số lượng hạt. Bài “Đọc kích thước hạt nano bạc qua DLS và TEM” giải thích chi tiết hơn.",
+      "Hai cách đo có thể chênh nhau đáng kể trên cùng một vật liệu. Với vật liệu tham chiếu NIST RM 8017 (hạt nano bạc bọc PVP, danh định 75 nm), TEM cho 74,6 nm còn DLS cho 105,6 nm. Vì vậy chỉ so kích thước giữa hai nguồn khi cùng phương pháp. Nếu thành phẩm sẽ bán ở thị trường có quy định riêng cho vật liệu nano, hãy hỏi sớm về dữ liệu phân bố theo số lượng hạt. Bài “Kích thước hạt nano bạc: đọc DLS và TEM thế nào, vì sao hai con số khác nhau?” giải thích chi tiết hơn.",
       "Bạc tổng cũng không đồng nghĩa với bạc ở dạng hạt. Ngay cả RM 8017 có phần bạc hòa tan 3,0 % theo phép pha loãng đồng vị sau siêu lọc ly tâm và 4,2 % theo spICP-MS. Nếu ứng dụng cần biết tỷ lệ này, đọc thêm bài “Nano bạc và ion bạc Ag⁺ khác nhau thế nào? Cách phân biệt và đo”.",
       "## Thử trong nền công thức thật",
       "Độ ổn định đo trong nước tinh khiết không tự dự đoán độ ổn định trong công thức. Hướng dẫn số 318 của OECD về thử tốc độ hòa tan và độ bền phân tán của vật liệu nano trong môi trường nước trình bày cách các điều kiện thí nghiệm ảnh hưởng đến kết quả, nên mỗi phép thử cần ghi rõ môi trường, nồng độ và thời gian. Pha loãng bằng nước khử ion hoặc nước cất theo khuyến cáo của nhà sản xuất, sau đó mới đưa vào nền thật theo đúng trình tự phối trộn dự kiến.",
@@ -3872,7 +4000,7 @@
       "When comparing suppliers, line the parameters up by the same method and unit. The ppm value should state whether it means mg/kg or mg/L; “What does 15,000 ppm nano silver mean? Reading and converting it” explains the density conversion, and “Compare nano silver quotes on a consistent basis” shows how to normalise price to the same amount of silver. Besides the CoA, ask for the technical data sheet (TDS) and safety data sheet (SDS); HIGEN sends these directly to companies on request.",
       "## What evidence supports “nano”",
       "The word nano on a label is not evidence. The European Commission Recommendation of 10 June 2022 defines a nanomaterial as a material of solid particles in which 50 % or more of the particles in the number-based size distribution have at least one external dimension between 1 nm and 100 nm, with separate conditions for rod, fibre and plate shapes. That definition rests on a number-based distribution, typically obtained from electron microscopy, whereas DLS reports an intensity-weighted hydrodynamic diameter.",
-      "The two can differ substantially on the same material. For the reference material NIST RM 8017 (PVP-coated silver nanoparticles, nominal 75 nm), TEM gives 74.6 nm and DLS gives 105.6 nm. Compare sizes between suppliers only when the method is the same. If the finished product will be sold in a market with nanomaterial-specific rules, ask early for number-based size data. “Reading nano silver particle size from DLS and TEM” goes further.",
+      "The two can differ substantially on the same material. For the reference material NIST RM 8017 (PVP-coated silver nanoparticles, nominal 75 nm), TEM gives 74.6 nm and DLS gives 105.6 nm. Compare sizes between suppliers only when the method is the same. If the finished product will be sold in a market with nanomaterial-specific rules, ask early for number-based size data. “Nano silver particle size: how to read DLS and TEM, and why the two numbers differ” goes further.",
       "Total silver is also not the same as particulate silver. Even RM 8017 carries a dissolved silver fraction of 3.0 % by isotope dilution after centrifugal ultrafiltration and 4.2 % by single-particle ICP-MS. If that split matters to you, see “Silver nanoparticles vs silver ions: how they differ and how to measure them”.",
       "## Test in your real formulation",
       "Stability measured in pure water does not predict stability in a formulation. OECD Guidance Document No. 318 on testing the dissolution rate and dispersion stability of nanomaterials in aqueous media sets out how experimental conditions influence the results, so every trial should record the medium, concentration and timing. Dilute with deionized or distilled water as the manufacturer recommends, then add the dilution to the real medium in the intended order of addition.",
@@ -3932,7 +4060,9 @@
         "url": "https://tsapps.nist.gov/srmext/certificates/8017.pdf"
       }
     ],
-    "status": "published"
+    "status": "published",
+    "mergedInto": "ag-size",
+    "updated": "2026-12-09"
   },
   {
     "id": "silver-tem-micrograph-scale",
@@ -3959,7 +4089,9 @@
         "url": "https://tsapps.nist.gov/srmext/certificates/8017.pdf"
       }
     ],
-    "status": "published"
+    "status": "published",
+    "mergedInto": "ag-size",
+    "updated": "2026-12-09"
   },
   {
     "id": "nano-bac-anh-tem-2d-hinh-dang",
@@ -3986,7 +4118,9 @@
         "url": "https://tsapps.nist.gov/srmext/certificates/8017.pdf"
       }
     ],
-    "status": "published"
+    "status": "published",
+    "mergedInto": "ag-size",
+    "updated": "2026-12-09"
   },
   {
     "id": "projected-shape-in-silver-tem",
@@ -4013,7 +4147,9 @@
         "url": "https://tsapps.nist.gov/srmext/certificates/8017.pdf"
       }
     ],
-    "status": "published"
+    "status": "published",
+    "mergedInto": "ag-size",
+    "updated": "2026-12-09"
   },
   {
     "id": "mau-nano-bac-kho-va-long",
@@ -4478,7 +4614,9 @@
         "url": "https://doi.org/10.1787/af5f9bda-en"
       }
     ],
-    "status": "published"
+    "status": "published",
+    "mergedInto": "ag-size",
+    "updated": "2026-12-09"
   },
   {
     "id": "large-particle-bias-in-silver-dls",
@@ -4501,7 +4639,9 @@
         "url": "https://doi.org/10.1787/af5f9bda-en"
       }
     ],
-    "status": "published"
+    "status": "published",
+    "mergedInto": "ag-size",
+    "updated": "2026-12-09"
   },
   {
     "id": "nano-bac-mang-loc-va-can-bang-khoi-luong",

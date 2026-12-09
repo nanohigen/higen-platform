@@ -130,10 +130,10 @@ Gộp: trước khi viết, xem cả bảng để tìm chủ đề cùng ý đ�
 | [x] | buy-blank | Chọn mẫu trắng và đối chứng khi thử nguyên liệu nano |
 | [x] | buy-drift | Nhận biết trôi tín hiệu thiết bị khi đo mẫu nano |
 | [x] | buy-lot-compare | Đối chiếu mẫu thử và lô giao hàng sau khi đặt mua |
-| [~] | buy-method | Chọn phòng thử nghiệm cho mẫu nguyên liệu nano |
-| [~] | buy-pilot | Đặt tiêu chí đạt trước khi thử nguyên liệu nano |
+| [x] | buy-method | Chọn phòng thử nghiệm cho mẫu nguyên liệu nano |
+| [x] | buy-pilot | Đặt tiêu chí đạt trước khi thử nguyên liệu nano |
 | [x] gộp vào buy-lot-compare | buy-repeat | Phân biệt độ lặp lại phép đo với khác biệt giữa các lô |
-| [~] | ag-size | Đọc kích thước hạt nano bạc qua DLS và TEM |
+| [x] | ag-size | Đọc kích thước hạt nano bạc qua DLS và TEM |
 | [ ] | ag-water | Nước pha ảnh hưởng thế nào đến nano bạc? |
 | [ ] | ag-total | Đo bạc tổng bằng ICP cho mẫu nano bạc |
 | [ ] | ag-comparison | So sánh báo giá nano bạc theo hàm lượng |
@@ -144,16 +144,16 @@ Gộp: trước khi viết, xem cả bảng để tìm chủ đề cùng ý đ�
 | [ ] | bbr-hplc | Định lượng berberin bằng HPLC trong mẫu phân tán |
 | [ ] | bbr-light | Theo dõi mẫu berberin khi điều kiện ánh sáng khác nhau |
 | [x] gộp vào ag-forms | ag-filtration | Đọc kết quả bạc hòa tan sau tách lọc |
-| [ ] | ag-library-anh-tem-nano-bac-co-thuoc-do | Đọc thước tỷ lệ trên ảnh TEM của nano bạc |
+| [x] gộp vào ag-size | ag-library-anh-tem-nano-bac-co-thuoc-do | Đọc thước tỷ lệ trên ảnh TEM của nano bạc |
 | [ ] | ag-library-mau-nano-bac-kho-va-long | Mẫu nano bạc đã làm khô và mẫu đang phân tán |
-| [ ] | ag-library-nano-bac-anh-tem-2d-hinh-dang | Ảnh TEM hai chiều cho biết gì về hình dạng nano bạc? |
+| [x] gộp vào ag-size | ag-library-nano-bac-anh-tem-2d-hinh-dang | Ảnh TEM hai chiều cho biết gì về hình dạng nano bạc? |
 | [ ] | ag-library-nano-bac-change-control-nha-cung-cap | Kiểm soát thay đổi khi đặt lại nguyên liệu nano bạc |
 | [ ] | ag-library-nano-bac-chu-ky-nhiet-va-luu-tam | Theo dõi nano bạc qua chu kỳ nhiệt khi lưu tạm |
 | [ ] | ag-library-nano-bac-coating-nhat-ky-thu-mau | Nhật ký thử nano bạc trong hệ lớp phủ |
 | [x] gộp vào buy-zeta | ag-library-nano-bac-dien-the-zeta-do-dan-doi-chieu | Đọc điện thế zeta của nano bạc cùng độ dẫn điện |
 | [ ] | ag-library-nano-bac-do-cung-va-do-man | Tách ảnh hưởng độ cứng và độ mặn khi thử nano bạc |
 | [ ] | ag-library-nano-bac-doi-thung-chua-den-quy-mo-pilot | Từ chai thử đến bồn pilot với nguyên liệu nano bạc |
-| [ ] | ag-library-nano-bac-hat-it-anh-huong-dls | Một ít hạt lớn có thể chi phối tín hiệu DLS của nano bạc? |
+| [x] gộp vào ag-size | ag-library-nano-bac-hat-it-anh-huong-dls | Một ít hạt lớn có thể chi phối tín hiệu DLS của nano bạc? |
 | [ ] | ag-library-nano-bac-icp-don-hat-khi-nao | Khi nào spICP-MS hữu ích cho mẫu nano bạc? |
 | [ ] | ag-library-nano-bac-lo-mau-luu-va-chuoi-ban-giao | Mẫu lưu và chuỗi bàn giao cho lô nano bạc |
 | [ ] | ag-library-nano-bac-loi-tuong-thich-hoi-dap-rd | Gửi báo cáo bất tương thích nano bạc sao cho dễ xử lý |
