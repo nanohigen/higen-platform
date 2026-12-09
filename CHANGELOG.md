@@ -1,5 +1,10 @@
 # Changelog
 
+## 2026-12-09 — tối ưu bài D10/D50/D90 và checklist thu mua nguyên liệu nano, gộp bài mẫu email hỏi báo giá
+
+- Viết lại song ngữ "D10, D50 và D90 là gì? Cách đọc phân bố kích thước hạt trên báo cáo nguyên liệu nano" (trước là "D10, D50 và D90 nói gì về phân bố kích thước?") và "Checklist thu mua nguyên liệu nano cho doanh nghiệp: yêu cầu báo giá, mẫu thử và nghiệm thu lô" (trước là "Checklist thu mua nguyên liệu nano cho doanh nghiệp"). Mỗi bản 880–1.320 chữ, 4–5 mục, nguồn gồm NIST SP 960-1, báo cáo JRC EUR 26744, Khuyến nghị EU 2022/C 229/01 về định nghĩa vật liệu nano, NIST–NCL PCC-1, OECD TG 125, ICH Q7 mục 7, hướng dẫn Incoterms 2020 của ITA/ICC, Quy định (EU) 2020/878 và hướng dẫn SDS của ECHA; thông số sản phẩm lấy từ `content/products.json`, không nêu D10/D90 chưa công bố.
+- Gộp "Mẫu email hỏi báo giá nguyên liệu nano B2B" vào bài checklist thu mua (mẫu email RFQ nằm trong mục bước 2). Các bài PDI và kích thước CQDs cập nhật tên bài D10/D50/D90 mà chúng nhắc tới.
+
 ## 2026-12-09 — tối ưu ba bài thu mua về TDS/SDS/CoA, chỉ số PDI và điện thế zeta, gộp hai chủ đề
 
 - Viết lại song ngữ "TDS, SDS và CoA khác nhau thế nào? Chọn đúng tài liệu khi mua nguyên liệu nano" (trước là "TDS, SDS và CoA khác nhau thế nào khi mua nguyên liệu?"), "Chỉ số PDI trong DLS là gì? Cách đọc độ đa phân tán của nguyên liệu nano" (trước là "Chỉ số PDI trong báo cáo DLS là gì?") và "Điện thế zeta là gì? Cách đọc kết quả zeta cùng pH, độ dẫn và độ bền phân tán" (trước là "Đọc điện thế zeta trong báo cáo nguyên liệu phân tán"). Mỗi bản 710–1.200 chữ, 4–5 mục, nguồn gồm OSHA 29 CFR 1910.1200 phụ lục D, Quy định (EU) 2020/878, hướng dẫn SDS của ECHA, mẫu CoA của WHO, giao thức NIST–NCL PCC-1 và NCL PCC-2, ISO 13099-2, OECD TG 125 và GD 318, bài báo có DOI (Danaei 2018, Bhattacharjee 2016); thông số sản phẩm lấy từ `content/products.json`, không nêu giới hạn PDI chưa công bố.

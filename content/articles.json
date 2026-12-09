@@ -2383,7 +2383,7 @@
       "AFM: cho chiều cao của hạt trên đế phẳng với độ phân giải theo phương đứng tốt, trong khi kích thước ngang bị ảnh hưởng bởi hình dạng mũi dò. So chiều cao AFM với đường kính TEM giúp nhận ra hình dạng hạt. Liu và cộng sự (2020) mô tả GQDs là hạt dẹt có kích thước ngang lớn hơn chiều cao, còn CQDs và CPDs thường có dạng cầu; một mẫu có chiều cao AFM nhỏ hơn nhiều so với đường kính TEM gợi ý hạt dạng tấm hơn là dạng cầu.",
       "## Đọc số liệu: trung bình theo gì, phân bố ra sao?",
       "Một giá trị kích thước chỉ so được với giá trị khác khi cùng phương pháp và cùng loại trung bình. Với DLS, hỏi rõ đó là đường kính trung bình theo cường độ (z-average) hay là đỉnh của phân bố theo cường độ, thể tích hay số lượng, kèm chỉ số đa phân tán (PDI), nồng độ đo, môi trường pha, nhiệt độ và số lần đo lặp. Phân bố theo thể tích hay số lượng được tính lại từ dữ liệu cường độ bằng mô hình, nên nhạy với giả định về hình dạng và chiết suất.",
-      "Với TEM và AFM, hỏi số hạt được đo, độ phóng đại, cách hiệu chuẩn thang đo và biểu đồ phân bố chứ không chỉ một giá trị trung bình. Kiểm tra thanh tỷ lệ trên ảnh và đối chiếu với kích thước điểm ảnh. Một ảnh “đẹp” chỉ cho thấy vùng được chọn để chụp; nó không đại diện cho mẫu nếu không có số liệu thống kê. Bài “Chỉ số PDI trong DLS là gì? Cách đọc độ đa phân tán của nguyên liệu nano” và “D10, D50 và D90 nói gì về phân bố kích thước?” giải thích thêm các đại lượng này.",
+      "Với TEM và AFM, hỏi số hạt được đo, độ phóng đại, cách hiệu chuẩn thang đo và biểu đồ phân bố chứ không chỉ một giá trị trung bình. Kiểm tra thanh tỷ lệ trên ảnh và đối chiếu với kích thước điểm ảnh. Một ảnh “đẹp” chỉ cho thấy vùng được chọn để chụp; nó không đại diện cho mẫu nếu không có số liệu thống kê. Bài “Chỉ số PDI trong DLS là gì? Cách đọc độ đa phân tán của nguyên liệu nano” và “D10, D50 và D90 là gì? Cách đọc phân bố kích thước hạt trên báo cáo nguyên liệu nano” giải thích thêm các đại lượng này.",
       "## Vân mạng trong ảnh HRTEM nói gì?",
       "Ảnh HRTEM có thể cho thấy các vân song song bên trong hạt, là dấu hiệu của miền có trật tự tinh thể. Trong một ví dụ được Xiong và cộng sự (2026) tổng hợp, ảnh HRTEM của carbon dots cho thấy mạng tinh thể với khoảng cách mặt 0,21 nm, được mô tả là đặc trưng của lõi carbon graphit. Liu và cộng sự (2020) mô tả GQDs có vân mạng graphene rõ, còn CQDs có cấu trúc graphit nhiều lớp với nhóm chức trên bề mặt.",
       "Khi đọc vân mạng, đo khoảng cách qua nhiều vân rồi chia trung bình thay vì đo một khoảng, ghi cách hiệu chuẩn độ phóng đại và nêu số hạt có vân trên tổng số hạt đã xem. Vân mạng chỉ cho biết vùng được chụp có trật tự cục bộ; không thấy vân chưa chắc hạt vô định hình, vì hướng hạt và độ dày có thể làm vân không hiện. Cũng không nên dùng một ảnh HRTEM để suy ra phân bố kích thước. Nếu cần bằng chứng về cấu trúc carbon, hãy đối chiếu thêm phổ Raman; bài “Đọc phổ FTIR, XPS và Raman của chấm lượng tử carbon (CQDs): nhóm bề mặt, hiệu chuẩn và giới hạn diễn giải” trình bày điểm này.",
@@ -2443,7 +2443,7 @@
       "AFM: gives particle height on a flat substrate with good vertical resolution, while lateral size is broadened by the tip shape. Comparing AFM height with TEM diameter helps reveal particle shape. Liu et al. (2020) describe GQDs as anisotropic, with lateral dimensions larger than their height, whereas CQDs and CPDs are typically spherical; a sample whose AFM height is much smaller than its TEM diameter suggests sheet-like rather than spherical particles.",
       "## Reading the numbers: which average, which distribution?",
       "A size value can only be compared with another obtained by the same method and the same type of average. For DLS, ask whether the figure is the intensity-weighted mean (z-average) or a peak of the intensity, volume or number distribution, together with the polydispersity index (PDI), measurement concentration, dispersant, temperature and number of repeats. Volume and number distributions are recalculated from intensity data using a model, so they are sensitive to assumptions about shape and refractive index.",
-      "For TEM and AFM, ask for the number of particles measured, magnification, scale calibration and the distribution histogram, not just a mean. Check the scale bar against the pixel size. A good-looking image shows only the area chosen for imaging; without statistics it does not represent the sample. “What is PDI in DLS? How to read the polydispersity index of nanomaterial dispersions” and “How to read D10, D50 and D90 particle size values” explain these quantities further.",
+      "For TEM and AFM, ask for the number of particles measured, magnification, scale calibration and the distribution histogram, not just a mean. Check the scale bar against the pixel size. A good-looking image shows only the area chosen for imaging; without statistics it does not represent the sample. “What is PDI in DLS? How to read the polydispersity index of nanomaterial dispersions” and “What are D10, D50 and D90? How to read particle size distribution values in nanomaterial reports” explain these quantities further.",
       "## What do lattice fringes in HRTEM tell you?",
       "HRTEM images may show parallel fringes inside a particle, a sign of a crystalline ordered domain. In an example summarised by Xiong et al. (2026), HRTEM images of carbon dots showed crystalline lattices with a d-spacing of 0.21 nm, described as characteristic of a graphitic carbon core. Liu et al. (2020) describe GQDs as having obvious graphene lattices and CQDs as having multilayer graphitic structures with surface groups.",
       "When reading fringes, measure across several fringes and divide, rather than measuring a single spacing; record how magnification was calibrated; and state how many particles showed fringes out of the total examined. Fringes only show local order in the imaged region. Their absence does not prove that a particle is amorphous, because orientation and thickness can hide them. Nor should a single HRTEM image be used to infer a size distribution. If you need evidence about carbon structure, compare with Raman spectra; “Reading FTIR, XPS and Raman spectra of carbon quantum dots: surface groups, calibration and limits of interpretation” covers this.",
@@ -2662,19 +2662,51 @@
     "series": "buy",
     "category": "knowledge",
     "date": "2026-12-08",
-    "title": "Checklist thu mua nguyên liệu nano cho doanh nghiệp",
-    "summary": "Thông tin cần chốt trước khi yêu cầu mẫu, báo giá và giao hàng.",
+    "title": "Checklist thu mua nguyên liệu nano cho doanh nghiệp: yêu cầu báo giá, mẫu thử và nghiệm thu lô",
+    "summary": "Checklist thu mua nguyên liệu nano theo bốn bước: chốt nhu cầu và tiêu chí, gửi yêu cầu báo giá (kèm mẫu email RFQ), so báo giá trên cùng cơ sở, rồi thử mẫu, nghiệm thu lô và kiểm soát thay đổi nhà cung cấp.",
     "body": [
-      "Bắt đầu với tên vật liệu, mục đích đánh giá, khối lượng, nơi nhận và mốc thử. Chỉ rõ đâu là tiêu chí bắt buộc, như hồ sơ theo lô, và đâu là thông tin bổ sung, như ảnh phổ phục vụ trao đổi ban đầu.",
-      "Khi có nhiều báo giá, so theo cùng cỡ đơn hàng, cơ sở định lượng và điều kiện giao. Ghi người phê duyệt mỗi đầu mục để hạn chế việc quyết định mua dựa vào một con số thiếu bối cảnh."
+      "Checklist thu mua nguyên liệu nano gồm bốn việc: chốt nhu cầu và tiêu chí chấp nhận trước khi liên hệ nhà cung cấp; gửi yêu cầu báo giá (RFQ) đủ thông tin để nhà cung cấp trả lời đúng; so các báo giá trên cùng cơ sở hàm lượng, khối lượng và điều kiện giao; rồi thử mẫu, nghiệm thu từng lô và kiểm soát khi nguồn cung thay đổi. Với vật liệu nano, thêm hai điểm riêng: hỏi rõ cơ sở và phương pháp đo kích thước, và kiểm tra hồ sơ an toàn có đề cập dạng nano hay không. Bài này gộp cả mẫu email hỏi báo giá mà trước đây được đăng riêng.",
+      "## Bước 1: chốt nhu cầu và tiêu chí trước khi liên hệ",
+      "Ghi rõ tên nguyên liệu, hàm lượng danh định, mục đích đánh giá, khối lượng theo từng giai đoạn (mẫu thử, pilot, sản xuất), nơi nhận và mốc thời gian. Tách tiêu chí bắt buộc, như CoA theo lô hay khoảng thông số phải đạt, khỏi thông tin bổ sung như ảnh phổ phục vụ trao đổi ban đầu. Ghi người chịu trách nhiệm cho từng quyết định: ai duyệt tiêu chuẩn kỹ thuật, ai đánh giá kết quả thử, ai chốt mua.",
+      "Hướng dẫn GMP cho hoạt chất dược ICH Q7, dù viết cho ngành dược, đưa ra một khung tham khảo hữu ích cho mọi doanh nghiệp mua nguyên liệu quan trọng: nguyên liệu nên được mua theo một tiêu chuẩn đã thống nhất, từ nhà cung cấp đã được bộ phận chất lượng chấp thuận (mục 7.12), và doanh nghiệp nên có hệ thống đánh giá nhà cung cấp nguyên liệu quan trọng (mục 7.11). Nếu nhà cung cấp không phải là nhà sản xuất, ICH Q7 khuyến nghị biết tên và địa chỉ nhà sản xuất (mục 7.13).",
+      "Với vật liệu nano, nêu trước cơ sở so sánh kích thước: phương pháp (DLS, TEM hay nhiễu xạ laser), loại phân bố và các chỉ tiêu bạn cần, như z-average, PDI hoặc D10, D50, D90. Nếu hàng đi châu Âu, Quy định (EU) 2020/878 sửa Phụ lục II REACH yêu cầu phiếu an toàn (SDS) nêu tài liệu có áp dụng cho dạng nano hay không và đặc tính hạt liên quan; hướng dẫn soạn SDS của ECHA giải thích cách áp dụng.",
+      "## Bước 2: gửi yêu cầu báo giá (RFQ) đủ thông tin",
+      "Một email hỏi báo giá tốt giúp nhà cung cấp trả lời một lần. Có thể dùng mẫu sau và điền phần trong ngoặc: “Kính gửi [nhà cung cấp], [tên công ty] đang đánh giá [tên nguyên liệu, hàm lượng] cho [mục đích, ví dụ thử tương thích trong công thức]. Chúng tôi cần báo giá cho [khối lượng mẫu thử], [khối lượng pilot] và [khối lượng dự kiến mỗi đơn], giao đến [địa điểm, nước] theo điều kiện [Incoterms 2020 và địa điểm]. Vui lòng cho biết quy cách đóng gói, số lượng đặt tối thiểu, thời gian giao, hạn dùng khi giao, khả năng cấp mẫu và các tài liệu kèm theo (TDS, SDS, CoA theo lô). Chúng tôi cần kết quả kích thước đo bằng [phương pháp] trên cơ sở [số lượng, thể tích hay cường độ]. Người liên hệ: [họ tên, chức danh, email, điện thoại].”",
+      "Với đơn hàng quốc tế, nêu một quy tắc Incoterms cụ thể kèm địa điểm. Theo trang hướng dẫn của Bộ Thương mại Hoa Kỳ, Incoterms 2020 do Phòng Thương mại Quốc tế (ICC) ban hành gồm 11 quy tắc: 7 quy tắc dùng cho mọi phương thức vận tải (EXW, FCA, CPT, CIP, DAP, DPU, DDP) và 4 quy tắc chỉ cho đường biển và đường thủy nội địa (FAS, FOB, CFR, CIF). Incoterms phân định nhiệm vụ, chi phí và rủi ro giữa bên bán và bên mua, nhưng không quy định giá, phương thức và thời điểm thanh toán hay thời điểm chuyển quyền sở hữu, nên các điều này phải ghi riêng trong hợp đồng.",
+      "## Bước 3: so các báo giá trên cùng cơ sở",
+      "Đưa mọi báo giá về cùng khối lượng đặt, cùng điều kiện giao và cùng địa điểm. Chuẩn hóa theo lượng hoạt chất, không chỉ theo thể tích dung dịch: hai sản phẩm cùng ghi “ppm” có thể khác cơ sở tính (khối lượng trên khối lượng hay khối lượng trên thể tích) hoặc khác dạng hóa học dùng để quy đổi. Ví dụ, Nano Berberin 10.000 ppm của HIGEN là hàm lượng danh định tính theo berberin clorid bằng HPLC. Bài “ppm là gì? Đổi ppm sang mg/kg, mg/L và % cho nguyên liệu dạng lỏng” hướng dẫn quy đổi.",
+      "So thêm những gì đi kèm giá: tài liệu cấp theo lô, hạn dùng còn lại khi giao, điều kiện bảo quản trong vận chuyển, thời gian giao và chính sách cấp mẫu. Tránh dùng một con số giá chung để so hai phương án giao nhận khác nhau. Bài “TDS, SDS và CoA khác nhau thế nào? Chọn đúng tài liệu khi mua nguyên liệu nano” giúp xác định tài liệu nào trả lời câu hỏi nào.",
+      "## Bước 4: thử mẫu, nghiệm thu lô và kiểm soát thay đổi",
+      "Đặt tiêu chí đạt trước khi thử mẫu, như trình bày trong bài “Đặt tiêu chí đạt trước khi thử nguyên liệu nano”. Khi chuyển sang mua lô, ICH Q7 gợi ý các nguyên tắc nghiệm thu: có quy trình bằng văn bản cho tiếp nhận, nhận dạng, biệt trữ và bảo quản (mục 7.10); kiểm tra bằng mắt từng bao bì khi nhận và giữ biệt trữ đến khi được chấp nhận (mục 7.20); thực hiện ít nhất một phép thử định danh cho mỗi lô, còn các chỉ tiêu khác có thể dựa vào CoA của nhà cung cấp đã được đánh giá (mục 7.30); phân tích đầy đủ ít nhất ba lô trước khi giảm phép thử nội bộ và định kỳ kiểm tra độ tin cậy của CoA (mục 7.31); mẫu lấy phải đại diện cho lô (mục 7.33).",
+      "Thay đổi nguồn cung nguyên liệu quan trọng nên được xử lý theo quy trình kiểm soát thay đổi (ICH Q7 mục 7.14). Lưu mẫu thử ban đầu và hồ sơ của nó để đối chiếu với lô giao sau, như bài “Đối chiếu mẫu thử và lô giao hàng sau khi đặt mua” hướng dẫn.",
+      "Với HIGEN, khách dùng nút “Yêu cầu hồ sơ” trên trang sản phẩm để nhận TDS, SDS, tiêu chuẩn cơ sở và CoA theo lô; các bài “Mua carbon quantum dots HiDots™ làm nguyên liệu R&D: cần kiểm tra gì?” và “Mua nano bạc 15.000 ppm làm nguyên liệu: doanh nghiệp cần kiểm tra gì?” đi sâu từng nguyên liệu. Hồ sơ nguyên liệu không chứng minh hiệu quả của thành phẩm; khi nguyên liệu nano được đưa vào sản phẩm nông nghiệp, thủy sản, thú y hay mỹ phẩm, thành phẩm phải đăng ký hoặc công bố theo quy định chuyên ngành trước khi lưu hành."
     ],
     "sources": [
       {
-        "title": "OECD Test Guideline 125 — Particle size and size distribution",
-        "url": "https://www.oecd.org/en/publications/test-no-125-nanomaterial-particle-size-and-size-distribution-of-nanomaterials_af5f9bda-en.html"
+        "title": "ICH Q7 Good Manufacturing Practice Guide for Active Pharmaceutical Ingredients (EMA, Step 5) — Section 7 Materials management",
+        "url": "https://ema.europa.eu/documents/scientific-guideline/ich-q-7-good-manufacturing-practice-active-pharmaceutical-ingredients-step-5_en.pdf"
+      },
+      {
+        "title": "International Trade Administration (US Department of Commerce) — Know your Incoterms",
+        "url": "https://www.trade.gov/know-your-incoterms"
+      },
+      {
+        "title": "ICC — Incoterms® 2020",
+        "url": "https://iccwbo.org/rules-for-trade/incoterms-2020/"
+      },
+      {
+        "title": "Commission Regulation (EU) 2020/878 amending Annex II to REACH (safety data sheets, nanoforms)",
+        "url": "https://eur-lex.europa.eu/eli/reg/2020/878/oj/eng"
+      },
+      {
+        "title": "ECHA — Guidance on compiling safety data sheets",
+        "url": "https://echa.europa.eu/-/guidance-on-the-compilation-of-safety-data-sheets"
       }
     ],
-    "status": "published"
+    "status": "published",
+    "description": "Checklist thu mua nguyên liệu nano: chốt tiêu chí, mẫu email hỏi báo giá, so báo giá cùng cơ sở, Incoterms, thử mẫu và nghiệm thu lô hàng.",
+    "relatedId": "tds-sds-coa-khac-nhau-the-nao",
+    "updated": "2026-12-09"
   },
   {
     "id": "nanomaterial-procurement-checklist",
@@ -2683,19 +2715,51 @@
     "series": "buy",
     "category": "knowledge",
     "date": "2026-12-08",
-    "title": "A procurement checklist for nanomaterial buyers",
-    "summary": "The decisions to document before asking for a sample, quotation or shipment.",
+    "title": "Nanomaterial procurement checklist: request for quotation, samples and lot acceptance",
+    "summary": "A four-step procurement checklist for nanomaterials: fix needs and acceptance criteria, send a request for quotation (with an RFQ email template), compare quotes on the same basis, then trial samples, accept lots and control supplier changes.",
     "body": [
-      "Start with the identity, intended evaluation, quantity, destination and timing. Label mandatory requirements, such as lot-specific documentation, and request optional information separately.",
-      "Normalize quote quantity, assay basis and shipping terms. Assign responsibility for the specification, trial and purchasing decisions so each reviewer knows which evidence to assess."
+      "A nanomaterial procurement checklist covers four tasks: fix your needs and acceptance criteria before contacting suppliers; send a request for quotation (RFQ) with enough detail for a precise answer; compare quotes on the same assay, quantity and delivery basis; then trial samples, accept each lot and control changes in supply. Nanomaterials add two specific points: agree the basis and method of size measurement, and check whether the safety documentation addresses the nanoform. This guide also absorbs the RFQ email template that was previously published separately.",
+      "## Step 1: fix needs and criteria before contacting suppliers",
+      "Record the material, nominal content, purpose of the evaluation, quantity at each stage (sample, pilot, production), destination and timing. Separate mandatory criteria, such as a lot-specific CoA or ranges that must be met, from nice-to-have information such as spectra for an initial discussion. Name who owns each decision: who approves the specification, who judges the trial results and who signs off the purchase.",
+      "The ICH Q7 GMP guide for active pharmaceutical ingredients, although written for pharmaceuticals, offers a useful framework for any company buying critical materials: materials should be purchased against an agreed specification from suppliers approved by the quality unit (section 7.12), and there should be a system for evaluating suppliers of critical materials (section 7.11). Where the supplier is not the manufacturer, ICH Q7 expects the buyer to know the manufacturer's name and address (section 7.13).",
+      "For nanomaterials, state up front how size will be compared: the method (DLS, TEM or laser diffraction), the distribution type and the values you need, such as z-average, PDI or D10, D50 and D90. For shipments into Europe, Regulation (EU) 2020/878 amending Annex II to REACH requires safety data sheets to indicate whether they cover nanoforms and to give relevant particle characteristics; ECHA's guidance on compiling safety data sheets explains how.",
+      "## Step 2: send a complete request for quotation",
+      "A good RFQ email lets the supplier answer in one pass. You can adapt this template: “Dear [supplier], [company] is evaluating [material, content] for [purpose, e.g. compatibility testing in a formulation]. Please quote for [sample quantity], [pilot quantity] and [expected order quantity], delivered to [place, country] under [Incoterms 2020 rule and named place]. Please state pack sizes, minimum order, lead time, remaining shelf life on delivery, sample availability and the documents supplied (TDS, SDS, lot CoA). We need particle size measured by [method] on a [number, volume or intensity] basis. Contact: [name, role, email, phone].”",
+      "For international orders, name one Incoterms rule and a place. According to the US Department of Commerce guide, Incoterms 2020, issued by the International Chamber of Commerce (ICC), comprise 11 rules: seven for any mode of transport (EXW, FCA, CPT, CIP, DAP, DPU, DDP) and four for sea and inland waterway only (FAS, FOB, CFR, CIF). Incoterms allocate tasks, costs and risks between seller and buyer but do not set the price, the method or timing of payment, or when title passes, so these must be written into the contract separately.",
+      "## Step 3: compare quotes on the same basis",
+      "Bring every quote to the same order quantity, delivery terms and destination. Normalise to the amount of active material, not just volume of liquid: two products both labelled “ppm” may use different bases (mass per mass or mass per volume) or a different chemical form for the calculation. For example, HIGEN's Nano Berberine 10,000 ppm is a nominal content expressed as berberine chloride by HPLC. “What is ppm? Converting ppm to mg/kg, mg/L and % for liquid raw materials” shows the conversions.",
+      "Also compare what comes with the price: lot documentation, remaining shelf life on delivery, transport conditions, lead time and sample policy. Avoid using a single headline price to compare two different delivery arrangements. “TDS vs SDS vs CoA: which document answers which question when buying nanomaterials” explains which document answers which question.",
+      "## Step 4: trial samples, accept lots and control changes",
+      "Set pass criteria before testing a sample, as described in “Set go/no-go criteria before a material pilot”. Once you move to regular lots, ICH Q7 suggests acceptance principles: written procedures for receipt, identification, quarantine and storage (section 7.10); visual examination of each container on receipt and quarantine until release (section 7.20); at least one identity test for each batch, with other attributes taken from the CoA of an evaluated supplier (section 7.30); full analyses on at least three batches before reducing in-house testing, with periodic checks of CoA reliability (section 7.31); and representative sampling (section 7.33).",
+      "Changing the source of a critical material should go through change control (ICH Q7 section 7.14). Retain the original evaluation sample and its records so later deliveries can be compared, as explained in “Linking an evaluation sample to later deliveries”.",
+      "At HIGEN, customers use the “Request documents and a quote” button on each product page to receive the TDS, SDS, manufacturer standard and lot CoA; “Sourcing HiDots™ carbon quantum dots for R&D: what to check” and “Buying 15,000 ppm nano silver as a raw material: what to check” go deeper for each material. Raw-material documents do not demonstrate the performance of a finished product; when a nanomaterial goes into an agricultural, aquaculture, veterinary or cosmetic product, the finished product must be registered or notified under the applicable sector rules before it is marketed."
     ],
     "sources": [
       {
-        "title": "OECD Test Guideline 125 — Particle size and size distribution",
-        "url": "https://www.oecd.org/en/publications/test-no-125-nanomaterial-particle-size-and-size-distribution-of-nanomaterials_af5f9bda-en.html"
+        "title": "ICH Q7 Good Manufacturing Practice Guide for Active Pharmaceutical Ingredients (EMA, Step 5) — Section 7 Materials management",
+        "url": "https://ema.europa.eu/documents/scientific-guideline/ich-q-7-good-manufacturing-practice-active-pharmaceutical-ingredients-step-5_en.pdf"
+      },
+      {
+        "title": "International Trade Administration (US Department of Commerce) — Know your Incoterms",
+        "url": "https://www.trade.gov/know-your-incoterms"
+      },
+      {
+        "title": "ICC — Incoterms® 2020",
+        "url": "https://iccwbo.org/rules-for-trade/incoterms-2020/"
+      },
+      {
+        "title": "Commission Regulation (EU) 2020/878 amending Annex II to REACH (safety data sheets, nanoforms)",
+        "url": "https://eur-lex.europa.eu/eli/reg/2020/878/oj/eng"
+      },
+      {
+        "title": "ECHA — Guidance on compiling safety data sheets",
+        "url": "https://echa.europa.eu/-/guidance-on-the-compilation-of-safety-data-sheets"
       }
     ],
-    "status": "published"
+    "status": "published",
+    "description": "Nanomaterial procurement checklist: set criteria, an RFQ email template, compare quotes on one basis, Incoterms, sample trials and lot acceptance.",
+    "relatedId": "tds-sds-and-coa-for-nanomaterials",
+    "updated": "2026-12-09"
   },
   {
     "id": "doc-coa-nguyen-lieu-nano-theo-lo",
@@ -2986,19 +3050,50 @@
     "series": "buy",
     "category": "research",
     "date": "2026-12-08",
-    "title": "D10, D50 và D90 nói gì về phân bố kích thước?",
-    "summary": "Cách so các phân vị khi hai báo cáo dùng cùng hoặc khác cơ sở phân bố.",
+    "title": "D10, D50 và D90 là gì? Cách đọc phân bố kích thước hạt trên báo cáo nguyên liệu nano",
+    "summary": "D10, D50 và D90 là các phân vị của phân bố kích thước hạt: 10 %, 50 % và 90 % lượng hạt nằm dưới giá trị đó. Bài giải thích cách tính, vì sao cơ sở số lượng, thể tích hay cường độ làm con số khác nhau, vì sao hai phương pháp đo cho D50 khác nhau và cách đọc các giá trị này khi so sánh lô nguyên liệu nano.",
     "body": [
-      "D50 là giá trị giữa của phân bố được báo cáo. D10 và D90 mô tả các phân vị khác của cùng phân bố. Cần biết báo cáo tính theo số lượng, khối lượng, thể tích hay một cơ sở cụ thể khác.",
-      "Khi mua nguyên liệu, hỏi liệu hai báo cáo có dùng cùng cơ sở và phương pháp hay không. Một D50 gần nhau có thể che khác biệt ở đuôi phân bố, nên xem thêm D10, D90 hoặc đồ thị đầy đủ nếu quyết định phụ thuộc vào phần hạt lớn."
+      "D10, D50 và D90 là ba phân vị của phân bố kích thước hạt tích lũy: D10 là kích thước mà 10 % lượng hạt nhỏ hơn nó, D50 là trung vị (một nửa nhỏ hơn, một nửa lớn hơn) và D90 là kích thước mà 90 % lượng hạt nhỏ hơn nó. Ba con số này chỉ có nghĩa khi biết “lượng hạt” được tính theo gì: số lượng, thể tích, khối lượng hay cường độ tín hiệu. Cùng một mẫu, D50 theo số lượng và D50 theo thể tích có thể khác nhau rất xa, nên trước khi so hai báo cáo, hãy kiểm tra cơ sở phân bố, phương pháp đo và cách chuẩn bị mẫu.",
+      "## D10, D50 và D90 được tính thế nào",
+      "Thiết bị đo kích thước chia dải kích thước thành các lớp, ghi lượng hạt trong từng lớp rồi cộng dồn từ nhỏ đến lớn để được đường phân bố tích lũy. D10, D50 và D90 đọc trên đường tích lũy này. Trong tài liệu hướng dẫn thực hành của NIST về đặc trưng kích thước hạt (SP 960-1), các giá trị trung vị d50, d10 và d90 được lấy từ bảng số liệu phân bố, và nhóm tác giả khuyên nên trình bày cả phân bố tích lũy lẫn phân bố theo từng lớp. Một số tài liệu dùng ký hiệu x10, x50, x90 hoặc Dv50, Dn50; chữ v, n cho biết phân bố tính theo thể tích hay số lượng.",
+      "Kích thước trong các báo cáo này thường là đường kính cầu tương đương: NIST SP 960-1 ghi rằng dữ liệu kích thước luôn được biểu diễn theo đường kính cầu tương đương, và với hạt không đều, khác biệt so với kích thước thật tăng khi tỷ lệ cạnh tăng. Vì vậy với hạt dạng que, dạng tấm hoặc khối kết tụ, D50 là một con số quy ước theo nguyên lý đo, không phải kích thước đo bằng thước trên từng hạt. Một số báo cáo ghi thêm độ rộng “span” tính từ D10, D50 và D90; khi gặp chỉ số này, hỏi công thức tính mà phòng thử nghiệm dùng.",
+      "## Cơ sở số lượng, thể tích hay cường độ quyết định con số",
+      "Báo cáo kỹ thuật của Trung tâm Nghiên cứu chung (JRC) của Ủy ban châu Âu năm 2014 nêu rằng ngoài phân bố theo số lượng hạt, còn có các loại phân bố theo thể tích, diện tích bề mặt hoặc cường độ tín hiệu trong mỗi lớp kích thước. Do thể tích tăng theo lũy thừa bậc ba của đường kính, một ít hạt lớn chiếm phần lớn thể tích; phân bố theo thể tích vì thế bị kéo về phía hạt lớn hơn phân bố theo số lượng. Với tán xạ ánh sáng động (DLS), giao thức NIST–NCL PCC-1 lưu ý cường độ tán xạ tỷ lệ với lũy thừa bậc sáu của bán kính, nên phân bố theo cường độ còn nhạy hơn với hạt lớn, kết tụ hay bụi.",
+      "Quy đổi giữa các cơ sở cũng có rủi ro. NIST SP 960-1 cho biết có thể đổi từ cơ sở khối lượng sang thể tích với hạt cầu có khối lượng riêng không đổi, nhưng phép đổi này có thể sai khi áp dụng cho hạt không cầu. Khi phần mềm đổi phân bố theo cường độ hoặc thể tích sang số lượng, sai số nhỏ ở phần hạt lớn có thể làm thay đổi rõ phần hạt nhỏ. Do đó nên dùng D10, D50, D90 trên chính cơ sở mà phương pháp đo trực tiếp, và ghi rõ khi một giá trị là kết quả quy đổi.",
+      "Cơ sở phân bố còn có ý nghĩa pháp lý. Khuyến nghị của Ủy ban châu Âu ngày 10/6/2022 về định nghĩa vật liệu nano (2022/C 229/01) dùng phân bố kích thước theo số lượng: vật liệu là vật liệu nano khi từ 50 % số hạt trở lên có ít nhất một kích thước ngoài trong khoảng 1–100 nm (hoặc thỏa các điều kiện về dạng que, dạng tấm). Một D50 theo thể tích hoặc theo cường độ DLS vì thế không thay được phân bố theo số lượng khi cần xếp loại vật liệu theo định nghĩa này.",
+      "## Vì sao hai phương pháp cho D50 khác nhau",
+      "NIST SP 960-1 nhấn mạnh rằng các thiết bị dựa trên nguyên lý vật lý khác nhau thì kết quả kích thước chắc chắn khác nhau, và ngay cả thiết bị cùng nguyên lý cũng có thể khác do thuật toán riêng; việc so kết quả giữa các thiết bị cần hết sức thận trọng. Báo cáo JRC năm 2014 đưa ví dụ một mẫu sắt oxit đỏ có đường kính thủy động trung bình 222 nm theo DLS, nhưng đường kính Feret nhỏ nhất trung bình 107 nm theo SEM và 94 nm theo TEM; các tác giả kết luận việc xếp loại có thể phụ thuộc vào kỹ thuật đo được chọn.",
+      "DLS đo hạt đang phân tán trong chất lỏng, gồm cả lớp vỏ dung môi và khối kết tụ, và cho kết quả theo cường độ. Kính hiển vi điện tử đo hạt đã làm khô, đếm từng hạt và cho phân bố theo số lượng. Nhiễu xạ laser thường cho phân bố theo thể tích. Giao thức PCC-1 cũng nêu rằng phân tích cumulant của DLS chỉ cho kích thước trung bình z-average và chỉ số PDI, không cho phân bố đầy đủ; các giá trị D10, D50, D90 từ DLS đến từ thuật toán phân giải phân bố của phần mềm, nên phụ thuộc vào thiết lập phân tích. Hướng dẫn thử nghiệm OECD TG 125 về kích thước và phân bố kích thước vật liệu nano cũng yêu cầu nêu rõ phương pháp và loại phân bố khi báo cáo.",
+      "## Đọc D10, D50 và D90 trên CoA và khi so sánh lô",
+      "Khi nhận báo cáo kích thước, kiểm tra lần lượt: phương pháp và tiêu chuẩn đo; cơ sở phân bố (số lượng, thể tích hay cường độ); môi trường pha, mức pha loãng, nhiệt độ và cách lọc; số lần lặp và độ lệch chuẩn; thiết bị và phần mềm. Hai D50 chỉ so được khi các điều kiện này giống nhau. Một D50 gần nhau có thể che khác biệt ở đuôi phân bố, nên nếu ứng dụng nhạy với hạt lớn (lọc, phun, độ trong của lớp phủ) thì xem kỹ D90 hoặc yêu cầu đồ thị phân bố đầy đủ. Bài “Chỉ số PDI trong DLS là gì? Cách đọc độ đa phân tán của nguyên liệu nano” giải thích chỉ số đi kèm, còn “Cách đọc CoA nguyên liệu nano theo mã lô: chỉ tiêu, giới hạn, kết quả và phương pháp” hướng dẫn đọc toàn bộ phiếu kiểm nghiệm.",
+      "Với nguyên liệu HIGEN, thông số công khai trên trang sản phẩm là: Nano Silver 15.000 ppm có kích thước hạt DLS ≤ 100 nm theo ISO 22412 (TCCS 01:2026/HIGEN); HiDots™ Carbon Quantum Dots có kích thước DLS 1–20 nm theo tiêu chuẩn cơ sở; Nano Berberin 10.000 ppm có kích thước hạt và PDI ghi trên CoA theo lô (DLS, ISO 22412). Trang sản phẩm không công bố D10 hay D90 cho ba nguyên liệu này; nếu quy trình của bạn cần phân vị cụ thể, hãy nêu trong yêu cầu hồ sơ để thống nhất phương pháp. Bài “Kích thước chấm lượng tử carbon: đọc DLS, TEM, AFM và HRTEM thế nào?” cho ví dụ phối hợp DLS với ảnh hiển vi. Kích thước hạt mô tả nguyên liệu, không nói lên hiệu quả của thành phẩm; thành phẩm dùng trong nông nghiệp, thủy sản, thú y hay mỹ phẩm phải đăng ký hoặc công bố theo quy định chuyên ngành."
     ],
     "sources": [
       {
-        "title": "OECD Test Guideline 125 — Particle size and size distribution",
+        "title": "NIST Special Publication 960-1 (Jillavenkatesa, Dapkunas & Lum, 2001) — Particle Size Characterization",
+        "url": "https://nvlpubs.nist.gov/nistpubs/Legacy/SP/nistspecialpublication960-1.pdf"
+      },
+      {
+        "title": "JRC (Roebben & Rauscher, eds., 2014) Towards a review of the EC Recommendation for a definition of the term 'nanomaterial', Part 2. EUR 26744 EN",
+        "url": "https://publications.jrc.ec.europa.eu/repository/handle/JRC91377"
+      },
+      {
+        "title": "Commission Recommendation of 10 June 2022 on the definition of nanomaterial (2022/C 229/01)",
+        "url": "https://www.boe.es/doue/2022/229/Z00001-00005.pdf"
+      },
+      {
+        "title": "NIST–NCL Method PCC-1 (Hackley & Clogston, v1.1, 2010) — Measuring the size of nanoparticles in aqueous media using batch-mode DLS",
+        "url": "https://dctd.cancer.gov/drug-discovery-development/assays/nano/ncl-methods-pcc1.pdf"
+      },
+      {
+        "title": "OECD Test Guideline 125 — Particle size and size distribution of nanomaterials",
         "url": "https://www.oecd.org/en/publications/test-no-125-nanomaterial-particle-size-and-size-distribution-of-nanomaterials_af5f9bda-en.html"
       }
     ],
-    "status": "published"
+    "status": "published",
+    "description": "D10, D50, D90 là gì: cách đọc phân vị kích thước hạt, cơ sở số lượng, thể tích hay cường độ và cách so sánh báo cáo kích thước nguyên liệu nano.",
+    "relatedId": "pdi-trong-bao-cao-dls-la-gi",
+    "updated": "2026-12-09"
   },
   {
     "id": "read-d10-d50-d90-particle-size",
@@ -3007,19 +3102,50 @@
     "series": "buy",
     "category": "research",
     "date": "2026-12-08",
-    "title": "How to read D10, D50 and D90 particle size values",
-    "summary": "Check the weighting basis before comparing percentiles between two reports.",
+    "title": "What are D10, D50 and D90? How to read particle size distribution values in nanomaterial reports",
+    "summary": "D10, D50 and D90 are percentiles of a particle size distribution: 10 %, 50 % and 90 % of the material lies below each value. This guide explains how they are derived, why number, volume and intensity weighting give different numbers, why two methods report different D50 values, and how to compare lots fairly.",
     "body": [
-      "D50 is the median of the reported distribution. D10 and D90 describe lower and upper percentiles on the same basis. State the weighting basis before comparing numbers.",
-      "Compare like with like and inspect the full distribution if the tail matters. Similar medians can coexist with materially different populations at either end."
+      "D10, D50 and D90 are percentiles of a cumulative particle size distribution. D10 is the size below which 10 % of the material lies, D50 is the median (half smaller, half larger) and D90 is the size below which 90 % lies. The numbers only mean something once you know what “material” is counted by: particle number, volume, mass or signal intensity. For the same sample, a number-weighted D50 and a volume-weighted D50 can differ widely, so check the weighting basis, the measurement method and the sample preparation before comparing two reports.",
+      "## How D10, D50 and D90 are derived",
+      "A sizing instrument divides the size range into classes, records the amount of material in each class and accumulates it from small to large to build a cumulative curve. D10, D50 and D90 are read from that curve. NIST's practice guide on particle size characterization (SP 960-1) takes the median diameter d50, d10 and d90 from tabulated distribution data and recommends presenting both cumulative and fractional (per-class) distributions. Some documents write x10, x50, x90 or Dv50, Dn50, where v and n indicate volume or number weighting.",
+      "Sizes in these reports are usually equivalent spherical diameters. NIST SP 960-1 states that size data are always expressed as an equivalent spherical diameter and that, for irregular particles, the difference from the true dimensions grows with aspect ratio. For rods, plates or agglomerates, D50 is therefore a convention tied to the measurement principle rather than a ruler measurement of individual particles. Some reports add a “span” calculated from D10, D50 and D90; when you see one, ask the laboratory which formula it used.",
+      "## Number, volume or intensity: the basis sets the value",
+      "A 2014 technical report from the European Commission's Joint Research Centre (JRC) notes that besides number-based distributions there are distributions based on volume, surface area or any kind of signal intensity per size class. Because volume scales with the cube of diameter, a few large particles carry most of the volume, so a volume-weighted distribution sits towards larger sizes than a number-weighted one. For dynamic light scattering (DLS), the NIST–NCL protocol PCC-1 notes that scattered intensity scales with the sixth power of radius, so intensity-weighted results are even more sensitive to large particles, agglomerates and dust.",
+      "Converting between bases carries its own risk. NIST SP 960-1 explains that mass-based data can be converted to volume for spherical particles of constant density, but the same conversion may lead to error for non-spherical particles. When software converts an intensity or volume distribution into a number distribution, small errors in the large-particle tail can visibly change the small-particle end. Use percentiles on the basis the method measures directly and flag any value that is the result of a conversion.",
+      "The basis also matters for regulation. The European Commission Recommendation of 10 June 2022 on the definition of nanomaterial (2022/C 229/01) is number-based: a material is a nanomaterial when 50 % or more of its particles in the number-based size distribution have at least one external dimension of 1–100 nm (or meet the rod or plate conditions). A volume-weighted D50 or an intensity-weighted DLS result cannot replace a number-based distribution when a material has to be classified against that definition.",
+      "## Why two methods report different D50 values",
+      "NIST SP 960-1 points out that instruments based on different physical principles are bound to give different size results, and that even instruments using the same principle can differ because of proprietary algorithms; comparisons between instruments should be made with extreme caution. The JRC report gives the example of a red iron oxide with an average hydrodynamic diameter of 222 nm by DLS but an average minimum Feret diameter of 107 nm by SEM and 94 nm by TEM, concluding that classification can depend on the measurement technique chosen.",
+      "DLS measures particles while dispersed, including their solvation layer and any agglomerates, and reports on an intensity basis. Electron microscopy measures dried particles one by one and gives a number distribution. Laser diffraction usually reports by volume. PCC-1 also notes that DLS cumulant analysis gives only the z-average and polydispersity index, not a full distribution; D10, D50 and D90 from DLS come from the software's distribution algorithm and depend on its settings. OECD Test Guideline 125 on particle size and size distribution of nanomaterials likewise asks reports to state the method and the type of distribution.",
+      "## Reading D-values on a CoA and comparing lots",
+      "When you receive a size report, check in turn: the method and standard; the weighting basis (number, volume or intensity); dispersion medium, dilution, temperature and any filtration; number of replicates and standard deviation; instrument and software. Two D50 values are comparable only when these match. Similar medians can hide different tails, so if your application is sensitive to large particles (filtration, spraying, coating clarity) look closely at D90 or ask for the full distribution curve. The article “What is PDI in DLS? How to read the polydispersity index of nanomaterial dispersions” explains the companion index, and “How to read a nanomaterial certificate of analysis (CoA): lot, limits, results and methods” covers the rest of the certificate.",
+      "For HIGEN materials, the public product pages state: Nano Silver 15,000 ppm, particle size ≤ 100 nm by DLS to ISO 22412 (TCCS 01:2026/HIGEN); HiDots™ Carbon Quantum Dots, DLS size 1–20 nm to the manufacturer standard; Nano Berberine 10,000 ppm, particle size and PDI reported on the lot CoA (DLS, ISO 22412). The product pages do not publish D10 or D90 for these materials; if your process needs specific percentiles, say so in your document request so the method can be agreed. “Carbon quantum dot size: how to read DLS, TEM, AFM and HRTEM” shows how DLS and microscopy can be combined. Particle size describes the raw material, not the performance of a finished product; finished products for agriculture, aquaculture, veterinary or cosmetic use must be registered or notified under the applicable sector rules."
     ],
     "sources": [
       {
-        "title": "OECD Test Guideline 125 — Particle size and size distribution",
+        "title": "NIST Special Publication 960-1 (Jillavenkatesa, Dapkunas & Lum, 2001) — Particle Size Characterization",
+        "url": "https://nvlpubs.nist.gov/nistpubs/Legacy/SP/nistspecialpublication960-1.pdf"
+      },
+      {
+        "title": "JRC (Roebben & Rauscher, eds., 2014) Towards a review of the EC Recommendation for a definition of the term 'nanomaterial', Part 2. EUR 26744 EN",
+        "url": "https://publications.jrc.ec.europa.eu/repository/handle/JRC91377"
+      },
+      {
+        "title": "Commission Recommendation of 10 June 2022 on the definition of nanomaterial (2022/C 229/01)",
+        "url": "https://www.boe.es/doue/2022/229/Z00001-00005.pdf"
+      },
+      {
+        "title": "NIST–NCL Method PCC-1 (Hackley & Clogston, v1.1, 2010) — Measuring the size of nanoparticles in aqueous media using batch-mode DLS",
+        "url": "https://dctd.cancer.gov/drug-discovery-development/assays/nano/ncl-methods-pcc1.pdf"
+      },
+      {
+        "title": "OECD Test Guideline 125 — Particle size and size distribution of nanomaterials",
         "url": "https://www.oecd.org/en/publications/test-no-125-nanomaterial-particle-size-and-size-distribution-of-nanomaterials_af5f9bda-en.html"
       }
     ],
-    "status": "published"
+    "status": "published",
+    "description": "What D10, D50 and D90 mean: reading particle size percentiles, number vs volume vs intensity weighting, and comparing nanomaterial size reports fairly.",
+    "relatedId": "what-pdi-means-in-dls",
+    "updated": "2026-12-09"
   },
   {
     "id": "pdi-trong-bao-cao-dls-la-gi",
@@ -3042,7 +3168,7 @@
       "PDI nhạy với cách chuẩn bị và đo. Giao thức PCC-1 khuyến nghị bắt đầu ở khoảng 1 mg/mL rồi điều chỉnh theo cường độ tán xạ và kiểm tra trên ít nhất một bậc nồng độ; lọc môi trường qua màng 0,1 µm và mẫu qua 0,2 µm sau khi đã kiểm chứng việc lọc; dùng khoảng 10 mmol/L NaCl làm chất điện giải nền thay vì nước khử ion tinh khiết; kiểm soát nhiệt độ trong khoảng 0,3 °C và cân bằng khoảng 4 phút với thể tích từ 1 mL trở xuống; đo 3–10 lần độc lập, mỗi lần ít nhất 60 giây; độ lặp lại với mẫu thường nên tốt hơn 5 %. Bhattacharjee lưu ý việc lọc giúp loại bụi nhưng cũng có thể tạo ra phân bố hẹp giả tạo.",
       "Vì vậy hai PDI chỉ so được khi cùng môi trường pha, mức pha loãng, nhiệt độ, thiết bị, góc đo và phần mềm phân tích. PCC-1 đề nghị báo cáo PDI trung bình kèm độ lệch chuẩn, số lần lặp, z-average, thành phần môi trường, chiết suất, độ nhớt, nhiệt độ, cách lọc, loại cuvet, thiết bị, góc tán xạ và bước sóng laser. Hướng dẫn thử nghiệm OECD TG 125 về kích thước và phân bố kích thước vật liệu nano cũng nhấn mạnh việc nêu rõ phương pháp và loại phân bố.",
       "## Đọc PDI trên CoA và khi so sánh lô",
-      "Đọc PDI cùng z-average, biểu đồ phân bố theo cường độ và các điều kiện đo nêu trên. Nếu PDI cao hoặc phân bố có nhiều đỉnh, đừng kết luận từ một con số; hỏi thêm phân bố, kết quả lặp và dữ liệu từ phương pháp khác như TEM. Bài “Kích thước chấm lượng tử carbon: đọc DLS, TEM, AFM và HRTEM thế nào?” và “D10, D50 và D90 nói gì về phân bố kích thước?” giải thích cách phối hợp các đại lượng kích thước.",
+      "Đọc PDI cùng z-average, biểu đồ phân bố theo cường độ và các điều kiện đo nêu trên. Nếu PDI cao hoặc phân bố có nhiều đỉnh, đừng kết luận từ một con số; hỏi thêm phân bố, kết quả lặp và dữ liệu từ phương pháp khác như TEM. Bài “Kích thước chấm lượng tử carbon: đọc DLS, TEM, AFM và HRTEM thế nào?” và “D10, D50 và D90 là gì? Cách đọc phân bố kích thước hạt trên báo cáo nguyên liệu nano” giải thích cách phối hợp các đại lượng kích thước.",
       "Với nguyên liệu HIGEN, Nano Berberin 10.000 ppm có kích thước hạt và PDI ghi trên CoA theo lô (DLS, ISO 22412); khoảng yêu cầu chi tiết gửi kèm hồ sơ kỹ thuật theo yêu cầu. Nano Silver 15.000 ppm có yêu cầu kích thước DLS ≤ 100 nm theo ISO 22412 và HiDots™ Carbon Quantum Dots có kích thước DLS 1–20 nm theo tiêu chuẩn cơ sở; trang sản phẩm không công bố giới hạn PDI cho hai nguyên liệu này. Khi theo dõi qua các lô, giữ cùng quy trình pha và đo, so với dữ liệu lịch sử của chính nguyên liệu. PDI mô tả hệ phân tán của nguyên liệu, không nói lên hiệu quả của thành phẩm; thành phẩm dùng trong nông nghiệp, thủy sản, thú y hay mỹ phẩm phải đăng ký hoặc công bố theo quy định chuyên ngành."
     ],
     "sources": [
@@ -3089,7 +3215,7 @@
       "PDI is sensitive to preparation and measurement. PCC-1 recommends starting near 1 mg/mL and adjusting for scattering intensity, checking results over at least a decade of concentration, filtering the medium to 0.1 µm and samples to 0.2 µm after validating the filtration, using about 10 mmol/L NaCl as a background electrolyte rather than pure deionised water, controlling temperature to 0.3 °C, equilibrating for about 4 minutes for volumes of 1 mL or less, and running 3–10 independent measurements of at least 60 seconds each, with repeatability better than 5 % for ordinary samples. Bhattacharjee warns that filtration removes dust but can also produce an artificially narrow distribution.",
       "Two PDI values are comparable only when the medium, dilution, temperature, instrument, scattering angle and analysis software match. PCC-1 asks for the mean PDI with its standard deviation and number of replicates, the z-average, medium composition, refractive index, viscosity, temperature, filtration details, cuvette, instrument, scattering angle and laser wavelength. OECD Test Guideline 125 on particle size and size distribution of nanomaterials likewise stresses stating the method and the type of distribution.",
       "## Reading PDI on a CoA and across lots",
-      "Read PDI together with the z-average, the intensity distribution and the measurement conditions above. If PDI is high or the distribution has several peaks, do not decide on one number; ask for the distribution, replicate results and data from another method such as TEM. The articles “Carbon quantum dot size: how to read DLS, TEM, AFM and HRTEM data” and “How to read D10, D50 and D90 particle size values” explain how these size measures fit together.",
+      "Read PDI together with the z-average, the intensity distribution and the measurement conditions above. If PDI is high or the distribution has several peaks, do not decide on one number; ask for the distribution, replicate results and data from another method such as TEM. The articles “Carbon quantum dot size: how to read DLS, TEM, AFM and HRTEM data” and “What are D10, D50 and D90? How to read particle size distribution values in nanomaterial reports” explain how these size measures fit together.",
       "For HIGEN materials, Nano Berberine 10,000 ppm has particle size and PDI reported on each lot CoA (DLS, ISO 22412), with detailed requirement ranges supplied in the technical file on request. Nano Silver 15,000 ppm has a DLS size requirement of ≤ 100 nm under ISO 22412 and HiDots™ Carbon Quantum Dots a DLS size of 1–20 nm under the manufacturer standard; no PDI limit is published for those two materials. When trending lots, keep preparation and measurement identical and compare with the material's own history. PDI describes the raw-material dispersion, not finished-product performance; finished products for agriculture, aquaculture, veterinary or cosmetic use must be registered or notified under the applicable sector rules."
     ],
     "sources": [
@@ -3370,7 +3496,9 @@
         "url": "https://echa.europa.eu/-/guidance-on-the-compilation-of-safety-data-sheets"
       }
     ],
-    "status": "published"
+    "status": "published",
+    "mergedInto": "buy-brief",
+    "relatedId": "checklist-thu-mua-nguyen-lieu-nano"
   },
   {
     "id": "nano-materials-request-for-quotation-template",
@@ -3391,7 +3519,9 @@
         "url": "https://echa.europa.eu/-/guidance-on-the-compilation-of-safety-data-sheets"
       }
     ],
-    "status": "published"
+    "status": "published",
+    "mergedInto": "buy-brief",
+    "relatedId": "nanomaterial-procurement-checklist"
   },
   {
     "id": "doi-chieu-mau-thu-va-lo-dat-hang",
