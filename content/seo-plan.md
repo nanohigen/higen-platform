@@ -130,10 +130,10 @@ Gộp: trước khi viết, xem cả bảng để tìm chủ đề cùng ý đ�
 | [x] | buy-blank | Chọn mẫu trắng và đối chứng khi thử nguyên liệu nano |
 | [x] | buy-drift | Nhận biết trôi tín hiệu thiết bị khi đo mẫu nano |
 | [x] | buy-lot-compare | Đối chiếu mẫu thử và lô giao hàng sau khi đặt mua |
-| [ ] | buy-method | Chọn phòng thử nghiệm cho mẫu nguyên liệu nano |
-| [ ] | buy-pilot | Đặt tiêu chí đạt trước khi thử nguyên liệu nano |
+| [~] | buy-method | Chọn phòng thử nghiệm cho mẫu nguyên liệu nano |
+| [~] | buy-pilot | Đặt tiêu chí đạt trước khi thử nguyên liệu nano |
 | [x] gộp vào buy-lot-compare | buy-repeat | Phân biệt độ lặp lại phép đo với khác biệt giữa các lô |
-| [ ] | ag-size | Đọc kích thước hạt nano bạc qua DLS và TEM |
+| [~] | ag-size | Đọc kích thước hạt nano bạc qua DLS và TEM |
 | [ ] | ag-water | Nước pha ảnh hưởng thế nào đến nano bạc? |
 | [ ] | ag-total | Đo bạc tổng bằng ICP cho mẫu nano bạc |
 | [ ] | ag-comparison | So sánh báo giá nano bạc theo hàm lượng |
