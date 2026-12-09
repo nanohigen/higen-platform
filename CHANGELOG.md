@@ -1,5 +1,10 @@
 # Changelog
 
+## 2026-12-09 — tối ưu ba bài thu mua về mẫu trắng và đối chứng, trôi tín hiệu thiết bị và đối chiếu lô giao hàng, gộp một chủ đề
+
+- Viết lại song ngữ "Mẫu trắng và mẫu đối chứng khi thử nguyên liệu nano: chọn loại nào và đặt ở đâu" (trước là "Chọn mẫu trắng và đối chứng khi thử nguyên liệu nano"), "Trôi tín hiệu thiết bị khi đo mẫu nano: nhận biết bằng mẫu kiểm tra, biểu đồ kiểm soát và thứ tự đo" (trước là "Nhận biết trôi tín hiệu thiết bị khi đo mẫu nano") và "Đối chiếu mẫu thử với lô giao hàng: tách độ lặp lại phép đo khỏi khác biệt giữa các lô nguyên liệu nano" (trước là "Đối chiếu mẫu thử và lô giao hàng sau khi đặt mua"). Mỗi bản 800–1.220 chữ, 4 mục, nguồn gồm Standard Methods 3020, ICH Q2(R2), ICH Q7, Sổ tay thống kê NIST/SEMATECH và bài báo có DOI (Petersen 2014); thông số sản phẩm lấy từ `content/products.json`, không nêu khoảng thông số chưa công bố cho Nano Berberin. Nguồn OECD GD 318 và NIST RM 8017 không sát nội dung được thay bằng tài liệu phù hợp.
+- Gộp "Phân biệt độ lặp lại phép đo với khác biệt giữa các lô" vào bài đối chiếu lô giao hàng. Các bài checklist thu mua và đọc CoA cập nhật tên bài mà chúng nhắc tới.
+
 ## 2026-12-09 — tối ưu bài D10/D50/D90 và checklist thu mua nguyên liệu nano, gộp bài mẫu email hỏi báo giá
 
 - Viết lại song ngữ "D10, D50 và D90 là gì? Cách đọc phân bố kích thước hạt trên báo cáo nguyên liệu nano" (trước là "D10, D50 và D90 nói gì về phân bố kích thước?") và "Checklist thu mua nguyên liệu nano cho doanh nghiệp: yêu cầu báo giá, mẫu thử và nghiệm thu lô" (trước là "Checklist thu mua nguyên liệu nano cho doanh nghiệp"). Mỗi bản 880–1.320 chữ, 4–5 mục, nguồn gồm NIST SP 960-1, báo cáo JRC EUR 26744, Khuyến nghị EU 2022/C 229/01 về định nghĩa vật liệu nano, NIST–NCL PCC-1, OECD TG 125, ICH Q7 mục 7, hướng dẫn Incoterms 2020 của ITA/ICC, Quy định (EU) 2020/878 và hướng dẫn SDS của ECHA; thông số sản phẩm lấy từ `content/products.json`, không nêu D10/D90 chưa công bố.

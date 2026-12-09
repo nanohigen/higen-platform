@@ -2678,7 +2678,7 @@
       "So thêm những gì đi kèm giá: tài liệu cấp theo lô, hạn dùng còn lại khi giao, điều kiện bảo quản trong vận chuyển, thời gian giao và chính sách cấp mẫu. Tránh dùng một con số giá chung để so hai phương án giao nhận khác nhau. Bài “TDS, SDS và CoA khác nhau thế nào? Chọn đúng tài liệu khi mua nguyên liệu nano” giúp xác định tài liệu nào trả lời câu hỏi nào.",
       "## Bước 4: thử mẫu, nghiệm thu lô và kiểm soát thay đổi",
       "Đặt tiêu chí đạt trước khi thử mẫu, như trình bày trong bài “Đặt tiêu chí đạt trước khi thử nguyên liệu nano”. Khi chuyển sang mua lô, ICH Q7 gợi ý các nguyên tắc nghiệm thu: có quy trình bằng văn bản cho tiếp nhận, nhận dạng, biệt trữ và bảo quản (mục 7.10); kiểm tra bằng mắt từng bao bì khi nhận và giữ biệt trữ đến khi được chấp nhận (mục 7.20); thực hiện ít nhất một phép thử định danh cho mỗi lô, còn các chỉ tiêu khác có thể dựa vào CoA của nhà cung cấp đã được đánh giá (mục 7.30); phân tích đầy đủ ít nhất ba lô trước khi giảm phép thử nội bộ và định kỳ kiểm tra độ tin cậy của CoA (mục 7.31); mẫu lấy phải đại diện cho lô (mục 7.33).",
-      "Thay đổi nguồn cung nguyên liệu quan trọng nên được xử lý theo quy trình kiểm soát thay đổi (ICH Q7 mục 7.14). Lưu mẫu thử ban đầu và hồ sơ của nó để đối chiếu với lô giao sau, như bài “Đối chiếu mẫu thử và lô giao hàng sau khi đặt mua” hướng dẫn.",
+      "Thay đổi nguồn cung nguyên liệu quan trọng nên được xử lý theo quy trình kiểm soát thay đổi (ICH Q7 mục 7.14). Lưu mẫu thử ban đầu và hồ sơ của nó để đối chiếu với lô giao sau, như bài “Đối chiếu mẫu thử với lô giao hàng” hướng dẫn.",
       "Với HIGEN, khách dùng nút “Yêu cầu hồ sơ” trên trang sản phẩm để nhận TDS, SDS, tiêu chuẩn cơ sở và CoA theo lô; các bài “Mua carbon quantum dots HiDots™ làm nguyên liệu R&D: cần kiểm tra gì?” và “Mua nano bạc 15.000 ppm làm nguyên liệu: doanh nghiệp cần kiểm tra gì?” đi sâu từng nguyên liệu. Hồ sơ nguyên liệu không chứng minh hiệu quả của thành phẩm; khi nguyên liệu nano được đưa vào sản phẩm nông nghiệp, thủy sản, thú y hay mỹ phẩm, thành phẩm phải đăng ký hoặc công bố theo quy định chuyên ngành trước khi lưu hành."
     ],
     "sources": [
@@ -2731,7 +2731,7 @@
       "Also compare what comes with the price: lot documentation, remaining shelf life on delivery, transport conditions, lead time and sample policy. Avoid using a single headline price to compare two different delivery arrangements. “TDS vs SDS vs CoA: which document answers which question when buying nanomaterials” explains which document answers which question.",
       "## Step 4: trial samples, accept lots and control changes",
       "Set pass criteria before testing a sample, as described in “Set go/no-go criteria before a material pilot”. Once you move to regular lots, ICH Q7 suggests acceptance principles: written procedures for receipt, identification, quarantine and storage (section 7.10); visual examination of each container on receipt and quarantine until release (section 7.20); at least one identity test for each batch, with other attributes taken from the CoA of an evaluated supplier (section 7.30); full analyses on at least three batches before reducing in-house testing, with periodic checks of CoA reliability (section 7.31); and representative sampling (section 7.33).",
-      "Changing the source of a critical material should go through change control (ICH Q7 section 7.14). Retain the original evaluation sample and its records so later deliveries can be compared, as explained in “Linking an evaluation sample to later deliveries”.",
+      "Changing the source of a critical material should go through change control (ICH Q7 section 7.14). Retain the original evaluation sample and its records so later deliveries can be compared, as explained in “Comparing an evaluation sample with delivered lots”.",
       "At HIGEN, customers use the “Request documents and a quote” button on each product page to receive the TDS, SDS, manufacturer standard and lot CoA; “Sourcing HiDots™ carbon quantum dots for R&D: what to check” and “Buying 15,000 ppm nano silver as a raw material: what to check” go deeper for each material. Raw-material documents do not demonstrate the performance of a finished product; when a nanomaterial goes into an agricultural, aquaculture, veterinary or cosmetic product, the finished product must be registered or notified under the applicable sector rules before it is marketed."
     ],
     "sources": [
@@ -2784,7 +2784,7 @@
       "Phương pháp quyết định ý nghĩa của con số, nhất là với kích thước hạt. Báo cáo của NIST cho vật liệu chuẩn RM 8017 (hạt nano bạc bọc PVP, danh định 75 nm) cho thấy cùng một vật liệu có kích thước 70,1 ± 6,0 nm theo AFM, 74,6 ± 3,8 nm theo TEM, 67,9 ± 0,8 nm theo USAXS và 105,6 ± 4,6 nm theo DLS; giá trị DLS lớn hơn vì đo kích thước thủy động, gồm cả lớp PVP. Vì vậy kích thước DLS trên CoA không so trực tiếp với ảnh TEM của phòng thí nghiệm khác. Báo cáo này còn phân biệt “giá trị tham khảo”, là ước lượng tốt nhất có độ không đảm bảo, với “giá trị thông tin”, không đủ dữ liệu đánh giá độ không đảm bảo và không dùng để thiết lập liên kết chuẩn đo lường. Khi đọc CoA, nên hỏi chỉ tiêu nào có phương pháp đã thẩm định; hướng dẫn ICH Q2(R2) mô tả các đặc tính cần thẩm định của một quy trình phân tích.",
       "## Kiểm tra CoA khi nhận hàng",
       "ICH Q7 (mục 7.30–7.31) yêu cầu ít nhất một phép thử định danh cho mỗi lô nguyên liệu nhận vào. CoA của nhà cung cấp có thể thay cho các phép thử khác nếu doanh nghiệp có hệ thống đánh giá nhà cung cấp; trước khi giảm phép thử nội bộ, nên phân tích đầy đủ ít nhất ba lô, và sau đó định kỳ phân tích đầy đủ để so với CoA, vì độ tin cậy của CoA cần được kiểm tra đều đặn. Với nguyên liệu nano, phép thử định danh đơn giản có thể là phổ UV-Vis cho nano bạc hoặc phổ huỳnh quang cho CQDs, so với khoảng trên CoA.",
-      "Kết quả CoA mô tả lô tại thời điểm và điều kiện kiểm nghiệm. Báo cáo NIST RM 8017 ghi giá trị tham chiếu chỉ còn hiệu lực khi vật liệu được bảo quản đúng hướng dẫn, và giá trị đo trên mẫu đã hoàn nguyên chỉ áp dụng khi phân tích trong 24 giờ. Tương tự, kết quả của bạn sau vận chuyển, lưu kho hay pha loãng có thể khác CoA vì lý do không liên quan đến chất lượng lô. Ghi lại ngày nhận, điều kiện bảo quản, cách pha và thiết bị khi tự đo; bài “Đối chiếu mẫu thử và lô giao hàng sau khi đặt mua” hướng dẫn so mẫu đánh giá với lô giao sau.",
+      "Kết quả CoA mô tả lô tại thời điểm và điều kiện kiểm nghiệm. Báo cáo NIST RM 8017 ghi giá trị tham chiếu chỉ còn hiệu lực khi vật liệu được bảo quản đúng hướng dẫn, và giá trị đo trên mẫu đã hoàn nguyên chỉ áp dụng khi phân tích trong 24 giờ. Tương tự, kết quả của bạn sau vận chuyển, lưu kho hay pha loãng có thể khác CoA vì lý do không liên quan đến chất lượng lô. Ghi lại ngày nhận, điều kiện bảo quản, cách pha và thiết bị khi tự đo; bài “Đối chiếu mẫu thử với lô giao hàng” hướng dẫn so mẫu đánh giá với lô giao sau.",
       "## Khi CoA thiếu thông tin",
       "Lập danh sách đúng chỗ còn thiếu: chỉ tiêu không có kết quả số, đơn vị thiếu cơ sở tính, phương pháp không ghi, hạn dùng hoặc chữ ký vắng. Gửi danh sách này kèm mã lô cho nhà cung cấp thay vì hỏi chung chung. Với nguyên liệu HIGEN, CoA theo lô và các hồ sơ kỹ thuật khác được gửi trực tiếp cho khách theo yêu cầu, không đăng công khai.",
       "CoA xác nhận nguyên liệu đáp ứng tiêu chuẩn đã công bố, không chứng minh hiệu quả của thành phẩm. Khi nguyên liệu nano được đưa vào sản phẩm nông nghiệp, thủy sản, thú y hay mỹ phẩm, thành phẩm phải đăng ký hoặc công bố theo quy định chuyên ngành trước khi lưu hành."
@@ -2834,7 +2834,7 @@
       "The method decides what a number means, especially for particle size. NIST's report for reference material RM 8017 (PVP-coated silver nanoparticles, nominal 75 nm) gives sizes for the same material of 70.1 ± 6.0 nm by AFM, 74.6 ± 3.8 nm by TEM, 67.9 ± 0.8 nm by USAXS and 105.6 ± 4.6 nm by DLS; the DLS value is larger because it measures hydrodynamic size, including the PVP coating. A DLS size on a CoA therefore cannot be compared directly with another laboratory's TEM images. The report also separates “reference values”, best estimates with stated uncertainty, from “information values”, which lack enough data to assess uncertainty and cannot establish metrological traceability. When reading a CoA, ask which tests use validated methods; ICH Q2(R2) describes the performance characteristics an analytical procedure should be validated for.",
       "## Checking CoAs when goods arrive",
       "ICH Q7 (sections 7.30–7.31) calls for at least one identity test on each incoming batch. A supplier's CoA can replace other tests if the company has a system to evaluate suppliers; before reducing in-house testing, a full analysis should be carried out on at least three batches, and full analyses should continue at appropriate intervals for comparison with the CoA, because the reliability of CoAs should be checked regularly. For nanomaterials, a simple identity test might be a UV-Vis spectrum for nano silver or a fluorescence spectrum for CQDs, compared with the range on the CoA.",
-      "CoA results describe the lot at the time and under the conditions of testing. The NIST RM 8017 report states that its reference values hold only when the material is stored as instructed, and that values for reconstituted material apply only to analysis within 24 hours. In the same way, your results after shipping, storage or dilution may differ from the CoA for reasons unrelated to lot quality. Record the receipt date, storage conditions, dilution and instrument when you test; “Linking an evaluation sample to later deliveries” explains how to compare an evaluation sample with later lots.",
+      "CoA results describe the lot at the time and under the conditions of testing. The NIST RM 8017 report states that its reference values hold only when the material is stored as instructed, and that values for reconstituted material apply only to analysis within 24 hours. In the same way, your results after shipping, storage or dilution may differ from the CoA for reasons unrelated to lot quality. Record the receipt date, storage conditions, dilution and instrument when you test; “Comparing an evaluation sample with delivered lots” explains how to compare an evaluation sample with later lots.",
       "## When a CoA is missing information",
       "List exactly what is missing: tests without numerical results, units without a basis, methods not stated, missing expiry or signature. Send that list with the lot number to the supplier rather than a general query. For HIGEN materials, lot CoAs and other technical documents are supplied directly to customers on request and are not published.",
       "A CoA confirms that a raw material meets its stated specification; it does not demonstrate the performance of a finished product. When nanomaterials go into agricultural, aquaculture, veterinary or cosmetic products, the finished product must be registered or notified under the relevant sector rules before it is placed on the market."
@@ -3342,23 +3342,44 @@
     "series": "buy",
     "category": "research",
     "date": "2026-12-08",
-    "title": "Chọn mẫu trắng và đối chứng khi thử nguyên liệu nano",
-    "summary": "Thiết kế đối chứng theo câu hỏi cần trả lời trong phép thử.",
+    "title": "Mẫu trắng và mẫu đối chứng khi thử nguyên liệu nano: chọn loại nào và đặt ở đâu",
+    "summary": "Mẫu trắng cho biết phần tín hiệu đến từ nước, thuốc thử, nền hoặc thiết bị; mẫu đối chứng cho biết hiệu ứng có thật sự đến từ hạt nano hay không. Bài liệt kê các loại mẫu trắng, mẫu thêm chuẩn và đối chứng riêng cho vật liệu nano, kèm cách ghi hồ sơ để so sánh được giữa các lần thử.",
+    "description": "Mẫu trắng và mẫu đối chứng khi thử nguyên liệu nano: mẫu trắng thuốc thử, mẫu thêm chuẩn, đối chứng ion hòa tan, dịch lọc và nhiễu tín hiệu.",
     "body": [
-      "Mẫu trắng giúp nhận ra đóng góp của nền hoặc phép đo. Mẫu đối chứng so sánh có thể là công thức hiện tại hoặc nền xử lý giống mẫu thử nhưng thiếu biến đang khảo sát.",
-      "Trước khi đo, ghi mỗi đối chứng dùng để giải thích điều gì và điều kiện nào được giữ giống nhau. Nếu không thể ghép điều kiện hoàn toàn, ghi điểm khác và giới hạn kết luận."
+      "Khi thử nguyên liệu nano, mẫu trắng trả lời câu hỏi “bao nhiêu tín hiệu không đến từ chất cần đo”, còn mẫu đối chứng trả lời câu hỏi “hiệu ứng quan sát được có thật sự do hạt nano gây ra hay không”. Cần ít nhất một mẫu trắng thuốc thử cho mỗi mẻ phân tích, một mẫu thêm chuẩn trong nền thật để kiểm tra độ thu hồi, và các đối chứng riêng cho vật liệu nano như dung dịch ion hòa tan, dịch lọc không còn hạt, chất phân tán không có hạt và hạt nano đặt vào phép thử nhưng không có đối tượng sinh học. Mỗi đối chứng phải được chọn trước khi đo, gắn với một nguồn sai lệch cụ thể.",
+      "## Mẫu trắng là gì và có những loại nào",
+      "Mẫu trắng là mẫu đi qua cùng quy trình nhưng không chứa chất cần đo. Bộ Standard Methods 3020 về đảm bảo chất lượng phân tích kim loại định nghĩa mẫu trắng thuốc thử (còn gọi là mẫu trắng phương pháp) gồm nước thuốc thử và toàn bộ thuốc thử, kể cả chất bảo quản, được xử lý như mẫu thật. Tài liệu này yêu cầu tối thiểu một mẫu trắng thuốc thử cho mỗi mẻ mẫu, hoặc 5 % số mẫu nếu tần suất đó cao hơn. Khi chất cần đo xuất hiện trong mẫu trắng ở mức đáng kể so với giới hạn báo cáo, kết quả của cả mẻ cần được xem lại.",
+      "Ngoài mẫu trắng thuốc thử, phòng thử nghiệm thường dùng mẫu trắng hiệu chuẩn (điểm không của đường chuẩn) và mẫu trắng nền, tức nền công thức không chứa nguyên liệu nano. Với phép đo quang, mẫu trắng nền cho biết phần hấp thụ, tán xạ hoặc huỳnh quang tự có của nền. Bài “Chọn mẫu trắng khi đo huỳnh quang CQDs” trong thư viện HIGEN đi sâu vào trường hợp chấm lượng tử carbon, nơi tán xạ Rayleigh và đỉnh Raman của nước có thể bị đọc nhầm thành tín hiệu.",
+      "ICH Q2(R2) về thẩm định quy trình phân tích yêu cầu chứng minh độ đặc hiệu, tức kết quả của chất cần đo không bị ảnh hưởng bởi các chất khác có mặt. Hướng dẫn này cũng nêu việc đánh giá mẫu trắng và mẫu thử để xác nhận thiết lập thiết bị và cách chuẩn bị mẫu là phù hợp. Nói cách khác, mẫu trắng không chỉ để trừ nền mà còn là bằng chứng phương pháp đo đúng thứ cần đo.",
+      "## Mẫu thêm chuẩn và mẫu lặp: kiểm tra nền thật",
+      "Mẫu trắng không cho biết nền có làm mất hoặc tăng tín hiệu của chất cần đo hay không. Để kiểm tra điều đó, Standard Methods 3020 dùng mẫu nền thêm chuẩn: một phần mẫu thật được thêm lượng chất cần đo đã biết trước khi chuẩn bị mẫu. Độ thu hồi bằng hiệu số giữa kết quả mẫu thêm chuẩn và mẫu không thêm, chia cho lượng thêm, nhân 100. Tài liệu đề nghị ít nhất một mẫu thêm chuẩn cho mỗi mẻ hoặc 5 % số mẫu, ở mức tối thiểu gấp 10 lần giới hạn báo cáo và không vượt điểm giữa đường chuẩn. Giới hạn chấp nhận độ thu hồi lấy theo phương pháp cụ thể, không có một con số chung.",
+      "Mẫu lặp (hai phần mẫu chuẩn bị độc lập) cho biết độ chụm của toàn bộ quy trình. Standard Methods 3020 tính độ chênh lệch tương đối RPD bằng hiệu tuyệt đối hai kết quả chia cho trung bình, nhân 100. Với Nano Silver 15.000 ppm của HIGEN, hàm lượng bạc được kiểm theo ICP-OES hoặc AAS với khoảng yêu cầu 14.500–16.500 ppm; khi phòng thử nghiệm của khách đo lại bạc tổng, mẫu trắng thuốc thử, mẫu thêm chuẩn và mẫu lặp là bộ tối thiểu để kết quả có thể so với CoA.",
+      "## Đối chứng riêng cho vật liệu nano",
+      "Bài tổng quan của Petersen và cộng sự (2014, Environmental Science & Technology), nhóm tác giả có Viện Tiêu chuẩn và Công nghệ Quốc gia Hoa Kỳ (NIST), liệt kê các sai lệch thường gặp khi thử độc tính sinh thái của vật liệu nano và đề xuất một bộ đối chứng. Các đối chứng này hữu ích cho cả thử nghiệm ứng dụng ngoài độc tính:",
+      "Đối chứng ion hòa tan: so sánh tác động của hạt nano với dạng ion của nguyên tố cấu thành, ví dụ ion bạc với nano bạc. Đối chứng dịch lọc: chỉ dùng phần dịch sau khi tách hạt, để kiểm tra tác động của tạp chất, phần hòa tan, lớp phủ bị nhả ra và sản phẩm phụ của quá trình phân tán. Đối chứng chất phân tán và lớp phủ: dùng riêng chất ổn định hoặc lớp phủ không có hạt. Đối chứng siêu âm: siêu âm môi trường thử không có hạt rồi đem thử. Đối chứng nhiễu trực tiếp: cho hạt nano vào phép đo mà không có tế bào hay sinh vật, để xem hạt có tự tạo tín hiệu hấp thụ hoặc huỳnh quang hay không. Đối chứng 0 giờ: thêm hạt rồi đo ngay để phát hiện sai lệch do xử lý mẫu.",
+      "Bài tổng quan lưu ý rằng ly tâm không phải lúc nào cũng loại được hạt bạc rất nhỏ (dưới khoảng 4 nm), còn siêu lọc có thể làm mất ion bạc, nên đối chứng dịch lọc cần ghi rõ cách tách. Vật liệu nano cũng có thể hấp phụ thuốc thử và giả tín hiệu của các phép thử như MTT, LDH hay đỏ trung tính. Với nano bạc, bài “Nano bạc và ion bạc Ag⁺ khác nhau thế nào?” giải thích cách tách và đo hai dạng này.",
+      "## Ghi hồ sơ đối chứng để so sánh được",
+      "Trước khi đo, viết một bảng ngắn: mỗi mẫu trắng hoặc đối chứng dùng để loại trừ giả thuyết nào, được chuẩn bị ra sao, giữ điều kiện nào giống mẫu thử (nền, pH, thời gian chờ, nhiệt độ, dụng cụ chứa) và tiêu chí nào cho thấy đối chứng đạt. Nếu không thể giữ điều kiện giống hệt, ghi điểm khác và thu hẹp kết luận tương ứng. Lưu mã lô nguyên liệu, mã lô thuốc thử và ngày pha của từng mẫu trắng.",
+      "Bảng này nên đi cùng tiêu chí đạt đã thống nhất trước khi thử, như bài “Đặt tiêu chí đạt trước khi thử nguyên liệu nano” đề xuất. Khi thử HiDots™ Carbon Quantum Dots, sản phẩm chủ lực của HIGEN, mẫu trắng nước khử ion và mẫu trắng nền nên được đo cùng cuvet và cùng thiết lập khe với mẫu; thông số đỉnh phát xạ 430–470 nm và QY ≥ 10 % trên trang sản phẩm là yêu cầu theo tiêu chuẩn cơ sở của nhà sản xuất, kết quả từng lô ghi trên CoA.",
+      "Kết quả thử nghiệm với nguyên liệu chỉ là dữ liệu đánh giá nguyên liệu, không phải bằng chứng hiệu quả của thành phẩm. Thành phẩm dùng trong nông nghiệp, thủy sản, thú y hay mỹ phẩm phải được đăng ký hoặc công bố theo quy định chuyên ngành trước khi lưu hành."
     ],
     "sources": [
+      {
+        "title": "Standard Methods 3020 — Quality assurance/quality control for metals (2017)",
+        "url": "https://www.standardmethods.org/doi/suppl/10.2105/SMWW.2882.040/suppl_file/3020+quality+assurance.quality+control+%282017%29.pdf"
+      },
       {
         "title": "ICH Q2(R2) — Validation of analytical procedures",
         "url": "https://ich.org/guidelines/q2/"
       },
       {
-        "title": "OECD Guidance 318 — Dissolution and dispersion stability",
-        "url": "https://doi.org/10.1787/f0539ec5-en"
+        "title": "Petersen EJ et al. (2014). Identification and avoidance of potential artifacts and misinterpretations in nanomaterial ecotoxicity measurements. Environ Sci Technol 48:4226–4246",
+        "url": "https://doi.org/10.1021/es4052999"
       }
     ],
-    "status": "published"
+    "status": "published",
+    "relatedId": "troi-tin-hieu-thiet-bi-khi-do-mau-nano",
+    "updated": "2026-12-09"
   },
   {
     "id": "blank-and-control-design-for-material-evaluation",
@@ -3367,23 +3388,44 @@
     "series": "buy",
     "category": "research",
     "date": "2026-12-08",
-    "title": "Choosing blanks and controls for a nanomaterial evaluation",
-    "summary": "Connect each control to the source of variation it is intended to isolate.",
+    "title": "Blanks and controls in nanomaterial testing: which ones to use and where they fit",
+    "summary": "A blank shows how much signal comes from water, reagents, matrix or instrument; a control shows whether an observed effect really comes from the nanoparticles. This article covers reagent blanks, matrix spikes, duplicates and nanomaterial-specific controls, and how to record them so results stay comparable.",
+    "description": "Blanks and controls for nanomaterial testing: reagent blanks, matrix spikes, duplicates, dissolved-ion, filtrate and interference controls.",
     "body": [
-      "A blank can capture signal introduced by the background or analytical setup. A comparison control can be an existing formulation or a matrix treated identically except for the variable under study.",
-      "Define the role of each control before collecting results. Document unavoidable differences and account for them when making an interpretation."
+      "In nanomaterial testing, a blank answers “how much of the signal is not from the analyte”, while a control answers “is the observed effect really caused by the nanoparticles”. At minimum, include a reagent blank in every analytical batch, a matrix spike in the real matrix to check recovery, and nanomaterial-specific controls such as a dissolved-ion solution, a particle-free filtrate, the dispersant without particles, and particles placed in the assay without the biological target. Choose each control before measuring and tie it to one specific source of bias.",
+      "## What a blank is and which types exist",
+      "A blank goes through the same procedure as the sample but contains no analyte. Standard Methods 3020, the quality assurance section for metals analysis, defines a reagent blank (method blank) as reagent water plus all reagents, including preservatives, processed like a sample. It asks for at least one reagent blank per sample batch, or 5 % of samples if that is more frequent. When the analyte appears in the blank at a level that is significant relative to the reporting limit, the batch results should be reviewed.",
+      "Laboratories also use a calibration blank (the zero point of the calibration) and a matrix blank, which is the formulation matrix without the nanomaterial. In optical measurements the matrix blank captures the matrix's own absorbance, scattering or fluorescence. The HIGEN library article “Choosing a blank for carbon dot fluorescence” covers the carbon dot case, where Rayleigh scatter and the water Raman peak can be mistaken for emission.",
+      "ICH Q2(R2) on validation of analytical procedures asks laboratories to show specificity, meaning the result for the analyte is not affected by other substances present. It also refers to evaluating blank and sample to confirm that equipment settings and sample preparation are appropriate. A blank is therefore not only something to subtract; it is evidence that the method measures what it claims to measure.",
+      "## Matrix spikes and duplicates: checking the real matrix",
+      "A blank does not show whether the matrix suppresses or enhances the analyte signal. For that, Standard Methods 3020 uses a laboratory-fortified matrix: a portion of real sample to which a known amount of analyte is added before preparation. Recovery is the spiked result minus the unspiked result, divided by the amount added, times 100. The document recommends at least one fortified matrix per batch or 5 % of samples, at a level of at least 10 times the reporting limit and no higher than the calibration midpoint. Recovery limits come from the specific method; there is no universal figure.",
+      "Duplicates, meaning two independently prepared portions, show the precision of the whole procedure. Standard Methods 3020 expresses them as relative percent difference: the absolute difference divided by the mean, times 100. For HIGEN Nano Silver 15,000 ppm, silver content is specified at 14,500–16,500 ppm by ICP-OES or AAS. When a customer laboratory re-measures total silver, a reagent blank, a matrix spike and a duplicate are the minimum set needed before the result can be compared with the CoA.",
+      "## Controls specific to nanomaterials",
+      "A review by Petersen and colleagues (2014, Environmental Science & Technology), with authors from the US National Institute of Standards and Technology (NIST), catalogued artifacts in nanomaterial ecotoxicity testing and proposed a set of controls. They are useful in application trials too:",
+      "Dissolved-ion control: compare the nanomaterial with the ions of its constituent element, for example silver ions against nano silver. Filtrate-only control: test only the liquid left after removing particles, to capture leached impurities, dissolved species, desorbed coatings and dispersion by-products. Dispersant and coating controls: test the stabiliser or coating without particles. Sonication control: sonicate the medium without particles and test it. Direct interference control: put the nanomaterial into the assay without cells or organisms to see whether it produces absorbance or fluorescence of its own. Zero-hour control: add particles and read immediately to reveal processing artifacts.",
+      "The review notes that centrifugation does not always remove the smallest silver particles (below about 4 nm), while ultrafiltration can lose silver ions, so a filtrate control must state how separation was done. Nanomaterials can also adsorb reagents and mimic the signal of assays such as MTT, LDH or neutral red. For silver, the article “Silver nanoparticles vs silver ions” explains how to separate and measure the two forms.",
+      "## Recording controls so results stay comparable",
+      "Before measuring, write a short table: which hypothesis each blank or control rules out, how it is prepared, which conditions it shares with the test sample (matrix, pH, waiting time, temperature, container) and what result shows that the control passed. If conditions cannot be matched exactly, record the difference and narrow the conclusion accordingly. Keep the material lot, reagent lots and preparation date of each blank.",
+      "That table belongs next to the pass criteria agreed before testing, as described in “Set go/no-go criteria before a material pilot”. When evaluating HiDots™ Carbon Quantum Dots, HIGEN's flagship material, measure the deionised-water blank and the matrix blank in the same cuvette and with the same slit settings as the sample. The 430–470 nm emission peak and QY ≥ 10 % on the product page are requirement ranges from the manufacturer standard; each lot's results appear on its CoA.",
+      "Results obtained on a raw material are evaluation data for that material, not evidence of finished-product performance. Finished products for agriculture, aquaculture, veterinary or cosmetic use must be registered or notified under the relevant sector rules before they are placed on the market."
     ],
     "sources": [
+      {
+        "title": "Standard Methods 3020 — Quality assurance/quality control for metals (2017)",
+        "url": "https://www.standardmethods.org/doi/suppl/10.2105/SMWW.2882.040/suppl_file/3020+quality+assurance.quality+control+%282017%29.pdf"
+      },
       {
         "title": "ICH Q2(R2) — Validation of analytical procedures",
         "url": "https://ich.org/guidelines/q2/"
       },
       {
-        "title": "OECD Guidance 318 — Dissolution and dispersion stability",
-        "url": "https://doi.org/10.1787/f0539ec5-en"
+        "title": "Petersen EJ et al. (2014). Identification and avoidance of potential artifacts and misinterpretations in nanomaterial ecotoxicity measurements. Environ Sci Technol 48:4226–4246",
+        "url": "https://doi.org/10.1021/es4052999"
       }
     ],
-    "status": "published"
+    "status": "published",
+    "relatedId": "detecting-instrument-drift-during-material-testing",
+    "updated": "2026-12-09"
   },
   {
     "id": "tieu-chi-dat-truoc-khi-thu-nguyen-lieu-nano",
@@ -3454,7 +3496,10 @@
         "url": "https://ich.org/guidelines/q2/"
       }
     ],
-    "status": "published"
+    "status": "published",
+    "mergedInto": "buy-lot-compare",
+    "relatedId": "doi-chieu-mau-thu-va-lo-dat-hang",
+    "updated": "2026-12-09"
   },
   {
     "id": "repeatability-vs-lot-variation-in-material-testing",
@@ -3475,7 +3520,10 @@
         "url": "https://ich.org/guidelines/q2/"
       }
     ],
-    "status": "published"
+    "status": "published",
+    "mergedInto": "buy-lot-compare",
+    "relatedId": "match-evaluation-samples-to-production-lots",
+    "updated": "2026-12-09"
   },
   {
     "id": "mau-email-hoi-bao-gia-nguyen-lieu-nano",
@@ -3528,13 +3576,26 @@
     "lang": "vi",
     "translationKey": "buy-lot-compare",
     "series": "buy",
-    "category": "knowledge",
+    "category": "research",
     "date": "2026-12-08",
-    "title": "Đối chiếu mẫu thử và lô giao hàng sau khi đặt mua",
-    "summary": "Cách ghi tiêu chí và hồ sơ từ lúc đánh giá mẫu đến khi nhận lô sau.",
+    "title": "Đối chiếu mẫu thử với lô giao hàng: tách độ lặp lại phép đo khỏi khác biệt giữa các lô nguyên liệu nano",
+    "summary": "Khi lô giao hàng cho kết quả khác mẫu đã thử, cần biết phần khác do phép đo, do chuẩn bị mẫu hay do lô nguyên liệu thật sự khác. Bài hướng dẫn thiết kế phép đo tách ba nguồn biến thiên, lưu mẫu và hồ sơ khi kết thúc thử nghiệm, kiểm tra lô đầu tiên và xử lý khi nhà cung cấp thay đổi.",
+    "description": "Đối chiếu mẫu thử và lô giao hàng nguyên liệu nano: tách độ lặp lại, độ chụm trung gian và khác biệt giữa lô, dùng mẫu lưu và CoA.",
     "body": [
-      "Khi hoàn thành thử nghiệm, lưu tên vật liệu, mã lô đã thử, nền thử cùng tiêu chí đã đạt. Trước khi đặt hàng, xác định chỉ tiêu nào phải kiểm cho lô tiếp theo, đặc biệt khi đơn hàng khác mã lô mẫu.",
-      "Nếu bên cung cấp thông báo thay đổi quy cách hoặc thông số, so tác động lên tiêu chí quan trọng và xác định phạm vi thử lại. Lưu quyết định cạnh hồ sơ mua hàng để dễ truy xuất."
+      "Để đối chiếu mẫu thử với lô giao hàng, hãy đo lô mới cùng với mẫu lưu của lô đã thử trong cùng một dãy đo, dùng nhiều phần mẫu chuẩn bị độc lập, rồi so chênh lệch giữa hai lô với độ chụm của chính phép đo. Chỉ khi chênh lệch giữa lô lớn hơn rõ rệt biến thiên do đo lặp và do chuẩn bị mẫu, mới có cơ sở nói hai lô khác nhau. Việc này đòi hỏi ngay từ khi kết thúc đánh giá mẫu đã lưu mẫu, mã lô, nền thử, phương pháp đo và tiêu chí đạt.",
+      "## Ba nguồn biến thiên: đo lặp, chuẩn bị mẫu và lô",
+      "ICH Q2(R2) định nghĩa độ lặp lại là độ chụm trong cùng điều kiện vận hành, trong khoảng thời gian ngắn (còn gọi là độ chụm trong lần phân tích), và độ chụm trung gian là biến thiên trong cùng phòng thử nghiệm, với các yếu tố điển hình là ngày, điều kiện môi trường, người phân tích và thiết bị. Độ tái lập là độ chụm giữa các phòng thử nghiệm. Hướng dẫn yêu cầu đánh giá độ lặp lại bằng ít nhất 9 lần xác định phủ khoảng báo cáo (ví dụ 3 nồng độ, mỗi nồng độ 3 lần) hoặc ít nhất 6 lần xác định ở 100 % nồng độ thử.",
+      "Điểm dễ bị bỏ qua: đọc lại nhiều lần cùng một dung dịch đã pha chỉ cho thấy biến thiên của bước đọc. Nó không bao gồm biến thiên do cân, pha loãng, lắc đều hay phân tán mẫu, và càng không cho biết lô có khác nhau không. Với nguyên liệu nano dạng phân tán, bước lấy mẫu và lắc đều thường đóng góp đáng kể vì hạt có thể lắng hoặc kết tụ. Vì vậy bảng kết quả nên tách ba cột: lần đọc lặp trên cùng phần mẫu, các phần mẫu chuẩn bị độc lập, và mã lô.",
+      "Một thiết kế gọn cho mỗi chỉ tiêu: mỗi lô (mẫu lưu và lô mới) chuẩn bị 3 phần mẫu độc lập, mỗi phần đọc 2 lần, xen kẽ thứ tự đo giữa hai lô. Trung bình các lần đọc trong cùng phần mẫu cho biết độ lặp lại; độ phân tán giữa các phần mẫu của cùng lô cho biết biến thiên chuẩn bị mẫu; chênh lệch giữa trung bình hai lô mới là khác biệt lô. Bài “Trôi tín hiệu thiết bị khi đo mẫu nano” giải thích vì sao phải xen kẽ thứ tự đo.",
+      "## Khép lại đánh giá mẫu: lưu những gì",
+      "Khi đánh giá đạt, lưu cùng một chỗ: tên nguyên liệu, mã lô mẫu đã thử, CoA của lô đó, nền thử và cách pha, phương pháp và thiết bị đo, kết quả thô, tiêu chí đã đạt, và một phần mẫu lưu kín. ICH Q7, hướng dẫn GMP cho dược chất, yêu cầu giữ mẫu lưu của mỗi lô đủ để làm ít nhất hai lần phân tích đầy đủ, dùng cho việc đánh giá chất lượng lô về sau. Doanh nghiệp không thuộc phạm vi ICH Q7 vẫn có thể áp dụng nguyên tắc này cho nguyên liệu nano.",
+      "Mẫu lưu cũng thay đổi theo thời gian. Bài tổng quan của Petersen và cộng sự (2014) ghi nhận việc bảo quản có thể làm nano bạc hòa tan, kết tụ, oxy hóa hoặc nhả lớp phủ, và nêu các thực hành bảo quản như hạn chế ánh sáng và giữ lạnh. Vì vậy khi mẫu lưu đã cũ, nên đo lại mẫu lưu cùng lúc với lô mới thay vì so lô mới với số liệu đo cách đây nhiều tháng.",
+      "## Kiểm tra lô giao hàng đầu tiên",
+      "Trước khi đặt hàng, chọn những chỉ tiêu đã quyết định kết quả thử nghiệm để kiểm khi nhận lô. Đối chiếu CoA của lô mới với khoảng yêu cầu công bố: với Nano Silver 15.000 ppm là hàm lượng bạc 14.500–16.500 ppm, λmax 395–420 nm, kích thước DLS ≤ 100 nm, pH 6,0–9,0 và khối lượng riêng 1,05–1,15 g/mL; với HiDots™ Carbon Quantum Dots là hàm lượng ≥ 1.000 ppm, đỉnh phát xạ 430–470 nm, QY ≥ 10 %, kích thước DLS 1–20 nm và pH 4,0–8,0; với Nano Berberin là hàm lượng danh định 10.000 ppm theo berberin clorid bằng HPLC, các chỉ tiêu khác ghi trên CoA theo lô. Cách đọc từng dòng CoA có trong bài “Cách đọc CoA nguyên liệu nano theo mã lô”.",
+      "ICH Q7 cho phép dùng CoA của nhà cung cấp thay cho một số phép thử khi có hệ thống đánh giá nhà cung cấp, nhưng yêu cầu phân tích đầy đủ ít nhất ba lô trước khi giảm phép thử nội bộ, và kiểm tra lại độ tin cậy của CoA định kỳ. Áp dụng tương tự, ba lô đầu nên được đo lại các chỉ tiêu then chốt, sau đó giãn tần suất nếu kết quả khớp CoA. Bài tổng quan của Petersen và cộng sự cũng dẫn trường hợp các lô nano bạc 10 nm khác nhau của cùng một nhà sản xuất gây tác động khác nhau rõ rệt trong thử nghiệm sinh học, phù hợp với nhiễm nội độc tố; đây là lý do không nên giả định mọi lô giống lô đã thử.",
+      "## Khi nhà cung cấp thay đổi",
+      "ICH Q7 yêu cầu hệ thống kiểm soát thay đổi đánh giá mọi thay đổi có thể ảnh hưởng sản xuất, đánh giá tác động tiềm tàng lên chất lượng, và xem xét các lô đầu tiên sau khi thay đổi. Với khách mua nguyên liệu nano, điều này có nghĩa: yêu cầu nhà cung cấp báo trước thay đổi về quy trình, nguyên liệu đầu, chất ổn định hoặc bao bì; khi nhận thông báo, so thay đổi với các chỉ tiêu đã quyết định kết quả thử; và quyết định thử lại toàn bộ, một phần hay chỉ đối chiếu CoA. Lưu quyết định cùng hồ sơ mua hàng.",
+      "Đối chiếu lô là kiểm soát chất lượng nguyên liệu, không thay cho thủ tục pháp lý của thành phẩm. Thành phẩm dùng trong nông nghiệp, thủy sản, thú y hay mỹ phẩm phải được đăng ký hoặc công bố theo quy định chuyên ngành trước khi lưu hành."
     ],
     "sources": [
       {
@@ -3542,24 +3603,43 @@
         "url": "https://ich.org/guidelines/q2/"
       },
       {
-        "title": "NIST RM 8017 — Reference material for silver nanoparticles",
-        "url": "https://tsapps.nist.gov/srmext/certificates/8017.pdf"
+        "title": "ICH Q7 — Good manufacturing practice guide for active pharmaceutical ingredients (EMA)",
+        "url": "https://www.ema.europa.eu/documents/scientific-guideline/ich-q-7-good-manufacturing-practice-active-pharmaceutical-ingredients-step-5_en.pdf"
+      },
+      {
+        "title": "Petersen EJ et al. (2014). Identification and avoidance of potential artifacts and misinterpretations in nanomaterial ecotoxicity measurements. Environ Sci Technol 48:4226–4246",
+        "url": "https://doi.org/10.1021/es4052999"
       }
     ],
-    "status": "published"
+    "status": "published",
+    "relatedId": "doc-coa-nguyen-lieu-nano-theo-lo",
+    "updated": "2026-12-09"
   },
   {
     "id": "match-evaluation-samples-to-production-lots",
     "lang": "en",
     "translationKey": "buy-lot-compare",
     "series": "buy",
-    "category": "knowledge",
+    "category": "research",
     "date": "2026-12-08",
-    "title": "Linking an evaluation sample to later deliveries",
-    "summary": "Transfer what you learned in a trial to a clear incoming-lot check.",
+    "title": "Comparing an evaluation sample with delivered lots: separating measurement repeatability from lot-to-lot variation",
+    "summary": "When a delivered lot gives results different from the sample you evaluated, you need to know whether the difference comes from the measurement, sample preparation or a real lot difference. This article shows how to design measurements that separate the three, what to keep when closing an evaluation, how to check the first deliveries and how to handle supplier changes.",
+    "description": "Compare a nanomaterial evaluation sample with delivered lots: separate repeatability, preparation and lot variation using retained samples and CoAs.",
     "body": [
-      "Keep the material grade, sample lot, test matrix and accepted criteria together when closing an evaluation. Decide which checks apply to the next lot before placing the order.",
-      "When a supplier announces a change, assess its relevance to the criteria that mattered in the trial. Keep any agreed retest or requalification decision with the purchasing record."
+      "To compare an evaluation sample with a delivered lot, measure the new lot together with the retained sample of the evaluated lot in the same run sequence, using several independently prepared portions, and compare the difference between lots with the precision of the measurement itself. Only when the between-lot difference is clearly larger than the variation from repeat readings and sample preparation is there a basis for saying the lots differ. That requires keeping a retained sample, the lot number, test matrix, method and pass criteria at the moment the evaluation closes.",
+      "## Three sources of variation: repeat readings, sample preparation and lot",
+      "ICH Q2(R2) defines repeatability as precision under the same operating conditions over a short interval of time (also called intra-assay precision), and intermediate precision as within-laboratory variation, with typical factors being days, environmental conditions, analysts and equipment. Reproducibility is precision between laboratories. The guideline asks for repeatability to be assessed with a minimum of 9 determinations covering the reportable range (for example 3 concentrations with 3 replicates each) or a minimum of 6 determinations at 100 % of the test concentration.",
+      "A point that is easy to miss: rereading one prepared solution shows only the variation of the reading step. It leaves out weighing, dilution, mixing and dispersion, and it says nothing about lot differences. For dispersed nanomaterials, sampling and mixing often contribute substantially because particles can settle or agglomerate. A results table should therefore keep three columns apart: repeat readings of one portion, independently prepared portions, and lot number.",
+      "A compact design for each parameter: for each lot (retained sample and new lot) prepare 3 independent portions, read each twice, and interleave the run order between lots. The spread of readings within a portion shows repeatability; the spread between portions of the same lot shows preparation variation; the difference between lot means is the lot effect. The article “Instrument drift in nanomaterial measurements” explains why interleaving matters.",
+      "## Closing an evaluation: what to keep",
+      "When an evaluation passes, keep together: material name, evaluated lot number, that lot's CoA, test matrix and preparation, method and instrument, raw results, the criteria met, and a sealed retained sample. ICH Q7, the GMP guide for active pharmaceutical ingredients, requires reserve samples of each batch in a quantity sufficient for at least two full analyses, for future evaluation of batch quality. Companies outside the scope of ICH Q7 can still apply the principle to nanomaterials.",
+      "Retained samples change too. The review by Petersen and colleagues (2014) reports that storage can cause dissolution, agglomeration, oxidation and coating desorption of nano silver, and lists storage practices such as limiting light and keeping samples cold. When a retained sample is old, re-measure it alongside the new lot rather than comparing the new lot with data recorded months earlier.",
+      "## Checking the first deliveries",
+      "Before ordering, pick the parameters that decided the evaluation outcome and check them on receipt. Compare the new lot's CoA with the published requirement ranges: for Nano Silver 15,000 ppm, silver 14,500–16,500 ppm, λmax 395–420 nm, DLS size ≤ 100 nm, pH 6.0–9.0 and density 1.05–1.15 g/mL; for HiDots™ Carbon Quantum Dots, content ≥ 1,000 ppm, emission peak 430–470 nm, QY ≥ 10 %, DLS size 1–20 nm and pH 4.0–8.0; for Nano Berberine, a nominal 10,000 ppm as berberine chloride by HPLC, with other parameters reported on each lot's CoA. How to read each CoA line is covered in “How to read a nanomaterial certificate of analysis”.",
+      "ICH Q7 allows a supplier's CoA to replace some tests where a supplier evaluation system exists, but asks for full analyses on at least three batches before reducing in-house testing, and for CoA reliability to be checked at regular intervals. By analogy, re-measure the key parameters on the first three lots, then reduce frequency if results match the CoA. The Petersen review also cites different lots of 10 nm silver nanoparticles from the same manufacturer having significantly different effects in a biological test, consistent with endotoxin contamination, which is why no lot should be assumed identical to the one evaluated.",
+      "## When the supplier changes something",
+      "ICH Q7 calls for a change control system that evaluates all changes that may affect production, assesses their potential impact on quality and reviews the first batches made after the change. For a buyer of nanomaterials this means asking the supplier to give notice of changes to process, starting materials, stabilisers or packaging; comparing each notified change with the parameters that decided the evaluation; and deciding whether to repeat the full evaluation, part of it, or only a CoA comparison. Keep the decision with the purchasing record.",
+      "Lot comparison is quality control of a raw material and does not replace the regulatory steps for a finished product. Finished products for agriculture, aquaculture, veterinary or cosmetic use must be registered or notified under the relevant sector rules before they are placed on the market."
     ],
     "sources": [
       {
@@ -3567,11 +3647,17 @@
         "url": "https://ich.org/guidelines/q2/"
       },
       {
-        "title": "NIST RM 8017 — Reference material for silver nanoparticles",
-        "url": "https://tsapps.nist.gov/srmext/certificates/8017.pdf"
+        "title": "ICH Q7 — Good manufacturing practice guide for active pharmaceutical ingredients (EMA)",
+        "url": "https://www.ema.europa.eu/documents/scientific-guideline/ich-q-7-good-manufacturing-practice-active-pharmaceutical-ingredients-step-5_en.pdf"
+      },
+      {
+        "title": "Petersen EJ et al. (2014). Identification and avoidance of potential artifacts and misinterpretations in nanomaterial ecotoxicity measurements. Environ Sci Technol 48:4226–4246",
+        "url": "https://doi.org/10.1021/es4052999"
       }
     ],
-    "status": "published"
+    "status": "published",
+    "relatedId": "read-a-nanomaterial-certificate-of-analysis",
+    "updated": "2026-12-09"
   },
   {
     "id": "chon-phong-thu-nghiem-cho-nguyen-lieu-nano",
@@ -3624,46 +3710,100 @@
     "status": "published"
   },
   {
-    "lang": "vi",
     "id": "troi-tin-hieu-thiet-bi-khi-do-mau-nano",
-    "title": "Nhận biết trôi tín hiệu thiết bị khi đo mẫu nano",
-    "summary": "Dùng mẫu kiểm tra xen kẽ để phát hiện sai khác do thời gian chạy.",
-    "body": [
-      "Khi xử lý nhiều mẫu liên tiếp, kết quả có thể thay đổi theo thứ tự đo. Đặt một mẫu kiểm tra độc lập ở đầu và trong dãy chạy để theo dõi mức biến thiên ngay cả khi mẫu nghiên cứu được chia thành nhiều nhóm.",
-      "Nếu tín hiệu kiểm tra thay đổi, đối chiếu thời điểm và thứ tự đo trước khi quy khác biệt cho vật liệu. Khi có thể, xen kẽ các nhóm thay vì đo hết một nhóm rồi chuyển sang nhóm khác."
-    ],
+    "lang": "vi",
     "translationKey": "buy-drift",
     "series": "buy",
     "category": "research",
     "date": "2026-12-08",
+    "title": "Trôi tín hiệu thiết bị khi đo mẫu nano: nhận biết bằng mẫu kiểm tra, biểu đồ kiểm soát và thứ tự đo",
+    "summary": "Trôi tín hiệu là khi kết quả thay đổi theo thời gian hoặc thứ tự đo dù mẫu không đổi. Bài giải thích cách phát hiện bằng mẫu kiểm tra hiệu chuẩn xen kẽ, biểu đồ kiểm soát mẫu kiểm tra, thiết kế thứ tự đo và cách xử lý khi mẫu kiểm tra vượt giới hạn.",
+    "description": "Trôi tín hiệu thiết bị khi đo mẫu nano: mẫu kiểm tra xen kẽ, CCV sau mỗi 10 mẫu, biểu đồ kiểm soát và xáo trộn thứ tự đo để không nhầm khác biệt lô.",
+    "body": [
+      "Trôi tín hiệu thiết bị là hiện tượng kết quả đo thay đổi dần theo thời gian hoặc theo thứ tự đo trong khi mẫu không đổi. Cách nhận biết đáng tin nhất là đo lại một mẫu kiểm tra ổn định ở đầu dãy, xen kẽ trong dãy (ví dụ sau mỗi 10 mẫu) và cuối dãy, rồi vẽ kết quả theo thời gian. Nếu mẫu kiểm tra lệch khỏi giá trị đã biết vượt giới hạn đặt trước, các mẫu đo từ lần kiểm tra đạt gần nhất phải được xem lại. Xáo trộn thứ tự đo các nhóm mẫu giúp không quy nhầm trôi tín hiệu thành khác biệt giữa các lô nguyên liệu nano.",
+      "## Trôi tín hiệu là gì và vì sao dễ bị nhầm",
+      "Trong một dãy đo dài, nhiều yếu tố có thể làm đáp ứng thiết bị đổi dần: đèn hoặc laser nóng lên, nhiệt độ phòng thay đổi, đầu phun và nón của ICP bị bám muối, cột HPLC thay đổi, cuvet bám bẩn. Nếu một nhóm mẫu được đo hết ở đầu buổi và nhóm khác ở cuối buổi, chênh lệch do thời gian sẽ trông giống hệt chênh lệch do vật liệu. Đây là lý do một báo cáo cho thấy “lô B thấp hơn lô A 5 %” chưa đủ để kết luận nếu không biết hai lô được đo vào lúc nào.",
+      "ICH Q2(R2) phân biệt độ lặp lại (độ chụm trong cùng điều kiện, khoảng thời gian ngắn) với độ chụm trung gian (biến thiên trong cùng phòng thử nghiệm theo ngày, điều kiện môi trường, người phân tích và thiết bị). Trôi tín hiệu trong một dãy đo nằm giữa hai mức này: nó xảy ra trong cùng ngày, cùng thiết bị, nhưng là thay đổi có hướng, không phải dao động ngẫu nhiên. Hướng dẫn cũng coi phép thử tính phù hợp của hệ thống (system suitability) là một phần của quy trình phân tích để xác nhận hệ thống đo vẫn hoạt động đúng.",
+      "## Mẫu kiểm tra hiệu chuẩn xen kẽ",
+      "Với phân tích kim loại, Standard Methods 3020 yêu cầu kiểm tra hiệu chuẩn liên tục (CCV) bằng một chuẩn có nồng độ gần điểm giữa đường chuẩn. Tần suất dựa trên số mẫu, ví dụ sau mỗi 10 mẫu và ít nhất một lần mỗi mẻ, và kết quả phải nằm trong khoảng 10 % so với giá trị thật. Mẫu trắng hiệu chuẩn thường đo kèm để phát hiện nhiễm bẩn hoặc nhớ mẫu. Khi đo bạc tổng của Nano Silver 15.000 ppm bằng ICP-OES hoặc AAS, mẫu phải pha loãng nhiều lần để vào khoảng đường chuẩn, nên CCV và mẫu trắng xen kẽ đặc biệt quan trọng.",
+      "Với phép đo không có đường chuẩn như tán xạ ánh sáng động (DLS), phổ huỳnh quang hay điện thế zeta, có thể dùng một mẫu kiểm tra ổn định của phòng thử nghiệm, chẳng hạn một vật liệu chuẩn kích thước hạt hoặc một dung dịch chất phát quang bền, đo cùng thiết lập ở đầu và cuối dãy. Với chấm lượng tử carbon, mẫu kiểm tra giúp tách trôi cường độ đèn khỏi thay đổi thật của mẫu; bài “Độ bền quang của CQDs” nêu cách phân biệt thêm với hiện tượng tẩy quang do chính chùm kích thích.",
+      "## Biểu đồ kiểm soát mẫu kiểm tra",
+      "Sổ tay Thống kê NIST/SEMATECH mô tả cách kiểm soát độ lệch và biến thiên dài hạn bằng cách theo dõi một mẫu kiểm tra (check standard) theo thời gian. Mẫu kiểm tra phải ổn định, luôn sẵn có và giống mẫu thường đo về bản chất; một mẫu thường là đủ. Kết quả được đưa lên biểu đồ Shewhart với giới hạn trên và dưới đối xứng quanh giá trị trung bình lịch sử, tính từ độ lệch chuẩn của các lần đo trước; khi có nhiều hơn 15 bậc tự do, thực hành chuẩn là dùng hệ số 3. Biểu đồ Shewhart phát hiện tốt thay đổi lớn nhưng chậm với thay đổi nhỏ; biểu đồ EWMA, có trọng số giảm dần theo thời gian, nhạy hơn với trôi nhỏ.",
+      "Sổ tay cũng khuyên vẽ giá trị mẫu kiểm tra theo thời gian định kỳ để thấy xu hướng, kể cả khi các phép kiểm tra đều đạt. Một thay đổi giữ ở mức mới qua nhiều dãy đo có thể cho thấy mẫu chuẩn hoặc mẫu kiểm tra bị hỏng, hoặc quy trình đã thay đổi; biến thiên tăng có thể do mất kiểm soát môi trường, thay đổi cách thao tác hoặc thiết bị xuống cấp.",
+      "## Thiết kế thứ tự đo và xử lý khi vượt giới hạn",
+      "Không đo hết lô A rồi mới đo lô B. Xen kẽ các nhóm (A, B, A, B) hoặc xáo trộn ngẫu nhiên thứ tự, và đặt mẫu kiểm tra ở đầu, giữa, cuối. Ghi giờ đo của từng mẫu. Khi so mẫu thử với lô giao hàng, đo cả hai trong cùng dãy với mẫu lưu của lần thử trước, như bài “Đối chiếu mẫu thử và lô giao hàng” hướng dẫn.",
+      "Khi mẫu kiểm tra vượt giới hạn, Sổ tay NIST/SEMATECH coi lượt đo đó bị loại và khuyên lặp lại để xem có phải ngẫu nhiên không; tín hiệu vượt giới hạn lặp lại cần được điều tra. Trong thực hành phòng thử nghiệm, thường hiệu chuẩn lại và đo lại các mẫu nằm sau lần kiểm tra đạt gần nhất. Ghi lại sự cố cùng kết quả để người đọc báo cáo biết dữ liệu nào đã được đo lại.",
+      "Các con số kiểm soát này áp dụng cho phép đo nguyên liệu, không phải tiêu chí hiệu quả của thành phẩm. Khi nguyên liệu nano được dùng trong sản phẩm nông nghiệp, thủy sản, thú y hay mỹ phẩm, thành phẩm phải được đăng ký hoặc công bố theo quy định chuyên ngành."
+    ],
     "sources": [
+      {
+        "title": "Standard Methods 3020 — Quality assurance/quality control for metals (2017)",
+        "url": "https://www.standardmethods.org/doi/suppl/10.2105/SMWW.2882.040/suppl_file/3020+quality+assurance.quality+control+%282017%29.pdf"
+      },
       {
         "title": "ICH Q2(R2) — Validation of analytical procedures",
         "url": "https://ich.org/guidelines/q2/"
+      },
+      {
+        "title": "NIST/SEMATECH e-Handbook of Statistical Methods — Control of bias and long-term variability with check standards",
+        "url": "https://itl.nist.gov/div898/handbook/mpc/section2/mpc22.htm"
+      },
+      {
+        "title": "NIST/SEMATECH e-Handbook — Control charts for check standards (drift)",
+        "url": "https://itl.nist.gov/div898/handbook/mpc/section3/mpc352.htm"
       }
     ],
-    "status": "published"
+    "status": "published",
+    "relatedId": "doi-chieu-mau-thu-va-lo-dat-hang",
+    "updated": "2026-12-09"
   },
   {
-    "lang": "en",
     "id": "detecting-instrument-drift-during-material-testing",
-    "title": "Detecting instrument drift during material testing",
-    "summary": "Use interleaved checks to distinguish time effects from sample differences.",
-    "body": [
-      "Instrument response may drift during an extended sequence. Place an independent check at the start and among the study samples to see whether readings change as the sequence proceeds.",
-      "If the check moves outside the agreed range, review the affected sample order and time window. Interleaving sample groups can reduce the risk that a time-dependent change will be mistaken for a material difference."
-    ],
+    "lang": "en",
     "translationKey": "buy-drift",
     "series": "buy",
     "category": "research",
     "date": "2026-12-08",
+    "title": "Instrument drift in nanomaterial measurements: detecting it with check standards, control charts and run order",
+    "summary": "Drift is a gradual change in results with time or run order while the sample stays the same. This article explains how to detect it with interleaved calibration checks and check-standard control charts, how to design the run order, and what to do when a check fails.",
+    "description": "Detect instrument drift when measuring nanomaterials: interleaved check standards, CCV every 10 samples, control charts and randomised run order.",
+    "body": [
+      "Instrument drift is a gradual change in measured values with time or run order while the sample itself does not change. The most reliable way to detect it is to re-measure a stable check sample at the start of a sequence, at intervals within it (for example after every 10 samples) and at the end, and to plot the results against time. If the check moves away from its known value beyond a predefined limit, samples measured since the last passing check must be reviewed. Interleaving or randomising sample groups stops drift being mistaken for a difference between nanomaterial lots.",
+      "## What drift is and why it is easy to misread",
+      "Over a long sequence many things can shift the instrument response: a lamp or laser warming up, room temperature changes, salt build-up on ICP nebulisers and cones, HPLC column changes or a fouled cuvette. If one group of samples is measured early in the day and another late, a time effect looks exactly like a material effect. A report saying “lot B is 5 % lower than lot A” is not enough without knowing when each lot was measured.",
+      "ICH Q2(R2) separates repeatability (precision under the same operating conditions over a short interval) from intermediate precision (within-laboratory variation across days, environmental conditions, analysts and equipment). Drift within a sequence sits between the two: it occurs on one day on one instrument, but it is a directional change rather than random scatter. The guideline also treats system suitability testing as an integral part of an analytical procedure, used to verify that the measurement system is still performing.",
+      "## Interleaved calibration checks",
+      "For metals analysis, Standard Methods 3020 requires continuing calibration verification (CCV) with a standard near the midpoint of the calibration range. The interval is based on the number of samples, for example after every 10 samples and at least once per batch, and the result must be within 10 % of its true value. A calibration blank is usually run alongside to reveal contamination or carry-over. Measuring total silver in Nano Silver 15,000 ppm by ICP-OES or AAS requires large dilutions to reach the calibration range, which makes interleaved CCVs and blanks especially important.",
+      "For measurements without a calibration curve, such as dynamic light scattering (DLS), fluorescence spectra or zeta potential, a laboratory can use a stable check sample, such as a particle-size reference material or a photostable fluorophore solution, measured with the same settings at the start and end of the sequence. For carbon quantum dots, a check sample separates lamp-intensity drift from real change in the sample; the article “Carbon dot photostability” explains how to also separate photobleaching caused by the excitation beam itself.",
+      "## Control charts for check standards",
+      "The NIST/SEMATECH e-Handbook of Statistical Methods describes controlling bias and long-term variability by monitoring a check standard over time. The check standard must be stable, available on a continuing basis and similar in nature to routine samples; one is usually enough. Results go on a Shewhart chart with upper and lower limits symmetric about the historical mean, based on the standard deviation of earlier measurements; with more than 15 degrees of freedom the standard practice is a factor of 3. Shewhart charts detect large changes well but small changes slowly; an EWMA chart, which weights earlier measurements with exponentially decreasing weight, is more sensitive to small drift.",
+      "The handbook also recommends plotting check-standard values against time at regular intervals to see trends, even when every individual check passes. A shift that persists over several sequences can point to damage to a reference or check standard or a change in procedure; increased scatter can come from loss of environmental control, changes in handling or instrument degradation.",
+      "## Run order design and what to do when a check fails",
+      "Do not measure all of lot A and then all of lot B. Interleave the groups (A, B, A, B) or randomise the order, and place checks at the start, middle and end. Record the time of each measurement. When comparing an evaluation sample with a delivered lot, measure both in the same sequence alongside the retained sample from the earlier trial, as described in “Comparing an evaluation sample with delivered lots”.",
+      "When a check falls outside its limits, the NIST/SEMATECH handbook treats that run as rejected and recommends repeating it to see whether the failure was chance; recurring out-of-control signals call for investigation. In routine laboratory practice the instrument is recalibrated and samples measured after the last passing check are re-run. Record the event with the results so readers know which data were re-measured.",
+      "These control limits apply to measurements on raw materials, not to performance criteria for finished products. When a nanomaterial is used in agricultural, aquaculture, veterinary or cosmetic products, the finished product must be registered or notified under the relevant sector rules."
+    ],
     "sources": [
+      {
+        "title": "Standard Methods 3020 — Quality assurance/quality control for metals (2017)",
+        "url": "https://www.standardmethods.org/doi/suppl/10.2105/SMWW.2882.040/suppl_file/3020+quality+assurance.quality+control+%282017%29.pdf"
+      },
       {
         "title": "ICH Q2(R2) — Validation of analytical procedures",
         "url": "https://ich.org/guidelines/q2/"
+      },
+      {
+        "title": "NIST/SEMATECH e-Handbook of Statistical Methods — Control of bias and long-term variability with check standards",
+        "url": "https://itl.nist.gov/div898/handbook/mpc/section2/mpc22.htm"
+      },
+      {
+        "title": "NIST/SEMATECH e-Handbook — Control charts for check standards (drift)",
+        "url": "https://itl.nist.gov/div898/handbook/mpc/section3/mpc352.htm"
       }
     ],
-    "status": "published"
+    "status": "published",
+    "relatedId": "match-evaluation-samples-to-production-lots",
+    "updated": "2026-12-09"
   },
   {
     "id": "nano-bac-15000-ppm-cho-doanh-nghiep",
