@@ -56,7 +56,7 @@
 | [x] gộp vào buy-coa | đọc CoA nguyên liệu nano | buy | Kỹ thuật thu mua |
 | [x] gộp vào buy-ppm | ppm là gì, đổi ppm sang mg/L và % | buy | Kiến thức cơ bản |
 | [ ] | DLS và TEM khác nhau thế nào | buy | Kỹ thuật phân tích |
-| [ ] | thế zeta và độ bền hệ keo | buy | Kỹ thuật phân tích |
+| [x] gộp vào buy-zeta | thế zeta và độ bền hệ keo | buy | Kỹ thuật phân tích |
 | [ ] | bảo quản nguyên liệu nano dạng lỏng | buy | Hướng dẫn kỹ thuật |
 | [ ] | đăng ký thuốc bảo vệ thực vật chứa nano | buy | Quy định |
 | [ ] | nguyên liệu nano cho thuốc thú y thủy sản: quy định | buy | Quy định |
@@ -121,9 +121,9 @@ Gộp: trước khi viết, xem cả bảng để tìm chủ đề cùng ý đ�
 | [x] gộp vào cqd-library-cqds-ftir-va-xps-doc-tin-hieu-be-mat | cqd-library-cqds-thong-tin-pho-raman-va-cau-truc | Raman bổ sung gì cho hồ sơ đặc trưng chấm carbon? |
 | [x] | buy-coa | Đọc CoA nguyên liệu nano theo mã lô |
 | [x] | buy-ppm | Đổi ppm, mg/kg và mg/L cho nguyên liệu dạng lỏng |
-| [~] | buy-tds | TDS, SDS và CoA khác nhau thế nào khi mua nguyên liệu? |
-| [~] | buy-pdi | Chỉ số PDI trong báo cáo DLS là gì? |
-| [~] | buy-zeta | Đọc điện thế zeta trong báo cáo nguyên liệu phân tán |
+| [x] | buy-tds | TDS, SDS và CoA khác nhau thế nào khi mua nguyên liệu? |
+| [x] | buy-pdi | Chỉ số PDI trong báo cáo DLS là gì? |
+| [x] | buy-zeta | Đọc điện thế zeta trong báo cáo nguyên liệu phân tán |
 | [ ] | buy-range | D10, D50 và D90 nói gì về phân bố kích thước? |
 | [ ] | buy-brief | Checklist thu mua nguyên liệu nano cho doanh nghiệp |
 | [ ] | buy-rfq | Mẫu email hỏi báo giá nguyên liệu nano B2B |
@@ -150,7 +150,7 @@ Gộp: trước khi viết, xem cả bảng để tìm chủ đề cùng ý đ�
 | [ ] | ag-library-nano-bac-change-control-nha-cung-cap | Kiểm soát thay đổi khi đặt lại nguyên liệu nano bạc |
 | [ ] | ag-library-nano-bac-chu-ky-nhiet-va-luu-tam | Theo dõi nano bạc qua chu kỳ nhiệt khi lưu tạm |
 | [ ] | ag-library-nano-bac-coating-nhat-ky-thu-mau | Nhật ký thử nano bạc trong hệ lớp phủ |
-| [ ] | ag-library-nano-bac-dien-the-zeta-do-dan-doi-chieu | Đọc điện thế zeta của nano bạc cùng độ dẫn điện |
+| [x] gộp vào buy-zeta | ag-library-nano-bac-dien-the-zeta-do-dan-doi-chieu | Đọc điện thế zeta của nano bạc cùng độ dẫn điện |
 | [ ] | ag-library-nano-bac-do-cung-va-do-man | Tách ảnh hưởng độ cứng và độ mặn khi thử nano bạc |
 | [ ] | ag-library-nano-bac-doi-thung-chua-den-quy-mo-pilot | Từ chai thử đến bồn pilot với nguyên liệu nano bạc |
 | [ ] | ag-library-nano-bac-hat-it-anh-huong-dls | Một ít hạt lớn có thể chi phối tín hiệu DLS của nano bạc? |

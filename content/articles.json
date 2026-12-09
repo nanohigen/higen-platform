@@ -2383,7 +2383,7 @@
       "AFM: cho chiều cao của hạt trên đế phẳng với độ phân giải theo phương đứng tốt, trong khi kích thước ngang bị ảnh hưởng bởi hình dạng mũi dò. So chiều cao AFM với đường kính TEM giúp nhận ra hình dạng hạt. Liu và cộng sự (2020) mô tả GQDs là hạt dẹt có kích thước ngang lớn hơn chiều cao, còn CQDs và CPDs thường có dạng cầu; một mẫu có chiều cao AFM nhỏ hơn nhiều so với đường kính TEM gợi ý hạt dạng tấm hơn là dạng cầu.",
       "## Đọc số liệu: trung bình theo gì, phân bố ra sao?",
       "Một giá trị kích thước chỉ so được với giá trị khác khi cùng phương pháp và cùng loại trung bình. Với DLS, hỏi rõ đó là đường kính trung bình theo cường độ (z-average) hay là đỉnh của phân bố theo cường độ, thể tích hay số lượng, kèm chỉ số đa phân tán (PDI), nồng độ đo, môi trường pha, nhiệt độ và số lần đo lặp. Phân bố theo thể tích hay số lượng được tính lại từ dữ liệu cường độ bằng mô hình, nên nhạy với giả định về hình dạng và chiết suất.",
-      "Với TEM và AFM, hỏi số hạt được đo, độ phóng đại, cách hiệu chuẩn thang đo và biểu đồ phân bố chứ không chỉ một giá trị trung bình. Kiểm tra thanh tỷ lệ trên ảnh và đối chiếu với kích thước điểm ảnh. Một ảnh “đẹp” chỉ cho thấy vùng được chọn để chụp; nó không đại diện cho mẫu nếu không có số liệu thống kê. Bài “Chỉ số PDI trong báo cáo DLS là gì?” và “D10, D50 và D90 nói gì về phân bố kích thước?” giải thích thêm các đại lượng này.",
+      "Với TEM và AFM, hỏi số hạt được đo, độ phóng đại, cách hiệu chuẩn thang đo và biểu đồ phân bố chứ không chỉ một giá trị trung bình. Kiểm tra thanh tỷ lệ trên ảnh và đối chiếu với kích thước điểm ảnh. Một ảnh “đẹp” chỉ cho thấy vùng được chọn để chụp; nó không đại diện cho mẫu nếu không có số liệu thống kê. Bài “Chỉ số PDI trong DLS là gì? Cách đọc độ đa phân tán của nguyên liệu nano” và “D10, D50 và D90 nói gì về phân bố kích thước?” giải thích thêm các đại lượng này.",
       "## Vân mạng trong ảnh HRTEM nói gì?",
       "Ảnh HRTEM có thể cho thấy các vân song song bên trong hạt, là dấu hiệu của miền có trật tự tinh thể. Trong một ví dụ được Xiong và cộng sự (2026) tổng hợp, ảnh HRTEM của carbon dots cho thấy mạng tinh thể với khoảng cách mặt 0,21 nm, được mô tả là đặc trưng của lõi carbon graphit. Liu và cộng sự (2020) mô tả GQDs có vân mạng graphene rõ, còn CQDs có cấu trúc graphit nhiều lớp với nhóm chức trên bề mặt.",
       "Khi đọc vân mạng, đo khoảng cách qua nhiều vân rồi chia trung bình thay vì đo một khoảng, ghi cách hiệu chuẩn độ phóng đại và nêu số hạt có vân trên tổng số hạt đã xem. Vân mạng chỉ cho biết vùng được chụp có trật tự cục bộ; không thấy vân chưa chắc hạt vô định hình, vì hướng hạt và độ dày có thể làm vân không hiện. Cũng không nên dùng một ảnh HRTEM để suy ra phân bố kích thước. Nếu cần bằng chứng về cấu trúc carbon, hãy đối chiếu thêm phổ Raman; bài “Đọc phổ FTIR, XPS và Raman của chấm lượng tử carbon (CQDs): nhóm bề mặt, hiệu chuẩn và giới hạn diễn giải” trình bày điểm này.",
@@ -2443,7 +2443,7 @@
       "AFM: gives particle height on a flat substrate with good vertical resolution, while lateral size is broadened by the tip shape. Comparing AFM height with TEM diameter helps reveal particle shape. Liu et al. (2020) describe GQDs as anisotropic, with lateral dimensions larger than their height, whereas CQDs and CPDs are typically spherical; a sample whose AFM height is much smaller than its TEM diameter suggests sheet-like rather than spherical particles.",
       "## Reading the numbers: which average, which distribution?",
       "A size value can only be compared with another obtained by the same method and the same type of average. For DLS, ask whether the figure is the intensity-weighted mean (z-average) or a peak of the intensity, volume or number distribution, together with the polydispersity index (PDI), measurement concentration, dispersant, temperature and number of repeats. Volume and number distributions are recalculated from intensity data using a model, so they are sensitive to assumptions about shape and refractive index.",
-      "For TEM and AFM, ask for the number of particles measured, magnification, scale calibration and the distribution histogram, not just a mean. Check the scale bar against the pixel size. A good-looking image shows only the area chosen for imaging; without statistics it does not represent the sample. “What the DLS polydispersity index can tell you” and “How to read D10, D50 and D90 particle size values” explain these quantities further.",
+      "For TEM and AFM, ask for the number of particles measured, magnification, scale calibration and the distribution histogram, not just a mean. Check the scale bar against the pixel size. A good-looking image shows only the area chosen for imaging; without statistics it does not represent the sample. “What is PDI in DLS? How to read the polydispersity index of nanomaterial dispersions” and “How to read D10, D50 and D90 particle size values” explain these quantities further.",
       "## What do lattice fringes in HRTEM tell you?",
       "HRTEM images may show parallel fringes inside a particle, a sign of a crystalline ordered domain. In an example summarised by Xiong et al. (2026), HRTEM images of carbon dots showed crystalline lattices with a d-spacing of 0.21 nm, described as characteristic of a graphitic carbon core. Liu et al. (2020) describe GQDs as having obvious graphene lattices and CQDs as having multilayer graphitic structures with surface groups.",
       "When reading fringes, measure across several fringes and divide, rather than measuring a single spacing; record how magnification was calibrated; and state how many particles showed fringes out of the total examined. Fringes only show local order in the imaged region. Their absence does not prove that a particle is amorphous, because orientation and thickness can hide them. Nor should a single HRTEM image be used to infer a size distribution. If you need evidence about carbon structure, compare with Raman spectra; “Reading FTIR, XPS and Raman spectra of carbon quantum dots: surface groups, calibration and limits of interpretation” covers this.",
@@ -2710,7 +2710,7 @@
     "body": [
       "Đọc CoA (certificate of analysis, phiếu kiểm nghiệm) nguyên liệu nano theo mã lô gồm hai bước. Trước hết xác nhận CoA thuộc đúng lô đang có trong kho: mã lô, tên sản phẩm, ngày sản xuất và hạn dùng phải khớp với nhãn. Sau đó, với từng chỉ tiêu, đọc bốn thông tin cạnh nhau: yêu cầu hoặc giới hạn chấp nhận, kết quả đo bằng số, đơn vị cùng cơ sở tính, và phương pháp. Một CoA chỉ ghi “đạt” mà không có kết quả số, hoặc chỉ nhắc lại hàm lượng danh định trên catalogue, chưa đủ để so sánh lô.",
       "## CoA là gì và khác TDS, SDS thế nào",
-      "CoA là tài liệu nêu kết quả kiểm nghiệm của một lô đã xác định. Bảng dữ liệu kỹ thuật (TDS) mô tả cấp sản phẩm và các khoảng thông số chung; phiếu an toàn hóa chất (SDS) nói về nguy cơ và cách xử lý an toàn. Chỉ CoA gắn với một mã lô cụ thể. Vì vậy khi so hai nhà cung cấp hay hai lần giao hàng, số liệu cần so là kết quả trên CoA của từng lô, không phải khoảng thông số trên TDS. Bài “TDS, SDS và CoA khác nhau thế nào khi mua nguyên liệu?” so sánh ba loại tài liệu này.",
+      "CoA là tài liệu nêu kết quả kiểm nghiệm của một lô đã xác định. Bảng dữ liệu kỹ thuật (TDS) mô tả cấp sản phẩm và các khoảng thông số chung; phiếu an toàn hóa chất (SDS) nói về nguy cơ và cách xử lý an toàn. Chỉ CoA gắn với một mã lô cụ thể. Vì vậy khi so hai nhà cung cấp hay hai lần giao hàng, số liệu cần so là kết quả trên CoA của từng lô, không phải khoảng thông số trên TDS. Bài “TDS, SDS và CoA khác nhau thế nào? Chọn đúng tài liệu khi mua nguyên liệu nano” so sánh ba loại tài liệu này.",
       "## Các trường một CoA cần có",
       "Mẫu CoA của Tổ chức Y tế Thế giới (WHO TRS số 1010, phụ lục 4, năm 2018) liệt kê các nhóm thông tin: tên và địa chỉ đơn vị phát hành, số hiệu CoA và số trang trên tổng số trang; thông tin mẫu (số đăng ký mẫu, ngày nhận, lượng nhận); tên sản phẩm, dạng, hàm lượng, quy cách và bao bì; số lô, ngày sản xuất và hạn dùng hoặc ngày kiểm tra lại; tên và địa chỉ nhà sản xuất gốc và đơn vị đóng gói lại hoặc thương mại nếu có; tiêu chuẩn áp dụng, phương pháp thử, tiêu chí chấp nhận và kết quả, ghi bằng số khi có thể, đánh dấu phép thử thuê ngoài; kết luận đạt hay không đạt; họ tên, chữ ký của người có thẩm quyền và ngày ký. WHO nói rõ đây là mẫu tham khảo, không bắt buộc đúng hình thức.",
       "Hướng dẫn GMP cho dược chất ICH Q7 (mục 11.4) đưa ra yêu cầu tương tự: CoA được lập cho từng lô; ghi tên, cấp chất lượng nếu có, số lô và ngày xuất xưởng; liệt kê từng phép thử với giới hạn chấp nhận và kết quả số; được người có thẩm quyền của bộ phận chất lượng ký và ghi ngày; nêu tên, địa chỉ nhà sản xuất gốc. Q7 viết cho dược chất, nhưng là mốc tham khảo tốt khi doanh nghiệp đặt yêu cầu về CoA cho nguyên liệu nano.",
@@ -2760,7 +2760,7 @@
     "body": [
       "Reading a nanomaterial certificate of analysis (CoA) by lot takes two steps. First confirm that the CoA belongs to the lot you actually hold: lot number, product name, manufacturing date and expiry must match the label. Then, for each test, read four things side by side: the requirement or acceptance limit, the numerical result, the unit with its basis, and the method. A CoA that only says “complies” without numbers, or that simply repeats the nominal catalogue grade, is not enough to compare lots.",
       "## What a CoA is and how it differs from a TDS and SDS",
-      "A CoA reports the test results for an identified lot. A technical data sheet (TDS) describes the product grade and its general ranges; a safety data sheet (SDS) covers hazards and safe handling. Only the CoA is tied to a specific lot number. When you compare two suppliers or two deliveries, compare the lot results on each CoA, not the ranges on the TDS. “TDS, SDS and CoA: which document should you request?” compares the three documents.",
+      "A CoA reports the test results for an identified lot. A technical data sheet (TDS) describes the product grade and its general ranges; a safety data sheet (SDS) covers hazards and safe handling. Only the CoA is tied to a specific lot number. When you compare two suppliers or two deliveries, compare the lot results on each CoA, not the ranges on the TDS. “TDS vs SDS vs CoA: which document answers which question when buying nanomaterials” compares the three documents.",
       "## Fields a CoA should contain",
       "The World Health Organization model certificate of analysis (WHO TRS No. 1010, Annex 4, 2018) lists these groups of information: the issuing laboratory's name and address, a CoA number and page X of Y; sample details (registration number, date received, quantity received); product name, form, strength, package size and packaging; batch number, manufacturing date and expiry or retest date; the original manufacturer's name and address and any repacker or trader; the specification, test method, acceptance criteria and results, numerical where applicable, with subcontracted tests identified; a conclusion on compliance; and the name, signature and date of the authorised person. WHO states that the model is an example and not prescriptive.",
       "The ICH Q7 good manufacturing practice guide for active pharmaceutical ingredients (section 11.4) sets out similar expectations: a CoA for each batch; the name, grade where appropriate, batch number and release date; each test performed with its acceptance limits and numerical results; dating and signature by authorised quality personnel; and the original manufacturer's name and address. Q7 was written for drug substances, but it is a useful benchmark when a company sets CoA expectations for nanomaterial raw materials.",
@@ -2804,23 +2804,47 @@
     "series": "buy",
     "category": "knowledge",
     "date": "2026-12-08",
-    "title": "TDS, SDS và CoA khác nhau thế nào khi mua nguyên liệu?",
-    "summary": "Chọn đúng loại tài liệu theo câu hỏi kỹ thuật, an toàn hoặc kết quả lô.",
+    "title": "TDS, SDS và CoA khác nhau thế nào? Chọn đúng tài liệu khi mua nguyên liệu nano",
+    "summary": "TDS mô tả một cấp sản phẩm, SDS truyền đạt nguy cơ và cách xử lý an toàn, CoA ghi kết quả kiểm nghiệm của một lô. Bài so sánh nội dung từng loại, yêu cầu riêng về dạng nano trong SDS và cách hỏi đúng tài liệu cho từng quyết định mua hàng.",
     "body": [
-      "TDS thường hỗ trợ trao đổi các thông số kỹ thuật của dòng nguyên liệu. SDS truyền đạt thông tin về nguy cơ và cách xử lý an toàn. CoA phục vụ đối chiếu kết quả của một lô xác định.",
-      "Khi gửi yêu cầu, ghi rõ đang lập hồ sơ an toàn, đang đánh giá thông số danh định hay đang nghiệm thu một lô. Câu hỏi cụ thể giúp hai bên xác định đúng tài liệu theo phiên bản."
+      "TDS, SDS và CoA khác nhau ở câu hỏi mà mỗi tài liệu trả lời. TDS (technical data sheet, bảng dữ liệu kỹ thuật) mô tả một cấp sản phẩm: hàm lượng danh định, khoảng thông số, phương pháp và điều kiện dùng chung. SDS (safety data sheet, phiếu an toàn hóa chất) truyền đạt nguy cơ và cách xử lý, bảo quản, ứng phó sự cố. CoA (certificate of analysis, phiếu kiểm nghiệm) ghi kết quả đo của một lô xác định. Khi mua nguyên liệu nano, hỏi đúng tài liệu cho đúng quyết định giúp rút ngắn trao đổi và tránh so sánh nhầm khoảng thông số với kết quả lô.",
+      "## TDS: mô tả cấp sản phẩm, không gắn với một lô",
+      "TDS không có mẫu bắt buộc chung; đây là tài liệu kỹ thuật – thương mại do nhà sản xuất soạn. Một TDS hữu ích thường có tên và cấp sản phẩm, ngoại quan, hàm lượng danh định kèm cơ sở tính, các chỉ tiêu với khoảng yêu cầu và phương pháp đo, điều kiện bảo quản, hạn dùng, hướng dẫn pha loãng và các lưu ý tương thích. TDS dùng để sàng lọc nhà cung cấp và để soạn tiêu chí nghiệm thu nội bộ.",
+      "Giới hạn của TDS là nó không chứng minh một lô cụ thể đạt các khoảng đó. Ví dụ, trang sản phẩm công khai của HIGEN nêu Nano Silver 15.000 ppm theo tiêu chuẩn cơ sở TCCS 01:2026/HIGEN với hàm lượng bạc 14.500–16.500 ppm, đỉnh hấp thụ λmax 395–420 nm và kích thước hạt DLS ≤ 100 nm; HiDots™ Carbon Quantum Dots có hàm lượng ≥ 1.000 ppm, đỉnh phát xạ 430–470 nm, hiệu suất lượng tử ≥ 10 % và kích thước DLS 1–20 nm; Nano Berberin 10.000 ppm là hàm lượng danh định tính theo berberin clorid bằng HPLC, còn kích thước, PDI, thế zeta, pH, khối lượng riêng và độ ổn định phân tán được ghi trên CoA theo lô. Đó là khoảng yêu cầu; con số thực của từng lô nằm trên CoA. Khi nhận TDS, kiểm tra số phiên bản và ngày ban hành để chắc rằng đang so với bản hiện hành.",
+      "## SDS: thông tin an toàn theo 16 mục",
+      "SDS theo Hệ thống hài hòa toàn cầu (GHS) có 16 mục theo thứ tự cố định. Phụ lục D của Tiêu chuẩn truyền đạt nguy cơ của OSHA (Hoa Kỳ) liệt kê: (1) nhận dạng; (2) nhận dạng nguy cơ; (3) thành phần; (4) sơ cứu; (5) chữa cháy; (6) xử lý khi rò rỉ, tràn đổ; (7) thao tác và bảo quản; (8) kiểm soát phơi nhiễm và phương tiện bảo vệ cá nhân; (9) tính chất lý hóa; (10) độ bền và khả năng phản ứng; (11) thông tin độc tính; (12) thông tin sinh thái; (13) thải bỏ; (14) vận chuyển; (15) thông tin pháp quy; (16) thông tin khác, gồm ngày soạn hoặc sửa đổi gần nhất. OSHA ghi các mục 12–15 là không bắt buộc trong phạm vi quản lý của cơ quan này, nhưng chúng vẫn thường có trong SDS lưu hành quốc tế. Mục 9 có dòng “đặc tính hạt”.",
+      "Với vật liệu nano, châu Âu có yêu cầu cụ thể hơn. Quy định (EU) 2020/878 sửa Phụ lục II của REACH, áp dụng từ 1/1/2021 (SDS theo mẫu cũ được dùng tiếp đến 31/12/2022), yêu cầu SDS nêu ở từng mục liên quan rằng tài liệu có áp dụng cho dạng nano hay không và cho dạng nano nào. Mục 3 phải nêu các đặc tính hạt xác định dạng nano; tiểu mục 9.1 nêu kích thước hạt (đường kính tương đương trung vị, cách tính và khoảng giá trị), có thể kèm phân bố kích thước, hình dạng, tỷ lệ cạnh, trạng thái kết tụ, diện tích bề mặt riêng và khả năng phát bụi. Hướng dẫn soạn SDS của ECHA giải thích cách áp dụng. Tại Việt Nam, phiếu an toàn hóa chất cũng được quy định trong pháp luật về hóa chất; bộ phận pháp chế nên đối chiếu văn bản hiện hành khi lập hồ sơ kho và vận chuyển.",
+      "SDS không phải tài liệu chất lượng: nó không cho biết lô có đạt tiêu chuẩn hay không, và các tính chất ở mục 9 thường là giá trị điển hình. Điều cần kiểm tra trên SDS là đúng tên sản phẩm, đúng ngôn ngữ cần dùng và ngày sửa đổi ở mục 16.",
+      "## CoA: kết quả kiểm nghiệm của một lô cụ thể",
+      "CoA gắn với một mã lô. Mẫu CoA của WHO (TRS số 1010, phụ lục 4) gồm thông tin đơn vị phát hành, tên sản phẩm, số lô, ngày sản xuất và hạn dùng, tiêu chuẩn áp dụng, phương pháp thử, tiêu chí chấp nhận, kết quả ghi bằng số khi có thể, kết luận và chữ ký người có thẩm quyền. Khi so hai nhà cung cấp hay hai lần giao hàng, số liệu cần so là kết quả trên CoA của từng lô, không phải khoảng trên TDS. Bài “Cách đọc CoA nguyên liệu nano theo mã lô: chỉ tiêu, giới hạn, kết quả và phương pháp” hướng dẫn đọc từng chỉ tiêu.",
+      "## Hỏi tài liệu nào cho quyết định nào",
+      "Khi sàng lọc nhà cung cấp hoặc so sánh các cấp sản phẩm, hỏi TDS hiện hành kèm một CoA của lô gần đây để thấy khoảng yêu cầu và kết quả thực đặt cạnh nhau. Khi lập hồ sơ an toàn kho, đánh giá rủi ro nơi làm việc hay chuẩn bị vận chuyển, hỏi SDS bản mới nhất bằng ngôn ngữ người sử dụng đọc được. Khi nghiệm thu một lần giao hàng, hỏi CoA đúng mã lô trên nhãn. Khi chuẩn bị hồ sơ cho thành phẩm, thường cần cả ba tài liệu và thêm hồ sơ khác theo yêu cầu cơ quan quản lý.",
+      "Các nhầm lẫn hay gặp: so khoảng trên TDS của nhà cung cấp này với kết quả CoA của nhà cung cấp khác; dùng SDS đã cũ sau khi nhà cung cấp sửa đổi; nhận CoA không khớp mã lô trên bao bì; so hàm lượng ghi theo phần trăm với hàm lượng ghi theo ppm mà không thống nhất cơ sở tính. Khi gửi yêu cầu, nói rõ tài liệu dùng cho quyết định nào, nêu mã lô nếu câu hỏi liên quan đến một lần giao.",
+      "## Hồ sơ nguyên liệu của HIGEN",
+      "Trang sản phẩm công khai của HIGEN chỉ đăng thông số đã được duyệt công bố. TDS, SDS, tiêu chuẩn cơ sở, CoA và kết quả kiểm nghiệm được gửi trực tiếp cho khách qua nút “Yêu cầu hồ sơ”, sau khi HIGEN đối chiếu nguyên liệu và mã lô khi cần. Các tài liệu này mô tả nguyên liệu, không chứng minh hiệu quả của thành phẩm. Khi nguyên liệu nano được đưa vào sản phẩm nông nghiệp, thủy sản, thú y hay mỹ phẩm, thành phẩm phải đăng ký hoặc công bố theo quy định chuyên ngành trước khi lưu hành."
     ],
     "sources": [
+      {
+        "title": "OSHA Hazard Communication Standard, 29 CFR 1910.1200 Appendix D — Safety data sheets (16 sections)",
+        "url": "https://www.osha.gov/laws-regs/regulations/standardnumber/1910/1910.1200AppD"
+      },
+      {
+        "title": "Commission Regulation (EU) 2020/878 amending Annex II to REACH (safety data sheets, nanoforms)",
+        "url": "https://eur-lex.europa.eu/eli/reg/2020/878/oj/eng"
+      },
       {
         "title": "ECHA — Guidance on compiling safety data sheets",
         "url": "https://echa.europa.eu/-/guidance-on-the-compilation-of-safety-data-sheets"
       },
       {
-        "title": "ICH Q2(R2) — Validation of analytical procedures",
-        "url": "https://ich.org/guidelines/q2/"
+        "title": "WHO TRS No. 1010 (2018), Annex 4 — Model certificate of analysis",
+        "url": "https://cdn.who.int/media/docs/default-source/medicines/norms-and-standards/guidelines/quality-control/who-model-certificate-of-analysis.pdf"
       }
     ],
-    "status": "published"
+    "status": "published",
+    "description": "TDS, SDS và CoA khác nhau thế nào: TDS mô tả cấp sản phẩm, SDS nói về an toàn, CoA là kết quả một lô. Cách hỏi đúng tài liệu khi mua nguyên liệu nano.",
+    "relatedId": "doc-coa-nguyen-lieu-nano-theo-lo",
+    "updated": "2026-12-09"
   },
   {
     "id": "tds-sds-and-coa-for-nanomaterials",
@@ -2829,23 +2853,47 @@
     "series": "buy",
     "category": "knowledge",
     "date": "2026-12-08",
-    "title": "TDS, SDS and CoA: which document should you request?",
-    "summary": "Choose the document that matches a specification, safety or lot-release question.",
+    "title": "TDS vs SDS vs CoA: which document answers which question when buying nanomaterials",
+    "summary": "A TDS describes a product grade, an SDS communicates hazards and safe handling, and a CoA reports test results for one lot. This guide compares their content, the nanoform rules for safety data sheets and which document to request for each purchasing decision.",
     "body": [
-      "A technical data sheet usually helps describe a material grade. A safety data sheet communicates hazards and safe handling information. A certificate of analysis addresses analytical evidence tied to an identified lot.",
-      "Tell your supplier what decision the document will support. Request the applicable revision for the material and specify a lot code when the question concerns one shipment."
+      "A TDS, an SDS and a CoA answer different questions. A technical data sheet (TDS) describes a product grade: nominal content, specification ranges, test methods and general use conditions. A safety data sheet (SDS) communicates hazards and how to handle, store and respond to incidents safely. A certificate of analysis (CoA) reports measured results for one identified lot. When buying nanomaterials, requesting the document that matches the decision shortens supplier exchanges and avoids comparing a specification range with a lot result.",
+      "## TDS: describes a grade, not a lot",
+      "There is no single mandatory TDS format; it is a technical and commercial document written by the manufacturer. A useful TDS normally gives the product name and grade, appearance, nominal content with its basis, each parameter with its requirement range and method, storage conditions, shelf life, dilution guidance and compatibility notes. Buyers use it to screen suppliers and to draft internal acceptance criteria.",
+      "Its limitation is that it does not prove that a particular lot meets those ranges. For example, HIGEN's public product pages list Nano Silver 15,000 ppm under the manufacturer standard TCCS 01:2026/HIGEN with silver content of 14,500–16,500 ppm, an absorption peak (λmax) of 395–420 nm and DLS particle size ≤ 100 nm; HiDots™ Carbon Quantum Dots at ≥ 1,000 ppm with emission at 430–470 nm, quantum yield ≥ 10 % and DLS size of 1–20 nm; and Nano Berberine 10,000 ppm as a nominal content expressed as berberine chloride by HPLC, with size, PDI, zeta potential, pH, density and dispersion stability reported on each lot CoA. Those are requirements; the measured values for a lot are on its CoA. Check the revision number and issue date of any TDS you receive.",
+      "## SDS: safety information in 16 sections",
+      "An SDS prepared under the Globally Harmonized System (GHS) follows 16 sections in a fixed order. Appendix D of the US OSHA Hazard Communication Standard lists them as identification; hazard identification; composition; first aid; fire-fighting; accidental release; handling and storage; exposure controls and personal protection; physical and chemical properties; stability and reactivity; toxicological information; ecological information; disposal; transport; regulatory information; and other information, including the date of preparation or last revision. OSHA marks sections 12–15 as non-mandatory for its own purposes, although internationally circulated SDSs usually include them. Section 9 contains an entry for particle characteristics.",
+      "For nanomaterials, the European Union is more specific. Commission Regulation (EU) 2020/878, which amended Annex II of REACH and applies from 1 January 2021 (older-format SDSs could be supplied until 31 December 2022), requires each relevant SDS section to state whether and which nanoforms it covers. Section 3 must give the particle characteristics that specify the nanoform, and subsection 9.1 must give particle size (median equivalent diameter, the calculation method and the range), optionally with size distribution, shape, aspect ratio, aggregation state, specific surface area and dustiness. ECHA's guidance on compiling SDSs explains how to apply these rules. National rules elsewhere, including Vietnam's chemicals legislation, set their own SDS duties, so check the current local text when you build warehouse and shipping files.",
+      "An SDS is not a quality document. It does not say whether a lot conforms, and section 9 properties are often typical values. What to check is the product name, the language your users need and the revision date in section 16.",
+      "## CoA: test results for one specific lot",
+      "A CoA belongs to a lot number. The WHO model certificate of analysis (TRS No. 1010, Annex 4) covers the issuing body, product name, batch number, manufacturing and expiry or retest dates, the applicable specification, test methods, acceptance criteria, results given numerically where possible, a conclusion and the signature of an authorised person. When you compare two suppliers or two deliveries, compare lot results on their CoAs, not TDS ranges. The article “How to read a nanomaterial certificate of analysis (CoA): lot, limits, results and methods” goes through each field.",
+      "## Which document to request for which decision",
+      "When screening suppliers or comparing grades, ask for the current TDS together with a CoA from a recent lot, so the requirement and an actual result sit side by side. When preparing warehouse safety files, workplace risk assessments or shipping, ask for the latest SDS in a language your staff can read. When accepting a delivery, ask for the CoA that matches the lot code on the label. When preparing a dossier for a finished product, you will usually need all three and further documents required by the regulator.",
+      "Common mix-ups include comparing one supplier's TDS range with another supplier's CoA result, keeping an outdated SDS after the supplier has revised it, accepting a CoA whose lot code differs from the container, and comparing a percentage with a ppm value without agreeing on the basis. State which decision the document supports and quote the lot code when the question concerns one shipment.",
+      "## HIGEN material documents",
+      "HIGEN's public product pages carry only specifications approved for publication. The TDS, SDS, manufacturer standard, CoA and test reports are sent directly to customers through the “Request documents” button after HIGEN checks the material and, where needed, the lot. These documents describe the raw material and are not evidence of finished-product performance. When a nanomaterial goes into agricultural, aquaculture, veterinary or cosmetic products, the finished product must be registered or notified under the applicable sector rules before it is marketed."
     ],
     "sources": [
+      {
+        "title": "OSHA Hazard Communication Standard, 29 CFR 1910.1200 Appendix D — Safety data sheets (16 sections)",
+        "url": "https://www.osha.gov/laws-regs/regulations/standardnumber/1910/1910.1200AppD"
+      },
+      {
+        "title": "Commission Regulation (EU) 2020/878 amending Annex II to REACH (safety data sheets, nanoforms)",
+        "url": "https://eur-lex.europa.eu/eli/reg/2020/878/oj/eng"
+      },
       {
         "title": "ECHA — Guidance on compiling safety data sheets",
         "url": "https://echa.europa.eu/-/guidance-on-the-compilation-of-safety-data-sheets"
       },
       {
-        "title": "ICH Q2(R2) — Validation of analytical procedures",
-        "url": "https://ich.org/guidelines/q2/"
+        "title": "WHO TRS No. 1010 (2018), Annex 4 — Model certificate of analysis",
+        "url": "https://cdn.who.int/media/docs/default-source/medicines/norms-and-standards/guidelines/quality-control/who-model-certificate-of-analysis.pdf"
       }
     ],
-    "status": "published"
+    "status": "published",
+    "description": "TDS vs SDS vs CoA: a TDS describes the grade, an SDS covers safety, a CoA reports one lot. Which document to request when buying nanomaterials.",
+    "relatedId": "read-a-nanomaterial-certificate-of-analysis",
+    "updated": "2026-12-09"
   },
   {
     "id": "quy-doi-ppm-mg-kg-mg-l-nguyen-lieu",
@@ -2980,19 +3028,45 @@
     "series": "buy",
     "category": "research",
     "date": "2026-12-08",
-    "title": "Chỉ số PDI trong báo cáo DLS là gì?",
-    "summary": "Cách dùng PDI khi theo dõi sự khác nhau giữa các mẫu phân tán.",
+    "title": "Chỉ số PDI trong DLS là gì? Cách đọc độ đa phân tán của nguyên liệu nano",
+    "summary": "PDI là chỉ số đa phân tán tính từ phân tích cumulant dữ liệu DLS, cho biết phân bố kích thước hẹp hay rộng. Bài giải thích cách tính, các mốc thường được trích dẫn và giới hạn của chúng, các yếu tố làm PDI thay đổi và cách đọc PDI trên CoA khi so sánh lô.",
     "body": [
-      "PDI trong báo cáo DLS hỗ trợ diễn giải mức độ phân tán rộng của kết quả theo cách phân tích tương ứng. Nên đọc cùng phương pháp, cường độ tín hiệu và thông tin môi trường đo.",
-      "Khi theo dõi giữa các lô, giữ cách pha và phép đo nhất quán. Với mẫu có nhiều nhóm hạt hay tín hiệu không ổn định, yêu cầu thêm phân bố và giới hạn diễn giải thay vì đặt kết luận dựa trên một giá trị PDI."
+      "Chỉ số PDI (polydispersity index, chỉ số đa phân tán) trong DLS là một con số không thứ nguyên cho biết phân bố kích thước hạt hẹp hay rộng quanh giá trị trung bình. Theo giao thức NIST–NCL PCC-1, PDI được tính từ phân tích cumulant dữ liệu tán xạ ánh sáng động theo ISO 13321 và là phương sai tương đối của phân bố. Giá trị đi từ 0 với mẫu đồng nhất hoàn toàn đến 1 với mẫu rất đa phân tán. PDI thấp cho thấy phân bố hẹp, nhưng nó chỉ là một chỉ số tóm tắt, phụ thuộc cách chuẩn bị và đo mẫu, và không thay được biểu đồ phân bố.",
+      "## PDI được tính thế nào trong phép đo DLS",
+      "DLS ghi dao động của ánh sáng tán xạ do chuyển động Brown của hạt và tính hàm tự tương quan. Phân tích cumulant khớp hàm này bằng một đa thức theo thời gian trễ, cho ra hai con số: kích thước trung bình z-average và PDI. Giao thức PCC-1 nói rõ phép phân tích này giả định chỉ có một quần thể hạt và không tạo ra phân bố đầy đủ. Bhattacharjee (2016) nhận xét cách tính cumulant không phù hợp với mẫu dị thể đa phân tán và có thể gây hiểu nhầm.",
+      "Một điểm quan trọng nữa: cường độ tán xạ tỷ lệ với lũy thừa bậc sáu của bán kính hạt. Vì vậy một lượng nhỏ hạt lớn, kết tụ hoặc bụi có thể chi phối tín hiệu theo cường độ, làm z-average và PDI tăng dù phần lớn hạt theo số lượng vẫn nhỏ. Đây cũng là lý do kích thước DLS thường không khớp kích thước đếm trên ảnh TEM, vốn là phân bố theo số lượng.",
+      "## Các mốc PDI thường gặp và giới hạn của chúng",
+      "Không có ngưỡng PDI chung cho mọi vật liệu. Các mốc hay được trích dẫn gồm: PCC-1 coi PDI dưới khoảng 0,04 là đơn phân tán theo kinh nghiệm, và khi kiểm tra thiết bị bằng chuẩn latex polystyren khoảng 100 nm thì PDI cần dưới 0,1. Tổng quan của Danaei và cộng sự (2018) ghi giá trị dưới 0,05 chủ yếu gặp ở chuẩn rất đơn phân tán, giá trị trên 0,7 cho thấy phân bố rất rộng; trong thực tế, 0,2 trở xuống thường được chấp nhận cho hạt nano nền polymer và 0,3 trở xuống cho hệ liposome phospholipid. Cũng theo tổng quan này, hướng dẫn của FDA về liposome coi kích thước và phân bố kích thước là thuộc tính chất lượng quan trọng nhưng không nêu tiêu chí PDI chấp nhận được.",
+      "Các mốc trên đến từ những nhóm vật liệu cụ thể, chủ yếu là hệ mang thuốc. Nano kim loại, chấm lượng tử carbon hay hệ phân tán hoạt chất có thể có PDI điển hình khác. Cách dùng hợp lý là đặt tiêu chí theo dữ liệu nhiều lô của chính vật liệu, cùng một quy trình đo, gắn với yêu cầu của ứng dụng.",
+      "## Vì sao cùng một mẫu có thể cho PDI khác nhau",
+      "PDI nhạy với cách chuẩn bị và đo. Giao thức PCC-1 khuyến nghị bắt đầu ở khoảng 1 mg/mL rồi điều chỉnh theo cường độ tán xạ và kiểm tra trên ít nhất một bậc nồng độ; lọc môi trường qua màng 0,1 µm và mẫu qua 0,2 µm sau khi đã kiểm chứng việc lọc; dùng khoảng 10 mmol/L NaCl làm chất điện giải nền thay vì nước khử ion tinh khiết; kiểm soát nhiệt độ trong khoảng 0,3 °C và cân bằng khoảng 4 phút với thể tích từ 1 mL trở xuống; đo 3–10 lần độc lập, mỗi lần ít nhất 60 giây; độ lặp lại với mẫu thường nên tốt hơn 5 %. Bhattacharjee lưu ý việc lọc giúp loại bụi nhưng cũng có thể tạo ra phân bố hẹp giả tạo.",
+      "Vì vậy hai PDI chỉ so được khi cùng môi trường pha, mức pha loãng, nhiệt độ, thiết bị, góc đo và phần mềm phân tích. PCC-1 đề nghị báo cáo PDI trung bình kèm độ lệch chuẩn, số lần lặp, z-average, thành phần môi trường, chiết suất, độ nhớt, nhiệt độ, cách lọc, loại cuvet, thiết bị, góc tán xạ và bước sóng laser. Hướng dẫn thử nghiệm OECD TG 125 về kích thước và phân bố kích thước vật liệu nano cũng nhấn mạnh việc nêu rõ phương pháp và loại phân bố.",
+      "## Đọc PDI trên CoA và khi so sánh lô",
+      "Đọc PDI cùng z-average, biểu đồ phân bố theo cường độ và các điều kiện đo nêu trên. Nếu PDI cao hoặc phân bố có nhiều đỉnh, đừng kết luận từ một con số; hỏi thêm phân bố, kết quả lặp và dữ liệu từ phương pháp khác như TEM. Bài “Kích thước chấm lượng tử carbon: đọc DLS, TEM, AFM và HRTEM thế nào?” và “D10, D50 và D90 nói gì về phân bố kích thước?” giải thích cách phối hợp các đại lượng kích thước.",
+      "Với nguyên liệu HIGEN, Nano Berberin 10.000 ppm có kích thước hạt và PDI ghi trên CoA theo lô (DLS, ISO 22412); khoảng yêu cầu chi tiết gửi kèm hồ sơ kỹ thuật theo yêu cầu. Nano Silver 15.000 ppm có yêu cầu kích thước DLS ≤ 100 nm theo ISO 22412 và HiDots™ Carbon Quantum Dots có kích thước DLS 1–20 nm theo tiêu chuẩn cơ sở; trang sản phẩm không công bố giới hạn PDI cho hai nguyên liệu này. Khi theo dõi qua các lô, giữ cùng quy trình pha và đo, so với dữ liệu lịch sử của chính nguyên liệu. PDI mô tả hệ phân tán của nguyên liệu, không nói lên hiệu quả của thành phẩm; thành phẩm dùng trong nông nghiệp, thủy sản, thú y hay mỹ phẩm phải đăng ký hoặc công bố theo quy định chuyên ngành."
     ],
     "sources": [
       {
-        "title": "OECD Test Guideline 125 — Particle size and size distribution",
+        "title": "NIST–NCL Method PCC-1 (Hackley & Clogston, v1.1, 2010) — Measuring the size of nanoparticles in aqueous media using batch-mode DLS",
+        "url": "https://dctd.cancer.gov/drug-discovery-development/assays/nano/ncl-methods-pcc1.pdf"
+      },
+      {
+        "title": "Danaei M. et al. (2018) Impact of particle size and polydispersity index on the clinical applications of lipidic nanocarrier systems. Pharmaceutics 10(2):57",
+        "url": "https://doi.org/10.3390/pharmaceutics10020057"
+      },
+      {
+        "title": "Bhattacharjee S. (2016) DLS and zeta potential – What they are and what they are not? J Control Release 235:337–351",
+        "url": "https://doi.org/10.1016/j.jconrel.2016.06.017"
+      },
+      {
+        "title": "OECD Test Guideline 125 — Particle size and size distribution of nanomaterials",
         "url": "https://www.oecd.org/en/publications/test-no-125-nanomaterial-particle-size-and-size-distribution-of-nanomaterials_af5f9bda-en.html"
       }
     ],
-    "status": "published"
+    "status": "published",
+    "description": "Chỉ số PDI trong DLS là gì: cách tính từ phân tích cumulant, các mốc 0,05–0,7 và giới hạn, yếu tố làm PDI thay đổi, cách đọc PDI trên CoA nguyên liệu nano.",
+    "relatedId": "doc-phan-bo-kich-thuoc-d10-d50-d90",
+    "updated": "2026-12-09"
   },
   {
     "id": "what-pdi-means-in-dls",
@@ -3001,19 +3075,45 @@
     "series": "buy",
     "category": "research",
     "date": "2026-12-08",
-    "title": "What the DLS polydispersity index can tell you",
-    "summary": "A practical interpretation of PDI in comparable dispersion measurements.",
+    "title": "What is PDI in DLS? How to read the polydispersity index of nanomaterial dispersions",
+    "summary": "The polydispersity index (PDI) comes from cumulants analysis of DLS data and indicates how broad a size distribution is. This guide covers how it is calculated, commonly quoted values and their limits, what makes PDI change and how to read it on a CoA when comparing lots.",
     "body": [
-      "In DLS, the polydispersity index provides context for the breadth of the measured response under the analysis used. Review it together with signal quality, matrix and method details.",
-      "For lot trending, keep preparation and measurement settings comparable. Ask for the distribution and its interpretive limits when the sample seems to have several populations or unstable scattering."
+      "The polydispersity index (PDI) in dynamic light scattering (DLS) is a dimensionless number that indicates how narrow or broad a particle size distribution is around its mean. According to the NIST–NCL protocol PCC-1, PDI is derived from cumulants analysis of DLS data following ISO 13321 and represents the relative variance of the distribution. It runs from 0 for a perfectly uniform sample towards 1 for a highly polydisperse one. A low PDI suggests a narrow distribution, but it is a summary value that depends on how the sample was prepared and measured, and it cannot replace the distribution itself.",
+      "## How DLS calculates PDI",
+      "DLS records fluctuations in light scattered by particles in Brownian motion and computes an autocorrelation function. Cumulants analysis fits that function as a polynomial in delay time and returns two numbers: the z-average size and the PDI. PCC-1 states that the analysis assumes a single particle population and does not produce a full distribution. Bhattacharjee (2016) notes that the cumulants approach is unsuitable for heterogeneous, polydisperse samples and can be misleading.",
+      "Scattered intensity also scales with the sixth power of particle radius. A small number of large particles, aggregates or dust can therefore dominate an intensity-based result and raise both the z-average and the PDI, even when most particles by number are small. This is also why DLS sizes rarely match particle counts from TEM images, which are number-based.",
+      "## Commonly quoted PDI values and their limits",
+      "There is no universal PDI limit. PCC-1 treats a PDI below about 0.04 as monodisperse as a rule of thumb, and expects a PDI below 0.1 when an instrument is qualified with a polystyrene latex of about 100 nm. The review by Danaei and colleagues (2018) states that values below 0.05 are mainly seen with highly monodisperse standards and values above 0.7 indicate a very broad distribution; in practice, 0.2 and below is commonly accepted for polymer-based nanoparticles and 0.3 and below for phospholipid vesicles. The same review notes that FDA liposome guidance treats size and size distribution as critical quality attributes without giving an acceptable PDI.",
+      "These benchmarks come from specific material classes, mostly drug carriers. Metal nanoparticles, carbon dots or active-ingredient dispersions may show different typical values. A sound approach is to set criteria from several lots of the same material, measured with one procedure and linked to what the application needs.",
+      "## Why the same sample can give different PDI values",
+      "PDI is sensitive to preparation and measurement. PCC-1 recommends starting near 1 mg/mL and adjusting for scattering intensity, checking results over at least a decade of concentration, filtering the medium to 0.1 µm and samples to 0.2 µm after validating the filtration, using about 10 mmol/L NaCl as a background electrolyte rather than pure deionised water, controlling temperature to 0.3 °C, equilibrating for about 4 minutes for volumes of 1 mL or less, and running 3–10 independent measurements of at least 60 seconds each, with repeatability better than 5 % for ordinary samples. Bhattacharjee warns that filtration removes dust but can also produce an artificially narrow distribution.",
+      "Two PDI values are comparable only when the medium, dilution, temperature, instrument, scattering angle and analysis software match. PCC-1 asks for the mean PDI with its standard deviation and number of replicates, the z-average, medium composition, refractive index, viscosity, temperature, filtration details, cuvette, instrument, scattering angle and laser wavelength. OECD Test Guideline 125 on particle size and size distribution of nanomaterials likewise stresses stating the method and the type of distribution.",
+      "## Reading PDI on a CoA and across lots",
+      "Read PDI together with the z-average, the intensity distribution and the measurement conditions above. If PDI is high or the distribution has several peaks, do not decide on one number; ask for the distribution, replicate results and data from another method such as TEM. The articles “Carbon quantum dot size: how to read DLS, TEM, AFM and HRTEM data” and “How to read D10, D50 and D90 particle size values” explain how these size measures fit together.",
+      "For HIGEN materials, Nano Berberine 10,000 ppm has particle size and PDI reported on each lot CoA (DLS, ISO 22412), with detailed requirement ranges supplied in the technical file on request. Nano Silver 15,000 ppm has a DLS size requirement of ≤ 100 nm under ISO 22412 and HiDots™ Carbon Quantum Dots a DLS size of 1–20 nm under the manufacturer standard; no PDI limit is published for those two materials. When trending lots, keep preparation and measurement identical and compare with the material's own history. PDI describes the raw-material dispersion, not finished-product performance; finished products for agriculture, aquaculture, veterinary or cosmetic use must be registered or notified under the applicable sector rules."
     ],
     "sources": [
       {
-        "title": "OECD Test Guideline 125 — Particle size and size distribution",
+        "title": "NIST–NCL Method PCC-1 (Hackley & Clogston, v1.1, 2010) — Measuring the size of nanoparticles in aqueous media using batch-mode DLS",
+        "url": "https://dctd.cancer.gov/drug-discovery-development/assays/nano/ncl-methods-pcc1.pdf"
+      },
+      {
+        "title": "Danaei M. et al. (2018) Impact of particle size and polydispersity index on the clinical applications of lipidic nanocarrier systems. Pharmaceutics 10(2):57",
+        "url": "https://doi.org/10.3390/pharmaceutics10020057"
+      },
+      {
+        "title": "Bhattacharjee S. (2016) DLS and zeta potential – What they are and what they are not? J Control Release 235:337–351",
+        "url": "https://doi.org/10.1016/j.jconrel.2016.06.017"
+      },
+      {
+        "title": "OECD Test Guideline 125 — Particle size and size distribution of nanomaterials",
         "url": "https://www.oecd.org/en/publications/test-no-125-nanomaterial-particle-size-and-size-distribution-of-nanomaterials_af5f9bda-en.html"
       }
     ],
-    "status": "published"
+    "status": "published",
+    "description": "What PDI in DLS means: how cumulants analysis calculates it, the 0.05–0.7 benchmarks and their limits, and how to read PDI on a nanomaterial CoA.",
+    "relatedId": "read-d10-d50-d90-particle-size",
+    "updated": "2026-12-09"
   },
   {
     "id": "dien-the-zeta-can-doc-kem-gi",
@@ -3022,23 +3122,45 @@
     "series": "buy",
     "category": "research",
     "date": "2026-12-08",
-    "title": "Đọc điện thế zeta trong báo cáo nguyên liệu phân tán",
-    "summary": "Vì sao cần đọc cùng môi trường, điều kiện phân tích và phép theo dõi ổn định.",
+    "title": "Điện thế zeta là gì? Cách đọc kết quả zeta cùng pH, độ dẫn và độ bền phân tán",
+    "summary": "Điện thế zeta mô tả điện tích hiệu dụng của hạt trong một môi trường cụ thể, đo bằng tán xạ ánh sáng điện di theo ISO 13099-2. Bài giải thích cách đo, vì sao pH và độ dẫn điện làm thay đổi kết quả, giới hạn của quy tắc ±30 mV và cách đọc zeta trên CoA khi so sánh lô.",
     "body": [
-      "Điện thế zeta phản ánh tính chất điện động trong điều kiện đo và phụ thuộc môi trường. Khi đối chiếu số liệu, hỏi về chất pha, pH, nhiệt độ hoặc thông tin điện giải nếu chúng có ý nghĩa cho phép thử.",
-      "Nếu quyết định liên quan đến khả năng phân tán trong công thức, bổ sung dữ liệu quan sát hoặc đo kích thước theo thời gian trong nền đích. Nó trả lời trực tiếp hơn câu hỏi vật liệu thay đổi thế nào ở điều kiện dùng thực tế."
+      "Điện thế zeta là điện thế tại mặt trượt quanh hạt phân tán, phản ánh điện tích hiệu dụng mà hạt mang trong một môi trường cụ thể. Nó được tính từ độ linh động điện di, thường đo bằng tán xạ ánh sáng điện di (ELS) theo ISO 13099-2. Vì giá trị thay đổi theo pH, độ dẫn điện của môi trường và nồng độ mẫu, một con số mV chỉ có ý nghĩa khi đi kèm điều kiện đo. Zeta cũng không tự dự đoán độ bền phân tán: nó là một chỉ báo cần đọc cùng quan sát trực tiếp trong nền sử dụng.",
+      "## Điện thế zeta được đo thế nào",
+      "Thiết bị đặt một điện trường lên mẫu, đo vận tốc hạt di chuyển và suy ra độ linh động điện di. Zeta được tính từ độ linh động bằng phương trình Henry; với mẫu nước có nồng độ muối từ 10 mM trở lên, giao thức NCL PCC-2 (phiên bản 1.2, 2020) cho phép xấp xỉ hàm Henry bằng 1,5 theo mô hình Smoluchowski. PCC-2 khuyến nghị pha mẫu trong NaCl 10 mM đã lọc qua màng 0,2 µm hoặc nhỏ hơn, đo pH trước khi đo zeta và báo cáo pH cùng kết quả.",
+      "Nồng độ mẫu cũng cần chọn theo loại hạt: nồng độ thấp làm tín hiệu yếu, nồng độ cao gây tán xạ nhiều lần và tương tác giữa các hạt; theo PCC-2, hạt kim loại thường cần nồng độ thấp hơn hạt mềm.",
+      "## Vì sao phải đọc zeta cùng pH và độ dẫn điện",
+      "Tổng quan của Bhattacharjee (2016) nêu rằng zeta thay đổi theo pH, có xu hướng dương hơn ở pH axit và âm hơn ở pH kiềm; khi lực ion tăng, lớp điện kép bị nén lại và độ lớn của zeta giảm. Môi trường có độ dẫn điện rất cao, như môi trường nuôi cấy tế bào, gây nhiễu phép đo. PCC-2 lưu ý nồng độ muối cao làm điện cực bị đen, sinh bọt khí và nên giảm điện áp; giá trị zeta trôi theo thời gian có thể do mẫu hoặc điện cực bị biến đổi.",
+      "Vì vậy ghi độ dẫn điện bên cạnh zeta giúp nhận ra khi hai kết quả được đo trong môi trường điện giải khác nhau. Điều này đặc biệt hữu ích với nano bạc, vốn được pha loãng trong nhiều loại nước và nền khác nhau: hai lô nano bạc có thể cho zeta khác nhau chỉ vì nước pha khác độ dẫn. Một kết quả đo trong nước tham chiếu cũng không tự nói được độ bền trong công thức của khách hàng, nơi pH, muối và các thành phần khác đã thay đổi.",
+      "## Quy tắc ±30 mV và giới hạn của nó",
+      "Nhiều tài liệu phân loại hệ phân tán theo độ lớn zeta, ví dụ 0–10 mV là rất kém bền và trên 30 mV là bền. Bhattacharjee nhận xét thực tế phức tạp hơn: không hiếm gặp hệ keo bền với zeta thấp và ngược lại. Lực đẩy không gian từ polymer bọc bề mặt cũng góp phần ổn định; chẳng hạn gắn PEG giúp hạt bền hơn trong khi làm giảm zeta. PCC-2 chỉ nêu rằng giá trị trong khoảng −10 đến +10 mV thường được coi là gần trung hòa, không đưa ngưỡng bền.",
+      "Do đó, khi quyết định liên quan đến khả năng phân tán trong công thức, nên bổ sung dữ liệu trực tiếp: đo kích thước theo thời gian trong nền đích, quan sát lắng, kết quả ly tâm sàng lọc. Hướng dẫn OECD số 318 về thử độ hòa tan và độ ổn định phân tán của vật liệu nano đưa ra khung thử độ bền phân tán trong môi trường nước có thành phần xác định. Với CQDs, bài “Độ bền CQDs trong nước muối: sàng lọc kết tụ và huỳnh quang theo lực ion” mô tả một cách sàng lọc theo lực ion.",
+      "## Đọc zeta trên CoA và khi so sánh lô",
+      "PCC-2 đề nghị báo cáo tối thiểu zeta trung bình kèm độ lệch chuẩn và số lần đo, nhiệt độ, pH, nồng độ mẫu và thành phần môi trường pha; thêm cách xấp xỉ hàm Henry, độ nhớt, hằng số điện môi, điện áp, thiết bị và loại cell đo. Nên hỏi thêm độ dẫn điện. Khi so các lô, giữ cùng môi trường, mức pha loãng và nhiệt độ; một chênh lệch vài mV giữa hai lô đo khác điều kiện không đủ để kết luận lô nào tốt hơn.",
+      "Với nguyên liệu HIGEN, thế zeta của Nano Silver 15.000 ppm, HiDots™ Carbon Quantum Dots và Nano Berberin 10.000 ppm đều là chỉ tiêu ghi nhận theo lô (ELS, ISO 13099-2), không có giới hạn đạt hay không đạt. Giá trị trên CoA cho biết trạng thái của lô trong điều kiện đo của HIGEN, dùng để theo dõi xu hướng giữa các lô. Đọc kèm bài “Chỉ số PDI trong DLS là gì? Cách đọc độ đa phân tán của nguyên liệu nano” để có thêm thông tin về kích thước. Zeta mô tả nguyên liệu, không chứng minh hiệu quả thành phẩm; thành phẩm dùng trong nông nghiệp, thủy sản, thú y hay mỹ phẩm phải đăng ký hoặc công bố theo quy định chuyên ngành."
     ],
     "sources": [
       {
-        "title": "ISO 13099-2:2025 — Methods for zeta-potential determination",
+        "title": "ISO 13099-2:2025 — Methods for zeta-potential determination, optical methods",
         "url": "https://www.iso.org/standard/86762.html"
       },
       {
-        "title": "OECD Guidance 318 — Dissolution and dispersion stability",
+        "title": "NCL Method PCC-2 (Clogston & Vermilya, v1.2, 2020) — Measuring zeta potential of nanoparticles",
+        "url": "https://dctd.cancer.gov/drug-discovery-development/assays/nano/ncl-methods-pcc2.pdf"
+      },
+      {
+        "title": "Bhattacharjee S. (2016) DLS and zeta potential – What they are and what they are not? J Control Release 235:337–351",
+        "url": "https://doi.org/10.1016/j.jconrel.2016.06.017"
+      },
+      {
+        "title": "OECD Guidance Document 318 — Dissolution and dispersion stability of nanomaterials",
         "url": "https://doi.org/10.1787/f0539ec5-en"
       }
     ],
-    "status": "published"
+    "status": "published",
+    "description": "Điện thế zeta là gì, đo thế nào, vì sao phải đọc cùng pH và độ dẫn điện, giới hạn của quy tắc ±30 mV và cách đọc zeta trên CoA nguyên liệu nano.",
+    "relatedId": "pdi-trong-bao-cao-dls-la-gi",
+    "updated": "2026-12-09"
   },
   {
     "id": "interpreting-zeta-potential-in-material-comparisons",
@@ -3047,23 +3169,45 @@
     "series": "buy",
     "category": "research",
     "date": "2026-12-08",
-    "title": "How to interpret zeta potential in dispersion comparisons",
-    "summary": "Why medium details and direct stability observations belong next to a zeta result.",
+    "title": "What is zeta potential? Reading zeta results with pH, conductivity and dispersion stability",
+    "summary": "Zeta potential describes the effective charge of particles in a given medium and is measured by electrophoretic light scattering under ISO 13099-2. This guide covers the measurement, why pH and conductivity change the result, the limits of the ±30 mV rule and how to read zeta on a CoA when comparing lots.",
     "body": [
-      "Zeta potential is an electrokinetic property reported for a stated medium. Confirm the dispersant, pH and relevant electrolyte conditions before comparing values.",
-      "Add direct stability observations or time-resolved size measurements in the actual matrix when compatibility is important. Those results connect the measurements to conditions the application will encounter."
+      "Zeta potential is the electric potential at the slipping plane around a dispersed particle and reflects the effective charge the particle carries in a particular medium. It is calculated from electrophoretic mobility, usually measured by electrophoretic light scattering (ELS) as described in ISO 13099-2. Because the value changes with pH, the conductivity of the medium and sample concentration, a number in mV only means something when the measurement conditions come with it. Zeta potential also does not predict dispersion stability on its own; it is an indicator to read alongside direct observations in the medium of use.",
+      "## How zeta potential is measured",
+      "The instrument applies an electric field, measures how fast particles move and derives their electrophoretic mobility. Zeta potential follows from the Henry equation; for aqueous samples with at least 10 mM salt, the NCL protocol PCC-2 (version 1.2, 2020) allows the Henry function to be approximated as 1.5, the Smoluchowski model. PCC-2 highly recommends 10 mM NaCl filtered through a 0.2 µm or smaller membrane as the medium, measuring pH before the zeta runs and reporting pH with the result.",
+      "Sample concentration depends on the particle type: too low gives a weak signal, too high causes multiple scattering and particle interactions. PCC-2 notes that metallic nanoparticles generally need lower concentrations than soft particles.",
+      "## Why zeta must be read with pH and conductivity",
+      "Bhattacharjee's 2016 review explains that zeta potential varies with pH, becoming more positive in acidic and more negative in basic conditions, and that increasing ionic strength compresses the electrical double layer and lowers the magnitude of zeta. Very high-conductivity media such as cell culture media interfere with the measurement. PCC-2 warns that high salt blackens the electrodes and causes bubbles, that lower voltages help, and that values drifting over time can signal sample or electrode degradation.",
+      "Recording conductivity next to zeta therefore shows when two readings came from different electrolyte environments. This matters for nano silver, which is diluted into many kinds of water and matrices: two silver lots can show different zeta values simply because the dilution water had a different conductivity. A result in reference water also cannot tell you how the material will behave in a buyer's formulation, where pH, salts and other ingredients differ.",
+      "## The ±30 mV rule and its limits",
+      "Many texts classify dispersions by zeta magnitude, for example 0–10 mV as highly unstable and above 30 mV as stable. Bhattacharjee points out that the picture is more complex: stable colloids with low zeta potential, and the reverse, are not uncommon. Steric repulsion from surface polymers also stabilises particles; PEGylation, for example, improves stability while lowering zeta potential. PCC-2 only states that values between −10 and +10 mV are generally considered neutral and gives no stability threshold.",
+      "When a decision depends on dispersion in a formulation, add direct data: size measured over time in the target matrix, sedimentation observations and centrifugation screening. OECD Guidance Document 318 on dissolution and dispersion stability of nanomaterials provides a framework for testing dispersion stability in defined aqueous media. For carbon dots, the article “Carbon quantum dot stability in saline media: screening aggregation and fluorescence against ionic strength” describes a screen across ionic strengths.",
+      "## Reading zeta on a CoA and across lots",
+      "PCC-2 asks, at minimum, for the mean zeta potential with its standard deviation and number of runs, temperature, pH, sample concentration and the composition of the dispersing medium, plus the Henry function approximation, viscosity, dielectric constant, applied voltage, instrument and cell type. Ask for conductivity as well. When comparing lots, keep the medium, dilution and temperature the same; a few mV difference between lots measured under different conditions does not show which lot is better.",
+      "For HIGEN materials, the zeta potential of Nano Silver 15,000 ppm, HiDots™ Carbon Quantum Dots and Nano Berberine 10,000 ppm is reported per lot (ELS, ISO 13099-2) without a pass or fail limit. The CoA value describes the lot under HIGEN's measurement conditions and supports trending between lots. The article “What is PDI in DLS? How to read the polydispersity index of nanomaterial dispersions” adds the size side of the picture. Zeta potential describes the raw material, not finished-product performance; finished products for agriculture, aquaculture, veterinary or cosmetic use must be registered or notified under the applicable sector rules."
     ],
     "sources": [
       {
-        "title": "ISO 13099-2:2025 — Methods for zeta-potential determination",
+        "title": "ISO 13099-2:2025 — Methods for zeta-potential determination, optical methods",
         "url": "https://www.iso.org/standard/86762.html"
       },
       {
-        "title": "OECD Guidance 318 — Dissolution and dispersion stability",
+        "title": "NCL Method PCC-2 (Clogston & Vermilya, v1.2, 2020) — Measuring zeta potential of nanoparticles",
+        "url": "https://dctd.cancer.gov/drug-discovery-development/assays/nano/ncl-methods-pcc2.pdf"
+      },
+      {
+        "title": "Bhattacharjee S. (2016) DLS and zeta potential – What they are and what they are not? J Control Release 235:337–351",
+        "url": "https://doi.org/10.1016/j.jconrel.2016.06.017"
+      },
+      {
+        "title": "OECD Guidance Document 318 — Dissolution and dispersion stability of nanomaterials",
         "url": "https://doi.org/10.1787/f0539ec5-en"
       }
     ],
-    "status": "published"
+    "status": "published",
+    "description": "What zeta potential is, how it is measured, why it must be read with pH and conductivity, the limits of the ±30 mV rule and reading zeta on a CoA.",
+    "relatedId": "what-pdi-means-in-dls",
+    "updated": "2026-12-09"
   },
   {
     "id": "doi-chung-mau-trang-khi-thu-nguyen-lieu-nano",
@@ -4278,7 +4422,8 @@
         "url": "https://doi.org/10.1787/f0539ec5-en"
       }
     ],
-    "status": "published"
+    "status": "published",
+    "mergedInto": "buy-zeta"
   },
   {
     "id": "zeta-and-conductivity-for-silver-dispersions",
@@ -4305,7 +4450,8 @@
         "url": "https://doi.org/10.1787/f0539ec5-en"
       }
     ],
-    "status": "published"
+    "status": "published",
+    "mergedInto": "buy-zeta"
   },
   {
     "id": "nano-bac-ly-tam-va-do-ben-thuc",

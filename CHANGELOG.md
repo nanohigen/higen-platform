@@ -1,5 +1,10 @@
 # Changelog
 
+## 2026-12-09 — tối ưu ba bài thu mua về TDS/SDS/CoA, chỉ số PDI và điện thế zeta, gộp hai chủ đề
+
+- Viết lại song ngữ "TDS, SDS và CoA khác nhau thế nào? Chọn đúng tài liệu khi mua nguyên liệu nano" (trước là "TDS, SDS và CoA khác nhau thế nào khi mua nguyên liệu?"), "Chỉ số PDI trong DLS là gì? Cách đọc độ đa phân tán của nguyên liệu nano" (trước là "Chỉ số PDI trong báo cáo DLS là gì?") và "Điện thế zeta là gì? Cách đọc kết quả zeta cùng pH, độ dẫn và độ bền phân tán" (trước là "Đọc điện thế zeta trong báo cáo nguyên liệu phân tán"). Mỗi bản 710–1.200 chữ, 4–5 mục, nguồn gồm OSHA 29 CFR 1910.1200 phụ lục D, Quy định (EU) 2020/878, hướng dẫn SDS của ECHA, mẫu CoA của WHO, giao thức NIST–NCL PCC-1 và NCL PCC-2, ISO 13099-2, OECD TG 125 và GD 318, bài báo có DOI (Danaei 2018, Bhattacharjee 2016); thông số sản phẩm lấy từ `content/products.json`, không nêu giới hạn PDI chưa công bố.
+- Gộp "Đọc điện thế zeta của nano bạc cùng độ dẫn điện" và chủ đề mới "thế zeta và độ bền hệ keo" vào bài điện thế zeta. Các bài đọc CoA và kích thước CQDs cập nhật tên bài mà chúng nhắc tới.
+
 ## 2026-12-09 — tối ưu bài thời gian sống huỳnh quang CQDs, đọc CoA và quy đổi ppm, gộp hai chủ đề
 
 - Viết lại song ngữ "Thời gian sống huỳnh quang của CQDs là gì? Đo TCSPC, khớp đa hàm mũ và cách đọc kết quả" (trước là "Thời gian sống huỳnh quang giúp đọc gì về CQDs?"), "Cách đọc CoA nguyên liệu nano theo mã lô: chỉ tiêu, giới hạn, kết quả và phương pháp" (trước là "Đọc CoA nguyên liệu nano theo mã lô") và "ppm là gì? Đổi ppm sang mg/kg, mg/L và % cho nguyên liệu dạng lỏng" (trước là "Đổi ppm, mg/kg và mg/L cho nguyên liệu dạng lỏng"). Mỗi bản 920–1.500 chữ, 5 mục, nguồn gồm WHO TRS 1010 phụ lục 4, ICH Q7, ICH Q2(R2), NIST RM 8017, BIPM SI Brochure, NIST SP 811 và bài báo có DOI (Xiong 2026, Boens 2007, Kalytchuk 2017, Santika 2025, Koswatta 2026); thông số sản phẩm lấy từ `content/products.json`. Nguồn IUPAC Stern–Volmer chung của bài thời gian sống được thay bằng tài liệu sát nội dung.
