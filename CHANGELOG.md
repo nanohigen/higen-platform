@@ -1,5 +1,10 @@
 # Changelog
 
+## 2026-12-09 — tối ưu bài nước pha, bạc tổng ICP và so sánh báo giá nano bạc, gộp ba chủ đề
+
+- Viết lại song ngữ "Nước pha ảnh hưởng thế nào đến nano bạc? Độ cứng, độ mặn, clorua và cách thử" (trước là "Nước pha ảnh hưởng thế nào đến nano bạc?"), "Đo bạc tổng bằng ICP cho nano bạc: phá mẫu, pha loãng, nền mẫu và độ thu hồi" (trước là "Đo bạc tổng bằng ICP cho mẫu nano bạc") và "So sánh báo giá nano bạc theo hàm lượng: quy về giá trên mỗi gam bạc" (trước là "So sánh báo giá nano bạc theo hàm lượng"). Mỗi bản 810–1.250 chữ, 4–5 mục, nguồn gồm bài báo có DOI (Huynh & Chen 2011, El Badawy 2010, Levard 2012), OECD GD 318, EPA Method 200.7, NIST RM 8017, ICH Q2(R2), NIST SP 811 và trang Incoterms của ITA; ví dụ giá là giả định, thông số Nano Silver lấy từ `content/products.json`.
+- Gộp "Tách ảnh hưởng độ cứng và độ mặn khi thử nano bạc" và "Nano bạc trong nền chứa clorua cần đánh giá gì?" vào bài nước pha; gộp "Nền mẫu và thử độ thu hồi khi đặt ICP cho nano bạc" vào bài bạc tổng ICP. Các bài 15.000 ppm, nano bạc và ion bạc, mua nano bạc 15.000 ppm cập nhật tên bài mà chúng nhắc tới.
+
 ## 2026-12-09 — tối ưu bài chọn phòng thử nghiệm, tiêu chí đạt và kích thước hạt nano bạc, gộp ba chủ đề
 
 - Viết lại song ngữ "Chọn phòng thử nghiệm cho nguyên liệu nano: phạm vi công nhận ISO/IEC 17025, phương pháp và thông tin gửi mẫu" (trước là "Chọn phòng thử nghiệm cho mẫu nguyên liệu nano"), "Tiêu chí đạt khi thử nguyên liệu nano: đặt trước chỉ tiêu, ngưỡng, quy tắc quyết định và kế hoạch xác nhận" (trước là "Đặt tiêu chí đạt trước khi thử nguyên liệu nano") và "Kích thước hạt nano bạc: đọc DLS và TEM thế nào, vì sao hai con số khác nhau?" (trước là "Đọc kích thước hạt nano bạc qua DLS và TEM"). Mỗi bản 890–1.360 chữ, 5 mục, nguồn gồm ISO/IEC 17025:2017, tài liệu ILAC "Why use an accredited laboratory?", JCGM 106:2012, ICH Q2(R2), OECD TG 125 và GD 318, NIST RM 8017 và bài báo có DOI (Stetefeld 2016); thông số Nano Silver lấy từ `content/products.json`.

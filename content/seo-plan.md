@@ -134,9 +134,9 @@ Gộp: trước khi viết, xem cả bảng để tìm chủ đề cùng ý đ�
 | [x] | buy-pilot | Đặt tiêu chí đạt trước khi thử nguyên liệu nano |
 | [x] gộp vào buy-lot-compare | buy-repeat | Phân biệt độ lặp lại phép đo với khác biệt giữa các lô |
 | [x] | ag-size | Đọc kích thước hạt nano bạc qua DLS và TEM |
-| [~] | ag-water | Nước pha ảnh hưởng thế nào đến nano bạc? |
-| [~] | ag-total | Đo bạc tổng bằng ICP cho mẫu nano bạc |
-| [~] | ag-comparison | So sánh báo giá nano bạc theo hàm lượng |
+| [x] | ag-water | Nước pha ảnh hưởng thế nào đến nano bạc? |
+| [x] | ag-total | Đo bạc tổng bằng ICP cho mẫu nano bạc |
+| [x] | ag-comparison | So sánh báo giá nano bạc theo hàm lượng |
 | [ ] | bbr-name | Nano Berberin 10.000 ppm nghĩa là gì? |
 | [ ] | bbr-library-nano-berberin-10000-ppm-cho-rd | Nano Berberin 10.000 ppm cho R&D và thu mua |
 | [ ] | bbr-dispersion | Nano berberin hòa tan hay phân tán? |
@@ -151,7 +151,7 @@ Gộp: trước khi viết, xem cả bảng để tìm chủ đề cùng ý đ�
 | [ ] | ag-library-nano-bac-chu-ky-nhiet-va-luu-tam | Theo dõi nano bạc qua chu kỳ nhiệt khi lưu tạm |
 | [ ] | ag-library-nano-bac-coating-nhat-ky-thu-mau | Nhật ký thử nano bạc trong hệ lớp phủ |
 | [x] gộp vào buy-zeta | ag-library-nano-bac-dien-the-zeta-do-dan-doi-chieu | Đọc điện thế zeta của nano bạc cùng độ dẫn điện |
-| [ ] | ag-library-nano-bac-do-cung-va-do-man | Tách ảnh hưởng độ cứng và độ mặn khi thử nano bạc |
+| [x] gộp vào ag-water | ag-library-nano-bac-do-cung-va-do-man | Tách ảnh hưởng độ cứng và độ mặn khi thử nano bạc |
 | [ ] | ag-library-nano-bac-doi-thung-chua-den-quy-mo-pilot | Từ chai thử đến bồn pilot với nguyên liệu nano bạc |
 | [x] gộp vào ag-size | ag-library-nano-bac-hat-it-anh-huong-dls | Một ít hạt lớn có thể chi phối tín hiệu DLS của nano bạc? |
 | [ ] | ag-library-nano-bac-icp-don-hat-khi-nao | Khi nào spICP-MS hữu ích cho mẫu nano bạc? |
@@ -161,11 +161,11 @@ Gộp: trước khi viết, xem cả bảng để tìm chủ đề cùng ý đ�
 | [ ] | ag-library-nano-bac-ly-tam-va-do-ben-thuc | Ly tâm sàng lọc và độ bền thực của nano bạc |
 | [x] gộp vào ag-forms | ag-library-nano-bac-mang-loc-va-can-bang-khoi-luong | Cân bằng lượng bạc trước và sau màng lọc |
 | [ ] | ag-library-nano-bac-nen-bien-doi-gia-toc-va-thuc | Dùng thử gia tốc cho nano bạc mà không suy quá hạn |
-| [ ] | ag-library-nano-bac-nen-chua-clorua | Nano bạc trong nền chứa clorua cần đánh giá gì? |
+| [x] gộp vào ag-water | ag-library-nano-bac-nen-chua-clorua | Nano bạc trong nền chứa clorua cần đánh giá gì? |
 | [ ] | ag-library-nano-bac-nen-chua-luu-huynh | Nano bạc trong nền có hợp chất chứa lưu huỳnh |
 | [x] gộp vào ag-colour | ag-library-nano-bac-pho-va-den-nen | Khi ánh sáng nền làm sai lệch ảnh nano bạc |
 | [x] gộp vào ag-library-nano-bac-15000-ppm-cho-doanh-nghiep | ag-library-nano-bac-quy-cach-giai-doan-mau-va-pilot | Hỏi quy cách nano bạc theo từng giai đoạn thử |
-| [ ] | ag-library-nano-bac-tam-quan-trong-cua-nen-icp | Nền mẫu và thử độ thu hồi khi đặt ICP cho nano bạc |
+| [x] gộp vào ag-total | ag-library-nano-bac-tam-quan-trong-cua-nen-icp | Nền mẫu và thử độ thu hồi khi đặt ICP cho nano bạc |
 | [ ] | ag-library-nano-bac-tang-kich-thuoc-giam-ham-luong | Kích thước nano bạc tăng có làm bạc tổng giảm không? |
 | [ ] | ag-library-nano-bac-thoi-gian-dau-va-sau-pha | Nano bạc trước và sau thời gian chờ sử dụng |
 | [ ] | ag-library-nano-bac-thu-trong-nen-nhieu-mau | Đánh giá nano bạc trong nền đậm màu hoặc đục |
