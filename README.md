@@ -1,6 +1,6 @@
 # HIGEN Nano Materials
 
-Website B2B của Công ty TNHH CNSH HIGEN tại [nanohigen.com](https://nanohigen.com/). Danh mục gồm Nano Silver 15.000 ppm, Nano Berberin 10.000 ppm và Carbon Quantum Dots.
+Website B2B của Công ty TNHH CNSH HIGEN tại [nanohigen.com](https://nanohigen.com/). Danh mục gồm Nano Silver 15.000 ppm, Nano Berberin 6.000 ppm và Carbon Quantum Dots.
 
 ## Đăng bài tiếng Việt và tiếng Anh
 
