@@ -1,5 +1,10 @@
 # Changelog
 
+## 2026-12-09 — gỡ Nano Berberin khỏi website
+
+- Theo quyết định chủ sở hữu (rủi ro pháp lý vì berberin là thuốc), gỡ Nano Berberin khỏi trang chủ, danh mục sản phẩm, trang sản phẩm song ngữ, sitemap và schema. Danh mục công khai còn Nano Silver 15.000 ppm và HiDots™ Carbon Quantum Dots.
+- Gỡ 42 chủ đề berberin (84 trang Việt/Anh) khỏi thư viện và hàng đợi SEO; bỏ các câu nhắc berberin trong 20 bài thu mua, nano bạc và CQDs. URL cũ của sản phẩm và bài berberin chuyển hướng 301 về `/thu-vien/`, `/en/insights/`, `/san-pham/` hoặc `/en/materials/` qua `public/_redirects`.
+
 ## 2026-12-09 — chuyển Nano Berberin về 6.000 ppm
 
 - Theo yêu cầu chủ sở hữu, Nano Berberin đổi từ 10.000 ppm sang 6.000 ppm (danh định, tính theo berberin clorid, HPLC) trên trang chủ, trang sản phẩm song ngữ, mọi bài thư viện nhắc tên sản phẩm, `content/seo-plan.md`, README, TASKS và MASTER_PLAN.

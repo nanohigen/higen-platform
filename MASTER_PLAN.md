@@ -1,6 +1,6 @@
 # HIGEN platform — public roadmap
 ## Scope
-Public B2B website for Nano Silver 15.000 ppm, Nano Berberin 6.000 ppm and Carbon Quantum Dots. Internal management will be developed in a separate private repository or after this repository becomes private.
+Public B2B website for Nano Silver 15.000 ppm and Carbon Quantum Dots. Internal management will be developed in a separate private repository or after this repository becomes private.
 
 The daily release and content priorities are maintained in TASKS.md.
 

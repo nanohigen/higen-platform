@@ -5,7 +5,7 @@ export const hubs = { vi: "/thu-vien/", en: "/en/insights/" };
 const copy = {
   vi: {
     locale: "vi_VN", name: "Thư viện HIGEN", title: "Thư viện kiến thức về nguyên liệu nano",
-    intro: "Bài viết tiếng Việt về nano bạc, nano berberin và chấm lượng tử carbon dành cho người làm nghiên cứu, phát triển sản phẩm và thu mua nguyên liệu tại Việt Nam.",
+    intro: "Bài viết tiếng Việt về nano bạc và chấm lượng tử carbon dành cho người làm nghiên cứu, phát triển sản phẩm và thu mua nguyên liệu tại Việt Nam.",
     categories: { knowledge: "Kiến thức nano", research: "Nghiên cứu và ứng dụng", news: "Tin HIGEN" },
     empty: "Thư viện tiếng Việt chưa có bài viết.", catalog: "Xem danh mục nguyên liệu",
     nav: "Điều hướng chính", home: "Trang chủ HIGEN", skip: "Đến nội dung chính",
@@ -14,7 +14,7 @@ const copy = {
   },
   en: {
     locale: "en_US", name: "HIGEN Insights", title: "Nano materials insights",
-    intro: "Articles on nano silver, nano berberine and carbon quantum dots for international readers working in materials research, product development and sourcing.",
+    intro: "Articles on nano silver and carbon quantum dots for international readers working in materials research, product development and sourcing.",
     categories: { knowledge: "Nano materials basics", research: "Research and applications", news: "HIGEN news" },
     empty: "There are no English articles yet.", catalog: "Browse materials (Vietnamese)",
     nav: "Main navigation", home: "HIGEN homepage in Vietnamese", skip: "Skip to content",
@@ -25,7 +25,6 @@ const copy = {
 export const productHubs = { vi: "/san-pham/", en: "/en/materials/" };
 const seriesNames = {
   ag: { vi: "Nano bạc", en: "Nano silver", product: "nano-silver" },
-  bbr: { vi: "Nano berberin", en: "Nano berberine", product: "nano-berberin" },
   cqd: { vi: "Chấm lượng tử carbon", en: "Carbon quantum dots", product: "cqds" },
   buy: { vi: "Thu mua và kiểm tra nguyên liệu", en: "Sourcing and material testing", product: "san-pham" }
 };

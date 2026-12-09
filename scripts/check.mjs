@@ -9,7 +9,7 @@ const read = path => readFileSync(join(root, path), "utf8");
 const config = JSON.parse(read("wrangler.jsonc"));
 const records = JSON.parse(read("content/articles.json"));
 const products = JSON.parse(read("content/products.json"));
-assert.equal(products.length, 3, "Expected exactly three public products");
+assert.equal(products.length, 2, "Expected exactly two public products");
 const { pages, sitemap } = renderPublications(records, products);
 const html = read("public/index.html");
 const notFound = read("public/404.html");
@@ -17,7 +17,7 @@ const notFound = read("public/404.html");
 // Only these hand-authored public assets and the generated pages are deployed.
 const staticFiles = [
   "index.html", "404.html", "_headers", "_redirects", "site.css", "assets/higen-logo.png",
-  "assets/structure.svg", "assets/silver-cover.jpg", "assets/berberin-cover.jpg", "assets/cqds-cover.jpg",
+  "assets/structure.svg", "assets/silver-cover.jpg", "assets/cqds-cover.jpg",
   "favicon.ico", "assets/favicon-32.png", "assets/icon-192.png", "assets/apple-touch-icon.png"
 ];
 assert.equal(config.name, "higen-platform");
@@ -32,11 +32,10 @@ assert.ok(html.includes('href="' + productHubs.vi + '"'), "Homepage must link to
 for (const product of products) assert.ok(html.includes('href="' + productHubs.vi + product.vi.id + '/"'), "Homepage must link to " + product.vi.id);
 const catalog = new Map([
   ["nano-silver", ["Nano Silver", "15.000 ppm"]],
-  ["nano-berberin", ["Nano Berberin", "6.000 ppm"]],
   ["cqds", ["Carbon Quantum Dots", "1.000 ppm"]],
 ]);
 const productCards = [...html.matchAll(/<article class="product" id="([^"]+)">([\s\S]*?)<\/article>/g)];
-assert.equal(productCards.length, catalog.size, "Expected three public product cards");
+assert.equal(productCards.length, catalog.size, "Expected two public product cards");
 for (const [, id, card] of productCards) {
   assert.ok(catalog.has(id), "Unexpected or duplicate product: " + id);
   const [name, label] = catalog.get(id);

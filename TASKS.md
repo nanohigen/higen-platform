@@ -1,6 +1,6 @@
 # Kế hoạch phát triển website HIGEN
 
-Cập nhật ngày 08/12/2026. Phạm vi công khai gồm Nano Silver 15.000 ppm, Nano Berberin 6.000 ppm và Carbon Quantum Dots.
+Cập nhật ngày 08/12/2026. Phạm vi công khai gồm Nano Silver 15.000 ppm và Carbon Quantum Dots.
 
 ## Đã nghiệm thu ngày 08/12/2026
 
