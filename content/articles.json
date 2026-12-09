@@ -7676,12 +7676,23 @@
   {
     "id": "cqds-pho-o-nhiet-do-khac-nhau",
     "lang": "vi",
-    "title": "Đối chiếu tín hiệu quang CQDs ở các nhiệt độ khác nhau",
-    "summary": "Nhiệt độ là một điều kiện đo cần ghi rõ trước khi so dữ liệu giữa hai thiết bị hoặc hai buổi thử.",
-    "description": "Nhiệt độ là một điều kiện đo cần ghi rõ trước khi so dữ liệu giữa hai thiết bị hoặc hai buổi thử.",
+    "title": "Nhiệt độ ảnh hưởng huỳnh quang CQDs thế nào? Dập tắt nhiệt, cách đo và đối chiếu",
+    "summary": "Huỳnh quang của chấm lượng tử carbon (CQDs) thường giảm khi nhiệt độ tăng, nên hai phép đo ở nhiệt độ khác nhau không so trực tiếp được. Bài giải thích dập tắt nhiệt, thời gian sống phụ thuộc nhiệt độ, cách kiểm soát nhiệt độ khi đo và cách kiểm tra tính thuận nghịch.",
+    "description": "Nhiệt độ ảnh hưởng huỳnh quang CQDs: dập tắt nhiệt, thời gian sống, cách kiểm soát nhiệt độ khi đo và kiểm tra tính thuận nghịch.",
     "body": [
-      "Cho mẫu đạt nhiệt độ đã chọn rồi ghi nhiệt độ thực khi đọc. Thực hiện cùng cách với nền trắng và mẫu tham chiếu. Nếu tín hiệu khác, kiểm tra ảnh hưởng đến thiết bị, độ đục hoặc trạng thái phân tán trước khi giải thích.",
-      "Nếu câu hỏi là tín hiệu có hồi phục khi trở về điều kiện ban đầu, đưa mốc hồi phục vào chương trình và kéo theo một đối chứng đã định."
+      "Nhiệt độ ảnh hưởng trực tiếp đến huỳnh quang của chấm lượng tử carbon (CQDs): với nhiều loại carbon dots, cường độ và thời gian sống huỳnh quang giảm khi nhiệt độ tăng, và hiện tượng này có thể thuận nghịch. Vì vậy, hai kết quả đo ở hai nhiệt độ khác nhau, hoặc trên hai thiết bị không kiểm soát nhiệt, không so trực tiếp được. Trước khi kết luận một mẫu “yếu hơn” hay “đã biến đổi”, cần biết nhiệt độ thực của mẫu khi đọc, mức thay đổi do nhiệt của chính vật liệu, và liệu tín hiệu có trở lại khi mẫu về nhiệt độ ban đầu hay không.",
+      "## Vì sao nhiệt độ làm thay đổi huỳnh quang CQDs",
+      "Khi nhiệt độ tăng, dao động của mạng carbon và nhóm bề mặt mạnh hơn, tạo thêm đường hồi phục không phát xạ, nên ít photon được phát ra hơn. Shen và cộng sự (Advanced Materials, 2024) mô tả carbon dots là vật liệu dễ chịu ảnh hưởng của thay đổi dao động do nhiệt và có xu hướng dập tắt nhiệt, điều đã hạn chế ứng dụng thực tế. Nhóm này cũng cho thấy khi carbonized polymer dots được giữ trong mạng polymer liên kết chéo và nền Al2O3 cứng, cường độ huỳnh quang và lân quang gần như không đổi khi nhiệt độ tăng từ 303 K lên 500 K. Kết quả đó cho thấy môi trường xung quanh quyết định mức nhạy nhiệt nhiều thế nào, và không áp dụng cho CQDs phân tán trong nước.",
+      "Tổng quan của Liu và Zhou (ACS Omega, 2026) cũng nêu cường độ huỳnh quang của CQDs có xu hướng giảm rõ ở nhiệt độ và độ ẩm cao, và lớp bọc hoặc nền bảo vệ cải thiện khả năng chịu nhiệt. Ngoài vật liệu, nhiệt độ còn tác động gián tiếp: nước bay hơi khỏi cuvet khi nóng, bọt khí hình thành trên thành cuvet, hơi nước ngưng tụ bên ngoài cuvet khi đo lạnh, pH của một số dung dịch đệm thay đổi theo nhiệt độ, và hệ keo có thể kết tụ nhanh hơn. Mỗi yếu tố này đều có thể làm tín hiệu đổi mà không phải do quang học của CQDs.",
+      "## Nhiệt độ và thời gian sống huỳnh quang",
+      "Kalytchuk và cộng sự (ACS Nano, 2017) cho thấy carbon dots pha tạp đồng thời nitơ và lưu huỳnh có thời gian sống huỳnh quang phụ thuộc rõ vào nhiệt độ, với đường suy giảm đơn hàm mũ, và dùng chúng làm nhiệt kế nano. Thời gian sống của vật liệu này giữ không đổi trong khoảng pH 5–12, nồng độ từ 1,5 × 10⁻⁵ đến 0,5 mg/mL và lực ion đến 0,7 mol/L NaCl; đường suy giảm ở 15–45 °C không đổi qua bảy lần đo liên tiếp. Đây là đặc tính của vật liệu trong nghiên cứu đó, không phải của mọi CQDs, nhưng minh họa hai điểm: thời gian sống có thể là chỉ số nhiệt độ ổn định hơn cường độ, và tính thuận nghịch cần được chứng minh bằng chu kỳ đo lặp lại.",
+      "Liu, Liang và Vetrone (Accounts of Chemical Research, 2024), khi tổng quan phép đo nhiệt độ bằng phát quang, nhận xét rằng cách dùng tỷ lệ cường độ cần hiệu chuẩn công phu và cường độ dao động theo nồng độ đầu dò, mật độ công suất kích thích và môi trường, còn cách dùng thời gian sống ít chịu các yếu tố thực nghiệm này hơn nhưng cần thiết bị phức tạp hơn. Bài “Thời gian sống huỳnh quang giúp đọc gì về CQDs?” trình bày cách yêu cầu và đọc phép đo thời gian sống.",
+      "## Kiểm soát nhiệt độ khi đo huỳnh quang CQDs",
+      "Dùng giá giữ cuvet có điều nhiệt nếu thiết bị có, và đo nhiệt độ thực trong cuvet hoặc trong một cuvet đối chứng chứa nước, vì nhiệt độ cài đặt của bộ điều nhiệt không chắc là nhiệt độ của mẫu. Cho mẫu cân bằng nhiệt trước khi đọc và ghi thời gian cân bằng. Đậy nắp cuvet khi đo nóng để hạn chế bay hơi; khi đo lạnh, kiểm tra hơi nước đọng trên mặt ngoài. Đo mẫu trắng và mẫu tham chiếu ở cùng nhiệt độ, vì nền và tán xạ cũng có thể đổi. Giữ nồng độ trong vùng tuyến tính; bài “Hiệu ứng lọc trong (inner filter) khi đo huỳnh quang CQDs: nhận biết, pha loãng và hiệu chỉnh” giải thích vì sao.",
+      "Với kiểm tra thường quy giữa hai phòng thí nghiệm, cách đơn giản nhất là thống nhất một nhiệt độ đo, ví dụ 25 °C, và ghi kèm mọi kết quả. Tiêu chuẩn cơ sở của HiDots™ ghi pH ở 25 °C; đỉnh phát xạ theo tiêu chuẩn cơ sở là 430–470 nm. Khi so với CoA, đo ở điều kiện gần nhất có thể với điều kiện ghi trên CoA.",
+      "## Kiểm tra tính thuận nghịch và đọc kết quả",
+      "Nếu mục tiêu là biết vật liệu có chịu được một chu kỳ nhiệt, thiết kế chuỗi đo: nhiệt độ ban đầu, các mức nhiệt tăng dần, rồi trở về nhiệt độ ban đầu, lặp lại vài chu kỳ. Ở mỗi mức, ghi phổ hấp thụ, phổ huỳnh quang ở cùng bước sóng kích thích, và nếu có thể kích thước DLS. Nếu tín hiệu giảm khi nóng và trở về giá trị ban đầu khi nguội, đó là dập tắt nhiệt thuận nghịch. Nếu tín hiệu không hồi phục, xem đường nền UV-Vis và kích thước để phân biệt kết tụ, bay hơi hay biến đổi hóa học. Bài “Độ bền CQDs trong nước muối: sàng lọc kết tụ và huỳnh quang theo lực ion” có cách đọc tương tự để tách kết tụ khỏi dập tắt.",
+      "Báo cáo nên ghi nhiệt độ thực, thời gian cân bằng, thiết bị, cài đặt, nồng độ, mẫu trắng và số chu kỳ. Kết luận viết theo khoảng nhiệt đã thử, không ngoại suy. Kết quả trong cuvet không nói lên hiệu quả của thành phẩm; khi CQDs được thử cho ứng dụng nông nghiệp, thủy sản hay vật liệu tiếp xúc người dùng, thành phẩm phải đăng ký hoặc công bố theo quy định chuyên ngành trước khi lưu hành."
     ],
     "relatedId": "do-ben-quang-cqds-photostability",
     "translationKey": "cqd-library-cqds-pho-o-nhiet-do-khac-nhau",
@@ -7690,25 +7701,45 @@
     "date": "2026-12-08",
     "sources": [
       {
-        "title": "Nanomaterials — Photoluminescence and quenching of carbon dots",
-        "url": "https://pubmed.ncbi.nlm.nih.gov/42274692/"
+        "title": "Kalytchuk S et al. (2017) — Carbon dot nanothermometry: intracellular photoluminescence lifetime thermal sensing. ACS Nano 11(2):1432–1442",
+        "url": "https://doi.org/10.1021/acsnano.6b06670"
       },
       {
-        "title": "IUPAC — Photoluminescence quantum yield standards",
-        "url": "https://publications.iupac.org/pac/pdf/2011/pdf/8312x2213.pdf"
+        "title": "Shen Y et al. (2024) — High-temperature resistance photoluminescence carbonized polymer dots through equilibrium bi-confinement effects. Adv Mater 37(5):e2407811",
+        "url": "https://doi.org/10.1002/adma.202407811"
+      },
+      {
+        "title": "Liu M, Liang J, Vetrone F (2024) — Toward accurate photoluminescence nanothermometry using rare-earth doped nanoparticles for biomedical applications. Acc Chem Res 57(18):2653–2664",
+        "url": "https://doi.org/10.1021/acs.accounts.4c00342"
+      },
+      {
+        "title": "Liu S, Zhou Y (2026) — Preparation, properties, and applications of fluorescent carbon quantum dots in anticounterfeiting. ACS Omega 11(18):26103–26128",
+        "url": "https://doi.org/10.1021/acsomega.5c12210"
       }
     ],
-    "status": "published"
+    "status": "published",
+    "updated": "2026-12-09"
   },
   {
     "id": "temperature-effects-in-cqd-spectroscopy",
     "lang": "en",
-    "title": "Comparing CQD fluorescence across temperatures",
-    "summary": "Temperature is a measurement condition that should travel with any fluorescence result.",
-    "description": "Temperature is a measurement condition that should travel with any fluorescence result.",
+    "title": "How temperature affects carbon dot fluorescence: thermal quenching, measurement and comparison",
+    "summary": "Carbon quantum dot (CQD) fluorescence usually falls as temperature rises, so measurements at different temperatures cannot be compared directly. This article explains thermal quenching, temperature-dependent lifetime, how to control temperature during measurement and how to check reversibility.",
+    "description": "How temperature affects CQD fluorescence: thermal quenching, lifetime, controlling temperature during measurement and checking reversibility.",
     "body": [
-      "Allow equilibration and record the actual temperature during acquisition. Treat controls the same way. Examine instrument behaviour, turbidity and dispersion changes before interpreting signal differences.",
-      "If reversibility matters, include a return-to-baseline step and a designated control in the study."
+      "Temperature directly affects the fluorescence of carbon quantum dots (CQDs): for many carbon dots, fluorescence intensity and lifetime fall as temperature rises, and the change can be reversible. Two results measured at different temperatures, or on two instruments without temperature control, therefore cannot be compared directly. Before concluding that a sample is “weaker” or “has changed”, you need to know the actual sample temperature during the reading, how much the material itself responds to temperature, and whether the signal returns when the sample goes back to its starting temperature.",
+      "## Why temperature changes CQD fluorescence",
+      "As temperature rises, vibrations of the carbon lattice and surface groups grow stronger and open more non-radiative relaxation pathways, so fewer photons are emitted. Shen and colleagues (Advanced Materials, 2024) describe carbon dots as susceptible to temperature-induced vibrational changes and prone to thermal quenching of emission, which has limited their practical use. The same group showed that when carbonized polymer dots were confined in a cross-linked polymer network and a rigid Al2O3 matrix, their fluorescence and phosphorescence intensities stayed virtually unchanged as temperature rose from 303 K to 500 K. That result shows how strongly the surroundings determine temperature sensitivity, and it does not apply to CQDs dispersed in water.",
+      "The review by Liu and Zhou (ACS Omega, 2026) also notes that CQD fluorescence intensity tends to fall markedly at high temperature and humidity, and that coatings or protective matrices improve thermal resistance. Beyond the material, temperature acts indirectly: water evaporates from a warm cuvette, bubbles form on the cuvette walls, condensation forms on the outside during cold measurements, the pH of some buffers shifts with temperature, and colloids may aggregate faster. Each of these can change the signal without any change in the optics of the CQDs.",
+      "## Temperature and fluorescence lifetime",
+      "Kalytchuk and colleagues (ACS Nano, 2017) showed that nitrogen and sulfur co-doped carbon dots have a strongly temperature-dependent fluorescence lifetime with monoexponential decay, and used them as nanothermometers. The lifetime of that material stayed constant across pH 5–12, concentrations from 1.5 × 10⁻⁵ to 0.5 mg/mL and ionic strength up to 0.7 mol/L NaCl; decay curves at 15–45 °C were unchanged over seven sequential experiments. This is a property of the material in that study, not of all CQDs, but it illustrates two points: lifetime can be a more robust temperature readout than intensity, and reversibility has to be shown with repeated cycles.",
+      "Liu, Liang and Vetrone (Accounts of Chemical Research, 2024), reviewing luminescence thermometry, note that intensity-ratio methods need careful calibration and that intensity fluctuates with probe concentration, excitation power density and surroundings, while lifetime-based methods are less affected by these factors but need more complex instrumentation. “What fluorescence lifetime adds to CQD characterization” explains how to request and read lifetime measurements.",
+      "## Controlling temperature when measuring CQD fluorescence",
+      "Use a temperature-controlled cuvette holder if the instrument has one, and measure the actual temperature in the cuvette or in a companion cuvette filled with water, because the controller set point is not necessarily the sample temperature. Let the sample equilibrate before reading and record the equilibration time. Cap the cuvette for warm measurements to limit evaporation; for cold measurements, check for condensation on the outer windows. Measure blanks and reference samples at the same temperature, because background and scatter can change too. Keep the concentration in the linear range; “Inner filter effect in carbon dot fluorescence: how to spot it, dilute and correct” explains why.",
+      "For routine comparisons between two laboratories, the simplest approach is to agree on one measurement temperature, for example 25 °C, and report it with every result. The HiDots™ manufacturer standard gives pH at 25 °C, and its emission peak specification is 430–470 nm. When comparing with a certificate of analysis, measure as close as possible to the conditions stated on it.",
+      "## Checking reversibility and reading results",
+      "If the aim is to learn whether the material tolerates a thermal cycle, design a sequence: starting temperature, stepwise higher temperatures, then back to the start, repeated for several cycles. At each step, record the absorption spectrum, the fluorescence spectrum at the same excitation wavelength and, if possible, DLS size. If the signal drops when warm and returns to its starting value on cooling, the quenching is thermal and reversible. If it does not recover, look at the UV-Vis baseline and size to separate aggregation, evaporation and chemical change. “Carbon quantum dot stability in saline media: screening aggregation and fluorescence against ionic strength” uses the same logic to tell aggregation from quenching.",
+      "Reports should state actual temperature, equilibration time, instrument, settings, concentration, blanks and number of cycles. Write conclusions for the temperature range tested and do not extrapolate. A cuvette result says nothing about finished-product performance; when CQDs are trialled for agriculture, aquaculture or consumer-contact materials, the finished product must be registered or notified under sector regulations before it is placed on the market."
     ],
     "relatedId": "how-to-compare-carbon-dot-photostability",
     "translationKey": "cqd-library-cqds-pho-o-nhiet-do-khac-nhau",
@@ -7717,15 +7748,24 @@
     "date": "2026-12-08",
     "sources": [
       {
-        "title": "Nanomaterials — Photoluminescence and quenching of carbon dots",
-        "url": "https://pubmed.ncbi.nlm.nih.gov/42274692/"
+        "title": "Kalytchuk S et al. (2017) — Carbon dot nanothermometry: intracellular photoluminescence lifetime thermal sensing. ACS Nano 11(2):1432–1442",
+        "url": "https://doi.org/10.1021/acsnano.6b06670"
       },
       {
-        "title": "IUPAC — Photoluminescence quantum yield standards",
-        "url": "https://publications.iupac.org/pac/pdf/2011/pdf/8312x2213.pdf"
+        "title": "Shen Y et al. (2024) — High-temperature resistance photoluminescence carbonized polymer dots through equilibrium bi-confinement effects. Adv Mater 37(5):e2407811",
+        "url": "https://doi.org/10.1002/adma.202407811"
+      },
+      {
+        "title": "Liu M, Liang J, Vetrone F (2024) — Toward accurate photoluminescence nanothermometry using rare-earth doped nanoparticles for biomedical applications. Acc Chem Res 57(18):2653–2664",
+        "url": "https://doi.org/10.1021/acs.accounts.4c00342"
+      },
+      {
+        "title": "Liu S, Zhou Y (2026) — Preparation, properties, and applications of fluorescent carbon quantum dots in anticounterfeiting. ACS Omega 11(18):26103–26128",
+        "url": "https://doi.org/10.1021/acsomega.5c12210"
       }
     ],
-    "status": "published"
+    "status": "published",
+    "updated": "2026-12-09"
   },
   {
     "id": "cqds-do-kich-thuoc-afm-tem",
@@ -8122,12 +8162,23 @@
   {
     "id": "cqds-mau-luu-kin-va-da-mo",
     "lang": "vi",
-    "title": "Mẫu lưu kín và mẫu CQDs đã mở nhiều lần",
-    "summary": "Một chai đã mở nhiều lần có lịch sử ánh sáng và tiếp xúc khác một chai đóng nguyên.",
-    "description": "Một chai đã mở nhiều lần có lịch sử ánh sáng và tiếp xúc khác một chai đóng nguyên.",
+    "title": "Bảo quản CQDs sau khi mở chai: so mẫu lưu kín và mẫu đã mở nhiều lần",
+    "summary": "Một chai chấm lượng tử carbon (CQDs) đã mở nhiều lần có lịch sử ánh sáng, không khí, nhiệt độ và thao tác lấy mẫu khác hẳn chai còn niêm phong. Bài giải thích điều gì có thể thay đổi, cách thiết kế phép so sánh theo logic thử độ ổn định khi sử dụng, và cách đọc kết quả.",
+    "description": "Bảo quản CQDs sau khi mở chai: điều gì có thể thay đổi, cách so mẫu lưu kín với mẫu mở nhiều lần, đo gì và đọc kết quả thế nào.",
     "body": [
-      "Dùng các phần mẫu cùng lô, xác định trước lịch mở và điều kiện lưu của mỗi nhóm. Ghi ngày giờ và lượng lấy. Đo cùng phép đọc khi đến mốc so và xem xét mẫu trắng. Nếu môi trường hoặc thể tích đã đổi, ghi ảnh hưởng trước khi diễn giải.",
-      "Không lấy kết luận của một chai đã dùng để đại diện cho tất cả chai còn nguyên niêm phong nếu không có kiểm chứng."
+      "Chấm lượng tử carbon (CQDs) trong một chai đã mở nhiều lần không còn cùng điều kiện với chai còn niêm phong: mỗi lần mở, mẫu tiếp xúc với ánh sáng, không khí, nhiệt độ phòng và dụng cụ lấy mẫu, và thể tích còn lại giảm dần. Vì vậy, kết quả đo trên chai đang dùng không đại diện cho các chai còn kín, và ngược lại. Cách trả lời câu hỏi “bảo quản CQDs sau khi mở chai được bao lâu” là chia cùng một lô thành nhóm lưu kín và nhóm mở theo lịch dùng thực tế, rồi đo cùng các chỉ tiêu ở cùng mốc thời gian. Thiết kế này mượn logic của thử độ ổn định khi sử dụng (in-use stability) trong ngành dược.",
+      "## Điều gì có thể thay đổi khi chai CQDs được mở nhiều lần",
+      "Hướng dẫn ICH Q1A(R2) đặt mục tiêu của thử độ ổn định là cung cấp bằng chứng chất lượng thay đổi thế nào theo thời gian dưới tác động của các yếu tố môi trường như nhiệt độ, độ ẩm và ánh sáng. Với một chai đã mở, cần thêm các yếu tố do thao tác. Nước bay hơi qua miệng chai và khoảng trống phía trên làm nồng độ thay đổi. Mỗi lần mở, mẫu nhận thêm ánh sáng; HiDots™ được khuyến nghị đậy kín, bảo quản nơi tối và không để đông đá, nên thời gian chai đứng ngoài sáng cần được ghi lại. Không khí đi vào có thể làm thay đổi pH của dung dịch không có đệm, và dụng cụ lấy mẫu có thể mang theo bụi, vi sinh vật hoặc chất lạ. Chai được lấy ra khỏi chỗ lưu nhiều lần cũng trải qua nhiều lần đổi nhiệt độ.",
+      "Về vật liệu, tổng quan của Liu và Zhou (ACS Omega, 2026) nêu rằng CQDs nguyên bản thường có độ bền và độ phân tán hạn chế trong nhiều môi trường, và cường độ huỳnh quang có xu hướng giảm rõ ở nhiệt độ và độ ẩm cao. Điều đó không có nghĩa là một lô cụ thể sẽ thay đổi, nhưng cho thấy vì sao không nên giả định chai đã mở giữ nguyên đặc tính như lúc nhận hàng.",
+      "## Thiết kế phép so sánh mẫu lưu kín và mẫu đã mở",
+      "Hướng dẫn về thử độ ổn định khi sử dụng của EMA (CPMP/QWP/2934/99) cho thuốc đa liều đưa ra các nguyên tắc có thể áp dụng tương tự: phép thử mô phỏng cách dùng thực tế, lấy ra lượng mẫu bằng chính cách lấy thường dùng, bảo quản theo điều kiện khuyến nghị, thử ở các mốc trung gian và ở cuối thời gian sử dụng đề xuất, với ít nhất hai lô, trong đó một lô gần cuối hạn dùng. Hướng dẫn liệt kê các chỉ tiêu vật lý như màu, độ trong, độ kín của nắp và kích thước hạt, các chỉ tiêu hóa học như hàm lượng và pH, và chỉ tiêu vi sinh.",
+      "Áp dụng cho CQDs: ngay khi nhận lô, chia thành các chai nhỏ cùng loại, cùng thể tích. Nhóm lưu kín không mở cho đến mốc đo của nó; mỗi chai chỉ dùng cho một mốc. Nhóm mở theo lịch được mở, lấy mẫu và đóng lại theo đúng tần suất, lượng lấy, dụng cụ và thời gian ngoài tủ như khi dùng thật. Ghi ngày giờ, lượng lấy, thời gian mở nắp, điều kiện ánh sáng và nhiệt độ mỗi lần. Nếu có thể, cân chai trước và sau mỗi lần để theo dõi bay hơi. Giữ một phần mẫu ban đầu làm mốc so sánh, và dùng cùng thiết bị, cùng cài đặt, cùng mẫu trắng ở mọi mốc.",
+      "## Đo gì ở mỗi mốc",
+      "Chọn chỉ tiêu theo cách dùng và theo thông số đã công bố. Với HiDots™, tiêu chuẩn cơ sở gồm ngoại quan trong, vàng nhạt đến nâu vàng; đỉnh phát xạ 430–470 nm; hiệu suất lượng tử ≥ 10 % đo so sánh với quinine sulfate; kích thước 1–20 nm theo DLS; pH 4,0–8,0 ở 25 °C; và hàm lượng ≥ 1.000 ppm theo khối lượng khô. Ở mỗi mốc, nên ghi ngoại quan và cặn, phổ UV-Vis, phổ huỳnh quang ở cùng bước sóng kích thích, kích thước DLS, pH, và khối lượng chai. Nếu nồng độ thay đổi do bay hơi, hiệu chỉnh hoặc pha về cùng độ hấp thụ trước khi so cường độ huỳnh quang. Bài “Hàm lượng CQDs theo khối lượng khô: khác gì chất rắn tổng và cách quy đổi ppm, mg/mL” giải thích cách quy đổi hàm lượng.",
+      "Phổ cần được đo trong vùng tuyến tính để tránh hiệu ứng lọc trong, và cùng mẫu trắng ở mọi mốc. Bài “Tiêu chí nghiệm thu phổ CQDs: chọn chỉ tiêu, kiểm độ lặp lại và đặt ngưỡng mua hàng” trình bày cách đặt độ lặp lại của phép đo, để phân biệt thay đổi thật với dao động thiết bị.",
+      "## Đọc kết quả và giới hạn",
+      "Nếu nhóm mở theo lịch thay đổi còn nhóm lưu kín không đổi, thay đổi gắn với thao tác sử dụng. Khi đó, xem nhật ký để tìm nguyên nhân: bay hơi thường làm hấp thụ và huỳnh quang cùng tăng theo nồng độ, trong khi kết tụ thường làm đường nền UV-Vis nâng lên và kích thước DLS tăng. Nếu cả hai nhóm cùng thay đổi, nguyên nhân nằm ở điều kiện lưu hoặc ở chính vật liệu theo thời gian, và cần so với bài “Độ bền quang của CQDs: đánh giá photobleaching thế nào cho so sánh được” nếu nghi do ánh sáng.",
+      "Kết luận chỉ áp dụng cho loại chai, cách lấy mẫu, điều kiện và khoảng thời gian đã thử. Không dùng kết quả của một chai đang dùng để kết luận cho cả lô còn niêm phong, và không ngoại suy ra ngoài mốc cuối cùng đã đo. Phép thử này đánh giá nguyên liệu trong phòng thí nghiệm; thành phẩm chứa CQDs dùng trong nông nghiệp, thủy sản hay mỹ phẩm phải đăng ký hoặc công bố theo quy định chuyên ngành, và hạn dùng của thành phẩm phải được xác lập bằng nghiên cứu độ ổn định riêng."
     ],
     "relatedId": "do-ben-quang-cqds-photostability",
     "translationKey": "cqd-library-cqds-mau-luu-kin-va-da-mo",
@@ -8136,25 +8187,41 @@
     "date": "2026-12-08",
     "sources": [
       {
-        "title": "ICH Q1A(R2) — Stability study design reference",
+        "title": "EMA — Note for guidance on in-use stability testing of human medicinal products (CPMP/QWP/2934/99)",
+        "url": "https://www.ema.europa.eu/en/use-stability-testing-human-medicinal-products-scientific-guideline"
+      },
+      {
+        "title": "ICH Q1A(R2) — Stability testing of new drug substances and products",
         "url": "https://www.fda.gov/regulatory-information/search-fda-guidance-documents/q1ar2-stability-testing-new-drug-substances-and-products"
       },
       {
-        "title": "IUPAC — Photoluminescence quantum yield standards",
-        "url": "https://publications.iupac.org/pac/pdf/2011/pdf/8312x2213.pdf"
+        "title": "Liu S, Zhou Y (2026) — Preparation, properties, and applications of fluorescent carbon quantum dots in anticounterfeiting. ACS Omega 11(18):26103–26128",
+        "url": "https://doi.org/10.1021/acsomega.5c12210"
       }
     ],
-    "status": "published"
+    "status": "published",
+    "updated": "2026-12-09"
   },
   {
     "id": "opened-versus-sealed-cqd-sample-retention",
     "lang": "en",
-    "title": "Comparing sealed and repeatedly opened CQD samples",
-    "summary": "A repeatedly opened vial has a different light and contact history from a sealed one.",
-    "description": "A repeatedly opened vial has a different light and contact history from a sealed one.",
+    "title": "Storing carbon quantum dots after opening: comparing sealed and repeatedly opened CQD samples",
+    "summary": "A carbon quantum dot (CQD) bottle opened many times has a different history of light, air, temperature and withdrawals from a sealed one. This article explains what can change, how to design the comparison using in-use stability logic, and how to read the results.",
+    "description": "Storing CQDs after opening: what can change, how to compare sealed and repeatedly opened samples, what to measure and how to read results.",
     "body": [
-      "Use aliquots from the same lot, define opening schedules and record withdrawals. Compare at common time points using the same readout and blanks.",
-      "Do not generalize opened-vial behaviour to sealed containers without supporting evidence. Changes in matrix or fill volume belong in the interpretation."
+      "Carbon quantum dots (CQDs) in a bottle that has been opened many times are no longer under the same conditions as a sealed bottle: each opening exposes the sample to light, air, room temperature and sampling tools, and the remaining volume keeps falling. Results from a bottle in use therefore do not represent sealed bottles, and vice versa. The way to answer “how long can CQDs be kept after opening” is to split one lot into a sealed group and a group opened on a realistic schedule, then measure the same endpoints at the same time points. This design borrows the logic of in-use stability testing from the pharmaceutical field.",
+      "## What can change when a CQD bottle is opened repeatedly",
+      "ICH Q1A(R2) states that stability testing provides evidence of how quality varies with time under the influence of environmental factors such as temperature, humidity and light. An opened bottle adds handling factors. Water evaporates through the neck and headspace, changing the concentration. Each opening adds light exposure; HiDots™ should be kept tightly closed, in the dark and not frozen, so time spent out in the light should be recorded. Air entering the bottle can shift the pH of an unbuffered dispersion, and sampling tools can introduce dust, microorganisms or foreign material. A bottle taken in and out of storage also goes through repeated temperature changes.",
+      "On the material side, the review by Liu and Zhou (ACS Omega, 2026) notes that pristine CQDs often have limited stability and dispersion in various media, and that their fluorescence intensity tends to fall markedly at high temperature and humidity. That does not mean a particular lot will change, but it shows why an opened bottle should not be assumed to keep the properties it had on delivery.",
+      "## Designing the sealed versus opened comparison",
+      "The EMA note for guidance on in-use stability testing (CPMP/QWP/2934/99), written for multidose medicines, sets out principles that can be applied by analogy: the test simulates practical use, quantities are withdrawn by the normal withdrawal method, samples are stored as recommended, testing is done at intermediate time points and at the end of the proposed in-use period, with at least two batches, one of them near the end of its shelf life. It lists physical parameters such as colour, clarity, closure integrity and particle size, chemical parameters such as assay and pH, and microbial parameters.",
+      "Applied to CQDs: on receipt, divide the lot into small identical bottles of the same fill volume. The sealed group stays unopened until its own time point, and each bottle serves one time point only. The scheduled-opening group is opened, sampled and closed with the same frequency, withdrawal volume, tools and time out of storage as in real use. Record date and time, volume withdrawn, time uncapped, and light and temperature conditions at every opening. Where possible, weigh the bottle before and after each opening to track evaporation. Keep a portion of the initial sample as a reference and use the same instrument, settings and blank at every time point.",
+      "## What to measure at each time point",
+      "Choose endpoints from the intended use and the published specification. For HiDots™, the manufacturer standard covers appearance (clear, pale yellow to yellow-brown), emission peak 430–470 nm, quantum yield ≥ 10 % measured against quinine sulfate, size 1–20 nm by DLS, pH 4.0–8.0 at 25 °C, and content ≥ 1,000 ppm by dry mass. At each time point, record appearance and any sediment, UV-Vis spectrum, fluorescence spectrum at the same excitation wavelength, DLS size, pH and bottle mass. If evaporation has changed the concentration, correct for it or dilute to the same absorbance before comparing fluorescence intensity. “Carbon dot content by dry mass: total solids versus CQD mass, and converting ppm to mg/mL” explains the conversions.",
+      "Spectra should be measured in the linear range to avoid inner filter effects, with the same blank at every time point. “Spectral acceptance criteria for carbon quantum dots: choosing endpoints, checking repeatability, setting purchase limits” explains how to establish measurement repeatability so that real change can be told apart from instrument variation.",
+      "## Reading the results and their limits",
+      "If the scheduled-opening group changes while the sealed group does not, the change is linked to handling. Check the log for the cause: evaporation usually raises absorbance and fluorescence together in line with concentration, while aggregation usually raises the UV-Vis baseline and the DLS size. If both groups change, the cause lies in the storage conditions or in the material over time; if light is suspected, compare with “Carbon dot photostability: how to test photobleaching so results compare”.",
+      "Conclusions apply only to the bottle type, sampling method, conditions and time span tested. Do not use results from a bottle in use to draw conclusions about sealed stock, and do not extrapolate beyond the last time point measured. This test evaluates a raw material in the laboratory; finished products containing CQDs for agriculture, aquaculture or cosmetics must be registered or notified under sector regulations, and their shelf life must be established by their own stability studies."
     ],
     "relatedId": "how-to-compare-carbon-dot-photostability",
     "translationKey": "cqd-library-cqds-mau-luu-kin-va-da-mo",
@@ -8163,15 +8230,20 @@
     "date": "2026-12-08",
     "sources": [
       {
-        "title": "ICH Q1A(R2) — Stability study design reference",
+        "title": "EMA — Note for guidance on in-use stability testing of human medicinal products (CPMP/QWP/2934/99)",
+        "url": "https://www.ema.europa.eu/en/use-stability-testing-human-medicinal-products-scientific-guideline"
+      },
+      {
+        "title": "ICH Q1A(R2) — Stability testing of new drug substances and products",
         "url": "https://www.fda.gov/regulatory-information/search-fda-guidance-documents/q1ar2-stability-testing-new-drug-substances-and-products"
       },
       {
-        "title": "IUPAC — Photoluminescence quantum yield standards",
-        "url": "https://publications.iupac.org/pac/pdf/2011/pdf/8312x2213.pdf"
+        "title": "Liu S, Zhou Y (2026) — Preparation, properties, and applications of fluorescent carbon quantum dots in anticounterfeiting. ACS Omega 11(18):26103–26128",
+        "url": "https://doi.org/10.1021/acsomega.5c12210"
       }
     ],
-    "status": "published"
+    "status": "published",
+    "updated": "2026-12-09"
   },
   {
     "id": "cqds-ho-so-ben-quang-trong-nen-polymer",
@@ -8232,12 +8304,24 @@
   {
     "id": "cqds-mang-in-va-su-khac-biet-giua-nen",
     "lang": "vi",
-    "title": "Thử CQDs trên nền in và bề mặt vật liệu",
-    "summary": "Bề mặt phản xạ, hút dịch và phát tín hiệu khác nhau, nên chọn đúng nền cần dùng ngay ở vòng đầu.",
-    "description": "Bề mặt phản xạ, hút dịch và phát tín hiệu khác nhau, nên chọn đúng nền cần dùng ngay ở vòng đầu.",
+    "title": "Mực huỳnh quang chống hàng giả từ carbon dots: thử CQDs trên giấy, nhựa và bề mặt in",
+    "summary": "Carbon dots (CQDs) có thể làm mực huỳnh quang vô hình cho in chống hàng giả, nhưng kết quả trong lọ không thay được phép thử trên nền in thật. Bài giải thích nguyên lý, vì sao giấy có chất tăng trắng huỳnh quang và lớp mực khô làm sai kết quả, và cách thiết kế phép thử.",
+    "description": "Mực huỳnh quang chống hàng giả từ carbon dots: nguyên lý, vì sao giấy và nhựa làm sai kết quả, cách thử CQDs trên bề mặt in.",
     "body": [
-      "Chọn nền thật và một mẫu nền trắng. Ghi màu nền, tình trạng bề mặt và vùng chiếu sáng. Khi xếp hạng màu quan sát, chụp trong cùng bố trí. Nếu cần so định lượng, làm rõ pixel hoặc trường nhìn nào được đọc và cách loại nền.",
-      "Một kết quả trong cốc không cho biết chính xác tương tác giữa lớp in và nền. Bổ sung phép thử trên nền để ra quyết định."
+      "Carbon dots, hay chấm lượng tử carbon (CQDs), có thể dùng làm mực huỳnh quang chống hàng giả: hoa văn in gần như không thấy dưới ánh sáng thường nhưng phát sáng khi chiếu đèn UV. Tuy vậy, một dung dịch sáng đẹp trong lọ chưa cho biết mực sẽ hoạt động thế nào trên giấy, nhựa hay nhãn thật. Nền in có thể tự phát huỳnh quang, hút mực khác nhau, phản xạ ánh sáng đèn, và CQDs có thể bị dập tắt khi lớp mực khô. Vì vậy, quyết định chọn nguyên liệu cho mực chống hàng giả cần dựa trên phép thử trên đúng nền in, có mẫu nền trắng, mẫu mực không chứa CQDs và điều kiện chiếu sáng, chụp ảnh cố định.",
+      "## Mực huỳnh quang chống hàng giả từ carbon dots hoạt động thế nào",
+      "Tổng quan của Liu và Zhou (ACS Omega, 2026) mô tả CQDs là hạt nano carbon có đường kính khoảng 1–10 nm và tóm tắt các hướng ứng dụng chống hàng giả: mực huỳnh quang vô hình, màng composite, nhãn mã hóa phản ứng với kích thích, lớp phủ mã hóa thông tin và các hệ dựa trên lân quang. Theo tổng quan này, CQDs có thể đưa vào các quy trình in sẵn có như in phun, in ống đồng và in lưới. Nguyên lý cơ bản đơn giản: hoa văn in bằng mực chứa CQDs khó nhận ra dưới ánh sáng ban ngày và chỉ hiện ra khi chiếu đèn UV ở bước sóng kích thích phù hợp.",
+      "Các ví dụ được tổng quan dẫn lại cho thấy cả khả năng lẫn điều kiện đi kèm. Nhóm Zhu tạo mực không màu từ CQDs có hiệu suất lượng tử đến 80 %, nạp vào hộp mực máy in phun thương mại và in lên loại giấy không tự phát huỳnh quang dưới UV; cường độ huỳnh quang tăng tỷ lệ với nồng độ CQDs trong mực. Nhóm Liu dùng CQDs pha tạp nitơ có hiệu suất lượng tử đến 75 % để viết lên giấy lọc; chữ không thấy dưới ánh sáng ban ngày, hiện rõ dưới đèn UV 365 nm và giữ tính năng đến 90 ngày trong điều kiện môi trường được kiểm soát. Nhóm Wu in lưới nhiều loại mực để hai hoa văn hiện ra riêng dưới đèn 254 nm và 365 nm. Đây là kết quả của vật liệu và quy trình riêng trong từng nghiên cứu, không phải thông số có thể chuyển nguyên sang một nguyên liệu khác.",
+      "## Vì sao nền in làm thay đổi kết quả",
+      "Thứ nhất, nhiều loại giấy chứa chất tăng trắng huỳnh quang (FWA). Coppel và cộng sự (Nordic Pulp & Paper Research Journal, 2011) phân tích hiệu quả huỳnh quang của FWA trong giấy không tráng phủ và cho thấy FWA hấp thụ đáng kể trong vùng tím–xanh lam. Nói cách khác, chính tờ giấy có thể sáng lên dưới đèn UV. Với nguyên liệu phát xạ xanh lam như HiDots™, có đỉnh phát xạ 430–470 nm theo tiêu chuẩn cơ sở, hoa văn in có thể lẫn vào nền hoặc mất độ tương phản. Ví dụ của nhóm Zhu ở trên dùng đúng loại giấy không tự phát huỳnh quang, và đây là điều cần kiểm tra đầu tiên.",
+      "Thứ hai, CQDs ở trạng thái khô dễ bị dập tắt do kết tụ (aggregation-caused quenching). Liu và Zhou ghi nhận các chiến lược như pha tạp dị nguyên tố, biến tính bằng chất lỏng ion hay bảo vệ trong nền polymer như PVA được dùng để giảm hiện tượng này. Vì vậy, độ sáng của dung dịch không dự đoán được độ sáng của lớp mực đã khô. Thứ ba, tổng quan cũng nêu cường độ huỳnh quang của CQDs có xu hướng giảm rõ ở nhiệt độ và độ ẩm cao, và lớp bọc hoặc nền bảo vệ giúp cải thiện độ bền. Thứ tư, nhựa, màng phủ và mực nền có thể hấp thụ UV, phản xạ ánh sáng đèn hoặc tự phát huỳnh quang. Bài “Màu huỳnh quang CQDs dưới đèn UV: đọc màu, chụp ảnh và tránh nhầm phản xạ” giải thích cách phân biệt phát quang thật với ánh sáng phản xạ.",
+      "## Thiết kế phép thử CQDs trên nền in",
+      "Bắt đầu bằng việc soi nền chưa in dưới chính loại đèn UV sẽ dùng để kiểm tra, ví dụ đèn 365 nm. Nếu nền tự phát sáng, ghi lại và cân nhắc đổi nền, đổi vùng in hoặc đổi cách đọc trước khi thử mực. Với mỗi nền, chuẩn bị ba nhóm mẫu: nền không in, nền in bằng mực nền không chứa CQDs (cùng chất mang và chất kết dính), và nền in bằng mực có CQDs ở vài nồng độ. Nhóm mực nền cho biết phần tín hiệu do chất mang và chất kết dính gây ra, để không gán nhầm cho CQDs.",
+      "Cố định thiết bị in, lượng mực, số lớp, thời gian và điều kiện làm khô. Khi chụp ảnh, giữ cố định đèn, khoảng cách, góc chiếu, cài đặt máy ảnh và kính lọc, và đặt một tấm tham chiếu trong mọi khung hình. Nếu cần so định lượng, đọc cường độ trong cùng vùng pixel hoặc bằng máy đo huỳnh quang bề mặt và ghi rõ cách trừ nền. Với HiDots™, dung dịch gốc được pha loãng bằng nước khử ion hoặc nước cất, và nồng độ sử dụng phải được tối ưu bằng thử nghiệm. Bài “Chọn bộ lọc quang khi đo huỳnh quang CQDs: kính lọc kích thích, phát xạ và khi nào dùng LED hay phổ kế” giúp chọn đèn và kính lọc phù hợp.",
+      "## Đánh giá độ bền của hoa văn in",
+      "Một hoa văn chống hàng giả cần còn đọc được trong suốt vòng đời của bao bì hay tài liệu. Kế hoạch thử nên gồm chiếu sáng kéo dài, chu kỳ nhiệt và ẩm tương ứng với điều kiện lưu kho, cọ xát hoặc mài mòn, và tiếp xúc với nước hay dung môi nếu sản phẩm có thể gặp. Đo cùng một vùng in ở mốc ban đầu và các mốc sau, kèm nền trắng được xử lý giống hệt. Bài “Độ bền quang của CQDs: đánh giá photobleaching thế nào cho so sánh được” mô tả cách thiết kế phép thử chiếu sáng. Shen và cộng sự (Advanced Materials, 2024) cho thấy carbonized polymer dots được bọc trong nền Al2O3 giữ cường độ huỳnh quang và lân quang gần như không đổi khi nhiệt độ tăng từ 303 K lên 500 K. Kết quả này minh họa vai trò của nền bảo vệ, không phải đặc tính của CQDs ở dạng dung dịch.",
+      "## Giới hạn và yêu cầu khi đưa vào sản phẩm",
+      "Hiệu suất lượng tử, đỉnh phát xạ và kích thước ghi trên CoA mô tả nguyên liệu ở dạng phân tán, không phải tính năng chống hàng giả của mực thành phẩm. Kết luận nên viết theo đúng nền, công thức mực và điều kiện đã thử. Mức độ bảo mật còn phụ thuộc thiết kế cả hệ thống: Liu và Zhou ghi nhận các hướng nhiều lớp như kích thích ở hai bước sóng, mã hóa theo thời gian sống huỳnh quang hay CQDs đổi màu theo pH và dung môi. Khi mực in lên bao bì thực phẩm, mỹ phẩm hay sản phẩm nông nghiệp, mực và bao bì phải đáp ứng quy định về vật liệu tiếp xúc và quy định chuyên ngành của sản phẩm; thành phẩm chứa CQDs phải đăng ký hoặc công bố theo quy định trước khi lưu hành. Bài “Mua carbon quantum dots HiDots™ làm nguyên liệu R&D: cần kiểm tra gì?” liệt kê những điều nên hỏi khi đặt mẫu thử."
     ],
     "relatedId": "mau-huynh-quang-cqds-den-uv",
     "translationKey": "cqd-library-cqds-mang-in-va-su-khac-biet-giua-nen",
@@ -8246,25 +8330,42 @@
     "date": "2026-12-08",
     "sources": [
       {
-        "title": "Nanomaterials — Photoluminescence and quenching of carbon dots",
-        "url": "https://pubmed.ncbi.nlm.nih.gov/42274692/"
+        "title": "Liu S, Zhou Y (2026) — Preparation, properties, and applications of fluorescent carbon quantum dots in anticounterfeiting. ACS Omega 11(18):26103–26128",
+        "url": "https://doi.org/10.1021/acsomega.5c12210"
       },
       {
-        "title": "IUPAC — Photoluminescence quantum yield standards",
-        "url": "https://publications.iupac.org/pac/pdf/2011/pdf/8312x2213.pdf"
+        "title": "Coppel LG, Andersson M, Edström P, Kinnunen J (2011) — Limitations in the efficiency of fluorescent whitening agents in uncoated paper. Nord Pulp Pap Res J 26(3):319–328",
+        "url": "https://doi.org/10.3183/npprj-2011-26-03-p319-328"
+      },
+      {
+        "title": "Shen Y et al. (2024) — High-temperature resistance photoluminescence carbonized polymer dots through equilibrium bi-confinement effects. Adv Mater 37(5):e2407811",
+        "url": "https://doi.org/10.1002/adma.202407811"
       }
     ],
-    "status": "published"
+    "status": "published",
+    "updated": "2026-12-09"
   },
   {
     "id": "carbon-dot-trials-on-printed-substrates",
     "lang": "en",
-    "title": "Evaluating CQDs on printed substrates",
-    "summary": "Substrates differ in reflection, uptake and native optical background, so use the intended material early.",
-    "description": "Substrates differ in reflection, uptake and native optical background, so use the intended material early.",
+    "title": "Carbon dot fluorescent ink for anti-counterfeiting: testing CQDs on paper, plastics and printed surfaces",
+    "summary": "Carbon dots (CQDs) can serve as invisible fluorescent inks for anti-counterfeit printing, but a vial result cannot replace a test on the real substrate. This article explains the principle, why brightened paper and dried ink layers distort results, and how to design the test.",
+    "description": "Carbon dot fluorescent ink for anti-counterfeiting: how it works, why paper and plastics distort results, and how to test CQDs on printed surfaces.",
     "body": [
-      "Compare against a blank substrate and document surface state, illumination and imaging area. For ranking, match the setup and specify how the background is handled.",
-      "A vial measurement cannot characterize the printed system on its own. Include the substrate trial in the decision record."
+      "Carbon dots, or carbon quantum dots (CQDs), can be used as fluorescent anti-counterfeiting ink: a printed pattern is almost invisible under normal light but glows under a UV lamp. A dispersion that glows well in a vial, however, says little about how the ink will behave on real paper, plastic or labels. The substrate can fluoresce by itself, absorb ink unevenly and reflect lamp light, and CQDs can be quenched once the ink layer dries. Choosing a raw material for anti-counterfeit ink therefore has to rest on a test on the intended substrate, with an unprinted blank, an ink without CQDs, and fixed illumination and imaging conditions.",
+      "## How carbon dot anti-counterfeiting ink works",
+      "The review by Liu and Zhou (ACS Omega, 2026) describes CQDs as carbon nanoparticles of roughly 1–10 nm in diameter and summarises their anti-counterfeiting uses: invisible fluorescent inks, composite films, stimulus-responsive encryption tags, information-encoding coatings and phosphorescence-based systems. According to the review, CQDs can be integrated into existing printing processes such as inkjet, gravure and screen printing. The basic principle is simple: a pattern printed with CQD ink is hard to see in daylight and appears only under UV light at a suitable excitation wavelength.",
+      "Examples cited in the review show both what is possible and the conditions attached. Zhu and colleagues made a colourless ink from CQDs with a quantum yield of up to 80 %, loaded it into commercial inkjet cartridges and printed on paper with no inherent fluorescence under UV; fluorescence intensity rose in proportion to the CQD concentration in the ink. Liu and colleagues used nitrogen-doped CQDs with a quantum yield of up to 75 % to write on filter paper; the text was invisible in daylight, clearly visible under 365 nm UV, and kept its performance for up to 90 days under controlled environmental conditions. Wu and colleagues screen-printed several inks so that two patterns appeared separately under 254 nm and 365 nm light. These are results for the specific materials and processes of each study, not specifications that transfer to another raw material.",
+      "## Why the substrate changes the result",
+      "First, many papers contain fluorescent whitening agents (FWAs). Coppel and colleagues (Nordic Pulp & Paper Research Journal, 2011) analysed FWA fluorescence efficiency in uncoated paper and showed that FWAs absorb significantly in the violet-blue region. In other words, the paper itself can light up under UV. With a blue-emitting material such as HiDots™, whose manufacturer-standard emission peak is 430–470 nm, the printed pattern can blend into the background or lose contrast. The Zhu example above used paper without inherent fluorescence, and that is the first thing to check.",
+      "Second, dry CQDs are prone to aggregation-caused quenching. Liu and Zhou note strategies such as heteroatom doping, ionic liquid modification and protection in polymer matrices such as PVA to reduce it. The brightness of a dispersion therefore does not predict the brightness of a dried ink layer. Third, the review notes that CQD fluorescence intensity tends to fall markedly at high temperature and humidity, and that coatings or protective matrices improve stability. Fourth, plastics, overprint varnishes and base inks can absorb UV, reflect lamp light or fluoresce themselves. “Carbon dot fluorescence colour under UV: reading it, photographing it and ruling out reflection” explains how to tell true emission from reflected light.",
+      "## Designing a CQD test on printed substrates",
+      "Start by checking the unprinted substrate under the same UV lamp that will be used for verification, for example a 365 nm lamp. If the substrate glows, record it and consider changing the substrate, the print area or the readout before testing the ink. For each substrate, prepare three groups: unprinted substrate, substrate printed with base ink without CQDs (same carrier and binder), and substrate printed with CQD ink at several concentrations. The base-ink group shows how much signal comes from the carrier and binder, so that it is not attributed to the CQDs.",
+      "Fix the printing device, ink volume, number of layers, and drying time and conditions. When imaging, keep lamp, distance, angle, camera settings and filters fixed, and include a reference card in every frame. For quantitative comparison, read intensity over the same pixel area or with a surface fluorescence reader and state how the background is subtracted. For HiDots™, the stock is diluted with deionised or distilled water and working concentrations must be optimised by testing. “Choosing optical filters for carbon dot fluorescence: excitation and emission filters, and LED versus spectrometer” helps choose the lamp and filters.",
+      "## Testing the durability of printed patterns",
+      "An anti-counterfeit pattern must stay readable for the life of the package or document. A test plan should include prolonged light exposure, temperature and humidity cycles that match storage conditions, rubbing or abrasion, and contact with water or solvents where the product may meet them. Measure the same printed area at baseline and later time points, with a blank substrate treated identically. “Carbon dot photostability: how to test photobleaching so results compare” describes how to design the light-exposure test. Shen and colleagues (Advanced Materials, 2024) showed that carbonized polymer dots embedded in an Al2O3 matrix kept their fluorescence and phosphorescence intensities virtually unchanged as temperature rose from 303 K to 500 K. That result illustrates the role of a protective matrix, not a property of CQDs in dispersion.",
+      "## Limits and requirements for finished products",
+      "The quantum yield, emission peak and size on a certificate of analysis describe the raw material in dispersion, not the anti-counterfeit performance of a finished ink. Conclusions should be written for the substrate, ink formulation and conditions actually tested. Security also depends on the design of the whole system: Liu and Zhou describe multilevel approaches such as dual-wavelength excitation, fluorescence lifetime encoding and CQDs that change colour with pH or solvent. When ink is printed on food, cosmetic or agricultural packaging, the ink and packaging must meet food-contact and sector-specific rules, and finished products containing CQDs must be registered or notified under the relevant regulations before they are placed on the market. “Sourcing HiDots™ carbon quantum dots for R&D: what to check” lists what to ask when requesting a trial sample."
     ],
     "relatedId": "carbon-dot-fluorescence-colour-under-uv",
     "translationKey": "cqd-library-cqds-mang-in-va-su-khac-biet-giua-nen",
@@ -8273,15 +8374,20 @@
     "date": "2026-12-08",
     "sources": [
       {
-        "title": "Nanomaterials — Photoluminescence and quenching of carbon dots",
-        "url": "https://pubmed.ncbi.nlm.nih.gov/42274692/"
+        "title": "Liu S, Zhou Y (2026) — Preparation, properties, and applications of fluorescent carbon quantum dots in anticounterfeiting. ACS Omega 11(18):26103–26128",
+        "url": "https://doi.org/10.1021/acsomega.5c12210"
       },
       {
-        "title": "IUPAC — Photoluminescence quantum yield standards",
-        "url": "https://publications.iupac.org/pac/pdf/2011/pdf/8312x2213.pdf"
+        "title": "Coppel LG, Andersson M, Edström P, Kinnunen J (2011) — Limitations in the efficiency of fluorescent whitening agents in uncoated paper. Nord Pulp Pap Res J 26(3):319–328",
+        "url": "https://doi.org/10.3183/npprj-2011-26-03-p319-328"
+      },
+      {
+        "title": "Shen Y et al. (2024) — High-temperature resistance photoluminescence carbonized polymer dots through equilibrium bi-confinement effects. Adv Mater 37(5):e2407811",
+        "url": "https://doi.org/10.1002/adma.202407811"
       }
     ],
-    "status": "published"
+    "status": "published",
+    "updated": "2026-12-09"
   },
   {
     "id": "cqds-kiem-tra-tinh-on-dinh-trong-nen-muoi",

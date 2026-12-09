@@ -22,7 +22,7 @@
 | [ ] | carbon dots và phân bón lá, xử lý hạt giống | cqd | Ứng dụng nông nghiệp |
 | [ ] | cảm biến huỳnh quang carbon dots phát hiện kim loại nặng | cqd | Ứng dụng phân tích |
 | [ ] | carbon dots phát hiện dư lượng thuốc bảo vệ thực vật | cqd | Ứng dụng phân tích |
-| [~] | mực huỳnh quang chống hàng giả từ carbon dots | cqd | Ứng dụng vật liệu |
+| [x] gộp vào cqd-library-cqds-mang-in-va-su-khac-biet-giua-nen | mực huỳnh quang chống hàng giả từ carbon dots | cqd | Ứng dụng vật liệu |
 | [ ] | carbon dots trong LED và vật liệu phát quang | cqd | Ứng dụng vật liệu |
 | [ ] | carbon dots làm xúc tác quang xử lý nước | cqd | Ứng dụng môi trường |
 | [ ] | hoạt tính kháng khuẩn của carbon dots | cqd | Kiến thức khoa học |
@@ -36,7 +36,7 @@
 | [ ] | carbon dots tăng quang hợp cây trồng | cqd | Ứng dụng, nghiên cứu |
 | [ ] | carbon dots giúp cây chống chịu hạn mặn | cqd | Ứng dụng, nghiên cứu |
 | [ ] | cảm biến huỳnh quang carbon dots | cqd | Ứng dụng phân tích |
-| [~] | mực huỳnh quang chống hàng giả carbon dots | cqd | Ứng dụng vật liệu |
+| [x] gộp vào cqd-library-cqds-mang-in-va-su-khac-biet-giua-nen | mực huỳnh quang chống hàng giả carbon dots | cqd | Ứng dụng vật liệu |
 | [ ] | độc tính và liều dùng carbon dots trên cây | cqd | Rủi ro, liều |
 | [ ] | nano bạc là gì, ứng dụng | ag | Tìm hiểu tổng quan |
 | [ ] | nano bạc trong nông nghiệp | ag | Ứng dụng, nghiên cứu cây trồng |
@@ -110,11 +110,11 @@ Gộp: trước khi viết, xem cả bảng để tìm chủ đề cùng ý đ�
 | [x] gộp vào cqd-photo | cqd-library-cqds-ho-so-ben-quang-trong-nen-polymer | Đánh giá độ bền quang của CQDs trong nền polymer |
 | [x] | cqd-library-cqds-kiem-tra-tinh-on-dinh-trong-nen-muoi | Sàng lọc CQDs trong môi trường chứa muối |
 | [x] gộp vào cqd-library-cqds-chon-bo-loc-quang | cqd-library-cqds-led-va-pho-ke | Chọn LED hay phổ kế khi thử CQDs lần đầu? |
-| [~] | cqd-library-cqds-mang-in-va-su-khac-biet-giua-nen | Thử CQDs trên nền in và bề mặt vật liệu |
-| [~] | cqd-library-cqds-mau-luu-kin-va-da-mo | Mẫu lưu kín và mẫu CQDs đã mở nhiều lần |
+| [x] | cqd-library-cqds-mang-in-va-su-khac-biet-giua-nen | Thử CQDs trên nền in và bề mặt vật liệu |
+| [x] | cqd-library-cqds-mau-luu-kin-va-da-mo | Mẫu lưu kín và mẫu CQDs đã mở nhiều lần |
 | [x] gộp vào cqd-export | cqd-library-cqds-noi-suy-ngoai-suy-pho | Nội suy và ngoại suy dữ liệu quang CQDs |
 | [x] gộp vào cqd-colour | cqd-library-cqds-phan-biet-phat-quang-va-phan-xa | Phân biệt huỳnh quang CQDs với ánh sáng phản xạ |
-| [~] | cqd-library-cqds-pho-o-nhiet-do-khac-nhau | Đối chiếu tín hiệu quang CQDs ở các nhiệt độ khác nhau |
+| [x] | cqd-library-cqds-pho-o-nhiet-do-khac-nhau | Đối chiếu tín hiệu quang CQDs ở các nhiệt độ khác nhau |
 | [x] gộp vào cqd-blank | cqd-library-cqds-phon-tan-xa-quang-pho | Nhận ra vệt tán xạ trong phổ CQDs |
 | [x] gộp vào cqd-fractions | cqd-library-cqds-sac-ky-phan-doan-va-pho | Đối chiếu phổ của các phân đoạn CQDs sau sắc ký |
 | [ ] | cqd-library-cqds-thoi-gian-song-phat-quang | Thời gian sống huỳnh quang giúp đọc gì về CQDs? |

@@ -1,5 +1,10 @@
 # Changelog
 
+## 2026-12-09 — tối ưu ba bài CQDs về mực chống hàng giả, bảo quản sau khi mở chai và ảnh hưởng nhiệt độ, gộp hai chủ đề
+
+- Viết lại song ngữ "Mực huỳnh quang chống hàng giả từ carbon dots: thử CQDs trên giấy, nhựa và bề mặt in" (trước là "Thử CQDs trên nền in và bề mặt vật liệu"), "Bảo quản CQDs sau khi mở chai: so mẫu lưu kín và mẫu đã mở nhiều lần" (trước là "Mẫu lưu kín và mẫu CQDs đã mở nhiều lần") và "Nhiệt độ ảnh hưởng huỳnh quang CQDs thế nào? Dập tắt nhiệt, cách đo và đối chiếu" (trước là "Đối chiếu tín hiệu quang CQDs ở các nhiệt độ khác nhau"). Mỗi bản 810–1.310 chữ, 4–5 mục, nguồn gồm hướng dẫn thử độ ổn định khi sử dụng của EMA (CPMP/QWP/2934/99), ICH Q1A(R2) và bài báo có DOI (Liu & Zhou 2026, Coppel 2011, Shen 2024, Kalytchuk 2017, Liu, Liang & Vetrone 2024); thông số HiDots™ lấy từ `content/products.json`. Nguồn chung cũ (PubMed 42274692, IUPAC QY) được thay bằng tài liệu sát nội dung.
+- Gộp hai chủ đề mới trùng ý định "mực huỳnh quang chống hàng giả từ carbon dots" và "mực huỳnh quang chống hàng giả carbon dots" trong hàng đợi chủ đề vào bài nền in, thay vì viết bài riêng.
+
 ## 2026-12-09 — tối ưu hai bài phổ bề mặt và độ bền trong muối của CQDs, gộp một chủ đề
 
 - Viết lại song ngữ "Đọc phổ FTIR, XPS và Raman của chấm lượng tử carbon (CQDs): nhóm bề mặt, hiệu chuẩn và giới hạn diễn giải" (trước là "Đọc FTIR và XPS khi trao đổi bề mặt CQDs") và "Độ bền CQDs trong nước muối: sàng lọc kết tụ và huỳnh quang theo lực ion" (trước là "Sàng lọc CQDs trong môi trường chứa muối"). Mỗi bản 990–1.400 chữ, 4–5 mục, nguồn gồm OECD GD 318 và TG 318, ISO 13099-2 và bài báo có DOI (Greczynski & Hultman 2020, Major 2020, Ferrari & Robertson 2000 và 2001, Essner 2018, Song 2015, Barati 2016, Huang 2023, Xiong 2026); thông số HiDots™ lấy từ `content/products.json`. Hai nguồn PubMed chung cũ được thay bằng tài liệu sát nội dung.
