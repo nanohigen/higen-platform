@@ -127,12 +127,12 @@ Gộp: trước khi viết, xem cả bảng để tìm chủ đề cùng ý đ�
 | [x] | buy-range | D10, D50 và D90 nói gì về phân bố kích thước? |
 | [x] | buy-brief | Checklist thu mua nguyên liệu nano cho doanh nghiệp |
 | [x] gộp vào buy-brief | buy-rfq | Mẫu email hỏi báo giá nguyên liệu nano B2B |
-| [ ] | buy-blank | Chọn mẫu trắng và đối chứng khi thử nguyên liệu nano |
-| [ ] | buy-drift | Nhận biết trôi tín hiệu thiết bị khi đo mẫu nano |
-| [ ] | buy-lot-compare | Đối chiếu mẫu thử và lô giao hàng sau khi đặt mua |
+| [~] | buy-blank | Chọn mẫu trắng và đối chứng khi thử nguyên liệu nano |
+| [~] | buy-drift | Nhận biết trôi tín hiệu thiết bị khi đo mẫu nano |
+| [~] | buy-lot-compare | Đối chiếu mẫu thử và lô giao hàng sau khi đặt mua |
 | [ ] | buy-method | Chọn phòng thử nghiệm cho mẫu nguyên liệu nano |
 | [ ] | buy-pilot | Đặt tiêu chí đạt trước khi thử nguyên liệu nano |
-| [ ] | buy-repeat | Phân biệt độ lặp lại phép đo với khác biệt giữa các lô |
+| [~] | buy-repeat | Phân biệt độ lặp lại phép đo với khác biệt giữa các lô |
 | [ ] | ag-size | Đọc kích thước hạt nano bạc qua DLS và TEM |
 | [ ] | ag-water | Nước pha ảnh hưởng thế nào đến nano bạc? |
 | [ ] | ag-total | Đo bạc tổng bằng ICP cho mẫu nano bạc |
