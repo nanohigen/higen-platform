@@ -4812,12 +4812,25 @@
   {
     "id": "nano-bac-xu-ly-sai-khac-sau-van-chuyen",
     "lang": "vi",
-    "title": "Điều tra mẫu nano bạc đổi ngoại quan khi nhận",
-    "summary": "Sự khác biệt khi nhận mẫu cần được ghi nhận cùng tình trạng kiện để việc truy xuất có cơ sở.",
-    "description": "Sự khác biệt khi nhận mẫu cần được ghi nhận cùng tình trạng kiện để việc truy xuất có cơ sở.",
+    "title": "Mẫu nano bạc đổi màu, lắng hoặc vón khi nhận hàng: kiểm tra và ghi nhận thế nào?",
+    "summary": "Khi mẫu nano bạc đến nơi với màu, độ trong hay cặn khác thường, việc cần làm trước tiên là giữ nguyên hiện trạng, ghi nhận có hệ thống và so với mẫu lưu cùng lô. Bài hướng dẫn các bước trong giờ đầu, các phép đo giúp phân biệt kết tụ, hòa tan và lắng, và cách trao đổi với nhà cung cấp.",
+    "description": "Mẫu nano bạc đổi màu, lắng hoặc vón khi nhận: giữ hiện trạng, chụp ảnh, ghi lô, đo UV-Vis, DLS, bạc tổng và so mẫu lưu trước khi kết luận.",
     "body": [
-      "Giữ mẫu trong bao bì nhận, ghi mã lô, thời điểm mở và chụp ảnh theo điều kiện có thể lặp lại. Đối chiếu lịch sử vận chuyển với bên gửi, đồng thời hỏi có mẫu lưu cùng lô để so hay không.",
-      "Nếu nghi mất đồng nhất, trao đổi trước khi chuẩn bị lại hoặc lấy một phần mẫu cho phép đo. Một phép lấy mẫu không đại diện có thể che kết quả đang điều tra."
+      "Khi mẫu nano bạc đổi màu, xuất hiện cặn lắng hoặc vón khi nhận hàng, đừng lắc mạnh, siêu âm hay pha loãng ngay. Hãy giữ mẫu trong bao bì nhận, ghi mã lô, thời điểm mở, tình trạng kiện và chụp ảnh trong điều kiện có thể lặp lại, rồi so với mẫu lưu cùng lô trước khi kết luận. Thay đổi ngoại quan cho biết có điều gì đó đã xảy ra, nhưng chưa cho biết đó là kết tụ, hòa tan, oxy hóa hay chỉ là lắng có thể phân tán lại. Các phép đo đơn giản như phổ UV-Vis, kích thước DLS và bạc tổng giúp trả lời câu hỏi này.",
+      "## Những thay đổi ngoại quan thường gặp và nguyên nhân có thể",
+      "Nano Silver 15.000 ppm theo TCCS 01:2026/HIGEN có ngoại quan là keo màu nâu đen, đồng nhất. Các dấu hiệu cần ghi nhận khi nhận mẫu gồm: màu nhạt đi hoặc chuyển sang xám, cặn ở đáy chai, vệt bám trên thành hoặc nắp, lớp tách pha, và mẫu bị đông đá hoặc từng đông đá. Mỗi dấu hiệu có thể có nhiều nguyên nhân, nên cần ghi đúng điều quan sát được thay vì ghi ngay nguyên nhân.",
+      "Izak-Nau và cộng sự (RSC Advances, 2015) theo dõi hạt nano bạc cỡ 5–10 nm với sáu loại chất bao bề mặt khác nhau, lưu trong chai thủy tinh ở ba điều kiện: nhiệt độ phòng trong tối, 4 °C trong tối và nhiệt độ phòng có ánh sáng ban ngày, đo ở mốc 1, 3 và 6 tháng. Nhóm tác giả kết luận nhiệt độ cao hơn và ánh sáng ban ngày là hai yếu tố ảnh hưởng nhiều nhất đến sự lão hóa của hạt. Trong điều kiện nhiệt độ phòng có ánh sáng, hạt bao citrate bị hòa tan một phần rồi kết tụ mạnh ở mốc 6 tháng, còn hạt có lớp bao trung tính ổn định hơn. Ở mốc 1 tháng, nhóm không ghi nhận thay đổi kích thước bằng DLS. Kết quả này là của các hạt và chất bao cụ thể trong nghiên cứu, không áp dụng trực tiếp cho mọi sản phẩm, nhưng cho thấy nhiệt độ và ánh sáng trong vận chuyển và lưu kho là điều đầu tiên cần hỏi.",
+      "Đông đá là một nguyên nhân khác cần loại trừ. Hồ sơ vật liệu tham chiếu NIST RM 8017 (nano bạc phủ PVP) yêu cầu không để dung dịch đã hoàn nguyên đông đá hoặc gần đông đá, và hướng dẫn công bố của Nano Silver 15.000 ppm cũng ghi không để đông đá. Cách thử ảnh hưởng của chu kỳ nhiệt, ánh sáng và đông đá được trình bày trong bài \"Nhiệt độ vận chuyển và lưu tạm nano bạc: thử chu kỳ nhiệt, ánh sáng và đông đá thế nào?\".",
+      "## Việc cần làm trong giờ đầu sau khi nhận",
+      "Trước khi mở nắp, chụp ảnh kiện hàng, nhãn, chỉ thị nhiệt độ nếu có và tình trạng chai. Ghi ngày giờ nhận, người nhận, mã lô và ngày sản xuất trên nhãn. Sau đó chụp ảnh mẫu trên nền trắng và nền tối, dưới cùng nguồn sáng, cùng khoảng cách, để có thể so sánh với ảnh chụp mẫu lưu sau này. Nếu có cặn, chụp đáy chai trước khi nghiêng hay xoay chai.",
+      "Không chia mẫu ngay. Một phần mẫu lấy từ phía trên chai có cặn sẽ không đại diện cho toàn bộ chai, và kết quả đo trên phần đó có thể làm sai lệch chính điều đang điều tra. Hãy thống nhất với nhà cung cấp về cách trộn lại trước khi lấy mẫu: lắc nhẹ hay đảo chai, trong bao lâu, và có cần để yên trước khi đo hay không. Ví dụ, hồ sơ NIST RM 8017 hướng dẫn lắc nhẹ bằng tay 20–60 giây, không siêu âm và để yên 1 giờ trước khi dùng; đây là quy trình của một vật liệu tham chiếu cụ thể, nhưng minh họa việc cách trộn lại phải được ghi rõ. Cách nhận mẫu, ghi nhãn và lưu giữ theo lô có trong bài \"Mẫu lưu nano bạc và chuỗi bàn giao: nhận mẫu, ghi nhãn, lưu giữ và truy xuất theo lô\".",
+      "## Đo gì để biết mẫu đã thay đổi đến đâu",
+      "Izak-Nau và cộng sự lưu ý rằng phổ UV-Vis cho thấy hạt đã thay đổi nhưng không cho biết thay đổi đó là hòa tan, kết tụ hay oxy hóa. Vì vậy nên kết hợp ít nhất ba phép đo, thực hiện song song trên mẫu nhận và mẫu lưu cùng lô:",
+      "Phổ UV-Vis: so vị trí và độ rộng đỉnh hấp thụ với khoảng λmax 395–420 nm của nguyên liệu. Đỉnh thấp đi, rộng ra hoặc xuất hiện vai ở bước sóng dài gợi ý kết tụ; đỉnh giảm mạnh mà không rộng ra có thể gợi ý hòa tan hoặc thất thoát. Cách đọc phổ có trong bài \"Màu và phổ UV-Vis nói gì về nano bạc? Cách đọc đỉnh hấp thụ\". Kích thước DLS: so với giới hạn ≤ 100 nm và với mẫu lưu, nhớ rằng một ít hạt lớn có thể chi phối tín hiệu DLS, như trình bày trong bài \"Kích thước hạt nano bạc: đọc DLS và TEM thế nào, vì sao hai con số khác nhau?\". Bạc tổng: đo bằng ICP-OES hoặc AAS trên mẫu đã trộn đều theo cách đã thống nhất để biết lượng bạc trong chai có còn nằm trong khoảng 14.500–16.500 ppm hay không. Có thể đo thêm pH (6,0–9,0) vì thay đổi pH cũng là dấu hiệu nền mẫu đã biến đổi.",
+      "Hướng dẫn OECD GD 318 về thử độ hòa tan và độ bền phân tán của vật liệu nano nhấn mạnh rằng kết quả phụ thuộc điều kiện thử, nên cần ghi đầy đủ nhiệt độ, thời gian để yên, cách lấy mẫu và cách pha loãng cho mỗi phép đo. Nếu chỉ có mẫu nhận mà không có mẫu lưu để so sánh, kết quả chỉ cho biết tình trạng hiện tại, không cho biết thay đổi xảy ra khi nào.",
+      "## Trao đổi với nhà cung cấp và quyết định dùng hay không",
+      "Gửi cho nhà cung cấp một báo cáo ngắn gồm: mã lô, ngày nhận, ảnh kiện và ảnh mẫu, mô tả quan sát, thông tin vận chuyển (tuyến, thời gian, điều kiện nhiệt độ nếu biết) và kết quả đo kèm phương pháp. Hỏi nhà cung cấp có mẫu lưu cùng lô để đối chiếu hay không, và kết quả trên CoA của lô đó là gì. Cách đọc CoA được trình bày trong bài \"Cách đọc CoA nguyên liệu nano theo mã lô: chỉ tiêu, giới hạn, kết quả và phương pháp\".",
+      "Chỉ quyết định dùng, trả lại hay thay thế sau khi hai bên thống nhất kết quả. Nếu mẫu nhận khác mẫu lưu rõ rệt, nguyên nhân nhiều khả năng nằm ở vận chuyển hoặc lưu kho; nếu cả hai cùng khác thông số công bố, cần xem lại lô. Bài này chỉ bàn về kiểm tra nguyên liệu, không khẳng định công dụng của nano bạc hay của sản phẩm HIGEN. Khi nano bạc được dùng trong thành phẩm nông nghiệp, thủy sản, thú y hay mỹ phẩm, thành phẩm phải được đăng ký hoặc công bố theo quy định chuyên ngành."
     ],
     "relatedId": "nano-bac-chu-ky-nhiet-va-luu-tam",
     "translationKey": "ag-library-nano-bac-xu-ly-sai-khac-sau-van-chuyen",
@@ -4826,25 +4839,43 @@
     "date": "2026-12-08",
     "sources": [
       {
-        "title": "OECD GD 318 — độ hòa tan và độ ổn định phân tán / dissolution and dispersion stability",
-        "url": "https://doi.org/10.1787/f0539ec5-en"
+        "title": "Izak-Nau E, Huk A, Reidy B, et al. (2015). Impact of storage conditions and storage time on silver nanoparticles' physicochemical properties and implications for their biological effects. RSC Advances 5:84172–84185",
+        "url": "https://doi.org/10.1039/c5ra10187e"
       },
       {
-        "title": "NIST RM 8017 — hồ sơ vật liệu tham chiếu nano bạc / silver nanoparticle reference material",
+        "title": "NIST — Report of Investigation, Reference Material 8017: PVP-coated silver nanoparticles (nominal diameter 75 nm)",
         "url": "https://tsapps.nist.gov/srmext/certificates/8017.pdf"
+      },
+      {
+        "title": "OECD (2020). Guidance Document No. 318 for the testing of dissolution and dispersion stability of nanomaterials",
+        "url": "https://doi.org/10.1787/f0539ec5-en"
       }
     ],
-    "status": "published"
+    "status": "published",
+    "updated": "2026-12-09"
   },
   {
     "id": "investigating-silver-dispersion-condition-on-receipt",
     "lang": "en",
-    "title": "Investigating a nano silver sample that arrives with changed appearance",
-    "summary": "Document appearance differences with the shipping and receiving context so the investigation is traceable.",
-    "description": "Document appearance differences with the shipping and receiving context so the investigation is traceable.",
+    "title": "Nano silver sample changed colour, settled or clumped on arrival: what to check and record",
+    "summary": "When a nano silver sample arrives with an unusual colour, clarity or sediment, the first steps are to preserve its condition, record it systematically and compare it with a retained sample from the same lot. This guide covers the first hour after receipt, the measurements that separate agglomeration, dissolution and settling, and how to raise the issue with the supplier.",
+    "description": "Nano silver sample changed colour or settled on arrival? Photograph it, record the lot, then compare UV-Vis, DLS and total silver with a retained sample.",
     "body": [
-      "Record the lot, opening time and packaging condition. Take comparable photographs and ask whether a retained sample from the same lot is available.",
-      "Agree on what to do before remixing or sampling. An unrepresentative aliquot can obscure part of the condition you are trying to investigate."
+      "If a nano silver sample arrives with a changed colour, sediment or clumps, do not shake it hard, sonicate it or dilute it straight away. Keep it in its shipping packaging, record the lot number, opening time and package condition, take photographs under repeatable conditions, and compare it with a retained sample from the same lot before drawing conclusions. A change in appearance tells you that something has happened, but not whether it is agglomeration, dissolution, oxidation or simple settling that can be redispersed. A few routine measurements, namely the UV-Vis spectrum, DLS size and total silver, help answer that question.",
+      "## Common appearance changes and their possible causes",
+      "Under the manufacturer standard TCCS 01:2026/HIGEN, Nano Silver 15,000 ppm is a dark brown, homogeneous colloid. On receipt, record any of the following: a paler or greyish colour, sediment at the bottom, deposits on the walls or cap, phase separation, and evidence that the sample is or has been frozen. Each sign can have several causes, so write down what you observe rather than a presumed cause.",
+      "Izak-Nau and colleagues (RSC Advances, 2015) followed 5–10 nm silver nanoparticles with six different capping agents stored in glass bottles under three conditions: room temperature in the dark, 4 °C in the dark, and room temperature in daylight, with measurements at 1, 3 and 6 months. They concluded that higher temperature and exposure to daylight were the most influential factors in particle ageing. In daylight at room temperature, citrate-capped particles partly dissolved and were highly agglomerated by 6 months, while particles with neutral capping were the most stable. At 1 month the authors detected no change in DLS size. These results apply to the particles and coatings studied, not to every product, but they show that temperature and light during transport and storage are the first things to ask about.",
+      "Freezing is another cause to rule out. The NIST RM 8017 report (PVP-coated silver nanoparticles) states that reconstituted material must not be frozen or held near freezing, and the published handling guidance for Nano Silver 15,000 ppm also says not to freeze. How to test temperature cycling, light and freezing is covered in \"Nano silver shipping and storage temperature: how to test temperature cycling, light and freezing\".",
+      "## What to do in the first hour after receipt",
+      "Before opening, photograph the package, labels, any temperature indicator and the bottle. Record the date and time of receipt, the recipient, the lot number and the manufacturing date on the label. Then photograph the sample against white and dark backgrounds, under the same light source and at the same distance, so the images can be compared with photographs of the retained sample later. If there is sediment, photograph the bottom of the bottle before tilting or turning it.",
+      "Do not split the sample yet. An aliquot drawn from the top of a bottle with sediment does not represent the whole bottle, and results on it can obscure the very condition you are investigating. Agree with the supplier how to remix before sampling: gentle shaking or inversion, for how long, and whether to let the sample stand before measuring. As an example, the NIST RM 8017 report specifies gentle hand shaking for 20–60 s, no sonication and standing for 1 h before use; that procedure belongs to one reference material, but it shows that the remixing step should be written down. Receiving, labelling and lot-based storage are covered in \"Nano silver retained samples and chain of custody: receiving, labelling, storage and lot traceability\".",
+      "## Which measurements show how far the sample has changed",
+      "Izak-Nau and colleagues note that UV-Vis shows that particles have changed but not whether the change is dissolution, agglomeration or oxidation. Combine at least three measurements and run them side by side on the received sample and the retained sample from the same lot:",
+      "UV-Vis spectrum: compare the position and width of the absorption peak with the raw material's λmax range of 395–420 nm. A lower, broader peak or a shoulder at longer wavelengths suggests agglomeration; a sharply lower peak without broadening may point to dissolution or loss. See \"Nano silver UV-Vis spectrum: what colour and the absorption peak tell you\". DLS size: compare with the ≤ 100 nm limit and with the retained sample, remembering that a few large particles can dominate the DLS signal, as explained in \"Nano silver particle size: how to read DLS and TEM, and why the two numbers differ\". Total silver: measure by ICP-OES or AAS on a sample remixed in the agreed way to see whether the silver in the bottle is still within 14,500–16,500 ppm. pH (6.0–9.0) is worth adding, since a pH shift also indicates that the matrix has changed.",
+      "OECD Guidance Document 318 on dissolution and dispersion stability testing of nanomaterials stresses that results depend on test conditions, so record temperature, standing time, sampling and dilution for every measurement. Without a retained sample for comparison, results describe only the current state, not when the change happened.",
+      "## Raising the issue with the supplier and deciding whether to use the material",
+      "Send the supplier a short report with the lot number, date of receipt, package and sample photographs, a description of what you observed, transport details (route, duration and temperature conditions if known) and the measured results with methods. Ask whether a retained sample of the same lot is available and what the lot's CoA reports. Reading a CoA is covered in \"How to read a nanomaterial certificate of analysis (CoA): lot, limits, results and methods\".",
+      "Decide to use, return or replace the material only after both sides agree on the results. If the received sample differs clearly from the retained sample, transport or storage is the more likely cause; if both differ from the published specification, the lot itself needs review. This article deals only with raw-material checks and makes no claims about the effects of nano silver or of HIGEN products. Where nano silver is used in finished products for agriculture, aquaculture, veterinary use or cosmetics, the finished product must be registered or notified under the applicable sector regulations."
     ],
     "relatedId": "temperature-cycles-and-silver-dispersion-handling",
     "translationKey": "ag-library-nano-bac-xu-ly-sai-khac-sau-van-chuyen",
@@ -4853,15 +4884,20 @@
     "date": "2026-12-08",
     "sources": [
       {
-        "title": "OECD GD 318 — độ hòa tan và độ ổn định phân tán / dissolution and dispersion stability",
-        "url": "https://doi.org/10.1787/f0539ec5-en"
+        "title": "Izak-Nau E, Huk A, Reidy B, et al. (2015). Impact of storage conditions and storage time on silver nanoparticles' physicochemical properties and implications for their biological effects. RSC Advances 5:84172–84185",
+        "url": "https://doi.org/10.1039/c5ra10187e"
       },
       {
-        "title": "NIST RM 8017 — hồ sơ vật liệu tham chiếu nano bạc / silver nanoparticle reference material",
+        "title": "NIST — Report of Investigation, Reference Material 8017: PVP-coated silver nanoparticles (nominal diameter 75 nm)",
         "url": "https://tsapps.nist.gov/srmext/certificates/8017.pdf"
+      },
+      {
+        "title": "OECD (2020). Guidance Document No. 318 for the testing of dissolution and dispersion stability of nanomaterials",
+        "url": "https://doi.org/10.1787/f0539ec5-en"
       }
     ],
-    "status": "published"
+    "status": "published",
+    "updated": "2026-12-09"
   },
   {
     "id": "nano-bac-vat-lieu-bao-bi-thu-mau",
@@ -5658,12 +5694,24 @@
   {
     "id": "nano-bac-yeu-cau-du-lieu-xuat-khau",
     "lang": "vi",
-    "title": "Hỏi thông tin xuất khẩu nguyên liệu nano bạc",
-    "summary": "Một yêu cầu quốc tế nên làm rõ địa điểm đến, mục đích mua và dạng tài liệu cần được cung cấp.",
-    "description": "Một yêu cầu quốc tế nên làm rõ địa điểm đến, mục đích mua và dạng tài liệu cần được cung cấp.",
+    "title": "Hỏi mua nano bạc xuất khẩu: mã HS, SDS và thông tin cần gửi nhà cung cấp",
+    "summary": "Một yêu cầu xuất khẩu nguyên liệu nano bạc nên nêu rõ nước đến, mục đích sử dụng, khối lượng và bộ tài liệu cần có. Bài giải thích nhóm mã HS của bạc dạng keo, yêu cầu ghi dạng nano trong SDS ở EU, cách cơ quan quản lý nhìn sản phẩm có ứng dụng nano và những gì nên ghi trong email hỏi hàng.",
+    "description": "Hỏi mua nano bạc xuất khẩu: nêu nước đến, mục đích dùng, mã HS 2843.10, yêu cầu SDS dạng nano ở EU và tài liệu cần để thông quan.",
     "body": [
-      "Ghi nước và địa chỉ nhận dự kiến, khối lượng và dạng đóng gói muốn hỏi. Nếu nguyên liệu dùng cho nghiên cứu hoặc sản xuất, mô tả ở mức đủ để bên cung cấp biết loại tài liệu cần đối chiếu. Điều kiện pháp lý cần xem riêng theo nước đến và công dụng cụ thể.",
-      "Nêu yêu cầu ngôn ngữ chứng từ, mã lô nếu có và cách muốn so sánh điều kiện giao. HIGEN trao đổi hồ sơ riêng theo yêu cầu."
+      "Để hỏi mua nano bạc xuất khẩu hiệu quả, hãy gửi cho nhà cung cấp ngay từ đầu bốn nhóm thông tin: nước đến và đơn vị nhập khẩu, mục đích sử dụng nguyên liệu, khối lượng dự kiến, và danh sách tài liệu cần có kèm ngôn ngữ. Với nano bạc dạng keo, hai câu hỏi thường gặp nhất là mã HS để khai hải quan và phiếu an toàn hóa chất (SDS) theo quy định của nước đến. Cả hai phụ thuộc nước nhập khẩu và mục đích dùng, nên yêu cầu càng rõ thì nhà cung cấp càng trả lời nhanh và đúng.",
+      "## Thông tin nên có trong yêu cầu xuất khẩu",
+      "Một email hỏi hàng xuất khẩu nên ghi: tên công ty, nước và địa chỉ nhận dự kiến; đơn vị đứng tên nhập khẩu; mục đích dùng ở mức đủ để xác định khung quy định (nghiên cứu và phát triển, nguyên liệu sản xuất, hay phân phối lại); khối lượng cho lô thử và lô thương mại; điều kiện giao hàng mong muốn; và các tài liệu cần có. Nếu đã làm việc với một lô trước, ghi mã lô để nhà cung cấp đối chiếu.",
+      "Khi liệt kê tài liệu, nên phân biệt rõ ba loại: TDS mô tả thông số kỹ thuật, SDS mô tả nguy cơ và cách xử lý an toàn, CoA ghi kết quả kiểm nghiệm của từng lô. Sự khác nhau giữa chúng được trình bày trong bài \"TDS, SDS và CoA khác nhau thế nào? Chọn đúng tài liệu khi mua nguyên liệu nano\". Với Nano Silver 15.000 ppm, các khoảng thông số đã công bố gồm hàm lượng Ag 14.500–16.500 ppm, λmax 395–420 nm, kích thước hạt DLS ≤ 100 nm, pH 6,0–9,0, khối lượng riêng 1,05–1,15 g/mL, hạn dùng 24 tháng kể từ ngày sản xuất, xuất xứ Việt Nam. Quy cách đóng gói được trao đổi riêng theo yêu cầu. Cấu trúc chung của một email hỏi báo giá có trong bài \"Checklist thu mua nguyên liệu nano cho doanh nghiệp: yêu cầu báo giá, mẫu thử và nghiệm thu lô\".",
+      "## Mã HS của nano bạc dạng keo",
+      "Trong Hệ thống hài hòa (HS) của Tổ chức Hải quan Thế giới, nhóm 28.43 gồm kim loại quý dạng keo, các hợp chất vô cơ hoặc hữu cơ của kim loại quý và hỗn hống của kim loại quý; phân nhóm 2843.10 là kim loại quý dạng keo. Nano bạc phân tán trong nước thường được xem xét theo phân nhóm này. Tuy vậy, mã HS chỉ thống nhất quốc tế đến 6 số; mỗi nước chi tiết thêm thành dòng thuế 8 hoặc 10 số, và việc phân loại cuối cùng do hải quan nước nhập khẩu quyết định dựa trên bản chất hàng hóa. Nếu nguyên liệu đã được phối trộn thành chế phẩm, mã có thể khác. Người nhập khẩu nên xác nhận mã với hải quan hoặc đại lý khai báo của mình, và có thể gửi TDS cho họ để làm căn cứ.",
+      "## SDS và yêu cầu riêng cho dạng nano ở EU",
+      "Nếu hàng đi vào Liên minh châu Âu, SDS phải theo Phụ lục II của REACH. Quy định (EU) 2020/878 sửa Phụ lục II, áp dụng từ 1/1/2021, với thời gian chuyển tiếp cho SDS cũ đến 31/12/2022. Quy định này bổ sung yêu cầu cho dạng nano: mục 1.1 phải ghi từ \"nanoform\" nếu SDS bao gồm dạng nano; mục 3 nêu đặc tính hạt xác định dạng nano khi áp dụng; mục 9.1 có chỉ tiêu đặc tính hạt, và trong các trường hợp được quy định còn có tốc độ hòa tan và độ bền phân tán. Tên sản phẩm trong SDS phải giống trên nhãn bằng ngôn ngữ chính thức của nước thành viên, trừ khi nước đó quy định khác. Hướng dẫn lập SDS của ECHA giải thích chi tiết từng mục và nghĩa vụ của bên cung cấp.",
+      "Vì vậy, khi xuất sang EU, hãy nêu rõ nước thành viên nhận hàng, ngôn ngữ SDS cần có và đơn vị nhập khẩu có nghĩa vụ đăng ký REACH. Nhà cung cấp ngoài EU không tự đăng ký REACH cho người mua; nghĩa vụ này thuộc về người nhập khẩu hoặc đại diện duy nhất được chỉ định.",
+      "## Quy định theo mục đích sử dụng ở nước đến",
+      "Ngoài hóa chất, khung quy định còn phụ thuộc thành phẩm cuối cùng. Ví dụ, hướng dẫn năm 2014 của Cơ quan Quản lý Thực phẩm và Dược phẩm Hoa Kỳ (FDA) về sản phẩm có ứng dụng công nghệ nano đặt hai câu hỏi: vật liệu có được thiết kế để có ít nhất một kích thước trong khoảng xấp xỉ 1–100 nm hay không, và có được thiết kế để có tính chất phụ thuộc kích thước ở kích thước đến 1 micromet hay không. FDA nêu rõ cơ quan này không mặc định mọi sản phẩm ứng dụng nano là vô hại hay có hại; câu trả lời có cho thấy sản phẩm cần được xem xét kỹ hơn về an toàn, hiệu quả hoặc tình trạng pháp lý.",
+      "Mỗi nước có cơ quan và thủ tục riêng cho mỹ phẩm, thuốc bảo vệ thực vật, thú y hay thủy sản. Người mua nên tự xác định khung áp dụng cho thành phẩm của mình và cho nhà cung cấp biết cần thêm dữ liệu gì. Bài này không khẳng định công dụng của nano bạc hay của sản phẩm HIGEN; khi nano bạc được dùng trong thành phẩm nông nghiệp, thủy sản, thú y hay mỹ phẩm, thành phẩm phải được đăng ký hoặc công bố theo quy định chuyên ngành tại nước lưu hành.",
+      "## HIGEN cung cấp hồ sơ thế nào",
+      "HIGEN trao đổi TDS, SDS, CoA theo lô và các tài liệu kỹ thuật khác trực tiếp với khách hàng sau khi nhận yêu cầu, không đăng công khai trên website. Khách quốc tế có thể dùng nút Yêu cầu hồ sơ ở trang sản phẩm, ghi nước đến, mục đích sử dụng, khối lượng và ngôn ngữ tài liệu cần có. Các bước kiểm tra nguyên liệu trước khi đặt hàng được trình bày trong bài \"Mua nano bạc 15.000 ppm làm nguyên liệu: doanh nghiệp cần kiểm tra gì?\"."
     ],
     "relatedId": "mau-email-hoi-bao-gia-nguyen-lieu-nano",
     "translationKey": "ag-library-nano-bac-yeu-cau-du-lieu-xuat-khau",
@@ -5672,25 +5720,46 @@
     "date": "2026-12-08",
     "sources": [
       {
-        "title": "ECHA — hướng dẫn lập phiếu an toàn hóa chất / guidance on compiling safety data sheets",
+        "title": "World Customs Organization — Harmonized System, heading 28.43 and subheading 2843.10 (colloidal precious metals)",
+        "url": "https://www.wcotradetools.org/en/harmonized-system/2007/en/062843"
+      },
+      {
+        "title": "Commission Regulation (EU) 2020/878 amending Annex II to REACH (safety data sheets, including nanoforms)",
+        "url": "https://eur-lex.europa.eu/eli/reg/2020/878/oj/eng"
+      },
+      {
+        "title": "ECHA — Guidance on the compilation of safety data sheets",
         "url": "https://echa.europa.eu/-/guidance-on-the-compilation-of-safety-data-sheets"
       },
       {
-        "title": "FDA — xem xét ứng dụng công nghệ nano trong sản phẩm thuộc phạm vi quản lý của FDA / considering nanotechnology in FDA-regulated products",
+        "title": "FDA (2014). Guidance for industry: Considering whether an FDA-regulated product involves the application of nanotechnology",
         "url": "https://www.fda.gov/regulatory-information/search-fda-guidance-documents/considering-whether-fda-regulated-product-involves-application-nanotechnology"
       }
     ],
-    "status": "published"
+    "status": "published",
+    "updated": "2026-12-09"
   },
   {
     "id": "export-inquiry-for-nano-silver-raw-material",
     "lang": "en",
-    "title": "Preparing an export enquiry for nano silver raw material",
-    "summary": "An international request should clarify destination, intended use and the documents needed.",
-    "description": "An international request should clarify destination, intended use and the documents needed.",
+    "title": "Export enquiry for nano silver raw material: HS code, SDS and what to tell the supplier",
+    "summary": "An export enquiry for nano silver should state the destination, intended use, quantity and the documents required. This guide explains the HS subheading for colloidal silver, the EU requirement to identify nanoforms in safety data sheets, how a regulator approaches products involving nanotechnology, and what to include in the enquiry email.",
+    "description": "Exporting nano silver raw material: state destination and use, HS subheading 2843.10, EU nanoform SDS rules and the documents customs will need.",
     "body": [
-      "State the destination, expected quantity and packaging preference. Describe the project sufficiently for a supplier to identify relevant documents. Applicable requirements depend on jurisdiction and use.",
-      "Specify document language and include a lot number where applicable. HIGEN handles requests for technical documents privately."
+      "To make an export enquiry for nano silver efficient, give the supplier four sets of information from the start: the destination country and importer, the intended use of the raw material, the expected quantity, and the documents you need with their language. For colloidal nano silver, the two most common questions are the HS code for customs and a safety data sheet (SDS) that meets the destination country's rules. Both depend on the importing country and the intended use, so the clearer the request, the faster and more accurate the answer.",
+      "## What to include in an export enquiry",
+      "An export enquiry should state the company name, the destination country and delivery address, the importer of record, the intended use in enough detail to identify the regulatory framework (research and development, manufacturing input or resale), quantities for a trial lot and for commercial supply, the preferred delivery terms, and the documents required. If you have worked with a previous lot, quote its lot number so the supplier can cross-check.",
+      "When listing documents, distinguish three types: a TDS describes technical specifications, an SDS describes hazards and safe handling, and a CoA reports test results for a specific lot. The differences are explained in \"TDS vs SDS vs CoA: which document answers which question when buying nanomaterials\". For Nano Silver 15,000 ppm the published specification ranges are Ag 14,500–16,500 ppm, λmax 395–420 nm, DLS particle size ≤ 100 nm, pH 6.0–9.0 and density 1.05–1.15 g/mL, with a shelf life of 24 months from manufacture and Vietnamese origin. Packaging options are discussed individually on request. A general structure for a request for quotation is given in \"Nanomaterial procurement checklist: request for quotation, samples and lot acceptance\".",
+      "## The HS code for colloidal nano silver",
+      "In the World Customs Organization's Harmonized System, heading 28.43 covers colloidal precious metals, inorganic or organic compounds of precious metals and amalgams of precious metals; subheading 2843.10 is colloidal precious metals. Nano silver dispersed in water is usually considered under this subheading. However, HS codes are harmonised internationally only to six digits; each country extends them to 8- or 10-digit tariff lines, and final classification rests with the importing country's customs authority based on the nature of the goods. If the raw material has been formulated into a preparation, the code may differ. The importer should confirm the code with customs or their broker, and can share the TDS as supporting information.",
+      "## SDS requirements for nanoforms in the EU",
+      "For shipments into the European Union, the SDS must follow REACH Annex II. Regulation (EU) 2020/878 amended Annex II and has applied since 1 January 2021, with a transition period for older SDSs until 31 December 2022. It adds requirements for nanoforms: section 1.1 must use the word \"nanoform\" if the SDS covers one; section 3 gives the particle characteristics that specify the nanoform where applicable; and section 9.1 includes particle characteristics and, in specified cases, dissolution rate and dispersion stability. The product identifier must match the label in the official language(s) of the Member State unless that state provides otherwise. ECHA's guidance on compiling safety data sheets explains each section and the supplier's obligations.",
+      "So for EU shipments, state the receiving Member State, the SDS language required and which party holds the REACH registration obligation. A supplier outside the EU does not register under REACH on the buyer's behalf; that obligation sits with the importer or an appointed only representative.",
+      "## Rules that depend on the intended use",
+      "Beyond chemical rules, the framework also depends on the finished product. For example, the US Food and Drug Administration's 2014 guidance on whether an FDA-regulated product involves nanotechnology asks two questions: whether the material is engineered to have at least one dimension in the approximate range of 1 to 100 nm, and whether it is engineered to exhibit dimension-dependent properties at dimensions up to one micrometre. FDA states that it does not categorically judge products involving nanotechnology as intrinsically benign or harmful; a yes answer signals that the product may need particular attention for safety, effectiveness or regulatory status.",
+      "Each country has its own authorities and procedures for cosmetics, plant protection products, veterinary products and aquaculture inputs. Buyers should identify the framework that applies to their finished product and tell the supplier what additional data they need. This article makes no claims about the effects of nano silver or of HIGEN products; where nano silver is used in finished products for agriculture, aquaculture, veterinary use or cosmetics, the finished product must be registered or notified under the sector regulations of the market where it is sold.",
+      "## How HIGEN supplies documentation",
+      "HIGEN shares the TDS, SDS, lot CoA and other technical documents directly with customers on request rather than publishing them on the website. International buyers can use the Request documents button on the product page and state the destination, intended use, quantity and document language required. The checks to make before ordering are covered in \"Buying 15,000 ppm nano silver as a raw material: what to check\"."
     ],
     "relatedId": "nano-materials-request-for-quotation-template",
     "translationKey": "ag-library-nano-bac-yeu-cau-du-lieu-xuat-khau",
@@ -5699,15 +5768,24 @@
     "date": "2026-12-08",
     "sources": [
       {
-        "title": "ECHA — hướng dẫn lập phiếu an toàn hóa chất / guidance on compiling safety data sheets",
+        "title": "World Customs Organization — Harmonized System, heading 28.43 and subheading 2843.10 (colloidal precious metals)",
+        "url": "https://www.wcotradetools.org/en/harmonized-system/2007/en/062843"
+      },
+      {
+        "title": "Commission Regulation (EU) 2020/878 amending Annex II to REACH (safety data sheets, including nanoforms)",
+        "url": "https://eur-lex.europa.eu/eli/reg/2020/878/oj/eng"
+      },
+      {
+        "title": "ECHA — Guidance on the compilation of safety data sheets",
         "url": "https://echa.europa.eu/-/guidance-on-the-compilation-of-safety-data-sheets"
       },
       {
-        "title": "FDA — xem xét ứng dụng công nghệ nano trong sản phẩm thuộc phạm vi quản lý của FDA / considering nanotechnology in FDA-regulated products",
+        "title": "FDA (2014). Guidance for industry: Considering whether an FDA-regulated product involves the application of nanotechnology",
         "url": "https://www.fda.gov/regulatory-information/search-fda-guidance-documents/considering-whether-fda-regulated-product-involves-application-nanotechnology"
       }
     ],
-    "status": "published"
+    "status": "published",
+    "updated": "2026-12-09"
   },
   {
     "id": "nano-bac-loi-tuong-thich-hoi-dap-rd",

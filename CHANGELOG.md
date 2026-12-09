@@ -1,5 +1,10 @@
 # Changelog
 
+## 2026-12-09 — tối ưu bài mẫu nano bạc đổi ngoại quan khi nhận và hỏi mua nano bạc xuất khẩu; hoàn tất hàng đợi tối ưu bài cũ
+
+- Viết lại song ngữ "Mẫu nano bạc đổi màu, lắng hoặc vón khi nhận hàng: kiểm tra và ghi nhận thế nào?" (trước là "Điều tra mẫu nano bạc đổi ngoại quan khi nhận") và "Hỏi mua nano bạc xuất khẩu: mã HS, SDS và thông tin cần gửi nhà cung cấp" (trước là "Hỏi thông tin xuất khẩu nguyên liệu nano bạc"). Mỗi bản 840–1.240 chữ, 4–5 mục, nguồn gồm Izak-Nau 2015 (DOI), hồ sơ NIST RM 8017, OECD GD 318, WCO HS nhóm 28.43, Quy định (EU) 2020/878, hướng dẫn SDS của ECHA và hướng dẫn nano của FDA (2014); thông số Nano Silver lấy từ `content/products.json`.
+- Không có chủ đề nào cùng ý định tìm kiếm để gộp. Đây là hai chủ đề cuối của hàng đợi tối ưu bài cũ.
+
 ## 2026-12-09 — tối ưu bài nano bạc trong nền đậm màu, chọn chai đựng mẫu và thử trên vật liệu sợi
 
 - Viết lại song ngữ "Đánh giá nano bạc trong nền đậm màu hoặc đục: chọn phép đo, mẫu trắng và độ thu hồi" (trước là "Đánh giá nano bạc trong nền đậm màu hoặc đục"), "Chọn chai đựng mẫu nano bạc khi thử: vật liệu, ánh sáng, khoảng trống và cách so sánh" (trước là "Chọn vật liệu chai để thử mẫu nano bạc") và "Thử nano bạc trên vải và vật liệu sợi: thiết kế thí nghiệm, giặt và lượng bạc thôi ra" (trước là "Thiết kế thử nguyên liệu nano bạc trên vật liệu sợi"). Mỗi bản 850–1.120 chữ, 4 mục, nguồn gồm bài báo có DOI (Chalifoux 2023, Loeschner 2015, Laborda 2014, Sekine 2015, Kittler 2010, Benn & Westerhoff 2008, Geranio 2009, Mitrano 2014), ICH Q2(R2), ICH Q1 (mục 5, thay ICH Q1A(R2)), OECD GD 318, NIST RM 8017 và ISO 20743:2021; thông số Nano Silver lấy từ `content/products.json`.
