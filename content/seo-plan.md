@@ -1,31 +1,40 @@
 # Kế hoạch SEO hằng ngày
 
-Ưu tiên hiện tại (quyết định chủ sở hữu 10/12/2026): **SEO theo ứng dụng của Carbon Dots (CDs/CQDs), HiDots™ 1.000 ppm**. Mỗi ngày lúc 08:00 giờ Việt Nam thực hiện đúng một chủ đề chuyên sâu gồm cặp Việt–Anh, ưu tiên bài đã có cùng ý định; chỉ viết mới khi chưa có. Bảng tối ưu cũ bên dưới là lịch sử, không phải lịch chạy. Nano Silver 15.000 ppm duy trì trang và nội dung hiện có; ưu tiên sửa lỗi thực tế, không mở rộng danh mục.
+Ưu tiên hiện tại (quyết định chủ sở hữu 10/12/2026, thay thế ưu tiên "SEO theo ứng dụng của Carbon Dots" cùng ngày): **SEO theo ứng dụng thực tế trong nông nghiệp, thủy sản và thú y**, cho HiDots™ 1.000 ppm và Nano Silver 15.000 ppm. Mục tiêu: lên trang 1 Google.com.vn với các từ khóa đuôi dài ở bảng dưới trong vòng 1 tháng (đến 10/01/2027). Mỗi ngày lúc 08:00 giờ Việt Nam thực hiện đúng một chủ đề gồm cặp Việt–Anh, lấy dòng `[ ]` đầu tiên của bảng dưới; nâng cấp bài đã có cùng ý định thay vì viết mới. Các bảng phía dưới tệp chỉ là lịch sử và kho ý tưởng, không phải lịch chạy.
 
-## Hàng đợi ưu tiên ứng dụng CDs
+## Hàng đợi ưu tiên: ứng dụng nông nghiệp, thủy sản, thú y
 
-Ưu tiên dựa trên mức phù hợp khách hàng R&D/B2B, chưa phải số liệu lượng tìm kiếm. Khi có Search Console, đối chiếu truy vấn, lượt hiển thị và URL cạnh tranh trước khi nhận chủ đề. Rà soát content/articles.json mỗi lần chạy; giữ nguyên URL và translationKey của bài đang có.
+Thứ tự xếp theo khả năng lên trang 1 trong 1 tháng (ít đối thủ tiếng Việt trước), sau đó đến mức phù hợp khách hàng B2B. "Khả thi 1 tháng" là ước lượng biên tập từ việc xem kết quả tìm kiếm, chưa có số liệu lượng tìm kiếm; khi có Search Console thì đối chiếu truy vấn và lượt hiển thị rồi điều chỉnh thứ tự. Từ khóa chính phải nằm nguyên văn trong tiêu đề, `description`, đoạn đầu và ít nhất một tiêu đề mục.
 
-| Thứ tự | Chủ đề | Hành động |
-| --- | --- | --- |
-| 1 | Carbon dots trong nông nghiệp: ứng dụng và bằng chứng nghiên cứu | Bài trụ cột, nếu chưa có; liên kết tới hai bài quang hợp và stress hiện hữu |
-| 2 | Carbon dots trong nghiên cứu xử lý hạt giống và nảy mầm | Kiểm tra trùng ý định trước khi viết |
-| 3 | Carbon dots và phân bón lá: hướng nghiên cứu vật liệu | Phân biệt vật liệu nghiên cứu với thành phẩm được phép lưu hành |
-| 4 | Carbon dots trong nghiên cứu cây lúa | Chỉ tách nếu có bằng chứng và ý định khác bài quang hợp |
-| 5 | Carbon dots và stress mặn, hạn, nhiệt | Nâng cấp bài cqd-abiotic-stress |
-| 6 | Carbon dots và quang hợp | Nâng cấp bài cqd-photosynthesis |
-| 7 | Cảm biến huỳnh quang carbon dots phát hiện kim loại nặng | Chủ đề phân tích |
-| 8 | Carbon dots phát hiện dư lượng thuốc bảo vệ thực vật | Chủ đề phân tích |
-| 9 | Carbon dots trong xúc tác quang xử lý nước | Phân biệt nghiên cứu phòng thí nghiệm với hiệu quả thực địa |
-| 10 | Carbon dots kháng khuẩn: cơ chế và giới hạn bằng chứng | Không đưa liều, hiệu lực hoặc tuyên bố điều trị cho HiDots |
-| 11 | Carbon dots trong nghiên cứu thủy sản | Chỉ viết khi đủ nghiên cứu trực tiếp trên đối tượng thủy sản; không suy từ cây hoặc tế bào |
-| 12 | Mực huỳnh quang chống giả từ carbon dots | Nâng cấp bài cqd-library-cqds-mang-in-va-su-khac-biet-giua-nen |
-| 13 | Carbon dots trong LED và vật liệu phát quang | Chủ đề vật liệu |
-| 14 | Carbon dots trong polymer và màng chức năng | Chỉ viết nếu khác ý định bài độ bền quang hoặc mực in |
-| 15 | Carbon dots trong hình ảnh sinh học | Nghiên cứu, không tuyên bố sử dụng y tế |
-| 16 | Lựa chọn CQDs cho từng ứng dụng R&D | Nâng cấp bài cqd-library-carbon-quantum-dots-nguyen-lieu-rd |
+| Trạng thái | Thứ tự | Từ khóa chính (VI) | Từ khóa chính (EN) | Sản phẩm | Khả thi 1 tháng | Ghi chú |
+| --- | --- | --- | --- | --- | --- | --- |
+| [ ] | 1 | carbon dots trong nông nghiệp | carbon dots in agriculture | CQD | Cao (VI) | Bài trụ cột; liên kết tới cqd-photosynthesis, cqd-abiotic-stress và mọi bài nông nghiệp sau này |
+| [ ] | 2 | carbon dots xử lý hạt giống, nảy mầm | carbon dots seed priming germination | CQD | Cao | |
+| [ ] | 3 | carbon dots phân bón lá | carbon dots foliar fertilizer | CQD | Cao | Phân biệt vật liệu nghiên cứu với phân bón thành phẩm phải được công nhận lưu hành |
+| [ ] | 4 | nano bạc trong nuôi cấy mô thực vật | silver nanoparticles in plant tissue culture | Ag | Cao | Khử nhiễm mẫu, môi trường nuôi cấy; ứng dụng phòng nuôi cấy mô thương mại |
+| [ ] | 5 | carbon dots phát hiện dư lượng kháng sinh trong thủy sản | carbon dot sensors for antibiotic residues in seafood | CQD | Cao | Ứng dụng phân tích, kiểm soát chất lượng thủy sản |
+| [ ] | 6 | carbon dots phát hiện dư lượng thuốc bảo vệ thực vật trên rau quả | carbon dot sensors for pesticide residues | CQD | Cao | |
+| [ ] | 7 | cảm biến carbon dots phát hiện kim loại nặng trong nước ao nuôi | carbon dot sensors for heavy metals in aquaculture water | CQD | Cao | Nước tưới và nước ao nuôi |
+| [ ] | 8 | carbon dots kháng nấm bệnh cây trồng | carbon dots against plant fungal pathogens | CQD | Cao | Chỉ nêu kết quả nghiên cứu; không tuyên bố HiDots™ phòng trị bệnh |
+| [ ] | 9 | carbon dots bảo quản nông sản sau thu hoạch | carbon dots for postharvest preservation | CQD | Cao | Màng phủ, bao bì |
+| [ ] | 10 | carbon dots trong nuôi trồng thủy sản | carbon dots in aquaculture | CQD | Cao | Chỉ dùng nghiên cứu trực tiếp trên tôm, cá hoặc nước nuôi; không suy từ cây hay tế bào |
+| [ ] | 11 | carbon dots cho cây lúa | carbon dots in rice | CQD | Cao | Chỉ viết nếu có nghiên cứu riêng trên lúa, khác ý định bài quang hợp |
+| [ ] | 12 | nano bạc bảo quản hoa cắt cành | silver nanoparticles vase life cut flowers | Ag | Trung bình | |
+| [ ] | 13 | quy định sản phẩm xử lý môi trường nuôi trồng thủy sản chứa nano | regulation of nano products for aquaculture in Vietnam | Ag, CQD | Trung bình | Luật Thủy sản và văn bản hướng dẫn; kiểm tra văn bản còn hiệu lực |
+| [ ] | 14 | quy định thuốc thú y chứa nguyên liệu nano | registering veterinary products with nanomaterials in Vietnam | Ag | Trung bình | Luật Thú y; hóa chất sát trùng thú y cũng thuộc diện đăng ký |
+| [ ] | 15 | quy định phân bón và thuốc bảo vệ thực vật chứa nano tại Việt Nam | nano fertilizers and pesticides regulation in Vietnam | Ag, CQD | Trung bình | Gộp hai dòng quy định cũ ở bảng dưới |
+| [ ] | 16 | nano bạc trong nuôi trồng thủy sản: nghiên cứu và quy định | silver nanoparticles in aquaculture | Ag | Thấp trong 1 tháng | Nhiều trang bán hàng cạnh tranh; vẫn viết để xây chủ đề |
+| [ ] | 17 | nano bạc có độc với tôm cá không | silver nanoparticle toxicity to fish and shrimp | Ag | Trung bình | Rủi ro, an toàn môi trường |
+| [ ] | 18 | nano bạc trong chăn nuôi: nghiên cứu và quy định | silver nanoparticles in livestock farming | Ag | Thấp trong 1 tháng | |
+| [ ] | 19 | ứng dụng nano bạc trong nông nghiệp | silver nanoparticles in agriculture | Ag | Thấp trong 1 tháng | Bài trụ cột Ag; liên kết tới các bài Ag ứng dụng |
+| [ ] | 20 | độc tính carbon dots với cây trồng và môi trường | carbon dot toxicity to plants | CQD | Cao | Gộp hai dòng độc tính/liều cũ; không đưa liều cho thành phẩm |
+| [ ] | 21 | nâng cấp cqd-photosynthesis và cqd-abiotic-stress | | CQD | | Thêm liên kết tới bài trụ cột và bài mới, cập nhật `updated` |
 
-Mỗi bài ứng dụng: trả lời vấn đề thực tiễn, phân tích nghiên cứu gốc (tối thiểu hai nguồn công khai khi đủ), ghi vật liệu/đối tượng/mô hình nghiên cứu, đối chứng, chỉ tiêu đo, kết quả và giới hạn; không ngoại suy sang HiDots™ nếu chưa có dữ liệu trực tiếp. Không đưa liều dùng. Liên kết tới trang sản phẩm CQDs theo ngôn ngữ, bài trụ cột và bài kỹ thuật có liên quan; CTA yêu cầu mẫu nghiên cứu, hồ sơ hoặc báo giá. Không tạo biến thể theo cây trồng nếu không có ý định và bằng chứng riêng. Gộp một lần cập nhật/triển khai, chạy node scripts/check.mjs và xác minh sitemap/trang thật nếu có quyền. Giữ ngày xuất bản gốc, cập nhật updated khi thay đổi quan trọng. Chỉ 301 khi cùng ý định. Không phát sinh phí hoặc công bố hồ sơ nội bộ.
+Từ khóa đầu ngành như "nano bạc", "nano bạc nông nghiệp" hay "carbon quantum dots" không đặt mục tiêu trang 1 trong 1 tháng vì đối thủ lâu năm và tên miền mới ra mắt 08/12/2026.
+
+Chủ đề tạm dừng (lạc hướng ứng dụng, chỉ viết khi chủ sở hữu yêu cầu): bài thuần đo đạc phòng thí nghiệm, LED và vật liệu phát quang, polymer và màng chức năng, hình ảnh sinh học, so sánh với chấm lượng tử bán dẫn, thị trường toàn cầu, DLS và TEM, bảo quản nguyên liệu, nano bạc trong mỹ phẩm, sơn, dệt may, cơ chế kháng khuẩn chung (lồng vào bài ứng dụng thay vì viết riêng).
+
+Mỗi bài ứng dụng: trả lời vấn đề thực tiễn của nông dân, trại nuôi, công ty phân bón, thuốc thú y, thức ăn hoặc chế phẩm; phân tích nghiên cứu gốc (tối thiểu hai nguồn công khai khi đủ), ghi vật liệu, đối tượng, mô hình nghiên cứu, đối chứng, chỉ tiêu đo, kết quả và giới hạn; không ngoại suy sang HiDots™ hoặc Nano Silver nếu chưa có dữ liệu trực tiếp. Không đưa liều dùng. Với thủy sản và thú y: không tuyên bố phòng, trị bệnh hay thay kháng sinh; viết "nghiên cứu ghi nhận" thay vì "sản phẩm trị", và nhắc thành phẩm phải đăng ký hoặc công bố theo quy định chuyên ngành. Không viết về berberin. Liên kết tới trang sản phẩm theo ngôn ngữ, bài trụ cột và bài liên quan; CTA yêu cầu mẫu nghiên cứu, hồ sơ hoặc báo giá. Gộp một lần cập nhật/triển khai, chạy node scripts/check.mjs và xác minh sitemap/trang thật nếu có quyền. Giữ ngày xuất bản gốc, cập nhật updated khi thay đổi quan trọng. Chỉ 301 khi cùng ý định. Không phát sinh phí hoặc công bố hồ sơ nội bộ.
 
 ## Tiêu chuẩn mỗi bài
 
@@ -37,6 +46,8 @@ Mỗi bài ứng dụng: trả lời vấn đề thực tiễn, phân tích nghi
 - `relatedId` trỏ tới một bài liên quan có sẵn. `category`: `knowledge` hoặc `research` (research bắt buộc có nguồn).
 
 ## Hàng đợi chủ đề
+
+Lịch sử và kho ý tưởng. Lịch chạy là bảng "Hàng đợi ưu tiên: ứng dụng nông nghiệp, thủy sản, thú y" ở đầu tệp; khi một dòng ở đó hoàn thành, đánh dấu luôn các dòng cùng ý định ở đây.
 
 | Trạng thái | Từ khóa chính | Chuỗi | Ý định tìm kiếm |
 | --- | --- | --- | --- |
@@ -84,7 +95,7 @@ Mỗi bài ứng dụng: trả lời vấn đề thực tiễn, phân tích nghi
 
 ## Hàng đợi tối ưu bài cũ
 
-Bảng dưới đây lưu lịch sử tối ưu. Không sử dụng quy trình nhận 3 chủ đề mỗi giờ. Chọn một chủ đề ứng dụng CDs theo hàng đợi ưu tiên ở đầu tệp mỗi ngày. Giữ nguyên các khóa, URL và ngày xuất bản khi nâng cấp. Không tạo commit nhận việc riêng hoặc tự động gộp các URL khác ý định.
+Bảng dưới đây lưu lịch sử tối ưu. Không sử dụng quy trình nhận 3 chủ đề mỗi giờ. Chọn một chủ đề theo hàng đợi ưu tiên ứng dụng nông nghiệp, thủy sản, thú y ở đầu tệp mỗi ngày. Giữ nguyên các khóa, URL và ngày xuất bản khi nâng cấp. Không tạo commit nhận việc riêng hoặc tự động gộp các URL khác ý định.
 
 | Trạng thái | translationKey | Tiêu đề hiện tại |
 | --- | --- | --- |
