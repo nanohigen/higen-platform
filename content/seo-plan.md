@@ -27,6 +27,18 @@
 
 Mỗi bài ứng dụng: trả lời vấn đề thực tiễn, phân tích nghiên cứu gốc (tối thiểu hai nguồn công khai khi đủ), ghi vật liệu/đối tượng/mô hình nghiên cứu, đối chứng, chỉ tiêu đo, kết quả và giới hạn; không ngoại suy sang HiDots™ nếu chưa có dữ liệu trực tiếp. Không đưa liều dùng. Liên kết tới trang sản phẩm CQDs theo ngôn ngữ, bài trụ cột và bài kỹ thuật có liên quan; CTA yêu cầu mẫu nghiên cứu, hồ sơ hoặc báo giá. Không tạo biến thể theo cây trồng nếu không có ý định và bằng chứng riêng. Gộp một lần cập nhật/triển khai, chạy node scripts/check.mjs và xác minh sitemap/trang thật nếu có quyền. Giữ ngày xuất bản gốc, cập nhật updated khi thay đổi quan trọng. Chỉ 301 khi cùng ý định. Không phát sinh phí hoặc công bố hồ sơ nội bộ.
 
+## Chiến dịch SEO đến 31/12/2026
+
+Mục tiêu chủ sở hữu ngày 10/12/2026: cố gắng đưa HIGEN vào trang đầu Google (Top 10 kết quả tự nhiên) tại Việt Nam trước 31/12/2026, ưu tiên truy vấn ứng dụng CDs cụ thể. Đây là mục tiêu phấn đấu, không phải cam kết thứ hạng.
+
+- 10–13/12: kiểm tra lập chỉ mục, sitemap, canonical, hreflang và các trang ưu tiên; bài trụ cột CDs trong nông nghiệp nếu chưa có, sau đó hạt giống/phân bón lá nếu khác ý định.
+- 14–20/12: củng cố cụm nông nghiệp, quang hợp, stress, cây lúa; liên kết nội bộ hai chiều giữa bài trụ cột, bài ứng dụng và trang HiDots.
+- 21–26/12: mở rộng ứng dụng có nghiên cứu gốc phù hợp (cảm biến, xử lý nước, vật liệu); thủy sản chỉ khi đủ bằng chứng trực tiếp.
+- 27–31/12: dùng dữ liệu Search Console nếu truy cập được để ưu tiên nâng cấp trang có lượt hiển thị và vị trí 11–30; kiểm tra lỗi lập chỉ mục và liên kết, đánh giá kết quả cuối năm.
+
+Theo dõi nhóm truy vấn tiếng Việt: carbon dots trong nông nghiệp; chấm lượng tử carbon trong nông nghiệp; carbon dots tăng quang hợp; carbon dots trên cây lúa; carbon dots chống chịu hạn mặn; carbon dots xử lý hạt giống; carbon dots phân bón lá; carbon quantum dots Việt Nam; mua carbon quantum dots. Đo vị trí trung bình, lượt hiển thị, lượt nhấp, CTR theo quốc gia Việt Nam và theo trang/truy vấn trong Search Console, ghi rõ khoảng thời gian. Mục tiêu thử nghiệm: ít nhất 3 truy vấn ứng dụng cụ thể đạt vị trí trung bình ≤ 10 nếu có đủ dữ liệu; không ghi nhận thành công chỉ dựa trên tìm kiếm thương hiệu hoặc site:.
+Không tăng tần suất vượt một chủ đề song ngữ/ngày; không spam backlink, không mua dịch vụ, không tạo bài trùng. Ưu tiên chia sẻ bài hữu ích qua kênh chính thức và tiếp cận đối tác nghiên cứu phù hợp; không tự gửi thư hoặc đăng lên kênh bên ngoài khi chưa được cấp quyền.
+
 ## Tiêu chuẩn mỗi bài
 
 - Mỗi bản tiếng Việt và tiếng Anh khoảng 1.000–1.500 từ khi đủ chiều sâu. Mở bài trả lời ngay câu hỏi trong tiêu đề.
