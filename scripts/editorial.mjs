@@ -193,7 +193,7 @@ function articlePage(a, translation, related) {
   const material = seriesNames[a.series];
   const product = productList.find(item => item.key === a.series);
   const catalog = product
-    ? `<a class="text-link" href="${productPath(product, a.lang)}">${vi ? "Xem sản phẩm " : "View "}${escape(product[a.lang].name)} →</a>`
+    ? `<a class="text-link" href="${productPath(product, a.lang)}">${vi ? "Xem thông số và yêu cầu báo giá: " : "View specifications and request a quote: "}${escape(product[a.lang].name)} →</a>`
     : `<a class="text-link" href="${productHubs[a.lang]}">${vi ? "Xem danh mục nguyên liệu" : "Browse materials"} →</a>`;
   const contact = material.product === "san-pham" ? "" : vi
     ? '<p><a class="text-link" href="https://zalo.me/0934660397">Nhắn Zalo hỏi mẫu hoặc hồ sơ</a></p>'
@@ -212,11 +212,11 @@ function articlePage(a, translation, related) {
 }
 
 const productCopy = {
-  vi: { hub: "Sản phẩm", hubTitle: "Danh mục nguyên liệu nano", hubIntro: "Ba dòng nguyên liệu nano dạng lỏng của Công ty TNHH CNSH HIGEN cho doanh nghiệp sản xuất và đơn vị nghiên cứu.",
+  vi: { hub: "Sản phẩm", hubTitle: "Danh mục nguyên liệu nano", hubIntro: "Hai dòng nguyên liệu nano dạng lỏng của Công ty TNHH CNSH HIGEN cho doanh nghiệp sản xuất và đơn vị nghiên cứu.",
     use: "Mục đích sử dụng", useText: "Nguyên liệu dành cho doanh nghiệp sản xuất và đơn vị nghiên cứu, không dùng trực tiếp cho người, cây trồng hay vật nuôi. Thành phẩm như thuốc bảo vệ thực vật, phân bón, thức ăn chăn nuôi và thủy sản, thuốc thú y hay mỹ phẩm phải được đăng ký, công nhận lưu hành hoặc công bố theo quy định chuyên ngành trước khi lưu hành.",
     handling: "Bảo quản và sử dụng", docs: "Hồ sơ kỹ thuật", docsText: "HIGEN gửi TDS, SDS và CoA theo lô trực tiếp cho doanh nghiệp. Ghi tên nguyên liệu và mã lô nếu cần tài liệu của một lô cụ thể.",
     request: "Yêu cầu hồ sơ và báo giá", reading: "Bài viết về nguyên liệu này", all: "Xem tất cả bài viết", view: "Xem chi tiết", home: "Trang chủ" },
-  en: { hub: "Materials", hubTitle: "Nano materials catalogue", hubIntro: "Three water-based nano raw materials from HIGEN Biotechnology for manufacturers and research groups.",
+  en: { hub: "Materials", hubTitle: "Nano materials catalogue", hubIntro: "Two water-based nano raw materials from HIGEN Biotechnology for manufacturers and research groups.",
     use: "Intended use", useText: "Raw material for manufacturers and research groups only. Not for direct use on people, crops or animals. Finished products must be registered or notified under the regulations of the market where they are sold.",
     handling: "Storage and handling", docs: "Technical documents", docsText: "HIGEN sends the TDS, SDS and lot CoA directly to companies on request. Include the material name and lot number if you need documents for a specific lot.",
     request: "Request documents and a quote", reading: "Articles about this material", all: "All articles", view: "View details", home: "Home" }
@@ -234,7 +234,19 @@ function productPage(product, lang, articles) {
   const threeCols = p.specHead[2] !== "";
   const table = `<table class="spec-table"><thead><tr><th scope="col">${p.specHead[0]}</th><th scope="col">${p.specHead[1]}</th>${threeCols ? `<th scope="col">${p.specHead[2]}</th>` : ""}</tr></thead>
     <tbody>${p.specs.map(([k, v, m]) => `<tr><th scope="row">${escape(k)}</th><td>${escape(v)}</td>${threeCols ? `<td>${escape(m)}</td>` : ""}</tr>`).join("")}</tbody></table>`;
-  const reading = articles.filter(a => a.lang === lang && a.series === product.key && !a.mergedInto).slice(0, 8);
+  // Give procurement guides prominent contextual links on the material landing page.
+  const priority = product.key === "ag"
+    ? ["ag-library-nano-bac-15000-ppm-cho-doanh-nghiep", "ag-comparison", "ag-ppm", "ag-total", "ag-size"]
+    : ["cqd-library-carbon-quantum-dots-nguyen-lieu-rd", "cqd-library-cqds-co-so-nghiem-thu-pho-lap-lai", "cqd-qy", "cqd-library-cqds-co-so-can-khoi-luong-va-chat-ran", "cqd-size"];
+  const rank = a => { const i = priority.indexOf(a.translationKey); return i < 0 ? priority.length : i; };
+  const reading = articles.filter(a => a.lang === lang && a.series === product.key && !a.mergedInto)
+    .sort((a, b) => rank(a) - rank(b)).slice(0, 8);
+  const seoTitle = product.key === "ag"
+    ? (lang === "vi" ? "Nano bạc 15.000 ppm nguyên liệu – Báo giá B2B" : "Nano Silver 15,000 ppm – Bulk Raw Material")
+    : (lang === "vi" ? "Carbon Quantum Dots 1.000 ppm HiDots™ – Nguyên liệu" : "HiDots™ Carbon Quantum Dots 1,000 ppm – Raw Material");
+  const seoDescription = product.key === "ag"
+    ? (lang === "vi" ? "Nano bạc 15.000 ppm nguyên liệu cho doanh nghiệp tại Việt Nam. Xem yêu cầu kỹ thuật, liên hệ HIGEN để hỏi mẫu, hồ sơ và báo giá B2B." : "Source Nano Silver 15,000 ppm for manufacturing and R&D in Vietnam. View technical requirements and request samples, documents and a B2B quotation.")
+    : (lang === "vi" ? "HiDots™ Carbon Quantum Dots 1.000 ppm cho R&D. Xem yêu cầu kỹ thuật và liên hệ HIGEN tại Việt Nam để hỏi mẫu, hồ sơ và báo giá." : "Source HiDots™ Carbon Quantum Dots 1,000 ppm for R&D. View technical requirements and contact HIGEN in Vietnam for samples, documents and a quote.");
   const intro = `<header class="editorial-intro"><div class="wrap"><p class="eyebrow">${c.hub}</p>
     <h1>${escape(p.name)}</h1><p class="article-lead">${escape(p.lead)}</p>
     <p><a class="button button-lime" href="${mailto(lang, product)}">${c.request} <span aria-hidden="true">↗</span></a></p></div></header>`;
@@ -251,7 +263,7 @@ function productPage(product, lang, articles) {
     brand: { "@type": "Brand", name: "HIGEN" }, manufacturer: { "@id": origin + "/#organization" }, category: lang === "vi" ? "Nguyên liệu nano" : "Nano raw material",
     ...(threeCols ? { additionalProperty: p.specs.map(([k, v]) => ({ "@type": "PropertyValue", name: k, value: v })) } : {})
   }, breadcrumbs([[c.home, "/"], [c.hub, productHubs[lang]], [p.name, path]])];
-  return layout({ lang, path, title: p.name, summary: p.description, links, intro, body, schema, type: "product" });
+  return layout({ lang, path, title: seoTitle, summary: seoDescription, links, intro, body, schema, type: "product" });
 }
 
 function productIndex(lang) {
