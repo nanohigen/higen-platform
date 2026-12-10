@@ -8,7 +8,7 @@ Thứ tự xếp theo khả năng lên trang 1 trong 1 tháng (ít đối thủ 
 
 | Trạng thái | Thứ tự | Từ khóa chính (VI) | Từ khóa chính (EN) | Sản phẩm | Khả thi 1 tháng | Ghi chú |
 | --- | --- | --- | --- | --- | --- | --- |
-| [~] | 1 | carbon dots trong nông nghiệp | carbon dots in agriculture | CQD | Cao (VI) | Bài trụ cột; liên kết tới cqd-photosynthesis, cqd-abiotic-stress và mọi bài nông nghiệp sau này |
+| [x] | 1 | carbon dots trong nông nghiệp | carbon dots in agriculture | CQD | Cao (VI) | Bài trụ cột; liên kết tới cqd-photosynthesis, cqd-abiotic-stress và mọi bài nông nghiệp sau này |
 | [ ] | 2 | carbon dots xử lý hạt giống, nảy mầm | carbon dots seed priming germination | CQD | Cao | |
 | [ ] | 3 | carbon dots phân bón lá | carbon dots foliar fertilizer | CQD | Cao | Phân biệt vật liệu nghiên cứu với phân bón thành phẩm phải được công nhận lưu hành |
 | [ ] | 4 | nano bạc trong nuôi cấy mô thực vật | silver nanoparticles in plant tissue culture | Ag | Cao | Khử nhiễm mẫu, môi trường nuôi cấy; ứng dụng phòng nuôi cấy mô thương mại |

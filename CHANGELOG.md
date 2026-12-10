@@ -1,5 +1,10 @@
 # Changelog
 
+## 2026-12-10 — chủ đề mới: carbon dots trong nông nghiệp (bài trụ cột)
+
+- Đăng cặp bài trụ cột "Carbon dots trong nông nghiệp: ứng dụng, bằng chứng nghiên cứu và giới hạn" / "Carbon dots in agriculture: applications, research evidence and limits" (`cqd-agriculture`, 1.110–1.490 chữ, 6 mục), dòng 1 của hàng đợi ưu tiên nông nghiệp, thủy sản, thú y. Nguồn có DOI, đối chiếu qua PubMed: phân tích gộp Li J 2024 (Sci Total Environ), thử nghiệm đồng ruộng Abinaya 2024 (Sci Rep), tổng quan Li G 2023 (Nanomaterials), Shi 2019 (Talanta) và Priyadarshi 2024 (Adv Colloid Interface Sci); thông số HiDots™ lấy từ `content/products.json`.
+- Không có chủ đề nào cùng ý định tìm kiếm để gộp. Liên kết ngược từ bài quang hợp và chống chịu stress sẽ thêm ở dòng 21 của hàng đợi.
+
 ## 2026-12-09 — chủ đề mới: carbon dots giúp cây chống chịu hạn, mặn, nhiệt
 
 - Đăng cặp bài mới "Carbon dots giúp cây chống chịu hạn, mặn, nhiệt: cơ chế, bằng chứng và cách thử" / "Carbon dots for plant drought, salinity and heat stress tolerance: mechanisms, evidence and trials" (`cqd-abiotic-stress`, 1.120–1.450 chữ, 6 mục). Nguồn có DOI, đối chiếu qua PubMed: Jing 2023 (RSC Adv), Liu 2024 (ACS Nano), Gohari 2021 (Environ Sci Pollut Res), Ji 2023 (Sci Total Environ), Xu 2024 (ACS AMI), Minello 2026 (Plants, thí nghiệm đồng ruộng) và tổng quan Andleeb 2025 (Planta); thông số HiDots™ lấy từ `content/products.json`.

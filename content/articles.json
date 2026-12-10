@@ -8364,5 +8364,113 @@
     "status": "published",
     "relatedId": "carbon-dots-plant-photosynthesis",
     "updated": "2026-12-09"
+  },
+  {
+    "id": "carbon-dots-trong-nong-nghiep",
+    "lang": "vi",
+    "translationKey": "cqd-agriculture",
+    "series": "cqd",
+    "category": "research",
+    "date": "2026-12-10",
+    "title": "Carbon dots trong nông nghiệp: ứng dụng, bằng chứng nghiên cứu và giới hạn",
+    "summary": "Carbon dots trong nông nghiệp được nghiên cứu để tăng quang hợp, giúp cây chống chịu stress, xử lý hạt giống, phun lá, làm cảm biến dư lượng và bảo quản nông sản. Bài tổng hợp phân tích gộp 71 nghiên cứu, một thử nghiệm đồng ruộng trên đậu đen, các giới hạn của bằng chứng, cách thiết kế thử nghiệm R&D và yêu cầu pháp lý tại Việt Nam.",
+    "description": "Carbon dots trong nông nghiệp: 6 hướng ứng dụng, phân tích gộp 71 nghiên cứu, thử nghiệm đồng ruộng, giới hạn bằng chứng và quy định tại Việt Nam.",
+    "body": [
+      "Carbon dots trong nông nghiệp là hướng nghiên cứu dùng các hạt carbon cỡ vài nanomet, tan trong nước và phát huỳnh quang, để hỗ trợ cây trồng và kiểm soát chất lượng nông sản. Sáu hướng được nghiên cứu nhiều nhất là tăng quang hợp, giúp cây chống chịu hạn, mặn, nhiệt, xử lý hạt giống, phun lá cùng dinh dưỡng, làm cảm biến phát hiện dư lượng và bảo quản nông sản sau thu hoạch. Một phân tích gộp 71 bài báo ghi nhận các chỉ tiêu sinh trưởng, dinh dưỡng, quang hợp và chống oxy hóa của cây tăng trung bình 10–39 % khi được xử lý carbon dots. Tuy vậy, phần lớn dữ liệu đến từ chậu, nhà kính và vật liệu do từng nhóm tự tổng hợp; thử nghiệm đồng ruộng còn ít. Đây là hướng R&D có cơ sở, chưa phải công dụng đã được xác lập cho sản phẩm thương mại.",
+      "## Carbon dots là gì và vì sao được dùng trong nông nghiệp",
+      "Carbon dots (còn gọi là chấm lượng tử carbon, CQDs) là hạt nano carbon thường nhỏ hơn 10 nm, bề mặt mang nhiều nhóm hydroxyl, carboxyl hoặc amin nên phân tán tốt trong nước. Chúng có thể được tổng hợp từ acid citric, ure hoặc phụ phẩm nông nghiệp như vỏ lạc. Bài tổng quan của Li, Xu và Xu (Nanomaterials, 2023) tóm tắt bốn nhóm tác động sinh lý đã được báo cáo trên cây: sinh trưởng và phát triển, quang hợp, hấp thu nước và dinh dưỡng, và khả năng chống chịu stress phi sinh học. Cũng bài này nêu vai trò thứ hai của carbon dots: làm cảm biến sinh học trong môi trường và nông nghiệp. Ở vai trò này, carbon dots chỉ là thuốc thử trong phép phân tích, không tác động lên cây.",
+      "## Sáu hướng ứng dụng carbon dots trong nông nghiệp",
+      "Tăng quang hợp: carbon dots có thể chuyển ánh sáng tử ngoại thành ánh sáng xanh lam hoặc đỏ mà diệp lục hấp thụ được, và tham gia chuyển điện tử trong lục lạp. Cơ chế, số liệu trên lúa, xà lách và cả kết quả ngược chiều được phân tích trong bài \"Carbon quantum dots tăng quang hợp cây trồng: cơ chế, bằng chứng và giới hạn\".",
+      "Chống chịu stress: nhiều nghiên cứu ghi nhận cây xử lý carbon dots giữ sinh khối và diệp lục tốt hơn khi bị hạn, mặn hoặc nóng, chủ yếu nhờ dọn gốc oxy hóa hoạt động (ROS) và kích hoạt tín hiệu phòng vệ. Xem bài \"Carbon dots giúp cây chống chịu hạn, mặn, nhiệt: cơ chế, bằng chứng và cách thử\".",
+      "Xử lý hạt giống: ngâm hạt trong dung dịch carbon dots loãng trước khi gieo (seed priming) được thử để tăng tốc độ hút nước, tỷ lệ và tốc độ nảy mầm. Phun lá và dinh dưỡng: carbon dots được phun lên lá riêng lẻ hoặc làm chất mang cho nguyên tố vi lượng. Cảm biến: carbon dots là đầu dò huỳnh quang phát hiện ion kim loại, thuốc bảo vệ thực vật và thuốc thú y; tổng quan của Shi và cộng sự (Talanta, 2019) liệt kê các ứng dụng này trong an toàn thực phẩm, đồng thời lưu ý rằng phát hiện đặc hiệu một chất trong mẫu phức tạp vẫn là thách thức. Bảo quản sau thu hoạch: carbon dots được đưa vào màng phủ ăn được và bao bì nhờ khả năng chắn tia UV, kháng khuẩn và chống oxy hóa; Priyadarshi và cộng sự (Advances in Colloid and Interface Science, 2024) cho biết số nghiên cứu phủ trực tiếp lên rau quả còn ít, chủ yếu vì lo ngại về độc tính và tính an toàn khi ăn.",
+      "## Bằng chứng mạnh đến đâu: phân tích gộp và thử nghiệm đồng ruộng",
+      "Li J và cộng sự (Science of the Total Environment, 2024) gom 71 bài báo với 2.564 điểm dữ liệu về tác động của carbon dots lên cây. Phân tích gộp cho thấy kết quả có lợi nhất đến từ carbon dots có nguồn gốc sinh học, phát xạ đỏ, bón vào đất hoặc phun lá ở nồng độ thấp (dưới 10 ppm). Mô hình học máy chỉ ra kích thước và liều là hai yếu tố dự báo quan trọng nhất: hạt dưới 6 nm có lợi cho chỉ tiêu sinh trưởng, dưới 7 nm cho quang hợp, dưới 5 nm cho phản ứng chống oxy hóa. Nhóm tác giả đề xuất ưu tiên carbon dots nhỏ hơn 7 nm với đỉnh phát xạ trong khoảng 405–475 nm hoặc 610–670 nm. Đây là xu hướng thống kê từ nhiều vật liệu khác nhau, không phải quy tắc áp cho một sản phẩm cụ thể.",
+      "Thử nghiệm đồng ruộng hiếm hơn nhiều. Abinaya và cộng sự (Scientific Reports, 2024, Đại học Nông nghiệp Tamil Nadu, Ấn Độ) tổng hợp carbon dots 2–5 nm từ vỏ lạc, sàng lọc nồng độ trong phòng thí nghiệm và trong chậu, rồi đưa công thức tốt nhất ra ruộng đậu đen theo khối ngẫu nhiên đầy đủ với ba lần lặp. So với đối chứng, năng suất hạt đạt 556 kg/ha ở đối chứng, 996 kg/ha khi chỉ xử lý hạt, 1.122 kg/ha khi chỉ phun lá và 1.131 kg/ha khi kết hợp hai cách. Hạt thu từ ô kết hợp có tỷ lệ nảy mầm 97 % so với 78 % ở đối chứng. Kết quả này đáng chú ý nhưng chỉ là một giống, một địa điểm và một vụ, với vật liệu do nhóm tự tổng hợp. Nghiên cứu cũng ghi nhận nồng độ xử lý hạt cao làm giảm các chỉ tiêu nảy mầm so với nồng độ thấp, tức là nhiều hơn không có nghĩa là tốt hơn.",
+      "## Những giới hạn cần biết trước khi thử carbon dots trên cây trồng",
+      "Thứ nhất, carbon dots không phải một chất đồng nhất. Nguyên liệu đầu, cách tổng hợp, nguyên tố pha tạp, kích thước và nhóm bề mặt đều thay đổi tác động lên cây, nên kết quả của một loại không suy ra được cho loại khác. Thứ hai, phần lớn nghiên cứu ngắn ngày trên cây con; dữ liệu về năng suất qua nhiều vụ, tồn lưu trong đất, ảnh hưởng tới vi sinh vật đất và tích lũy trong phần ăn được còn ít. Chính Abinaya và cộng sự cũng đề nghị thêm thử nghiệm đồng ruộng quy mô lớn và đánh giá tác động tới đất, môi trường. Thứ ba, nhiều nghiên cứu chỉ so với đối chứng không xử lý, thiếu đối chứng phun nước hoặc phân bón thông thường, nên khó tách phần lợi ích riêng của carbon dots.",
+      "## Thiết kế thử nghiệm R&D với nguyên liệu carbon dots",
+      "Một thử nghiệm có ý nghĩa nên bắt đầu bằng hồ sơ vật liệu: hàm lượng, kích thước, đỉnh phát xạ và pH theo phiếu kiểm nghiệm của từng lô. HiDots™ Carbon Quantum Dots của HIGEN có hàm lượng ≥ 1.000 ppm, đỉnh phát xạ 430–470 nm, kích thước 1–20 nm theo DLS và pH 4,0–8,0 theo tiêu chuẩn cơ sở; các thông số này mô tả nguyên liệu, không phải bằng chứng hiệu quả trên cây. Tiếp theo, sàng lọc một dải nồng độ trong phòng hoặc chậu, có đối chứng nước và đối chứng công thức nền, đo các chỉ tiêu đã chuẩn hóa như nảy mầm, sinh khối, diệp lục, huỳnh quang diệp lục và MDA. Chỉ đưa ra ruộng những công thức đã lặp lại được, với thiết kế khối ngẫu nhiên và nhiều vụ. Khi chuẩn bị mua mẫu thử, bài \"Mua carbon quantum dots HiDots™ làm nguyên liệu R&D: cần kiểm tra gì?\" liệt kê các chỉ tiêu cần đối chiếu.",
+      "## Quy định khi đưa carbon dots vào phân bón và thuốc bảo vệ thực vật",
+      "Kết quả nghiên cứu không thay thế thủ tục pháp lý. Tại Việt Nam, phân bón hoặc chế phẩm dùng cho cây trồng chứa carbon dots phải được công nhận lưu hành theo Luật Trồng trọt và các quy định quản lý phân bón, với hồ sơ khảo nghiệm, trước khi đưa ra thị trường. Sản phẩm có công dụng phòng trừ sinh vật gây hại thuộc diện thuốc bảo vệ thực vật và phải được đăng ký theo Luật Bảo vệ và kiểm dịch thực vật. Màng phủ hoặc bao bì tiếp xúc thực phẩm có yêu cầu an toàn riêng. Nhãn và tài liệu quảng cáo chỉ được nêu công dụng đã được công nhận. Nguyên liệu như HiDots™ phục vụ nghiên cứu và phát triển công thức; trách nhiệm đăng ký thành phẩm thuộc đơn vị đứng tên sản phẩm. Để hiểu nền tảng về vật liệu, xem bài \"Chấm lượng tử carbon (CQDs) là gì? Khác carbon dots và GQDs thế nào\"."
+    ],
+    "sources": [
+      {
+        "title": "Li J, Li X, Kah M, et al. (2024) — Unlocking the potential of carbon dots in agriculture using data-driven approaches. Sci Total Environ 944:173605",
+        "url": "https://doi.org/10.1016/j.scitotenv.2024.173605"
+      },
+      {
+        "title": "Abinaya K, Raja K, Raja K, et al. (2024) — Impact of green carbon dot nanoparticles on seedling emergence, crop growth and seed yield in blackgram (Vigna mungo L. Hepper). Sci Rep 14:23783",
+        "url": "https://doi.org/10.1038/s41598-024-75366-5"
+      },
+      {
+        "title": "Li G, Xu J, Xu K (2023) — Physiological functions of carbon dots and their applications in agriculture: a review. Nanomaterials 13:2684",
+        "url": "https://doi.org/10.3390/nano13192684"
+      },
+      {
+        "title": "Shi X, Wei W, Fu Z, et al. (2019) — Review on carbon dots in food safety applications. Talanta 194:809–821",
+        "url": "https://doi.org/10.1016/j.talanta.2018.11.005"
+      },
+      {
+        "title": "Priyadarshi R, Uzun S, Rhim JW (2024) — Edible coating using carbon quantum dots for fresh produce preservation: a review of safety perspectives. Adv Colloid Interface Sci 331:103211",
+        "url": "https://doi.org/10.1016/j.cis.2024.103211"
+      }
+    ],
+    "status": "published",
+    "relatedId": "carbon-dots-tang-quang-hop-cay-trong",
+    "updated": "2026-12-10"
+  },
+  {
+    "id": "carbon-dots-in-agriculture",
+    "lang": "en",
+    "translationKey": "cqd-agriculture",
+    "series": "cqd",
+    "category": "research",
+    "date": "2026-12-10",
+    "title": "Carbon dots in agriculture: applications, research evidence and limits",
+    "summary": "Carbon dots in agriculture are studied for boosting photosynthesis, stress tolerance, seed priming, foliar sprays, residue sensing and postharvest preservation. This article reviews a meta-analysis of 71 studies, a blackgram field trial, the limits of the evidence, how to design an R&D trial and regulatory requirements in Vietnam.",
+    "description": "Carbon dots in agriculture: six application areas, a meta-analysis of 71 studies, field-trial data, limits of the evidence and Vietnam regulations.",
+    "body": [
+      "Carbon dots in agriculture is a research field that uses water-dispersible, fluorescent carbon particles a few nanometres across to support crops and to control the quality of farm produce. The six most studied uses are boosting photosynthesis, helping plants tolerate drought, salinity and heat, seed priming, foliar application with nutrients, sensors for residues, and postharvest preservation. A meta-analysis of 71 papers found that growth, nutrient, photosynthesis and antioxidant responses improved by 10–39 % on average when plants were treated with carbon dots. Most of the data, however, come from pots, greenhouses and materials each group synthesised itself; field trials remain scarce. Carbon dots are a well-grounded R&D direction in agriculture, not an established benefit for commercial products.",
+      "## What carbon dots are and why agriculture is interested",
+      "Carbon dots (also called carbon quantum dots, CQDs) are carbon nanoparticles usually smaller than 10 nm, with surfaces rich in hydroxyl, carboxyl or amine groups that keep them dispersed in water. They can be made from citric acid, urea or agricultural by-products such as peanut shells. A review by Li, Xu and Xu (Nanomaterials, 2023) groups the reported physiological effects on plants into four areas: growth and development, photosynthesis, water and nutrient uptake, and tolerance to abiotic stress. The same review describes a second role for carbon dots as biosensors in environmental and agricultural testing. In that role carbon dots are only an analytical reagent and do not act on the plant.",
+      "## Six applications of carbon dots in agriculture",
+      "Photosynthesis: carbon dots can convert ultraviolet light into blue or red light that chlorophyll absorbs, and can take part in electron transfer in chloroplasts. The mechanisms, data on rice and lettuce and contrary results are covered in \"Carbon quantum dots and plant photosynthesis: mechanisms, evidence and limits\".",
+      "Stress tolerance: many studies report that plants treated with carbon dots keep more biomass and chlorophyll under drought, salt or heat, mainly through scavenging reactive oxygen species (ROS) and priming defence signalling. See \"Carbon dots for plant drought, salinity and heat stress tolerance: mechanisms, evidence and trials\".",
+      "Seed priming: soaking seeds in a dilute carbon dot solution before sowing is tested to speed water uptake and raise germination rate and speed. Foliar application and nutrition: carbon dots are sprayed on leaves on their own or used as carriers for micronutrients. Sensors: carbon dots serve as fluorescent probes for metal ions, pesticides and veterinary drugs; a review by Shi et al. (Talanta, 2019) lists these food-safety uses and notes that detecting one specific target in complex samples is still a challenge. Postharvest preservation: carbon dots are added to edible coatings and packaging for UV blocking, antibacterial and antioxidant activity; Priyadarshi et al. (Advances in Colloid and Interface Science, 2024) report that few studies coat produce directly, mainly because of concerns about toxicity and edibility.",
+      "## How strong is the evidence: a meta-analysis and a field trial",
+      "Li J et al. (Science of the Total Environment, 2024) pooled 71 papers with 2,564 data points on how carbon dots affect plants. The meta-analysis found the most beneficial effects with bio-derived, red-emitting carbon dots applied to soil or leaves at low concentrations (below 10 ppm). Machine-learning models identified size and dose as the most important predictors: particles below 6 nm favoured growth indicators, below 7 nm photosynthesis and below 5 nm antioxidant responses. The authors recommend carbon dots smaller than 7 nm with emission peaks within 405–475 nm or 610–670 nm. These are statistical trends across many different materials, not rules for any specific product.",
+      "Field trials are much rarer. Abinaya et al. (Scientific Reports, 2024, Tamil Nadu Agricultural University, India) made 2–5 nm carbon dots from peanut shells, screened concentrations in the laboratory and in pots, then took the best treatments to a blackgram field laid out as a randomised block design with three replications. Seed yield was 556 kg/ha in the control, 996 kg/ha with seed priming only, 1,122 kg/ha with foliar spray only and 1,131 kg/ha with both. Seed harvested from the combined treatment germinated at 97 % against 78 % for the control. The result is notable, but it covers one variety, one site and one season, with a material the group made itself. The study also found that higher priming concentrations reduced germination indicators compared with lower ones, so more is not better.",
+      "## Limits to know before testing carbon dots on crops",
+      "First, carbon dots are not one substance. Precursor, synthesis route, dopants, size and surface groups all change how plants respond, so results for one material cannot be transferred to another. Second, most studies are short and use seedlings; data on yield across seasons, persistence in soil, effects on soil microbes and accumulation in edible parts are limited. Abinaya et al. themselves call for larger field trials and assessment of effects on soil and the environment. Third, many studies compare only with an untreated control and lack a water-spray or conventional-fertiliser control, which makes the specific benefit of carbon dots hard to isolate.",
+      "## Designing an R&D trial with carbon dot materials",
+      "A meaningful trial starts with a material profile: content, size, emission peak and pH from each lot's certificate of analysis. HIGEN's HiDots™ Carbon Quantum Dots are specified at ≥ 1,000 ppm, emission 430–470 nm, size 1–20 nm by DLS and pH 4.0–8.0; these parameters describe the material and are not evidence of any effect on plants. Next, screen a concentration range in the laboratory or in pots, with a water control and a blank-formulation control, and measure standard endpoints such as germination, biomass, chlorophyll, chlorophyll fluorescence and MDA. Only take formulations that repeat reliably to the field, using a randomised block design over several seasons. When preparing to buy trial samples, \"Sourcing HiDots™ carbon quantum dots for R&D: what to check\" lists the parameters to compare.",
+      "## Regulations for carbon dots in fertilisers and plant protection products",
+      "Research results do not replace registration. In Vietnam, a fertiliser or crop product containing carbon dots must be recognised for circulation under the Law on Crop Production and the fertiliser management regulations, supported by the required field trials, before it is marketed. A product claiming to control pests or diseases is a plant protection product and must be registered under the Law on Plant Protection and Quarantine. Coatings and packaging that touch food have their own safety requirements, and other markets have their own fertiliser and biostimulant rules. Labels and promotional material may only state approved claims. Materials such as HiDots™ are supplied for research and formulation development; registering the finished product is the responsibility of the company that markets it. For background on the material, see \"What are carbon quantum dots (CQDs)? Carbon dots, GQDs and CPDs explained\"."
+    ],
+    "sources": [
+      {
+        "title": "Li J, Li X, Kah M, et al. (2024) — Unlocking the potential of carbon dots in agriculture using data-driven approaches. Sci Total Environ 944:173605",
+        "url": "https://doi.org/10.1016/j.scitotenv.2024.173605"
+      },
+      {
+        "title": "Abinaya K, Raja K, Raja K, et al. (2024) — Impact of green carbon dot nanoparticles on seedling emergence, crop growth and seed yield in blackgram (Vigna mungo L. Hepper). Sci Rep 14:23783",
+        "url": "https://doi.org/10.1038/s41598-024-75366-5"
+      },
+      {
+        "title": "Li G, Xu J, Xu K (2023) — Physiological functions of carbon dots and their applications in agriculture: a review. Nanomaterials 13:2684",
+        "url": "https://doi.org/10.3390/nano13192684"
+      },
+      {
+        "title": "Shi X, Wei W, Fu Z, et al. (2019) — Review on carbon dots in food safety applications. Talanta 194:809–821",
+        "url": "https://doi.org/10.1016/j.talanta.2018.11.005"
+      },
+      {
+        "title": "Priyadarshi R, Uzun S, Rhim JW (2024) — Edible coating using carbon quantum dots for fresh produce preservation: a review of safety perspectives. Adv Colloid Interface Sci 331:103211",
+        "url": "https://doi.org/10.1016/j.cis.2024.103211"
+      }
+    ],
+    "status": "published",
+    "relatedId": "carbon-dots-plant-photosynthesis",
+    "updated": "2026-12-10"
   }
 ]
