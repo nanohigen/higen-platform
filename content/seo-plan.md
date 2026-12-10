@@ -1,10 +1,35 @@
 # Kế hoạch SEO hằng ngày
 
-Ưu tiên hiện tại (chủ sở hữu yêu cầu ngày 08/12/2026): **tối ưu lần lượt toàn bộ bài cũ** theo bảng *Hàng đợi tối ưu bài cũ* ở cuối tệp, 3 chủ đề mỗi lần chạy. Khi bảng đó xong mới chuyển sang *Hàng đợi chủ đề* mới, mỗi lần một chủ đề.
+Ưu tiên hiện tại (quyết định chủ sở hữu 10/12/2026): **SEO theo ứng dụng của Carbon Dots (CDs/CQDs), HiDots™ 1.000 ppm**. Mỗi ngày lúc 08:00 giờ Việt Nam thực hiện đúng một chủ đề chuyên sâu gồm cặp Việt–Anh, ưu tiên bài đã có cùng ý định; chỉ viết mới khi chưa có. Bảng tối ưu cũ bên dưới là lịch sử, không phải lịch chạy. Nano Silver 15.000 ppm duy trì trang và nội dung hiện có; ưu tiên sửa lỗi thực tế, không mở rộng danh mục.
+
+## Hàng đợi ưu tiên ứng dụng CDs
+
+Ưu tiên dựa trên mức phù hợp khách hàng R&D/B2B, chưa phải số liệu lượng tìm kiếm. Khi có Search Console, đối chiếu truy vấn, lượt hiển thị và URL cạnh tranh trước khi nhận chủ đề. Rà soát content/articles.json mỗi lần chạy; giữ nguyên URL và translationKey của bài đang có.
+
+| Thứ tự | Chủ đề | Hành động |
+| --- | --- | --- |
+| 1 | Carbon dots trong nông nghiệp: ứng dụng và bằng chứng nghiên cứu | Bài trụ cột, nếu chưa có; liên kết tới hai bài quang hợp và stress hiện hữu |
+| 2 | Carbon dots trong nghiên cứu xử lý hạt giống và nảy mầm | Kiểm tra trùng ý định trước khi viết |
+| 3 | Carbon dots và phân bón lá: hướng nghiên cứu vật liệu | Phân biệt vật liệu nghiên cứu với thành phẩm được phép lưu hành |
+| 4 | Carbon dots trong nghiên cứu cây lúa | Chỉ tách nếu có bằng chứng và ý định khác bài quang hợp |
+| 5 | Carbon dots và stress mặn, hạn, nhiệt | Nâng cấp bài cqd-abiotic-stress |
+| 6 | Carbon dots và quang hợp | Nâng cấp bài cqd-photosynthesis |
+| 7 | Cảm biến huỳnh quang carbon dots phát hiện kim loại nặng | Chủ đề phân tích |
+| 8 | Carbon dots phát hiện dư lượng thuốc bảo vệ thực vật | Chủ đề phân tích |
+| 9 | Carbon dots trong xúc tác quang xử lý nước | Phân biệt nghiên cứu phòng thí nghiệm với hiệu quả thực địa |
+| 10 | Carbon dots kháng khuẩn: cơ chế và giới hạn bằng chứng | Không đưa liều, hiệu lực hoặc tuyên bố điều trị cho HiDots |
+| 11 | Carbon dots trong nghiên cứu thủy sản | Chỉ viết khi đủ nghiên cứu trực tiếp trên đối tượng thủy sản; không suy từ cây hoặc tế bào |
+| 12 | Mực huỳnh quang chống giả từ carbon dots | Nâng cấp bài cqd-library-cqds-mang-in-va-su-khac-biet-giua-nen |
+| 13 | Carbon dots trong LED và vật liệu phát quang | Chủ đề vật liệu |
+| 14 | Carbon dots trong polymer và màng chức năng | Chỉ viết nếu khác ý định bài độ bền quang hoặc mực in |
+| 15 | Carbon dots trong hình ảnh sinh học | Nghiên cứu, không tuyên bố sử dụng y tế |
+| 16 | Lựa chọn CQDs cho từng ứng dụng R&D | Nâng cấp bài cqd-library-carbon-quantum-dots-nguyen-lieu-rd |
+
+Mỗi bài ứng dụng: trả lời vấn đề thực tiễn, phân tích nghiên cứu gốc (tối thiểu hai nguồn công khai khi đủ), ghi vật liệu/đối tượng/mô hình nghiên cứu, đối chứng, chỉ tiêu đo, kết quả và giới hạn; không ngoại suy sang HiDots™ nếu chưa có dữ liệu trực tiếp. Không đưa liều dùng. Liên kết tới trang sản phẩm CQDs theo ngôn ngữ, bài trụ cột và bài kỹ thuật có liên quan; CTA yêu cầu mẫu nghiên cứu, hồ sơ hoặc báo giá. Không tạo biến thể theo cây trồng nếu không có ý định và bằng chứng riêng. Gộp một lần cập nhật/triển khai, chạy node scripts/check.mjs và xác minh sitemap/trang thật nếu có quyền. Giữ ngày xuất bản gốc, cập nhật updated khi thay đổi quan trọng. Chỉ 301 khi cùng ý định. Không phát sinh phí hoặc công bố hồ sơ nội bộ.
 
 ## Tiêu chuẩn mỗi bài
 
-- Bản tiếng Việt 700–1.500 chữ, bản tiếng Anh tương đương. Mở bài trả lời ngay câu hỏi trong tiêu đề.
+- Mỗi bản tiếng Việt và tiếng Anh khoảng 1.000–1.500 từ khi đủ chiều sâu. Mở bài trả lời ngay câu hỏi trong tiêu đề.
 - 3–6 tiêu đề mục bằng đoạn bắt đầu `## `. Từ khóa chính xuất hiện trong tiêu đề, `description` (tối đa 155 ký tự) và đoạn đầu.
 - Ít nhất 2 nguồn công khai đã kiểm tra (bài báo khoa học có DOI, cơ quan quản lý, tiêu chuẩn). Số liệu nêu trong bài phải có trong nguồn; ghi rõ khi kết quả chỉ là in vitro hoặc thí nghiệm nhỏ.
 - Không tuyên bố công dụng chữa bệnh, không hứa hiệu quả của sản phẩm HIGEN, không đưa liều dùng cụ thể cho thành phẩm. Nhắc rằng thành phẩm phải đăng ký hoặc công bố theo quy định chuyên ngành khi bài nói về ứng dụng trong nông nghiệp, thủy sản, thú y hay mỹ phẩm.
@@ -59,11 +84,7 @@
 
 ## Hàng đợi tối ưu bài cũ
 
-Tác vụ chạy **mỗi giờ**. Từ 08/12/2026 chủ sở hữu chọn **Carbon Quantum Dots (HiDots™) là sản phẩm chủ lực 5 năm tới**: chủ đề CQDs được xếp đầu hàng đợi; khi viết bài thuộc chuỗi khác, nếu phù hợp hãy liên kết sang bài và trang sản phẩm CQDs. Mỗi lần tối ưu **3 chủ đề** đầu tiên còn `[ ]`, theo thứ tự.
-
-Quy trình nhận việc để các lần chạy không đụng nhau: ngay sau khi clone, đổi 3 chủ đề đã chọn thành `[~]`, commit "Claim topics …" và đẩy lên `main` trước khi viết. Bỏ qua chủ đề đang `[~]`. Khi đăng xong đổi thành `[x]`; nếu một `[~]` đã quá 3 giờ chưa xong, coi như bị bỏ dở và được nhận lại. Trước khi đẩy kết quả, chạy `git pull --rebase` lên `main` mới nhất.
-
-Gộp: trước khi viết, xem cả bảng để tìm chủ đề cùng ý định tìm kiếm với chủ đề đang làm. Gộp nội dung hữu ích của chúng vào bài đang tối ưu, thêm `mergedInto` (translationKey bài chính) cho cả hai bản ngôn ngữ của chủ đề bị gộp và đánh dấu chủ đề đó `[x] gộp vào …`. Một lần gộp có thể tính là một trong 3 chủ đề. Viết lại cả bản Việt và Anh: giữ `id`, `translationKey`, `series`, `date`; cập nhật `title` (thêm từ khóa nếu cần), `summary`, `description`, `body`, `sources`; thêm `updated` là ngày chạy. Nếu hai chủ đề trùng ý định tìm kiếm, gộp nội dung vào bài mạnh hơn và giữ bài kia ngắn gọn, có câu dẫn sang bài chính.
+Bảng dưới đây lưu lịch sử tối ưu. Không sử dụng quy trình nhận 3 chủ đề mỗi giờ. Chọn một chủ đề ứng dụng CDs theo hàng đợi ưu tiên ở đầu tệp mỗi ngày. Giữ nguyên các khóa, URL và ngày xuất bản khi nâng cấp. Không tạo commit nhận việc riêng hoặc tự động gộp các URL khác ý định.
 
 | Trạng thái | translationKey | Tiêu đề hiện tại |
 | --- | --- | --- |
