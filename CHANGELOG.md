@@ -1,5 +1,10 @@
 # Changelog
 
+## 2026-12-11 — tạm ẩn thông tin pháp nhân, địa chỉ và mã số thuế
+
+- Theo yêu cầu của chủ sở hữu, tạm gỡ tên pháp nhân "Công ty TNHH CNSH HIGEN", địa chỉ và mã số thuế khỏi trang chủ (mục Về HIGEN, khối liên hệ, og:description), trang sản phẩm Việt và Anh, và JSON-LD `Organization` (bỏ `taxID`, `address`; tên hiển thị là "HIGEN Nano Materials"). Email, điện thoại, Zalo, WhatsApp giữ nguyên.
+- Bật lại: đặt `"showLegalInfo": true` trong `content/business.json`. Khi đang ẩn, `scripts/check.mjs` chặn bản dựng nếu trang nào còn chứa các thông tin này.
+
 ## 2026-12-10 — chủ đề mới: carbon dots trong nông nghiệp (bài trụ cột)
 
 - Đăng cặp bài trụ cột "Carbon dots trong nông nghiệp: ứng dụng, bằng chứng nghiên cứu và giới hạn" / "Carbon dots in agriculture: applications, research evidence and limits" (`cqd-agriculture`, 1.110–1.490 chữ, 6 mục), dòng 1 của hàng đợi ưu tiên nông nghiệp, thủy sản, thú y. Nguồn có DOI, đối chiếu qua PubMed: phân tích gộp Li J 2024 (Sci Total Environ), thử nghiệm đồng ruộng Abinaya 2024 (Sci Rep), tổng quan Li G 2023 (Nanomaterials), Shi 2019 (Talanta) và Priyadarshi 2024 (Adv Colloid Interface Sci); thông số HiDots™ lấy từ `content/products.json`.

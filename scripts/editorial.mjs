@@ -1,4 +1,5 @@
 import assert from "node:assert/strict";
+import { readFileSync } from "node:fs";
 
 export const origin = "https://nanohigen.com";
 export const hubs = { vi: "/thu-vien/", en: "/en/insights/" };
@@ -35,12 +36,28 @@ const escape = value => value.replace(/[&<>"']/g, char => entity[char]);
 const articlePath = article => hubs[article.lang] + article.id + "/";
 const productPath = (product, lang) => productHubs[lang] + product[lang].id + "/";
 const jsonLd = data => `  <script type="application/ld+json">${JSON.stringify(data).replace(/</g, "\\u003c")}</script>`;
-const organization = {
-  "@type": "Organization", "@id": origin + "/#organization", name: "Công ty TNHH CNSH HIGEN",
-  alternateName: "HIGEN Nano Materials", url: origin + "/", logo: origin + "/assets/higen-logo.png",
-  email: "admin.higen@gmail.com", telephone: "+84934660397", taxID: "0319303175",
-  address: { "@type": "PostalAddress", streetAddress: "75/22/23/11 Đường 48, KP6, P. Hiệp Bình", addressLocality: "TP. Hồ Chí Minh", addressCountry: "VN" }
+// Legal entity details (legal name, address, tax ID) are toggled by content/business.json.
+export const business = JSON.parse(readFileSync(new URL("../content/business.json", import.meta.url), "utf8"));
+const showLegal = business.showLegalInfo === true;
+export const organization = {
+  "@type": "Organization", "@id": origin + "/#organization", name: showLegal ? business.legalName : business.displayName,
+  ...(showLegal ? { alternateName: business.displayName } : {}), url: origin + "/", logo: origin + "/assets/higen-logo.png",
+  email: "admin.higen@gmail.com", telephone: "+84934660397",
+  ...(showLegal ? { taxID: business.taxID, address: { "@type": "PostalAddress", ...business.address } } : {})
 };
+// Homepage: keep <!--legal-->…<!--/legal--> only when legal info is on, <!--nolegal-->…<!--/nolegal--> only when off,
+// and replace the Organization node of its JSON-LD with the one above.
+export function renderHome(html) {
+  const [keep, drop] = showLegal ? ["legal", "nolegal"] : ["nolegal", "legal"];
+  let out = html.replace(new RegExp(`<!--${drop}-->[\\s\\S]*?<!--/${drop}-->`, "g"), "")
+    .replace(new RegExp(`<!--/?${keep}-->`, "g"), "");
+  out = out.replace(/(<script type="application\/ld\+json">)([\s\S]*?)(<\/script>)/, (m, open, json, close) => {
+    const data = JSON.parse(json);
+    data["@graph"] = data["@graph"].map(node => node["@type"] === "Organization" ? organization : node);
+    return open + JSON.stringify(data).replace(/</g, "\\u003c") + close;
+  });
+  return out;
+}
 const breadcrumbs = items => ({
   "@type": "BreadcrumbList",
   itemListElement: items.map(([name, path], i) => ({ "@type": "ListItem", position: i + 1, name, item: origin + path }))
@@ -212,11 +229,11 @@ function articlePage(a, translation, related) {
 }
 
 const productCopy = {
-  vi: { hub: "Sản phẩm", hubTitle: "Danh mục nguyên liệu nano", hubIntro: "Hai dòng nguyên liệu nano dạng lỏng của Công ty TNHH CNSH HIGEN cho doanh nghiệp sản xuất và đơn vị nghiên cứu.",
+  vi: { hub: "Sản phẩm", hubTitle: "Danh mục nguyên liệu nano", hubIntro: "Hai dòng nguyên liệu nano dạng lỏng của " + (showLegal ? business.legalName : "HIGEN") + " cho doanh nghiệp sản xuất và đơn vị nghiên cứu.",
     use: "Mục đích sử dụng", useText: "Nguyên liệu dành cho doanh nghiệp sản xuất và đơn vị nghiên cứu, không dùng trực tiếp cho người, cây trồng hay vật nuôi. Thành phẩm như thuốc bảo vệ thực vật, phân bón, thức ăn chăn nuôi và thủy sản, thuốc thú y hay mỹ phẩm phải được đăng ký, công nhận lưu hành hoặc công bố theo quy định chuyên ngành trước khi lưu hành.",
     handling: "Bảo quản và sử dụng", docs: "Hồ sơ kỹ thuật", docsText: "HIGEN gửi TDS, SDS và CoA theo lô trực tiếp cho doanh nghiệp. Ghi tên nguyên liệu và mã lô nếu cần tài liệu của một lô cụ thể.",
     request: "Yêu cầu hồ sơ và báo giá", reading: "Bài viết về nguyên liệu này", all: "Xem tất cả bài viết", view: "Xem chi tiết", home: "Trang chủ" },
-  en: { hub: "Materials", hubTitle: "Nano materials catalogue", hubIntro: "Two water-based nano raw materials from HIGEN Biotechnology for manufacturers and research groups.",
+  en: { hub: "Materials", hubTitle: "Nano materials catalogue", hubIntro: "Two water-based nano raw materials from " + (showLegal ? business.legalNameEn : "HIGEN") + " for manufacturers and research groups.",
     use: "Intended use", useText: "Raw material for manufacturers and research groups only. Not for direct use on people, crops or animals. Finished products must be registered or notified under the regulations of the market where they are sold.",
     handling: "Storage and handling", docs: "Technical documents", docsText: "HIGEN sends the TDS, SDS and lot CoA directly to companies on request. Include the material name and lot number if you need documents for a specific lot.",
     request: "Request documents and a quote", reading: "Articles about this material", all: "All articles", view: "View details", home: "Home" }

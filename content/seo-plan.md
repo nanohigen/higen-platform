@@ -2,6 +2,8 @@
 
 Ưu tiên hiện tại (quyết định chủ sở hữu 10/12/2026, thay thế ưu tiên "SEO theo ứng dụng của Carbon Dots" cùng ngày): **SEO theo ứng dụng thực tế trong nông nghiệp, thủy sản và thú y**, cho HiDots™ 1.000 ppm và Nano Silver 15.000 ppm. Mục tiêu: lên trang 1 Google.com.vn với các từ khóa đuôi dài ở bảng dưới trong vòng 1 tháng (đến 10/01/2027). Mỗi ngày lúc 08:00 giờ Việt Nam thực hiện đúng một chủ đề gồm cặp Việt–Anh, lấy dòng `[ ]` đầu tiên của bảng dưới; nâng cấp bài đã có cùng ý định thay vì viết mới. Các bảng phía dưới tệp chỉ là lịch sử và kho ý tưởng, không phải lịch chạy.
 
+Tạm ẩn thông tin pháp nhân (chủ sở hữu, 11/12/2026): bài viết không ghi tên pháp nhân "Công ty TNHH…", địa chỉ hay mã số thuế; gọi là HIGEN. Chỉ bỏ quy tắc này khi `showLegalInfo` trong `content/business.json` được bật lại.
+
 ## Hàng đợi ưu tiên: ứng dụng nông nghiệp, thủy sản, thú y
 
 Thứ tự xếp theo khả năng lên trang 1 trong 1 tháng (ít đối thủ tiếng Việt trước), sau đó đến mức phù hợp khách hàng B2B. "Khả thi 1 tháng" là ước lượng biên tập từ việc xem kết quả tìm kiếm, chưa có số liệu lượng tìm kiếm; khi có Search Console thì đối chiếu truy vấn và lượt hiển thị rồi điều chỉnh thứ tự. Từ khóa chính phải nằm nguyên văn trong tiêu đề, `description`, đoạn đầu và ít nhất một tiêu đề mục.

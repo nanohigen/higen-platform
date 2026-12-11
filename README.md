@@ -45,6 +45,10 @@ Mỗi chủ đề xuất bản đồng thời bằng tiếng Việt và tiếng 
 
 Khách dùng nút **Yêu cầu hồ sơ** ở thẻ sản phẩm để gửi email đến HIGEN. HIGEN đối chiếu nguyên liệu, mã lô khi cần và gửi tài liệu trực tiếp cho khách. TDS, SDS, TCCS, CoA, công thức, kết quả kiểm nghiệm, bản thảo và thông tin khách hàng được lưu trong hệ thống riêng. Trên website chỉ sử dụng logo, hình minh họa và nội dung đã duyệt để công khai.
 
+## Thông tin pháp nhân
+
+`content/business.json` giữ tên pháp nhân, địa chỉ và mã số thuế. `showLegalInfo` đang là `false` theo yêu cầu tạm ẩn ngày 2026-12-11, nên các thông tin này không xuất hiện trên website hay JSON-LD, và bài viết mới không được chèn chúng. Đổi thành `true` để hiển thị lại. Trong `public/index.html`, nội dung giữa `<!--legal-->…<!--/legal-->` chỉ hiện khi bật, giữa `<!--nolegal-->…<!--/nolegal-->` chỉ hiện khi tắt.
+
 ## Cấu trúc và triển khai
 
 - `public/index.html`, `public/site.css`, `public/assets/` chứa trang chủ, giao diện và hình ảnh.

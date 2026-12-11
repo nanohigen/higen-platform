@@ -1,0 +1,13 @@
+{
+  "_note": "showLegalInfo = false tạm ẩn tên pháp nhân, địa chỉ và mã số thuế khỏi toàn bộ website (trang chủ, trang sản phẩm, JSON-LD). Đổi thành true để hiển thị lại; dữ liệu bên dưới được giữ nguyên.",
+  "showLegalInfo": false,
+  "displayName": "HIGEN Nano Materials",
+  "legalName": "Công ty TNHH CNSH HIGEN",
+  "legalNameEn": "HIGEN Biotechnology",
+  "taxID": "0319303175",
+  "address": {
+    "streetAddress": "75/22/23/11 Đường 48, KP6, P. Hiệp Bình",
+    "addressLocality": "TP. Hồ Chí Minh",
+    "addressCountry": "VN"
+  }
+}

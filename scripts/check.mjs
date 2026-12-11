@@ -2,7 +2,7 @@ import assert from "node:assert/strict";
 import { existsSync, lstatSync, mkdirSync, readFileSync, rmSync, writeFileSync } from "node:fs";
 import { dirname, join } from "node:path";
 import { fileURLToPath } from "node:url";
-import { hubs, origin, productHubs, renderPublications } from "./editorial.mjs";
+import { business, hubs, origin, productHubs, renderHome, renderPublications } from "./editorial.mjs";
 
 const root = fileURLToPath(new URL("../", import.meta.url));
 const read = path => readFileSync(join(root, path), "utf8");
@@ -11,12 +11,12 @@ const records = JSON.parse(read("content/articles.json"));
 const products = JSON.parse(read("content/products.json"));
 assert.equal(products.length, 2, "Expected exactly two public products");
 const { pages, sitemap } = renderPublications(records, products);
-const html = read("public/index.html");
+const html = renderHome(read("public/index.html"));
 const notFound = read("public/404.html");
 
 // Only these hand-authored public assets and the generated pages are deployed.
 const staticFiles = [
-  "index.html", "404.html", "_headers", "_redirects", "site.css", "assets/higen-logo.png",
+  "404.html", "_headers", "_redirects", "site.css", "assets/higen-logo.png",
   "assets/structure.svg", "assets/silver-cover.jpg", "assets/cqds-cover.jpg",
   "favicon.ico", "assets/favicon-32.png", "assets/icon-192.png", "assets/apple-touch-icon.png"
 ];
@@ -46,7 +46,14 @@ for (const [, id, card] of productCards) {
   catalog.delete(id);
 }
 
-const generated = new Map([["sitemap.xml", sitemap], ["robots.txt", "User-agent: *\nAllow: /\n\nSitemap: " + origin + "/sitemap.xml\n"]]);
+// While content/business.json hides legal info, no deployed page may carry the legal name, address or tax ID.
+if (business.showLegalInfo !== true) {
+  const hidden = [business.legalName, business.legalNameEn, business.taxID, business.address.streetAddress, "PostalAddress", "taxID"];
+  for (const [path, page] of [["/", html], ["/404.html", notFound], ...pages])
+    for (const text of hidden) assert.ok(!page.includes(text), "Hidden legal info \"" + text + "\" appears on " + path);
+}
+
+const generated = new Map([["index.html", html], ["sitemap.xml", sitemap], ["robots.txt", "User-agent: *\nAllow: /\n\nSitemap: " + origin + "/sitemap.xml\n"]]);
 for (const [path, markup] of pages) generated.set(path.slice(1) + "index.html", markup);
 const publicPaths = new Set([...staticFiles, ...generated.keys()].map(path => "/" + path));
 const allPages = new Map([["/", html], ["/404.html", notFound], ...pages]);
