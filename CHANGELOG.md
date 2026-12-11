@@ -1,5 +1,10 @@
 # Changelog
 
+## 2026-12-12 — chủ đề mới: carbon dots xử lý hạt giống, nảy mầm
+
+- Đăng cặp bài "Carbon dots xử lý hạt giống: tăng tốc nảy mầm, bằng chứng nghiên cứu và giới hạn" / "Carbon dots seed priming: faster germination, research evidence and limits" (`cqd-seed-priming`, 1.400–1.490 chữ, 6 mục), dòng 2 của hàng đợi ưu tiên nông nghiệp, thủy sản, thú y. Nguồn có DOI, đối chiếu qua PubMed (toàn văn PMC cho Minello và Abinaya): Minello 2026 (Plants, lúa), Abinaya 2024 (Sci Rep, đậu đen), Liang 2023 (Chemosphere, đậu Hà Lan), Zhou 2025 (ACS AMI, hạt lão hóa); thông số HiDots™ lấy từ `content/products.json`. Bài liên kết tới bài trụ cột `cqd-agriculture`.
+- Dòng 3 (phân bón lá) có ý định khác nên giữ nguyên; dòng "carbon dots và phân bón lá, xử lý hạt giống" ở bảng lịch sử để mở cho tới khi dòng 3 hoàn thành.
+
 ## 2026-12-11 — tạm ẩn thông tin pháp nhân, địa chỉ và mã số thuế
 
 - Theo yêu cầu của chủ sở hữu, tạm gỡ tên pháp nhân "Công ty TNHH CNSH HIGEN", địa chỉ và mã số thuế khỏi trang chủ (mục Về HIGEN, khối liên hệ, og:description), trang sản phẩm Việt và Anh, và JSON-LD `Organization` (bỏ `taxID`, `address`; tên hiển thị là "HIGEN Nano Materials"). Email, điện thoại, Zalo, WhatsApp giữ nguyên.

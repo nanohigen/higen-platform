@@ -8472,5 +8472,113 @@
     "status": "published",
     "relatedId": "carbon-dots-plant-photosynthesis",
     "updated": "2026-12-10"
+  },
+  {
+    "id": "carbon-dots-xu-ly-hat-giong-nay-mam",
+    "lang": "vi",
+    "translationKey": "cqd-seed-priming",
+    "series": "cqd",
+    "category": "research",
+    "date": "2026-12-12",
+    "title": "Carbon dots xử lý hạt giống: tăng tốc nảy mầm, bằng chứng nghiên cứu và giới hạn",
+    "summary": "Carbon dots xử lý hạt giống (nanopriming) là ngâm hạt trong dung dịch carbon dots loãng rồi làm khô trước khi gieo. Bài phân tích cơ chế hút nước và chống oxy hóa, kết quả trên lúa, đậu đen, đậu Hà Lan và hạt cải đã lão hóa, các giới hạn về nồng độ và đối chứng, cách thiết kế thử nghiệm nảy mầm và yêu cầu pháp lý tại Việt Nam.",
+    "description": "Carbon dots xử lý hạt giống: cơ chế, kết quả nảy mầm trên lúa và đậu, giới hạn nồng độ, cách thiết kế thử nghiệm và quy định tại Việt Nam.",
+    "body": [
+      "Carbon dots xử lý hạt giống (seed nanopriming) là cách ngâm hạt trong dung dịch carbon dots loãng trong vài giờ, làm khô lại rồi mới gieo, nhằm giúp hạt hút nước nhanh hơn, nảy mầm nhanh và đều hơn. Các nghiên cứu trên lúa, đậu đen, đậu Hà Lan và hạt cải ghi nhận tốc độ nảy mầm, chỉ số sức sống cây con và chiều dài rễ tăng so với đối chứng. Tuy vậy, với hạt khỏe, tỷ lệ nảy mầm cuối cùng thường thay đổi ít; nồng độ hoặc thời gian ngâm quá mức có thể gây hại; và gần như toàn bộ dữ liệu đến từ phòng thí nghiệm với vật liệu do từng nhóm tự tổng hợp. Đây là hướng R&D đáng thử nghiệm, chưa phải công dụng đã được công nhận của một sản phẩm thương mại.",
+      "## Xử lý hạt giống bằng carbon dots là gì",
+      "Xử lý hạt trước khi gieo (seed priming) là kỹ thuật quen thuộc của ngành giống: cho hạt hút nước có kiểm soát để khởi động nảy mầm, dừng trước khi rễ mầm nhú ra, rồi làm khô hạt. Ngâm nước gọi là hydropriming; dung dịch ngâm chứa vật liệu nano thì gọi là nanopriming. Carbon dots (chấm lượng tử carbon, CQDs) là hạt carbon cỡ vài nanomet, phân tán tốt trong nước nên dễ pha thành dung dịch ngâm.",
+      "Abinaya và cộng sự (Scientific Reports, 2024) ngâm hạt đậu đen trong dung dịch carbon dots từ vỏ lạc rồi phơi bóng râm cho tới khi hạt về độ ẩm ban đầu. Minello và cộng sự (Plants, 2026) ngâm hạt lúa 12 giờ trong dung dịch carbon dots từ tảo Spirulina, để khô 48 giờ rồi thử nảy mầm. Toàn cảnh các hướng khác như phun lá, quang hợp và cảm biến nằm trong bài trụ cột \"Carbon dots trong nông nghiệp: ứng dụng, bằng chứng nghiên cứu và giới hạn\".",
+      "## Cơ chế: vì sao carbon dots có thể giúp hạt nảy mầm nhanh hơn",
+      "Hút nước: Liang, Wong và Lisak (Chemosphere, 2023) thấy bề mặt vỏ hạt đậu Hà Lan bị bào mòn sau khi ngâm carbon dots, giúp hạt hút nước tốt hơn; ảnh hiển vi điện tử cho thấy carbon dots đi vào và di chuyển trong cây. Nhóm Abinaya ghi nhận tỷ lệ hạt nứt vỏ cao nhất 42 % ở 1.000 ppm trong 4 giờ, thấp nhất 8 % ở hạt ngâm nước 2 giờ, do hạt hút nước nhanh. Nứt vỏ vì vậy là chỉ tiêu cần theo dõi.",
+      "Chống oxy hóa: Zhou và cộng sự (ACS Applied Materials & Interfaces, 2025) dùng carbon dots từ acid citric có hoạt tính giống enzyme SOD để ngâm hạt cải ngồng đã lão hóa tự nhiên. Carbon dots dọn gốc oxy hóa hoạt động (ROS) và tăng hệ chống oxy hóa của hạt, cải thiện nảy mầm, huy động chất dự trữ và sức sống hạt; kết quả được kiểm chứng thêm trên hạt cải, mù tạt và cà chua lão hóa nhân tạo.",
+      "Hoạt hóa sớm: trên lúa, phổ cận hồng ngoại cho thấy hạt ngâm carbon dots 0–4 giờ có hồ sơ phân tử gần hạt ngâm nước 8–12 giờ. Cây con có nhiều protein dịch mã và chuyển hóa năng lượng hơn, ít protein phòng vệ hơn.",
+      "## Kết quả carbon dots xử lý hạt giống trên lúa, đậu và rau",
+      "Lúa: thí nghiệm của Minello, thực hiện trên giấy nảy mầm trong phòng, so sánh với hạt ngâm nước. Ở nồng độ 0,2 mg/mL, tỷ lệ nảy mầm cuối cùng không khác có ý nghĩa thống kê (94,4 % so với 91,4 % ở đối chứng), nhưng tốc độ nảy mầm tăng 25 %, chỉ số sức sống I tăng 22 % và chiều dài rễ tăng 37 %. Ở nồng độ 0,4 mg/mL, chiều dài rễ lại giảm còn 2,48 cm so với 4,27 cm ở đối chứng. Một chế phẩm carbon dots thương mại trong cùng thí nghiệm làm giảm chỉ số sức sống I 23 % ở 0,2 mg/mL và giảm tốc độ nảy mầm 17 % ở 0,4 mg/mL.",
+      "Đậu đen: nhóm Abinaya sàng lọc bảy nồng độ từ 50 đến 1.000 ppm với năm mức thời gian ngâm từ 2 đến 4 giờ, có cả đối chứng hạt khô và hạt ngâm nước. Tổ hợp tốt nhất trong phòng cho tỷ lệ nảy mầm 88 % và chỉ số sức sống 3.165. Khi đưa ra ruộng, ô chỉ xử lý hạt đạt năng suất 996 kg/ha so với 556 kg/ha ở đối chứng. Đây là một trong số ít dữ liệu đồng ruộng, nhưng chỉ có một giống, một địa điểm và một vụ.",
+      "Đậu Hà Lan: Liang và cộng sự dùng carbon dots từ rác nhựa PET; mọi nồng độ thử từ 0,25 đến 2 mg/mL đều làm hạt nảy mầm nhanh hơn, chồi và rễ dài hơn, sinh khối cao hơn đối chứng. Hạt cải lão hóa: kết quả của Zhou gợi ý lợi ích rõ hơn ở lô hạt đã giảm sức sống, tình huống thường gặp khi hạt lưu kho lâu.",
+      "## Giới hạn khi dùng carbon dots xử lý hạt giống",
+      "Thứ nhất, mỗi nghiên cứu dùng một vật liệu khác nhau (tảo Spirulina, vỏ lạc, nhựa PET, acid citric), nên kết quả của loại này không suy ra được cho loại khác; trong thí nghiệm lúa, chế phẩm thương mại còn kém hơn vật liệu của nhóm nghiên cứu. Thứ hai, vùng nồng độ có lợi hẹp và phụ thuộc thời gian ngâm: nồng độ gấp đôi đã làm rễ lúa ngắn hơn đối chứng. Các nồng độ nêu trong bài là điều kiện thí nghiệm, không phải liều khuyến nghị cho sản phẩm nào.",
+      "Thứ ba, cần đọc kỹ đối chứng: ngâm nước tự nó đã là xử lý hạt, nên so với hạt khô sẽ gộp lợi ích của nước vào carbon dots. Thứ tư, lô hạt khỏe vốn nảy mầm cao; lợi ích chủ yếu ở tốc độ, độ đồng đều và sức sống cây con. Thứ năm, carbon dots có thể đi vào cây, trong khi dữ liệu về tồn lưu trong đất, phần ăn được và qua nhiều vụ còn rất ít. Khả năng chịu hạn, mặn sau khi mọc được bàn trong bài \"Carbon dots giúp cây chống chịu hạn, mặn, nhiệt: cơ chế, bằng chứng và cách thử\".",
+      "## Thiết kế thử nghiệm xử lý hạt giống với nguyên liệu carbon dots",
+      "Bắt đầu bằng hồ sơ vật liệu của từng lô: hàm lượng, kích thước, đỉnh phát xạ và pH theo phiếu kiểm nghiệm. HiDots™ Carbon Quantum Dots của HIGEN có hàm lượng ≥ 1.000 ppm, đỉnh phát xạ 430–470 nm, kích thước 1–20 nm theo DLS và pH 4,0–8,0 theo tiêu chuẩn cơ sở; các thông số này mô tả nguyên liệu, không phải bằng chứng hiệu quả trên hạt giống. Bài \"Mua carbon quantum dots HiDots™ làm nguyên liệu R&D: cần kiểm tra gì?\" liệt kê các chỉ tiêu cần đối chiếu khi nhận mẫu.",
+      "Nên có ba đối chứng: hạt khô, hạt ngâm nước cùng thời gian và hạt ngâm dung dịch nền nếu công thức có phụ gia. Sàng lọc theo ma trận nồng độ và thời gian ngâm, có lặp lại (nhóm Abinaya dùng bốn lần lặp, mỗi lần 100 hạt). Ghi nhận tốc độ hút nước, tỷ lệ nứt vỏ, độ ẩm hạt sau khi làm khô, tỷ lệ và tốc độ nảy mầm, chiều dài, khối lượng khô cây con và chỉ số sức sống. Thử cả lô hạt mới và hạt lưu kho, kiểm tra hạt đã xử lý còn giữ sức sống khi bảo quản. Chỉ công thức lặp lại được trong phòng mới đưa sang chậu rồi ra ruộng, nhiều địa điểm và nhiều vụ.",
+      "## Quy định khi thương mại hóa chế phẩm xử lý hạt giống",
+      "Kết quả nghiên cứu không thay thế thủ tục pháp lý. Tại Việt Nam, chế phẩm cho cây trồng có chứa carbon dots, kể cả dạng xử lý hạt, phải được công nhận lưu hành theo Luật Trồng trọt và quy định quản lý phân bón trước khi bán ra. Sản phẩm nêu công dụng phòng trừ nấm bệnh hay sinh vật gây hại trên hạt thuộc diện thuốc bảo vệ thực vật, phải đăng ký theo Luật Bảo vệ và kiểm dịch thực vật. Hạt giống đã xử lý khi kinh doanh vẫn phải đáp ứng quy định về chất lượng giống. Nhãn chỉ được nêu công dụng đã được công nhận. HiDots™ là nguyên liệu cho nghiên cứu và phát triển công thức; đơn vị đứng tên thành phẩm chịu trách nhiệm đăng ký. Doanh nghiệp giống, phân bón hoặc viện nghiên cứu có thể yêu cầu mẫu nghiên cứu, hồ sơ kỹ thuật và báo giá từ HIGEN."
+    ],
+    "sources": [
+      {
+        "title": "Minello LVP, Aguzzoli C, Nunes A, et al. (2026) — Seed nanopriming with Spirulina-derived carbon dots enhances rice (Oryza sativa L.) germination, crop establishment, and seedling metabolic performance. Plants 15(5):770",
+        "url": "https://doi.org/10.3390/plants15050770"
+      },
+      {
+        "title": "Abinaya K, Raja K, Raja K, et al. (2024) — Impact of green carbon dot nanoparticles on seedling emergence, crop growth and seed yield in blackgram (Vigna mungo L. Hepper). Sci Rep 14:23783",
+        "url": "https://doi.org/10.1038/s41598-024-75366-5"
+      },
+      {
+        "title": "Liang L, Wong SC, Lisak G (2023) — Effects of plastic-derived carbon dots on germination and growth of pea (Pisum sativum) via seed nano-priming. Chemosphere 316:137868",
+        "url": "https://doi.org/10.1016/j.chemosphere.2023.137868"
+      },
+      {
+        "title": "Zhou Z, Li W, Zhang X, et al. (2025) — Carbon dot nanozymes rejuvenate aged seeds through ROS homeostasis regulation: a three-dimensional coupled seed priming strategy. ACS Appl Mater Interfaces 17(38):53910–53923",
+        "url": "https://doi.org/10.1021/acsami.5c11845"
+      }
+    ],
+    "status": "published",
+    "relatedId": "carbon-dots-trong-nong-nghiep",
+    "updated": "2026-12-12"
+  },
+  {
+    "id": "carbon-dots-seed-priming-germination",
+    "lang": "en",
+    "translationKey": "cqd-seed-priming",
+    "series": "cqd",
+    "category": "research",
+    "date": "2026-12-12",
+    "title": "Carbon dots seed priming: faster germination, research evidence and limits",
+    "summary": "Carbon dots seed priming (nanopriming) means soaking seeds in a dilute carbon dot solution and drying them before sowing. This article explains the water-uptake and antioxidant mechanisms, results in rice, blackgram, pea and aged brassica seeds, the limits around concentration and controls, how to design a germination trial and regulatory requirements in Vietnam.",
+    "description": "Carbon dots seed priming: mechanisms, germination results in rice and legumes, concentration limits, trial design and Vietnam regulations.",
+    "body": [
+      "Carbon dots seed priming (seed nanopriming) means soaking seeds in a dilute carbon dot solution for a few hours, drying them back and then sowing, so that seeds take up water faster and germinate faster and more evenly. Studies in rice, blackgram, pea and brassica seeds report higher germination speed, seedling vigour and root length than controls. With healthy seed lots, however, final germination usually changes little, too high a concentration or too long a soak can cause harm, and almost all the data come from laboratories using materials each group synthesised itself. Carbon dot priming is a research direction worth testing, not an approved benefit of any commercial product.",
+      "## What carbon dots seed priming is",
+      "Seed priming is a long-established seed-industry technique: seeds absorb water under control so that germination metabolism starts, the process is stopped before the radicle emerges, and the seeds are dried again. Soaking in water is called hydropriming; when the solution contains a nanomaterial it is called nanopriming. Carbon dots (also called carbon quantum dots, CQDs) are carbon particles a few nanometres across with surfaces rich in hydroxyl, carboxyl or amine groups, so they disperse well in water and are easy to prepare as a priming solution.",
+      "Published protocols are similar. Abinaya et al. (Scientific Reports, 2024) soaked blackgram seeds in a solution of peanut-shell carbon dots and then shade-dried them back to their original moisture content. Minello et al. (Plants, 2026) soaked rice seeds for 12 hours in a solution of carbon dots made from Spirulina algae and air-dried them at room temperature for 48 hours before germination testing. Treated seeds are assessed with standard seed-testing endpoints: germination percentage, germination speed, seedling length and weight, and vigour indices. Other uses such as foliar application, photosynthesis and sensing are covered in the pillar article \"Carbon dots in agriculture: applications, research evidence and limits\".",
+      "## Mechanisms: why carbon dots may speed up germination",
+      "The first mechanism is water uptake. Liang, Wong and Lisak (Chemosphere, 2023) observed surface erosion of the pea seed coat after carbon dot priming, which improved imbibition; transmission electron microscopy also showed carbon dots entering and moving within the plant. The Abinaya group counted cracked seeds during soaking: the highest rate was 42 % at 1,000 ppm for 4 hours and the lowest 8 % in seeds soaked in water for 2 hours, which they attributed to rapid imbibition. Seed coat cracking is therefore both a sign of fast water uptake and a parameter seed producers should monitor.",
+      "The second mechanism is control of reactive oxygen species (ROS). Zhou et al. (ACS Applied Materials & Interfaces, 2025) made citric-acid carbon dots with superoxide dismutase (SOD)-like activity and used them to prime naturally aged flowering Chinese cabbage seeds. The carbon dots scavenged ROS directly and boosted the seeds' antioxidant defences, improving germination, seedling establishment, reserve mobilisation and seed vigour. The authors confirmed the effect in artificially aged Chinese cabbage, mustard and tomato seeds. The pea study by Liang also recorded higher antioxidant enzyme activity in primed seeds.",
+      "The third mechanism is earlier metabolic activation. In Minello's rice study, near-infrared spectra showed that seeds primed with carbon dots for 0–4 hours had molecular profiles close to seeds hydroprimed for 8–12 hours, meaning carbon dots made the start-up faster. Proteomics of the seedlings showed more proteins for translation, energy metabolism and ion homeostasis, and fewer defence-related proteins.",
+      "## Carbon dots seed priming results in rice, legumes and brassicas",
+      "Rice: Minello's experiment compared directly with hydroprimed seed, a stricter control than untreated dry seed. At 0.2 mg/mL, final germination was not statistically different (94.4 % versus 91.4 % in the control), but germination rate rose by 25 %, germination speed index by 17 %, vigour index I by 22 % and root length by 37 %. Seedlings accumulated 24 % more starch and 20 % more total phenolics. At 0.4 mg/mL, root length instead fell to 2.48 cm against 4.27 cm in the control. A commercial carbon dot biostimulant used as a positive control in the same experiment lowered vigour index I by 23 % at 0.2 mg/mL and germination rate by 17 % at 0.4 mg/mL. The tests were run on germination paper in the laboratory.",
+      "Blackgram: the Abinaya group screened seven concentrations from 50 to 1,000 ppm and five soaking times from 2 to 4 hours, with both untreated and hydroprimed controls. The best laboratory combination gave 88 % germination and a vigour index of 3,165. In the field, plots with seed priming only yielded 996 kg/ha against 556 kg/ha for the control. These are among the few field data available, but they cover one variety, one site and one season.",
+      "Pea: Liang et al. used carbon dots made from PET plastic waste and found that every concentration tested, from 0.25 to 2 mg/mL, sped up germination and increased shoot and root length, biomass and root moisture compared with the control, along with chlorophyll and carbohydrate content. Aged brassica seeds: Zhou's results suggest the benefit may be clearer in seed lots that have lost vigour, a real situation for seed companies holding stock for long periods.",
+      "## Limits of carbon dots seed priming",
+      "First, each study uses a different material: Spirulina, peanut shells, PET plastic, citric acid. Precursor, size and surface groups change how seeds respond, so results for one material cannot be transferred to another. The rice study illustrates this, with the commercial product performing worse than the group's own material. Second, the beneficial concentration window is narrow and depends on soaking time: with the same material, doubling the concentration made rice roots shorter than the control. Concentrations quoted here are each group's experimental conditions, not recommended rates for any product.",
+      "Third, check the control. Soaking in water is itself a priming treatment, so studies that compare only with dry seed fold the benefit of water into the benefit of carbon dots. Fourth, healthy seed lots already germinate well; the gains lie mainly in speed, uniformity and seedling vigour, which only show up when measured with proper methods. Fifth, carbon dots can enter the plant, while data on persistence in soil, in edible parts and over several seasons remain scarce. Stress tolerance after emergence is discussed in \"Carbon dots for plant drought, salinity and heat stress tolerance: mechanisms, evidence and trials\".",
+      "## Designing a seed priming trial with carbon dot materials",
+      "Start with each lot's material profile: content, size, emission peak and pH from the certificate of analysis. HIGEN's HiDots™ Carbon Quantum Dots are specified at ≥ 1,000 ppm, emission 430–470 nm, size 1–20 nm by DLS and pH 4.0–8.0; these parameters describe the material and are not evidence of any effect on seeds. \"Sourcing HiDots™ carbon quantum dots for R&D: what to check\" lists the parameters to compare when samples arrive.",
+      "Include at least three controls: untreated dry seed, seed soaked in water for the same time, and seed soaked in the blank formulation if the recipe contains other ingredients. Screen a matrix of concentration and soaking time, because the two interact. Replicate each treatment; the Abinaya group, for example, used four replicates of 100 seeds. Record imbibition rate, cracked seeds, seed moisture after drying, germination percentage and speed, seedling length and dry weight, and vigour indices. Test both fresh and stored seed lots, and check whether primed seed keeps its vigour during storage. Only formulations that repeat in the laboratory should move to pots and then to randomised block field trials across sites and seasons.",
+      "## Regulations for commercial seed treatment products",
+      "Research results do not replace registration. In Vietnam, a crop product containing carbon dots, including one applied as a seed treatment, must be recognised for circulation under the Law on Crop Production and the fertiliser management regulations, supported by the required trials, before it is marketed. If the product claims to control fungi or other pests on seed, it is a plant protection product and must be registered under the Law on Plant Protection and Quarantine. Treated seed offered for sale must still meet plant variety and seed quality rules, and other markets have their own seed treatment and biostimulant regulations. Labels and promotional material may only state approved claims. HiDots™ is supplied for research and formulation development; registering the finished product is the responsibility of the company that markets it. Seed companies, fertiliser producers and research institutes planning a trial can request research samples, technical documents and a quotation from HIGEN."
+    ],
+    "sources": [
+      {
+        "title": "Minello LVP, Aguzzoli C, Nunes A, et al. (2026) — Seed nanopriming with Spirulina-derived carbon dots enhances rice (Oryza sativa L.) germination, crop establishment, and seedling metabolic performance. Plants 15(5):770",
+        "url": "https://doi.org/10.3390/plants15050770"
+      },
+      {
+        "title": "Abinaya K, Raja K, Raja K, et al. (2024) — Impact of green carbon dot nanoparticles on seedling emergence, crop growth and seed yield in blackgram (Vigna mungo L. Hepper). Sci Rep 14:23783",
+        "url": "https://doi.org/10.1038/s41598-024-75366-5"
+      },
+      {
+        "title": "Liang L, Wong SC, Lisak G (2023) — Effects of plastic-derived carbon dots on germination and growth of pea (Pisum sativum) via seed nano-priming. Chemosphere 316:137868",
+        "url": "https://doi.org/10.1016/j.chemosphere.2023.137868"
+      },
+      {
+        "title": "Zhou Z, Li W, Zhang X, et al. (2025) — Carbon dot nanozymes rejuvenate aged seeds through ROS homeostasis regulation: a three-dimensional coupled seed priming strategy. ACS Appl Mater Interfaces 17(38):53910–53923",
+        "url": "https://doi.org/10.1021/acsami.5c11845"
+      }
+    ],
+    "status": "published",
+    "relatedId": "carbon-dots-in-agriculture",
+    "updated": "2026-12-12"
   }
 ]
