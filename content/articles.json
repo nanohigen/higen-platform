@@ -8580,5 +8580,121 @@
     "status": "published",
     "relatedId": "carbon-dots-in-agriculture",
     "updated": "2026-12-12"
+  },
+  {
+    "id": "carbon-dots-phan-bon-la",
+    "lang": "vi",
+    "translationKey": "cqd-foliar",
+    "series": "cqd",
+    "category": "research",
+    "date": "2026-12-13",
+    "title": "Carbon dots phân bón lá: kết quả phun lá trên ngô, bông, lúa mì và giới hạn",
+    "summary": "Carbon dots phân bón lá là hướng nghiên cứu phun dung dịch carbon dots loãng lên lá để tăng quang hợp, sinh khối và năng suất. Bài phân tích thử nghiệm đồng ruộng trên ngô, thí nghiệm trên bông và lúa mì, đường đi của carbon dots trong cây, các giới hạn về vật liệu, nồng độ, giống và yêu cầu công nhận lưu hành phân bón tại Việt Nam.",
+    "description": "Carbon dots phân bón lá: kết quả phun lá trên ngô, bông, lúa mì, giới hạn nồng độ, cách thử nghiệm và quy định phân bón tại Việt Nam.",
+    "body": [
+      "Carbon dots phân bón lá là hướng nghiên cứu phun dung dịch carbon dots rất loãng, thường vài đến vài chục mg/L, lên lá cây, riêng lẻ hoặc phối hợp với dinh dưỡng, nhằm tăng quang hợp, sinh khối và năng suất. Thử nghiệm đồng ruộng trên ngô ở Serbia và thí nghiệm trên ngô, bông, lúa mì ghi nhận cường độ quang hợp, sinh khối, năng suất hoặc hàm lượng vi lượng trong hạt tăng so với đối chứng. Tuy vậy, hiệu quả phụ thuộc mạnh vào loại vật liệu, nồng độ và giống; nồng độ quá cao làm mất tác dụng; và dữ liệu đồng ruộng còn ít. Carbon dots trong các nghiên cứu này là vật liệu thí nghiệm, chưa phải phân bón lá thành phẩm: muốn bán ra thị trường Việt Nam, sản phẩm phải được công nhận lưu hành.",
+      "## Carbon dots phân bón lá là gì",
+      "Phun lá là cách đưa chất lên bề mặt lá để cây hấp thu trực tiếp, thay vì bón vào đất. Carbon dots (chấm lượng tử carbon, CQDs) là hạt carbon cỡ vài nanomet, phân tán tốt trong nước nên dễ pha vào dung dịch phun. Trong các nghiên cứu, carbon dots được dùng theo hai cách: phun riêng như một chất kích thích sinh trưởng ở nồng độ thấp, hoặc làm chất mang cho nguyên tố dinh dưỡng. Nhóm Wu (Plants, 2026) gọi carbon dots là \"chất điều hòa sinh trưởng\" tiềm năng; nhóm Milenković (Plants, 2025) gọi là \"phân bón nano\". Cần hiểu rằng ở nồng độ vài mg/L, bản thân carbon dots không cung cấp lượng đạm, lân hay kali đáng kể cho cây; tác dụng được báo cáo chủ yếu là sinh lý.",
+      "Bức tranh chung về carbon dots trong trồng trọt, gồm quang hợp, chống chịu stress, xử lý hạt giống và cảm biến, được trình bày trong bài trụ cột \"Carbon dots trong nông nghiệp: ứng dụng, bằng chứng nghiên cứu và giới hạn\". Phân tích gộp 71 bài báo của Li J và cộng sự (Science of the Total Environment, 2024) ghi nhận kết quả có lợi nhất đến từ carbon dots bón vào đất hoặc phun lá ở nồng độ thấp, dưới 10 ppm.",
+      "## Kết quả phun lá carbon dots trên ngô, bông và lúa mì",
+      "Ngô ngoài đồng: Milenković và cộng sự thử hai giống ngô lai ZP 4567, ZP 6263 và hai dòng mẹ tại Viện Nghiên cứu Ngô Zemun Polje (Serbia). Carbon dots phát xạ cam được pha trong nước máy ở 1 và 5 mg/L, phun ba lần cách nhau hai tuần từ giai đoạn ba lá, trên ô 15 m² với hai lần lặp. Cường độ quang hợp tăng có ý nghĩa ở mọi giống. Năng suất tăng ở cả bốn giống nhưng chỉ có ý nghĩa thống kê ở ZP 4567 với 5 mg/L, đạt 12,23 tấn/ha. Hai dòng mẹ tăng 47,85 % và 17,65 % nhưng không có ý nghĩa do số liệu dao động lớn. Hàm lượng tinh bột tăng ở ZP 4567, protein không đổi có ý nghĩa, hoạt tính chống oxy hóa của lá không đổi. Bài báo chỉ trình bày năm thứ hai (2022) của thí nghiệm hai vụ.",
+      "Ngô trong thí nghiệm có kiểm soát: Wang C và cộng sự (Environmental Science & Technology, 2021) so sánh carbon dots thường và carbon dots pha tạp nitơ. Cả hai thúc đẩy quang hợp và sinh trưởng ở nồng độ 50 mg/L trở xuống. Phun lá carbon dots pha tạp nitơ 5 mg/L làm cường độ quang hợp thuần tăng 21,51 %, khối lượng khô rễ tăng 72,30 %, thân lá tăng 55,75 %, năng suất tăng 24,50 % và khối lượng nghìn hạt tăng 15,03 %, cao hơn rõ so với carbon dots không pha tạp.",
+      "Bông trong chậu: nhóm Wu phun sáu mức nồng độ từ 0 đến 200 mg/L lên cả hai mặt lá, bốn lần lặp mỗi mức. Mức 100 mg/L cho kết quả tốt nhất: khối lượng tươi thân lá tăng 103,43 %, rễ tăng 44,28 %, diện tích lá riêng tăng 52,51 %. Ở 200 mg/L, tác dụng yếu đi; chiều cao cây không khác giữa các nhóm; MDA tăng nhẹ, cho thấy có stress oxy hóa mức thấp.",
+      "Lúa mì và vi lượng: Zhu và cộng sự (Small, 2023) phun lá carbon dots chiết từ đan sâm, làm hàm lượng sắt trong hạt lúa mì tăng 44 %, mangan 30 % và kẽm 19 %, còn cadimi không đổi. Đây là hướng \"tăng vi lượng trong hạt\" (biofortification), khác với mục tiêu tăng năng suất. Tác dụng của carbon dots lên quang hợp được phân tích riêng trong bài \"Carbon quantum dots tăng quang hợp cây trồng: cơ chế, bằng chứng và giới hạn\".",
+      "## Carbon dots phun lên lá đi đâu",
+      "Lei và cộng sự (Journal of Agricultural and Food Chemistry, 2024) đánh dấu carbon dots bằng đồng vị ¹³C rồi phun lên lá ngô. Carbon dots tích lũy ở mọi mô, được chuyển hóa thành glucose, sucrose, acid citric và các hợp chất khác, và bị phân hủy trong cây chủ yếu bởi gốc superoxide. Ở mức tổng thể, môi trường đất không bị ảnh hưởng rõ, nhưng tín hiệu ¹³C xuất hiện trong động vật đất, gợi ý carbon dots có thể đi vào chuỗi thức ăn trong đất. Nhóm Milenković dẫn kết quả trước đó của họ rằng loại carbon dots của nhóm không được tìm thấy trong quả. Hai kết quả này thuộc hai vật liệu khác nhau, không thay thế đánh giá tồn lưu cho từng sản phẩm cụ thể.",
+      "## Giới hạn khi dùng carbon dots làm phân bón lá",
+      "Thứ nhất, mỗi nghiên cứu dùng một loại carbon dots khác nhau về nguyên liệu đầu, pha tạp và màu phát xạ; trong thí nghiệm của Wang, chỉ riêng việc pha tạp nitơ đã đổi mức hiệu quả. Kết quả của loại này không suy ra được cho loại khác. Thứ hai, vùng nồng độ có lợi phụ thuộc vật liệu: 5 mg/L ở ngô, 100 mg/L ở bông, và tác dụng giảm khi vượt ngưỡng. Các nồng độ nêu trong bài là điều kiện thí nghiệm, không phải liều khuyến nghị cho bất kỳ sản phẩm nào. Thứ ba, phản ứng khác nhau giữa các giống: cùng một xử lý, chỉ một trong bốn giống ngô tăng năng suất có ý nghĩa. Thứ tư, nhiều thí nghiệm chỉ so với đối chứng không phun, thiếu đối chứng phun nước hoặc phân bón lá thông thường. Thứ năm, dữ liệu về tồn lưu trong đất, phần ăn được và tác động qua nhiều vụ còn ít. Khi cây gặp hạn, mặn hoặc nóng, xem thêm bài \"Carbon dots giúp cây chống chịu hạn, mặn, nhiệt: cơ chế, bằng chứng và cách thử\".",
+      "## Thử nghiệm và quy định với carbon dots phân bón lá tại Việt Nam",
+      "Một thử nghiệm R&D nên bắt đầu bằng hồ sơ từng lô nguyên liệu. HiDots™ Carbon Quantum Dots của HIGEN có hàm lượng ≥ 1.000 ppm, đỉnh phát xạ 430–470 nm, kích thước 1–20 nm theo DLS và pH 4,0–8,0 theo tiêu chuẩn cơ sở; các thông số này mô tả nguyên liệu, không phải bằng chứng hiệu quả khi phun lá. Bài \"Mua carbon quantum dots HiDots™ làm nguyên liệu R&D: cần kiểm tra gì?\" liệt kê các chỉ tiêu cần đối chiếu khi nhận mẫu. Khi phối vào công thức phân bón lá, cần kiểm tra độ bền phân tán của carbon dots trong nền muối dinh dưỡng, pH và nước pha. Thiết kế nên có đối chứng phun nước, đối chứng công thức nền không có carbon dots và một dải nồng độ; đo quang hợp, diệp lục, sinh khối, năng suất và chất lượng nông sản; chỉ đưa ra ruộng công thức đã lặp lại được, nhiều giống, nhiều địa điểm và nhiều vụ.",
+      "Về pháp lý, kết quả nghiên cứu không thay thế thủ tục. Tại Việt Nam, phân bón lá có chứa carbon dots phải được công nhận lưu hành theo Luật Trồng trọt và quy định quản lý phân bón, kèm khảo nghiệm theo yêu cầu, trước khi kinh doanh. Sản phẩm nêu công dụng phòng trừ sâu bệnh thuộc diện thuốc bảo vệ thực vật và phải đăng ký theo Luật Bảo vệ và kiểm dịch thực vật. Nhãn và quảng cáo chỉ được nêu công dụng đã được công nhận. HiDots™ là nguyên liệu cho nghiên cứu và phát triển công thức; đơn vị đứng tên thành phẩm chịu trách nhiệm đăng ký. Doanh nghiệp phân bón, viện và trường có thể yêu cầu mẫu nghiên cứu, hồ sơ kỹ thuật và báo giá từ HIGEN."
+    ],
+    "sources": [
+      {
+        "title": "Milenković I, Čamdžija Z, Žilić S, et al. (2025) — Effect of foliarly applied orange carbon dots on grain yield and quality in maize hybrids and inbred lines. Plants 15(1):8",
+        "url": "https://doi.org/10.3390/plants15010008"
+      },
+      {
+        "title": "Wang C, Yang H, Chen F, et al. (2021) — Nitrogen-doped carbon dots increased light conversion and electron supply to improve the corn photosystem and yield. Environ Sci Technol 55(18):12317–12325",
+        "url": "https://doi.org/10.1021/acs.est.1c01876"
+      },
+      {
+        "title": "Wu Q, Cao W, Chen Y, et al. (2026) — Dose-dependent effects and metabolomic analysis of foliar-applied carbon dots on cotton (Gossypium hirsutum L.) growth. Plants 15(17):2659",
+        "url": "https://doi.org/10.3390/plants15172659"
+      },
+      {
+        "title": "Zhu Y, Zhang Q, Li Y, et al. (2023) — Role of soil and foliar-applied carbon dots in plant iron biofortification and cadmium mitigation by triggering opposite iron signaling in roots. Small 19(35):e2301137",
+        "url": "https://doi.org/10.1002/smll.202301137"
+      },
+      {
+        "title": "Lei C, Ding Z, Tao M, et al. (2024) — Unraveling the distribution, metabolization, and catabolism of foliar sprayed carbon dots in maize and effect on soil environment. J Agric Food Chem 72(36):19710–19720",
+        "url": "https://doi.org/10.1021/acs.jafc.4c06672"
+      },
+      {
+        "title": "Li J, Li X, Kah M, et al. (2024) — Unlocking the potential of carbon dots in agriculture using data-driven approaches. Sci Total Environ 944:173605",
+        "url": "https://doi.org/10.1016/j.scitotenv.2024.173605"
+      }
+    ],
+    "status": "published",
+    "relatedId": "carbon-dots-trong-nong-nghiep",
+    "updated": "2026-12-13"
+  },
+  {
+    "id": "carbon-dots-foliar-fertilizer",
+    "lang": "en",
+    "translationKey": "cqd-foliar",
+    "series": "cqd",
+    "category": "research",
+    "date": "2026-12-13",
+    "title": "Carbon dots foliar fertilizer: spray results in maize, cotton and wheat, and the limits",
+    "summary": "Carbon dots as a foliar fertilizer means spraying dilute carbon dots on leaves to raise photosynthesis, biomass and yield. This article reviews a maize field trial, cotton and wheat experiments, where sprayed carbon dots end up, the limits around material, concentration and variety, and fertilizer registration requirements in Vietnam.",
+    "description": "Carbon dots foliar fertilizer: spray results in maize, cotton and wheat, concentration limits, trial design and Vietnam fertilizer rules.",
+    "body": [
+      "Carbon dots as a foliar fertilizer means spraying a very dilute carbon dot solution, usually a few to a few tens of mg/L, onto leaves, alone or with nutrients, to raise photosynthesis, biomass and yield. A field trial in maize in Serbia and experiments in maize, cotton and wheat reported higher photosynthetic rate, biomass, yield or grain micronutrient content than in controls. However, the effect depends strongly on the material, concentration and variety, too high a concentration cancels the benefit, and field data remain scarce. The carbon dots in these studies are research materials, not finished foliar fertilizers: to be sold in Vietnam, a product must be recognised for circulation.",
+      "## What is a carbon dots foliar fertilizer?",
+      "Foliar application delivers substances to the leaf surface for direct uptake instead of applying them to soil. Carbon dots (carbon quantum dots, CQDs) are carbon particles a few nanometres across that disperse well in water, so they mix easily into a spray solution. Studies use them in two ways: sprayed alone as a low-dose growth stimulant, or as a carrier for nutrient elements. Wu and colleagues (Plants, 2026) describe carbon dots as potential agricultural growth regulators; Milenković and colleagues (Plants, 2025) call them nanofertilizers. At a few mg/L, carbon dots themselves supply no meaningful nitrogen, phosphorus or potassium; the reported effects are mainly physiological.",
+      "The wider picture of carbon dots in crop production, including photosynthesis, stress tolerance, seed treatment and sensing, is covered in the pillar article \"Carbon dots in agriculture: applications, research evidence and limits\". A meta-analysis of 71 papers by Li J and colleagues (Science of the Total Environment, 2024) found the most favourable outcomes with carbon dots applied to soil or sprayed on leaves at low concentrations, below 10 ppm.",
+      "## Foliar carbon dot results in maize, cotton and wheat",
+      "Maize in the field: Milenković and colleagues tested two maize hybrids, ZP 4567 and ZP 6263, and their maternal inbred lines at the Maize Research Institute Zemun Polje in Serbia. Orange-emitting carbon dots were prepared in tap water at 1 and 5 mg/L and sprayed three times, two weeks apart, from the three-leaf stage, on 15 m² plots with two replications. Photosynthetic rate rose significantly in every genotype. Yield rose in all four, but the increase was statistically significant only for ZP 4567 at 5 mg/L, at 12.23 t/ha. The two inbred lines gained 47.85 % and 17.65 %, which were not significant because the data varied widely. Starch content rose in ZP 4567, protein did not change significantly, and leaf antioxidant capacity was unchanged. The paper reports only the second year (2022) of a two-season trial.",
+      "Maize under controlled conditions: Wang C and colleagues (Environmental Science & Technology, 2021) compared plain and nitrogen-doped carbon dots. Both promoted photosynthesis and growth at 50 mg/L or lower. Foliar nitrogen-doped carbon dots at 5 mg/L raised net photosynthetic rate by 21.51 %, root dry weight by 72.30 %, shoot dry weight by 55.75 %, yield by 24.50 % and 1,000-grain weight by 15.03 %, clearly more than undoped carbon dots.",
+      "Cotton in pots: the Wu group sprayed six concentrations from 0 to 200 mg/L onto both leaf surfaces, with four replicates each. 100 mg/L gave the best response: shoot fresh weight up 103.43 %, root fresh weight up 44.28 % and specific leaf area up 52.51 %. At 200 mg/L the effect weakened, plant height did not differ between groups, and a mild rise in MDA pointed to low-level oxidative stress.",
+      "Wheat and micronutrients: Zhu and colleagues (Small, 2023) sprayed carbon dots derived from Salvia miltiorrhiza and found grain iron up 44 %, manganese up 30 % and zinc up 19 %, with cadmium unchanged. This is a biofortification goal, distinct from raising yield. How carbon dots affect photosynthesis is discussed in \"Carbon quantum dots and plant photosynthesis: mechanisms, evidence and limits\".",
+      "## Where do sprayed carbon dots go?",
+      "Lei and colleagues (Journal of Agricultural and Food Chemistry, 2024) labelled carbon dots with ¹³C and sprayed them on maize leaves. The carbon dots accumulated in all tissues, were metabolised into glucose, sucrose, citric acid and other compounds, and were broken down in the plant mainly by superoxide radicals. Overall the soil environment showed no obvious impact, but ¹³C signals in soil fauna suggested the carbon dots can enter the soil food chain. The Milenković group cites its earlier finding that its carbon dots were not detected in fruit. These results concern two different materials and do not replace residue assessment for any specific product.",
+      "## Limits of using carbon dots as a foliar fertilizer",
+      "First, each study uses a different carbon dot, varying in precursor, doping and emission colour; in Wang's experiment nitrogen doping alone changed the size of the effect. Results for one type cannot be transferred to another. Second, the beneficial concentration window depends on the material: 5 mg/L in maize, 100 mg/L in cotton, with benefits fading above the optimum. The concentrations in this article are experimental conditions, not recommended rates for any product. Third, varieties respond differently: under the same treatment only one of four maize genotypes showed a significant yield gain. Fourth, many experiments compare only with unsprayed plants and lack a water-spray control or a conventional foliar fertilizer control. Fifth, data on residues in soil and edible parts and on effects over several seasons are limited. For crops under drought, salinity or heat, see \"Carbon dots for plant drought, salinity and heat stress tolerance: mechanisms, evidence and trials\".",
+      "## Testing and regulating carbon dots foliar fertilizer products in Vietnam",
+      "An R&D trial should start with a record of each raw material lot. HIGEN's HiDots™ Carbon Quantum Dots have a content of ≥ 1,000 ppm, an emission peak at 430–470 nm, a DLS size of 1–20 nm and pH 4.0–8.0 under the manufacturer standard; these figures describe the raw material and are not evidence of foliar performance. \"Sourcing HiDots™ carbon quantum dots for R&D: what to check\" lists the parameters to verify on receipt. When carbon dots go into a foliar fertilizer formulation, check their dispersion stability in the nutrient salt matrix, at the formulation pH and in the dilution water. Include a water-spray control, a blank formulation without carbon dots and a range of concentrations; measure photosynthesis, chlorophyll, biomass, yield and crop quality; and take only formulations that repeat in the laboratory to randomised field trials across varieties, sites and seasons.",
+      "Research results do not replace registration. In Vietnam, a foliar fertilizer containing carbon dots must be recognised for circulation under the Law on Crop Production and the fertilizer management regulations, supported by the required trials, before it is marketed. A product claiming to control pests or diseases is a plant protection product and must be registered under the Law on Plant Protection and Quarantine. Other markets have their own fertilizer and biostimulant rules. Labels and advertising may only state approved claims. HiDots™ is supplied for research and formulation development; registering the finished product is the responsibility of the company that markets it. Fertilizer companies, institutes and universities can request research samples, technical documents and a quotation from HIGEN."
+    ],
+    "sources": [
+      {
+        "title": "Milenković I, Čamdžija Z, Žilić S, et al. (2025) — Effect of foliarly applied orange carbon dots on grain yield and quality in maize hybrids and inbred lines. Plants 15(1):8",
+        "url": "https://doi.org/10.3390/plants15010008"
+      },
+      {
+        "title": "Wang C, Yang H, Chen F, et al. (2021) — Nitrogen-doped carbon dots increased light conversion and electron supply to improve the corn photosystem and yield. Environ Sci Technol 55(18):12317–12325",
+        "url": "https://doi.org/10.1021/acs.est.1c01876"
+      },
+      {
+        "title": "Wu Q, Cao W, Chen Y, et al. (2026) — Dose-dependent effects and metabolomic analysis of foliar-applied carbon dots on cotton (Gossypium hirsutum L.) growth. Plants 15(17):2659",
+        "url": "https://doi.org/10.3390/plants15172659"
+      },
+      {
+        "title": "Zhu Y, Zhang Q, Li Y, et al. (2023) — Role of soil and foliar-applied carbon dots in plant iron biofortification and cadmium mitigation by triggering opposite iron signaling in roots. Small 19(35):e2301137",
+        "url": "https://doi.org/10.1002/smll.202301137"
+      },
+      {
+        "title": "Lei C, Ding Z, Tao M, et al. (2024) — Unraveling the distribution, metabolization, and catabolism of foliar sprayed carbon dots in maize and effect on soil environment. J Agric Food Chem 72(36):19710–19720",
+        "url": "https://doi.org/10.1021/acs.jafc.4c06672"
+      },
+      {
+        "title": "Li J, Li X, Kah M, et al. (2024) — Unlocking the potential of carbon dots in agriculture using data-driven approaches. Sci Total Environ 944:173605",
+        "url": "https://doi.org/10.1016/j.scitotenv.2024.173605"
+      }
+    ],
+    "status": "published",
+    "relatedId": "carbon-dots-in-agriculture",
+    "updated": "2026-12-13"
   }
 ]

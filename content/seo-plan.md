@@ -12,7 +12,7 @@ Thứ tự xếp theo khả năng lên trang 1 trong 1 tháng (ít đối thủ 
 | --- | --- | --- | --- | --- | --- | --- |
 | [x] | 1 | carbon dots trong nông nghiệp | carbon dots in agriculture | CQD | Cao (VI) | Bài trụ cột; liên kết tới cqd-photosynthesis, cqd-abiotic-stress và mọi bài nông nghiệp sau này |
 | [x] | 2 | carbon dots xử lý hạt giống, nảy mầm | carbon dots seed priming germination | CQD | Cao | |
-| [~] | 3 | carbon dots phân bón lá | carbon dots foliar fertilizer | CQD | Cao | Phân biệt vật liệu nghiên cứu với phân bón thành phẩm phải được công nhận lưu hành |
+| [x] | 3 | carbon dots phân bón lá | carbon dots foliar fertilizer | CQD | Cao | Phân biệt vật liệu nghiên cứu với phân bón thành phẩm phải được công nhận lưu hành |
 | [ ] | 4 | nano bạc trong nuôi cấy mô thực vật | silver nanoparticles in plant tissue culture | Ag | Cao | Khử nhiễm mẫu, môi trường nuôi cấy; ứng dụng phòng nuôi cấy mô thương mại |
 | [ ] | 5 | carbon dots phát hiện dư lượng kháng sinh trong thủy sản | carbon dot sensors for antibiotic residues in seafood | CQD | Cao | Ứng dụng phân tích, kiểm soát chất lượng thủy sản |
 | [ ] | 6 | carbon dots phát hiện dư lượng thuốc bảo vệ thực vật trên rau quả | carbon dot sensors for pesticide residues | CQD | Cao | |
@@ -69,7 +69,7 @@ Lịch sử và kho ý tưởng. Lịch chạy là bảng "Hàng đợi ưu tiê
 | [x] gộp vào cqd-library-carbon-quantum-dots-nguyen-lieu-rd | HiDots™ carbon quantum dots cho doanh nghiệp | cqd | Thương mại, thương hiệu |
 | [x] | carbon quantum dots tăng quang hợp cây trồng | cqd | Ứng dụng nông nghiệp |
 | [x] | carbon dots giúp cây chống chịu hạn, mặn, nhiệt | cqd | Ứng dụng nông nghiệp |
-| [ ] | carbon dots và phân bón lá, xử lý hạt giống | cqd | Ứng dụng nông nghiệp |
+| [x] gộp vào cqd-seed-priming, cqd-foliar | carbon dots và phân bón lá, xử lý hạt giống | cqd | Ứng dụng nông nghiệp |
 | [ ] | cảm biến huỳnh quang carbon dots phát hiện kim loại nặng | cqd | Ứng dụng phân tích |
 | [ ] | carbon dots phát hiện dư lượng thuốc bảo vệ thực vật | cqd | Ứng dụng phân tích |
 | [x] gộp vào cqd-library-cqds-mang-in-va-su-khac-biet-giua-nen | mực huỳnh quang chống hàng giả từ carbon dots | cqd | Ứng dụng vật liệu |

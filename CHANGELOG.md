@@ -1,5 +1,10 @@
 # Changelog
 
+## 2026-12-13 — chủ đề mới: carbon dots phân bón lá
+
+- Đăng cặp bài "Carbon dots phân bón lá: kết quả phun lá trên ngô, bông, lúa mì và giới hạn" / "Carbon dots foliar fertilizer: spray results in maize, cotton and wheat, and the limits" (`cqd-foliar`, 1.180–1.470 chữ, 5 mục), dòng 3 của hàng đợi ưu tiên nông nghiệp, thủy sản, thú y. Nguồn có DOI, đối chiếu qua PubMed (toàn văn PMC cho Milenković và Wu): Milenković 2025 (Plants, ngô ngoài đồng), Wang C 2021 (Environ Sci Technol, ngô), Wu 2026 (Plants, bông), Zhu 2023 (Small, lúa mì), Lei 2024 (J Agric Food Chem, số phận carbon dots đánh dấu ¹³C) và phân tích gộp Li J 2024; thông số HiDots™ lấy từ `content/products.json`. Bài liên kết tới bài trụ cột `cqd-agriculture`.
+- Dòng "carbon dots và phân bón lá, xử lý hạt giống" ở bảng lịch sử được đánh dấu gộp vào `cqd-seed-priming` và `cqd-foliar`.
+
 ## 2026-12-12 — chủ đề mới: carbon dots xử lý hạt giống, nảy mầm
 
 - Đăng cặp bài "Carbon dots xử lý hạt giống: tăng tốc nảy mầm, bằng chứng nghiên cứu và giới hạn" / "Carbon dots seed priming: faster germination, research evidence and limits" (`cqd-seed-priming`, 1.400–1.490 chữ, 6 mục), dòng 2 của hàng đợi ưu tiên nông nghiệp, thủy sản, thú y. Nguồn có DOI, đối chiếu qua PubMed (toàn văn PMC cho Minello và Abinaya): Minello 2026 (Plants, lúa), Abinaya 2024 (Sci Rep, đậu đen), Liang 2023 (Chemosphere, đậu Hà Lan), Zhou 2025 (ACS AMI, hạt lão hóa); thông số HiDots™ lấy từ `content/products.json`. Bài liên kết tới bài trụ cột `cqd-agriculture`.
