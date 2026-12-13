@@ -1,5 +1,10 @@
 # Changelog
 
+## 2026-12-14 — chủ đề mới: nano bạc trong nuôi cấy mô thực vật
+
+- Đăng cặp bài "Nano bạc trong nuôi cấy mô thực vật: khử nhiễm, môi trường không hấp và giới hạn" / "Silver nanoparticles in plant tissue culture: decontamination, non-autoclaved media and limits" (`ag-tissue-culture`, 1.050–1.350 chữ, 5 mục), dòng 4 của hàng đợi ưu tiên nông nghiệp, thủy sản, thú y. Nguồn có DOI, đối chiếu qua PubMed/OpenAlex (toàn văn PMC cho Alfarraj): Tung 2021 (In Vitro Cell Dev Biol Plant, hoa cúc, Việt Nam), Spinoso-Castillo 2017 (PCTOC, vani), Abdi 2008 (Acta Physiol Plant, nữ lang), Alfarraj 2023 (Molecules, Rumex) và tổng quan Sarmast & Salehi 2016; thông số Nano Silver lấy từ `content/products.json`. Bài liên kết bằng chữ tới bài trụ cột `cqd-agriculture`, `ag-forms`, `ag-ppm` và `ag-water`.
+- Không có chủ đề trùng ý định để gộp.
+
 ## 2026-12-13 — chủ đề mới: carbon dots phân bón lá
 
 - Đăng cặp bài "Carbon dots phân bón lá: kết quả phun lá trên ngô, bông, lúa mì và giới hạn" / "Carbon dots foliar fertilizer: spray results in maize, cotton and wheat, and the limits" (`cqd-foliar`, 1.180–1.470 chữ, 5 mục), dòng 3 của hàng đợi ưu tiên nông nghiệp, thủy sản, thú y. Nguồn có DOI, đối chiếu qua PubMed (toàn văn PMC cho Milenković và Wu): Milenković 2025 (Plants, ngô ngoài đồng), Wang C 2021 (Environ Sci Technol, ngô), Wu 2026 (Plants, bông), Zhu 2023 (Small, lúa mì), Lei 2024 (J Agric Food Chem, số phận carbon dots đánh dấu ¹³C) và phân tích gộp Li J 2024; thông số HiDots™ lấy từ `content/products.json`. Bài liên kết tới bài trụ cột `cqd-agriculture`.

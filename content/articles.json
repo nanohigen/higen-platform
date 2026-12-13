@@ -8696,5 +8696,109 @@
     "status": "published",
     "relatedId": "carbon-dots-in-agriculture",
     "updated": "2026-12-13"
+  },
+  {
+    "id": "nano-bac-trong-nuoi-cay-mo-thuc-vat",
+    "lang": "vi",
+    "translationKey": "ag-tissue-culture",
+    "series": "ag",
+    "category": "research",
+    "date": "2026-12-14",
+    "title": "Nano bạc trong nuôi cấy mô thực vật: khử nhiễm, môi trường không hấp và giới hạn",
+    "summary": "Nano bạc trong nuôi cấy mô thực vật được nghiên cứu để giảm nhiễm khuẩn, nấm ở mẫu cấy và môi trường, có khi thay một phần bước hấp. Bài phân tích kết quả trên hoa cúc tại Việt Nam, vani, nữ lang và Rumex, các giới hạn về nồng độ, loài và ổn định di truyền, cách thiết kế thử và quy định liên quan.",
+    "description": "Nano bạc trong nuôi cấy mô thực vật: kết quả khử nhiễm trên hoa cúc, vani, nữ lang, giới hạn nồng độ, cách thử và quy định tại Việt Nam.",
+    "body": [
+      "Nano bạc trong nuôi cấy mô thực vật được nghiên cứu chủ yếu cho hai việc: giảm nhiễm khuẩn, nấm ở mẫu cấy và môi trường, và trong một số trường hợp thay một phần bước hấp khử trùng môi trường. Một nhóm nghiên cứu tại Viện Nghiên cứu Khoa học Tây Nguyên (Đà Lạt) ghi nhận môi trường MS bổ sung 4 ppm nano bạc không bị nhiễm sau 4 tuần dù không hấp, và cây hoa cúc tạo ra tương đương đối chứng hấp. Các thí nghiệm trên vani, nữ lang và Rumex cũng ghi nhận giảm nhiễm, nhưng nồng độ có lợi khác nhau theo vật liệu và loài, và nồng độ cao có thể ức chế chồi. Nano bạc là công cụ hỗ trợ quy trình vô trùng, không thay thế thao tác vô trùng chuẩn.",
+      "## Vì sao nuôi cấy mô cần kiểm soát nhiễm",
+      "Nuôi cấy mô (vi nhân giống) dùng môi trường giàu đường và khoáng, nên vi khuẩn và nấm mọc nhanh hơn mẫu cấy. Nhiễm có thể đến từ bề mặt mẫu, từ vi sinh vật nội sinh trong mô, từ môi trường hoặc thao tác. Cách xử lý thường dùng là khử trùng bề mặt mẫu bằng hóa chất như javel, hấp môi trường và dụng cụ, đôi khi thêm kháng sinh. Tổng quan của Sarmast và Salehi (Molecular Biotechnology, 2016) tóm tắt rằng phần lớn nghiên cứu nano bạc trong lĩnh vực này tập trung vào tác dụng kháng vi sinh vật; ngoài ra nano bạc còn được quan tâm vì khả năng ức chế tác động của ethylene, hormone gây già hóa tích tụ trong bình cấy kín. Cơ chế khác nhau giữa hạt nano bạc và ion bạc Ag⁺ giải phóng từ hạt được phân tích trong bài \"Nano bạc và ion bạc Ag⁺ khác nhau thế nào? Cách phân biệt và đo\".",
+      "## Kết quả nghiên cứu nano bạc trong nuôi cấy mô thực vật",
+      "Hoa cúc, Việt Nam: Tùng và cộng sự (In Vitro Cellular & Developmental Biology – Plant, 2021), nhóm của Dương Tấn Nhựt, thử nano bạc làm chất khử trùng trong vi nhân giống hoa cúc quy mô lớn. Môi trường MS bổ sung 4 ppm nano bạc không bị nhiễm sau 4 tuần. Cây con trên môi trường không hấp, dùng một nửa lượng agar, tương đương đối chứng hấp. Ở các hệ thống quy mô lớn, cây con có hoạt tính enzyme chống oxy hóa cao hơn, thích nghi tốt hơn khi ra nhà kính và ra hoa sớm hơn khoảng một tuần. Nhóm tác giả cho rằng cách làm này có thể giảm chi phí vi nhân giống.",
+      "Vani, hệ ngập chìm tạm thời: Spinoso-Castillo và cộng sự (Plant Cell, Tissue and Organ Culture, 2017) bổ sung nano bạc Argovit 0, 25, 50, 100 và 200 mg/L vào bioreactor RITA®. Sau 30 ngày, nhiễm khuẩn giảm ở 50, 100 và 200 mg/L. Chồi phát triển tốt hơn ở 25 và 50 mg/L nhưng bị ức chế ở 100 và 200 mg/L, một đáp ứng hai pha (hormesis). Gốc oxy hóa hoạt động, phenolic tổng và peroxy hóa lipid tăng theo nồng độ. Tác giả kết luận 50 mg/L vừa giảm nhiễm vừa kích thích sinh trưởng trong điều kiện của họ.",
+      "Nữ lang (valerian): Abdi và cộng sự (Acta Physiologiae Plantarum, 2008) ngâm mẫu đốt thân trong nano bạc 25, 50 và 100 mg/L, 30, 60 hoặc 180 phút, trước hoặc sau khử trùng bề mặt, bốn lặp mỗi lặp 10 mẫu. Ngâm 100 mg/L sau khử trùng bề mặt cho tỷ lệ mẫu sạch cao nhất, 89 %, và nano bạc không ảnh hưởng các chỉ tiêu sinh trưởng được đo.",
+      "Rumex nervosus: Alfarraj và cộng sự (Molecules, 2023) dùng nano bạc tổng hợp từ dịch lá cây tra (Hibiscus tiliaceus), kích thước 21–26 nm theo TEM. Môi trường bổ sung 5 và 10 mg/L vẫn nhiễm; 20 và 40 mg/L không nhiễm sau 2 tuần. Ở 40 mg/L, vi khuẩn Bacillus pumilus phân lập từ bình nhiễm bị ức chế 98,12 % và nấm Alternaria alternata giảm 42,59 % sinh trưởng tản nấm. Khối lượng tươi mô sẹo tăng, nhưng phân tích RAPD ghi nhận 12,5 % băng đa hình, rõ hơn ở mô sẹo xử lý 40 mg/L.",
+      "## Giới hạn khi dùng nano bạc trong phòng nuôi cấy mô",
+      "Thứ nhất, nồng độ trong các bài không so sánh trực tiếp được: mỗi nhóm dùng một loại nano bạc khác về kích thước, chất ổn định và cách tính hàm lượng (bạc kim loại hay tổng chế phẩm). Con số 4 ppm ở hoa cúc và 50 mg/L ở vani không phải hai mức của cùng một vật liệu. Thứ hai, tác dụng phụ thuộc loài và mô: cùng một khoảng nồng độ có thể kích thích chồi ở loài này và ức chế ở loài khác. Thứ ba, nồng độ cao gây stress oxy hóa và có thể ảnh hưởng ổn định di truyền như tín hiệu RAPD ở Rumex; quy trình nhân giống thương mại cần kiểm tra tính đồng nhất của cây con. Thứ tư, nhiễm nội sinh trong mô khó loại bằng xử lý bề mặt; bài về nữ lang cho thấy vẫn còn khoảng 11 % mẫu không sạch ở nghiệm thức tốt nhất. Thứ năm, thành phần môi trường như clorua, phosphat và chất hữu cơ có thể làm nano bạc kết tụ hoặc chuyển dạng, xem bài \"Nước pha ảnh hưởng thế nào đến nano bạc? Độ cứng, độ mặn, clorua và cách thử\". Các nồng độ nêu ở đây là điều kiện thí nghiệm, không phải liều khuyến nghị cho bất kỳ sản phẩm nào.",
+      "## Thiết kế thử nano bạc cho phòng nuôi cấy mô thương mại",
+      "Một thử nghiệm nội bộ nên bắt đầu từ hồ sơ nguyên liệu. Nano Silver 15.000 ppm của HIGEN có hàm lượng bạc 14.500–16.500 ppm (ICP-OES/AAS), đỉnh hấp thụ λmax 395–420 nm, kích thước hạt ≤ 100 nm theo DLS và pH 6,0–9,0 theo TCCS 01:2026/HIGEN; các thông số này mô tả nguyên liệu, không phải bằng chứng hiệu quả trong nuôi cấy mô. Cách quy đổi ppm sang mg/L khi pha loãng được trình bày trong bài \"Nano Silver 15.000 ppm nghĩa là gì? Cách đọc và quy đổi\". Nên xác định thời điểm dùng (ngâm mẫu sau khử trùng bề mặt hay bổ sung vào môi trường), thêm nano bạc trước hay sau hấp, và có đối chứng: môi trường hấp không nano bạc, môi trường không hấp không nano bạc, và một dải nồng độ. Ghi tỷ lệ bình nhiễm theo tuần, tỷ lệ mẫu sống, số chồi, chiều dài chồi, tỷ lệ ra rễ, tỷ lệ sống khi ra vườn ươm; với dòng giống thương mại, kiểm tra thêm ổn định di truyền. Chỉ mở rộng sang lô sản xuất khi kết quả lặp lại qua nhiều lứa cấy. Bức tranh rộng hơn về vật liệu nano trong trồng trọt có trong bài \"Carbon dots trong nông nghiệp: ứng dụng, bằng chứng nghiên cứu và giới hạn\".",
+      "## Quy định liên quan",
+      "Dùng nano bạc như một hóa chất phòng thí nghiệm trong quy trình nội bộ khác với bán một sản phẩm có công dụng. Tại Việt Nam, sản phẩm chứa nano bạc được giới thiệu để phòng trừ nấm, khuẩn hại cây trồng thuộc diện thuốc bảo vệ thực vật và phải đăng ký theo Luật Bảo vệ và kiểm dịch thực vật trước khi lưu hành; cây giống nuôi cấy mô đưa ra thị trường chịu quy định về giống cây trồng theo Luật Trồng trọt. Nhãn và tài liệu quảng cáo chỉ được nêu công dụng đã được công nhận. Nano Silver 15.000 ppm của HIGEN là nguyên liệu cho nghiên cứu và phát triển; đơn vị đứng tên thành phẩm chịu trách nhiệm đăng ký. Phòng nuôi cấy mô, viện, trường và doanh nghiệp giống có thể yêu cầu mẫu nghiên cứu, hồ sơ kỹ thuật và báo giá từ HIGEN."
+    ],
+    "sources": [
+      {
+        "title": "Tung HT, Bao HG, Cuong DM, et al. (2021) — Silver nanoparticles as the sterilant in large-scale micropropagation of chrysanthemum. In Vitro Cell Dev Biol Plant 57(6):897–906",
+        "url": "https://doi.org/10.1007/s11627-021-10163-7"
+      },
+      {
+        "title": "Spinoso-Castillo JL, Chavez-Santoscoy RA, Bogdanchikova N, et al. (2017) — Antimicrobial and hormetic effects of silver nanoparticles on in vitro regeneration of vanilla (Vanilla planifolia Jacks. ex Andrews) using a temporary immersion system. Plant Cell Tiss Organ Cult 129:195–207",
+        "url": "https://doi.org/10.1007/s11240-017-1169-8"
+      },
+      {
+        "title": "Abdi G, Salehi H, Khosh-Khui M (2008) — Nano silver: a novel nanomaterial for removal of bacterial contaminants in valerian (Valeriana officinalis L.) tissue culture. Acta Physiol Plant 30(5):709–714",
+        "url": "https://doi.org/10.1007/s11738-008-0169-z"
+      },
+      {
+        "title": "Alfarraj NS, Tarroum M, Al-Qurainy F, et al. (2023) — Biosynthesis of silver nanoparticles and exploring their potential of reducing the contamination of the in vitro culture media and inducing the callus growth of Rumex nervosus explants. Molecules 28(9):3666",
+        "url": "https://doi.org/10.3390/molecules28093666"
+      },
+      {
+        "title": "Sarmast MK, Salehi H (2016) — Silver nanoparticles: an influential element in plant nanobiotechnology. Mol Biotechnol 58(7):441–449",
+        "url": "https://doi.org/10.1007/s12033-016-9943-0"
+      }
+    ],
+    "status": "published",
+    "relatedId": "nano-bac-va-ion-bac-ag",
+    "updated": "2026-12-14"
+  },
+  {
+    "id": "silver-nanoparticles-in-plant-tissue-culture",
+    "lang": "en",
+    "translationKey": "ag-tissue-culture",
+    "series": "ag",
+    "category": "research",
+    "date": "2026-12-14",
+    "title": "Silver nanoparticles in plant tissue culture: decontamination, non-autoclaved media and limits",
+    "summary": "Silver nanoparticles in plant tissue culture are studied to reduce bacterial and fungal contamination of explants and media, sometimes replacing part of autoclaving. This article reviews results in chrysanthemum in Vietnam, vanilla, valerian and Rumex, the limits around concentration, species and genetic stability, trial design and regulatory notes.",
+    "description": "Silver nanoparticles in plant tissue culture: contamination results in chrysanthemum, vanilla and valerian, limits, trial design and Vietnam rules.",
+    "body": [
+      "Silver nanoparticles in plant tissue culture are studied mainly for two jobs: reducing bacterial and fungal contamination of explants and media, and in some cases replacing part of the autoclaving step. A group at the Tay Nguyen Institute for Scientific Research in Dalat, Vietnam, reported that MS medium with 4 ppm silver nanoparticles stayed free of contamination for 4 weeks without autoclaving, and chrysanthemum plantlets grown on it matched the autoclaved control. Experiments with vanilla, valerian and Rumex also reported less contamination, but the useful concentration differed by material and species, and high concentrations can inhibit shoots. Silver nanoparticles support aseptic practice; they do not replace it.",
+      "## Why tissue culture needs contamination control",
+      "Tissue culture (micropropagation) uses media rich in sugar and minerals, so bacteria and fungi outgrow the explant. Contamination can come from the explant surface, from endophytes inside the tissue, from the medium or from handling. The usual tools are chemical surface sterilisation such as bleach, autoclaving media and instruments, and sometimes antibiotics. A review by Sarmast and Salehi (Molecular Biotechnology, 2016) notes that most work on silver nanoparticles in this field focuses on antimicrobial effects, and that their ability to inhibit ethylene, the senescence hormone that builds up in closed culture vessels, also deserves attention. How silver nanoparticles differ from the Ag⁺ ions they release is covered in \"Silver nanoparticles vs silver ions: how they differ and how to measure them\".",
+      "## Research results for silver nanoparticles in plant tissue culture",
+      "Chrysanthemum, Vietnam: Tung and colleagues (In Vitro Cellular & Developmental Biology – Plant, 2021), in Duong Tan Nhut's group, tested silver nanoparticles as the sterilant in large-scale chrysanthemum micropropagation. MS medium with 4 ppm silver nanoparticles was free of contamination after 4 weeks. Plantlets on non-autoclaved medium with half the usual agar matched the autoclaved control. In large-scale systems the plantlets showed higher antioxidant enzyme activity, acclimatised better in the greenhouse and flowered about a week earlier. The authors suggest the approach could cut micropropagation costs.",
+      "Vanilla in temporary immersion: Spinoso-Castillo and colleagues (Plant Cell, Tissue and Organ Culture, 2017) added Argovit silver nanoparticles at 0, 25, 50, 100 and 200 mg/L to RITA® bioreactors. After 30 days, bacterial contamination fell at 50, 100 and 200 mg/L. Shoot growth was stimulated at 25 and 50 mg/L and inhibited at 100 and 200 mg/L, a biphasic (hormetic) response. Reactive oxygen species, total phenolics and lipid peroxidation rose with concentration. The authors concluded that 50 mg/L both reduced contamination and stimulated growth under their conditions.",
+      "Valerian: Abdi and colleagues (Acta Physiologiae Plantarum, 2008) immersed nodal explants in 25, 50 and 100 mg/L nano silver for 30, 60 or 180 minutes, before or after surface sterilisation, with four replicates of 10 explants. 100 mg/L after surface sterilisation gave the highest share of clean explants, 89 %, and nano silver did not affect the growth traits measured.",
+      "Rumex nervosus: Alfarraj and colleagues (Molecules, 2023) used silver nanoparticles synthesised with Hibiscus tiliaceus leaf extract, 21–26 nm by TEM. Media with 5 and 10 mg/L were still contaminated; 20 and 40 mg/L stayed clean for 2 weeks. At 40 mg/L, Bacillus pumilus isolated from contaminated jars was inhibited by 98.12 % and radial growth of Alternaria alternata fell by 42.59 %. Callus fresh weight increased, but RAPD analysis found 12.5 % polymorphic bands, more visible in callus treated with 40 mg/L.",
+      "## Limits of silver nanoparticles in the tissue culture lab",
+      "First, concentrations across papers are not directly comparable: each group used a different silver nanoparticle material, with different size, stabiliser and basis for expressing content (metallic silver or total formulation). 4 ppm in chrysanthemum and 50 mg/L in vanilla are not two levels of the same material. Second, the effect depends on species and tissue: the same range can stimulate shoots in one species and inhibit them in another. Third, high concentrations cause oxidative stress and may affect genetic stability, as the RAPD signal in Rumex suggests; commercial propagation protocols should check plantlet uniformity. Fourth, endophytic contamination is hard to remove with surface treatment; even the best valerian treatment left about 11 % of explants contaminated. Fifth, medium components such as chloride, phosphate and organics can make silver nanoparticles aggregate or transform; see \"How dilution water affects nano silver: hardness, salinity, chloride and how to test\". The concentrations in this article are experimental conditions, not recommended rates for any product.",
+      "## Designing a silver nanoparticle trial for a commercial tissue culture lab",
+      "An in-house trial should start from the raw material record. HIGEN's Nano Silver 15,000 ppm has a silver content of 14,500–16,500 ppm (ICP-OES/AAS), an absorption peak λmax of 395–420 nm, a DLS particle size of ≤ 100 nm and pH 6.0–9.0 under TCCS 01:2026/HIGEN; these figures describe the raw material and are not evidence of performance in tissue culture. Converting ppm to mg/L for dilution is explained in \"What does 15,000 ppm nano silver mean? Reading and converting it\". Decide where silver is used (explant soak after surface sterilisation or added to the medium), whether it is added before or after autoclaving, and include controls: autoclaved medium without silver, non-autoclaved medium without silver, and a range of concentrations. Record contaminated vessels by week, explant survival, shoot number and length, rooting and survival in the nursery; for commercial clones, also check genetic stability. Scale up to production batches only when results repeat over several subculture cycles. The wider picture of nanomaterials in crop production is covered in \"Carbon dots in agriculture: applications, research evidence and limits\".",
+      "## Regulatory notes",
+      "Using silver nanoparticles as a laboratory reagent in an internal protocol is different from selling a product with a claimed function. In Vietnam, a product containing nano silver that is promoted to control fungal or bacterial plant diseases is a plant protection product and must be registered under the Law on Plant Protection and Quarantine before it is marketed, and tissue-cultured plantlets placed on the market fall under seed and plant variety rules of the Law on Crop Production. Other markets have their own rules. Labels and advertising may only state approved claims. HIGEN's Nano Silver 15,000 ppm is supplied for research and development; registering the finished product is the responsibility of the company that markets it. Tissue culture labs, institutes, universities and nurseries can request research samples, technical documents and a quotation from HIGEN."
+    ],
+    "sources": [
+      {
+        "title": "Tung HT, Bao HG, Cuong DM, et al. (2021) — Silver nanoparticles as the sterilant in large-scale micropropagation of chrysanthemum. In Vitro Cell Dev Biol Plant 57(6):897–906",
+        "url": "https://doi.org/10.1007/s11627-021-10163-7"
+      },
+      {
+        "title": "Spinoso-Castillo JL, Chavez-Santoscoy RA, Bogdanchikova N, et al. (2017) — Antimicrobial and hormetic effects of silver nanoparticles on in vitro regeneration of vanilla (Vanilla planifolia Jacks. ex Andrews) using a temporary immersion system. Plant Cell Tiss Organ Cult 129:195–207",
+        "url": "https://doi.org/10.1007/s11240-017-1169-8"
+      },
+      {
+        "title": "Abdi G, Salehi H, Khosh-Khui M (2008) — Nano silver: a novel nanomaterial for removal of bacterial contaminants in valerian (Valeriana officinalis L.) tissue culture. Acta Physiol Plant 30(5):709–714",
+        "url": "https://doi.org/10.1007/s11738-008-0169-z"
+      },
+      {
+        "title": "Alfarraj NS, Tarroum M, Al-Qurainy F, et al. (2023) — Biosynthesis of silver nanoparticles and exploring their potential of reducing the contamination of the in vitro culture media and inducing the callus growth of Rumex nervosus explants. Molecules 28(9):3666",
+        "url": "https://doi.org/10.3390/molecules28093666"
+      },
+      {
+        "title": "Sarmast MK, Salehi H (2016) — Silver nanoparticles: an influential element in plant nanobiotechnology. Mol Biotechnol 58(7):441–449",
+        "url": "https://doi.org/10.1007/s12033-016-9943-0"
+      }
+    ],
+    "status": "published",
+    "relatedId": "silver-nanoparticles-vs-silver-ions",
+    "updated": "2026-12-14"
   }
 ]
