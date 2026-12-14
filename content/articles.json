@@ -8800,5 +8800,125 @@
     "status": "published",
     "relatedId": "silver-nanoparticles-vs-silver-ions",
     "updated": "2026-12-14"
+  },
+  {
+    "id": "carbon-dots-phat-hien-du-luong-khang-sinh-trong-thuy-san",
+    "lang": "vi",
+    "translationKey": "cqd-antibiotic-seafood",
+    "series": "cqd",
+    "category": "research",
+    "date": "2026-12-15",
+    "title": "Carbon dots phát hiện dư lượng kháng sinh trong thủy sản: cảm biến huỳnh quang, kết quả trên tôm cá và giới hạn",
+    "summary": "Carbon dots phát hiện dư lượng kháng sinh trong thủy sản nhờ tín hiệu huỳnh quang thay đổi khi gặp kháng sinh. Bài phân tích các nghiên cứu trên tôm, cá rô phi và nước nuôi, cách đọc giới hạn phát hiện và độ thu hồi, vì sao kết quả chỉ là sàng lọc và cần xác nhận bằng LC-MS/MS, cùng ngưỡng EU áp dụng cho thủy sản xuất khẩu.",
+    "description": "Carbon dots phát hiện dư lượng kháng sinh trong thủy sản: kết quả trên tôm, cá, nước nuôi, giới hạn phát hiện và vì sao cần xác nhận LC-MS/MS.",
+    "body": [
+      "Carbon dots phát hiện dư lượng kháng sinh trong thủy sản dựa trên một nguyên lý đơn giản: huỳnh quang của chấm carbon bị dập tắt, phục hồi hoặc đổi tỷ lệ màu khi gặp một kháng sinh nhất định, và mức thay đổi tỷ lệ với nồng độ. Các nghiên cứu đã thử cách này trên tôm, cá rô phi, cá nuôi và nước ao, với giới hạn phát hiện từ dưới 1 ng/mL đến hàng chục µmol/L tùy thiết kế, và độ thu hồi mẫu thêm chuẩn khoảng 90–106 %. Đây là công cụ sàng lọc nhanh tại chỗ, chưa thay được phương pháp xác nhận bằng sắc ký ghép khối phổ mà cơ quan kiểm soát và nhà nhập khẩu chấp nhận.",
+      "## Vì sao cần sàng lọc nhanh dư lượng kháng sinh trong thủy sản",
+      "Kháng sinh nhóm tetracycline, sulfonamide, quinolone và một số chất bị cấm như chloramphenicol, nitrofuran là đối tượng kiểm tra thường xuyên trong tôm, cá xuất khẩu. Với chất không được phép dùng, Quy định (EU) 2019/1871 đặt điểm tham chiếu hành động (RPA) rất thấp: chloramphenicol 0,15 µg/kg, mỗi chất chuyển hóa nitrofuran (AOZ, AMOZ, AHD, SEM, DNSH) 0,5 µg/kg, và tổng malachite green với leucomalachite green 0,5 µg/kg, áp dụng từ 28/11/2022. Phân tích xác nhận bằng LC-MS/MS chính xác nhưng tốn thời gian, cần phòng thí nghiệm và nhân lực chuyên môn. Doanh nghiệp chế biến, trại nuôi và đại lý thu mua vì vậy cần một bước sàng lọc rẻ, nhanh để chọn lô nào gửi đi xác nhận. Cảm biến huỳnh quang dùng carbon dots được nghiên cứu cho đúng vai trò này.",
+      "## Cảm biến carbon dots hoạt động thế nào",
+      "Có ba kiểu tín hiệu chính. Kiểu \"tắt\" (turn-off): kháng sinh làm giảm huỳnh quang của carbon dots, thường do hiệu ứng lọc trong, dập tắt tĩnh hoặc truyền năng lượng; cách phân biệt các cơ chế này được trình bày trong bài \"Đồ thị Stern–Volmer khi nghiên cứu CQDs: đọc K_SV và phân biệt dập tắt động, tĩnh, FRET, lọc trong\". Kiểu \"bật\" (turn-on): carbon dots gắn với chất dập tắt, khi kháng sinh xuất hiện thì huỳnh quang phục hồi. Kiểu tỷ lệ (ratiometric): đo tỷ số hai đỉnh phát xạ, giúp giảm sai số do nồng độ đầu dò, đèn và nền mẫu, và cho phép đọc bằng màu sắc qua camera điện thoại. Carbon dots trần ít chọn lọc vì nhiều kháng sinh cùng nhóm có cấu trúc gần nhau; độ chọn lọc thường đến từ lớp nhận diện như aptamer, polymer in dấu phân tử (MIP) hoặc ion kim loại phối trí.",
+      "## Kết quả nghiên cứu trên tôm, cá và nước nuôi",
+      "Tôm, nhiều kháng sinh cùng lúc: Tong và cộng sự (ACS Sensors, 2022) chế tạo chip vi lưu trên giấy in laser chứa carbon dots nhiều màu gắn aptamer và tấm MoS₂ làm chất nhận năng lượng. Khi có sulfamethazine, oxytetracycline hoặc chloramphenicol, huỳnh quang phục hồi và được đọc bằng điện thoại trong hộp in 3D. Thời gian phản hồi 15 phút, độ nhạy 0,47, 0,48 và 0,34 ng/mL; độ thu hồi trên mẫu tôm 95,2–106,1 %, RSD dưới 6 %.",
+      "Cá, tetracycline: Yang và cộng sự (Spectrochimica Acta A, 2018) phủ silica in dấu phân tử lên carbon quantum dots và đo huỳnh quang đồng bộ. Tetracycline dập tắt tín hiệu qua hiệu ứng lọc trong, tuyến tính trong khoảng 0,1–50 µmol/L, giới hạn phát hiện 9 nmol/L; độ thu hồi trên mẫu cá 98,4–103,1 %, RSD dưới 6,0 %.",
+      "Mẫu nuôi trồng thủy sản: Zhao và cộng sự (Journal of Fluorescence, 2025) dùng carbon dots phát xạ kép (425 và 540 nm) từ cà rốt để đo tỷ lệ tetracycline và oxytetracycline. Giới hạn phát hiện 17,7 nmol/L và 22,04 nmol/L; độ thu hồi trong nước hồ và mẫu nuôi trồng thủy sản 90,4–103,5 %, được đối chiếu bằng HPLC.",
+      "Cá rô phi: Wang và cộng sự (Journal of Agricultural and Food Chemistry, 2025) kết hợp carbon dots từ tính với chip vi lưu điều khiển bằng nam châm điện, đọc cả huỳnh quang và so màu. Giới hạn phát hiện tetracycline là 11 và 43 µmol/L, kết quả trên cá rô phi tương đương HPLC. Ở Việt Nam, nhóm của Trường Đại học Bách khoa, ĐHQG-HCM (Khoa và cộng sự, Analytical and Bioanalytical Chemistry, 2025) dùng carbon dots phối trí sắt từ cây cỏ lào làm enzyme nano mô phỏng peroxidase trong thiết bị đo màu cầm tay, phát hiện tetracycline trong nước với giới hạn 1,34 µmol/L và độ thu hồi 95–102 %; nghiên cứu này dùng mẫu nước, chưa phải mô tôm cá.",
+      "## Giới hạn trước khi dùng ngoài thực tế",
+      "Thứ nhất, giới hạn phát hiện báo cáo trong dung dịch hoặc dịch chiết chưa phải giới hạn trên mô. Đơn vị ng/mL hay µmol/L trong bài báo cần quy đổi qua hệ số pha loãng của bước chiết để so với ngưỡng µg/kg. Nhiều cảm biến có giới hạn ở mức µmol/L, tức hàng trăm đến hàng nghìn µg/L, cao hơn nhiều so với RPA 0,15 µg/kg của chloramphenicol. Thứ hai, mẫu thật là mẫu thêm chuẩn trong vài lô; chưa có thử liên phòng hay so sánh trên số lượng lớn mẫu tự nhiên nhiễm. Thứ ba, nền mẫu tôm cá có protein, chất béo, muối và chất huỳnh quang riêng; độ mặn và pH thay đổi có thể làm lệch tín hiệu, xem bài \"Độ bền CQDs trong nước muối: sàng lọc kết tụ và huỳnh quang theo lực ion\" và \"Hiệu ứng lọc trong (inner filter) khi đo huỳnh quang CQDs: nhận biết, pha loãng và hiệu chỉnh\". Thứ tư, theo Quy định thực thi (EU) 2021/808, phương pháp sàng lọc phải có tỷ lệ âm tính giả không quá 5 % và mẫu nghi ngờ phải được xác nhận bằng phương pháp khẳng định; với chất bị cấm, phương pháp xác nhận dựa trên khối phổ. Kết quả âm tính từ cảm biến không phải chứng nhận lô hàng đạt.",
+      "## Doanh nghiệp R&D thử carbon dots cho cảm biến thế nào",
+      "Một dự án cảm biến nên bắt đầu từ nguyên liệu có thông số ổn định. HiDots™ Carbon Quantum Dots của HIGEN có hàm lượng ≥ 1.000 ppm (khối lượng khô), đỉnh phát xạ 430–470 nm, hiệu suất lượng tử ≥ 10 % (so với quinine sulfate), kích thước 1–20 nm theo DLS và pH 4,0–8,0; đây là thông số nguyên liệu, chưa có dữ liệu HIGEN về phát hiện kháng sinh. Nhóm R&D cần tự gắn lớp nhận diện, xác định khoảng tuyến tính, giới hạn phát hiện trong nền tôm cá thật, độ chọn lọc với các kháng sinh cùng nhóm và độ lặp lại giữa các lô carbon dots; kiểm tra nghiệm thu nguyên liệu được trình bày trong bài \"Mua carbon quantum dots HiDots™ làm nguyên liệu R&D: cần kiểm tra gì?\". Mọi kết quả dương tính hay nghi ngờ phải gửi phòng thử nghiệm được công nhận để xác nhận. Bộ kit hoặc thiết bị thương mại dùng trong kiểm soát chất lượng thủy sản phải đáp ứng yêu cầu thẩm định phương pháp và quy định chuyên ngành của Việt Nam và thị trường nhập khẩu. Bức tranh chung về chấm carbon trong sản xuất nông nghiệp có trong bài trụ cột \"Carbon dots trong nông nghiệp: ứng dụng, bằng chứng nghiên cứu và giới hạn\". Viện, trường và doanh nghiệp phát triển cảm biến có thể yêu cầu mẫu nghiên cứu, hồ sơ kỹ thuật và báo giá HiDots™ từ HIGEN."
+    ],
+    "sources": [
+      {
+        "title": "Tong X, Lin X, Duan N, Wang Z, Wu S (2022) — Laser-printed paper-based microfluidic chip based on a multicolor fluorescence carbon dot biosensor for visual determination of multiantibiotics in aquatic products. ACS Sens",
+        "url": "https://doi.org/10.1021/acssensors.2c02008"
+      },
+      {
+        "title": "Yang J, Lin ZZ, Nur AZ, et al. (2018) — Detection of trace tetracycline in fish via synchronous fluorescence quenching with carbon quantum dots coated with molecularly imprinted silica. Spectrochim Acta A Mol Biomol Spectrosc",
+        "url": "https://doi.org/10.1016/j.saa.2017.09.066"
+      },
+      {
+        "title": "Zhao T, Wang Z, Zhang R, Xu H, et al. (2025) — Carrot-derived nitrogen-doped dual-emission carbon dots for ratiometric detection of tetracycline and oxytetracycline. J Fluoresc",
+        "url": "https://doi.org/10.1007/s10895-025-04531-4"
+      },
+      {
+        "title": "Wang L, Wang W, Zhang S, Wei J, et al. (2025) — G-quadruplex DNAzyme-based biocatalysis combined with an intelligent electromagnetic-actuated microfluidic chip for tetracycline detection. J Agric Food Chem",
+        "url": "https://doi.org/10.1021/acs.jafc.4c09976"
+      },
+      {
+        "title": "Khoa NHD, Nghia NN, Huy BT, Minh DTC, et al. (2025) — Tetracycline detection via carbon dots-Fe coordination from Chromolaena odorata using a portable device. Anal Bioanal Chem",
+        "url": "https://doi.org/10.1007/s00216-025-06125-2"
+      },
+      {
+        "title": "Commission Regulation (EU) 2019/1871 on reference points for action for non-allowed pharmacologically active substances present in food of animal origin",
+        "url": "https://eur-lex.europa.eu/eli/reg/2019/1871/oj"
+      },
+      {
+        "title": "Commission Implementing Regulation (EU) 2021/808 on the performance of analytical methods for residues of pharmacologically active substances used in food-producing animals",
+        "url": "https://eur-lex.europa.eu/eli/reg_impl/2021/808/oj/eng"
+      }
+    ],
+    "status": "published",
+    "relatedId": "cqds-duong-stern-volmer-quanh-nguyen-lieu",
+    "updated": "2026-12-15"
+  },
+  {
+    "id": "carbon-dot-sensors-antibiotic-residues-seafood",
+    "lang": "en",
+    "translationKey": "cqd-antibiotic-seafood",
+    "series": "cqd",
+    "category": "research",
+    "date": "2026-12-15",
+    "title": "Carbon dot sensors for antibiotic residues in seafood: how they work, shrimp and fish results, and limits",
+    "summary": "Carbon dot sensors for antibiotic residues in seafood read a change in fluorescence when an antibiotic is present. This article reviews studies in shrimp, tilapia, fish and aquaculture water, explains how to read detection limits and recoveries, why results are screening only and need LC-MS/MS confirmation, and the EU reference points that apply to exported seafood.",
+    "description": "Carbon dot sensors for antibiotic residues in seafood: shrimp, fish and pond-water results, detection limits, and why LC-MS/MS confirmation is needed.",
+    "body": [
+      "Carbon dot sensors for antibiotic residues in seafood rely on a simple principle: the fluorescence of carbon dots is quenched, restored or shifts in colour ratio when a target antibiotic is present, and the change scales with concentration. Studies have tested the approach in shrimp, tilapia, farmed fish and pond water, with detection limits ranging from below 1 ng/mL to tens of µmol/L depending on design, and spike recoveries of roughly 90–106 %. These are rapid on-site screening tools; they do not replace the mass-spectrometry confirmation that regulators and importers accept.",
+      "## Why seafood needs rapid antibiotic residue screening",
+      "Tetracyclines, sulfonamides, quinolones and prohibited substances such as chloramphenicol and nitrofurans are routine targets in exported shrimp and fish. For substances that are not allowed, Regulation (EU) 2019/1871 sets very low reference points for action (RPA): chloramphenicol 0.15 µg/kg, 0.5 µg/kg for each nitrofuran metabolite (AOZ, AMOZ, AHD, SEM, DNSH), and 0.5 µg/kg for the sum of malachite green and leucomalachite green, applicable from 28 November 2022. Confirmatory LC-MS/MS analysis is accurate but slow and needs a laboratory and trained staff. Processors, farms and buying agents therefore want a cheap, fast screening step to decide which lots to send for confirmation. Fluorescent carbon dot sensors are being researched for exactly that role.",
+      "## How carbon dot sensors work",
+      "There are three main signal formats. Turn-off: the antibiotic lowers carbon dot fluorescence, usually through the inner filter effect, static quenching or energy transfer; how to tell these mechanisms apart is covered in \"Stern–Volmer plots for carbon dots: reading K_SV and telling dynamic, static, FRET and inner filter quenching apart\". Turn-on: the carbon dots are paired with a quencher and fluorescence recovers when the antibiotic binds. Ratiometric: the ratio of two emission peaks is measured, which reduces errors from probe concentration, lamp drift and sample background, and allows colour reading with a smartphone camera. Bare carbon dots are poorly selective because antibiotics in the same class are structurally similar; selectivity usually comes from a recognition layer such as an aptamer, a molecularly imprinted polymer (MIP) or a coordinated metal ion.",
+      "## Research results in shrimp, fish and aquaculture water",
+      "Shrimp, several antibiotics at once: Tong et al. (ACS Sensors, 2022) built a laser-printed paper microfluidic chip carrying multicolour carbon dots conjugated with aptamers, with MoS₂ nanosheets as the energy acceptor. In the presence of sulfamethazine, oxytetracycline or chloramphenicol, fluorescence recovered and was read with a smartphone in a 3D-printed box. Response time was 15 minutes, sensitivities were 0.47, 0.48 and 0.34 ng/mL, and recoveries in shrimp samples were 95.2–106.1 % with RSD below 6 %.",
+      "Fish, tetracycline: Yang et al. (Spectrochimica Acta A, 2018) coated carbon quantum dots with molecularly imprinted silica and used synchronous fluorescence. Tetracycline quenched the signal through the inner filter effect, linear from 0.1 to 50 µmol/L with a detection limit of 9 nmol/L; recoveries in fish samples were 98.4–103.1 % with RSD below 6.0 %.",
+      "Aquaculture samples: Zhao et al. (Journal of Fluorescence, 2025) used dual-emission carbon dots (425 and 540 nm) made from carrot for ratiometric detection of tetracycline and oxytetracycline. Detection limits were 17.7 nmol/L and 22.04 nmol/L, and recoveries in lake water and aquaculture samples were 90.4–103.5 %, checked against HPLC.",
+      "Tilapia: Wang et al. (Journal of Agricultural and Food Chemistry, 2025) combined magnetic carbon dots with an electromagnet-driven microfluidic chip read by fluorescence and colour. Tetracycline detection limits were 11 and 43 µmol/L, and tilapia results were comparable to HPLC. In Vietnam, a team at Ho Chi Minh City University of Technology, VNU-HCM (Khoa et al., Analytical and Bioanalytical Chemistry, 2025) used iron-coordinated carbon dots from Chromolaena odorata as a peroxidase-mimicking nanozyme in a handheld colorimetric device, detecting tetracycline in water with a limit of 1.34 µmol/L and recoveries of 95–102 %; this study used water samples, not shrimp or fish tissue.",
+      "## Limits before field use",
+      "First, detection limits reported in solution or extract are not limits in tissue. Units such as ng/mL or µmol/L must be converted through the extraction dilution factor before comparison with µg/kg thresholds. Many sensors detect at the µmol/L level, i.e. hundreds to thousands of µg/L, far above the 0.15 µg/kg RPA for chloramphenicol. Second, real samples are usually a few spiked lots; inter-laboratory trials or large comparisons on naturally incurred samples are lacking. Third, shrimp and fish matrices contain proteins, fats, salts and their own fluorophores; changes in salinity and pH can bias the signal, see \"Carbon quantum dot stability in saline media: screening aggregation and fluorescence against ionic strength\" and \"Inner filter effect in carbon dot fluorescence: how to spot it, dilute and correct\". Fourth, under Implementing Regulation (EU) 2021/808, screening methods must have a false-compliant rate of 5 % or less and suspect samples must be confirmed by a confirmatory method; for prohibited substances confirmation relies on mass spectrometry. A negative sensor result is not a certificate that a lot complies.",
+      "## How R&D teams can trial carbon dots for sensors",
+      "A sensor project should start from a raw material with stable specifications. HIGEN's HiDots™ Carbon Quantum Dots have a content of ≥ 1,000 ppm (gravimetric), an emission peak of 430–470 nm, a quantum yield of ≥ 10 % (relative to quinine sulfate), a DLS size of 1–20 nm and pH 4.0–8.0; these are material specifications, and HIGEN has no data of its own on antibiotic detection. The R&D team needs to add its own recognition layer, establish the linear range, the detection limit in real shrimp and fish matrices, selectivity against related antibiotics and repeatability across carbon dot lots; incoming material checks are covered in \"Sourcing HiDots™ carbon quantum dots for R&D: what to check\". Any positive or suspect result must go to an accredited laboratory for confirmation. Commercial kits or devices used in seafood quality control must meet method validation requirements and the sector rules of Vietnam and of the importing market. For the wider picture of carbon dots in farming, see the pillar article \"Carbon dots in agriculture: applications, research evidence and limits\". Institutes, universities and companies developing sensors can request HiDots™ research samples, technical documents and a quotation from HIGEN."
+    ],
+    "sources": [
+      {
+        "title": "Tong X, Lin X, Duan N, Wang Z, Wu S (2022) — Laser-printed paper-based microfluidic chip based on a multicolor fluorescence carbon dot biosensor for visual determination of multiantibiotics in aquatic products. ACS Sens",
+        "url": "https://doi.org/10.1021/acssensors.2c02008"
+      },
+      {
+        "title": "Yang J, Lin ZZ, Nur AZ, et al. (2018) — Detection of trace tetracycline in fish via synchronous fluorescence quenching with carbon quantum dots coated with molecularly imprinted silica. Spectrochim Acta A Mol Biomol Spectrosc",
+        "url": "https://doi.org/10.1016/j.saa.2017.09.066"
+      },
+      {
+        "title": "Zhao T, Wang Z, Zhang R, Xu H, et al. (2025) — Carrot-derived nitrogen-doped dual-emission carbon dots for ratiometric detection of tetracycline and oxytetracycline. J Fluoresc",
+        "url": "https://doi.org/10.1007/s10895-025-04531-4"
+      },
+      {
+        "title": "Wang L, Wang W, Zhang S, Wei J, et al. (2025) — G-quadruplex DNAzyme-based biocatalysis combined with an intelligent electromagnetic-actuated microfluidic chip for tetracycline detection. J Agric Food Chem",
+        "url": "https://doi.org/10.1021/acs.jafc.4c09976"
+      },
+      {
+        "title": "Khoa NHD, Nghia NN, Huy BT, Minh DTC, et al. (2025) — Tetracycline detection via carbon dots-Fe coordination from Chromolaena odorata using a portable device. Anal Bioanal Chem",
+        "url": "https://doi.org/10.1007/s00216-025-06125-2"
+      },
+      {
+        "title": "Commission Regulation (EU) 2019/1871 on reference points for action for non-allowed pharmacologically active substances present in food of animal origin",
+        "url": "https://eur-lex.europa.eu/eli/reg/2019/1871/oj"
+      },
+      {
+        "title": "Commission Implementing Regulation (EU) 2021/808 on the performance of analytical methods for residues of pharmacologically active substances used in food-producing animals",
+        "url": "https://eur-lex.europa.eu/eli/reg_impl/2021/808/oj/eng"
+      }
+    ],
+    "status": "published",
+    "relatedId": "reading-stern-volmer-plots-for-carbon-dots",
+    "updated": "2026-12-15"
   }
 ]

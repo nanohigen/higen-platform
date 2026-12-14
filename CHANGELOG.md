@@ -1,5 +1,10 @@
 # Changelog
 
+## 2026-12-15 — chủ đề mới: carbon dots phát hiện dư lượng kháng sinh trong thủy sản
+
+- Đăng cặp bài "Carbon dots phát hiện dư lượng kháng sinh trong thủy sản: cảm biến huỳnh quang, kết quả trên tôm cá và giới hạn" / "Carbon dot sensors for antibiotic residues in seafood: how they work, shrimp and fish results, and limits" (`cqd-antibiotic-seafood`, 1.020–1.280 chữ, 5 mục), dòng 5 của hàng đợi ưu tiên nông nghiệp, thủy sản, thú y. Nguồn có DOI, đối chiếu qua PubMed: Tong 2022 (ACS Sens, tôm), Yang 2018 (Spectrochim Acta A, cá), Zhao 2025 (J Fluoresc, mẫu nuôi thủy sản), Wang 2025 (J Agric Food Chem, cá rô phi), Khoa 2025 (Anal Bioanal Chem, ĐH Bách khoa TP.HCM, mẫu nước); quy định EU 2019/1871 (RPA) và 2021/808 (sàng lọc và xác nhận) trên EUR-Lex. Thông số HiDots™ lấy từ `content/products.json`. Bài liên kết bằng chữ tới bài trụ cột `cqd-agriculture`, bài Stern–Volmer, lọc trong, nền muối và bài thu mua HiDots™.
+- Không có chủ đề trùng ý định để gộp; dòng "cảm biến huỳnh quang carbon dots" ở bảng lịch sử vẫn để mở vì khác ý định (tổng quan cảm biến).
+
 ## 2026-12-14 — chủ đề mới: nano bạc trong nuôi cấy mô thực vật
 
 - Đăng cặp bài "Nano bạc trong nuôi cấy mô thực vật: khử nhiễm, môi trường không hấp và giới hạn" / "Silver nanoparticles in plant tissue culture: decontamination, non-autoclaved media and limits" (`ag-tissue-culture`, 1.050–1.350 chữ, 5 mục), dòng 4 của hàng đợi ưu tiên nông nghiệp, thủy sản, thú y. Nguồn có DOI, đối chiếu qua PubMed/OpenAlex (toàn văn PMC cho Alfarraj): Tung 2021 (In Vitro Cell Dev Biol Plant, hoa cúc, Việt Nam), Spinoso-Castillo 2017 (PCTOC, vani), Abdi 2008 (Acta Physiol Plant, nữ lang), Alfarraj 2023 (Molecules, Rumex) và tổng quan Sarmast & Salehi 2016; thông số Nano Silver lấy từ `content/products.json`. Bài liên kết bằng chữ tới bài trụ cột `cqd-agriculture`, `ag-forms`, `ag-ppm` và `ag-water`.
