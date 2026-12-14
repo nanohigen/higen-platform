@@ -23,13 +23,14 @@ Website B2B của Công ty TNHH CNSH HIGEN tại [nanohigen.com](https://nanohig
 | `category` | `knowledge` cho kiến thức, `research` cho nghiên cứu và ứng dụng, `news` cho tin HIGEN. |
 | `date` | Ngày xuất bản theo dạng `YYYY-MM-DD`. |
 | `title`, `summary`, `body` | Tiêu đề, tóm tắt riêng cho ngôn ngữ đang đăng và nội dung dưới dạng mảng đoạn văn. |
+| `seoTitle` | Tùy chọn. Tiêu đề hiển thị trên Google (thẻ `<title>`), tối đa 60 ký tự. Khi bỏ trống, bản dựng lấy phần `title` trước dấu `:` hoặc `?` đầu tiên, hoặc cắt `title` ở 60 ký tự. Nên điền khi cách cắt tự động bị cụt nghĩa. H1 của bài luôn là `title` đầy đủ. |
 | `sources` | Mảng đối tượng với `title` và `url` HTTPS. Bài nghiên cứu cần ít nhất một nguồn công khai. |
 | `status` | `published` cho phiên bản đã duyệt. |
 | `updated` | Tùy chọn. Ngày cập nhật nội dung `YYYY-MM-DD`, không sớm hơn `date`. Dùng cho `lastmod` trong sitemap và `dateModified`. |
 
-Trong `body`, đoạn bắt đầu bằng `## ` được dựng thành tiêu đề mục (H2) của bài.
+Trong `body`, đoạn bắt đầu bằng `## ` được dựng thành tiêu đề mục (H2) của bài. Khi nhắc tới bài khác bằng tiêu đề đặt trong ngoặc kép, ví dụ `bài "Carbon dots trong nông nghiệp: ứng dụng, bằng chứng nghiên cứu và giới hạn"`, bản dựng tự biến tiêu đề đó thành liên kết nếu khớp nguyên văn `title` của một bài cùng ngôn ngữ.
 
-Gộp chủ đề: thêm `mergedInto` (translationKey của bài chính) vào cả bản Việt và Anh của chủ đề bị gộp. Trang cũ vẫn tồn tại để không gãy liên kết, nhưng có `noindex`, canonical trỏ về bài chính, chỉ còn câu dẫn sang bài chính và bị loại khỏi thư viện, sitemap, danh sách liên quan.
+Gộp chủ đề: thêm `mergedInto` (translationKey của bài chính) vào cả bản Việt và Anh của chủ đề bị gộp. URL cũ không còn trang riêng mà chuyển hướng 301 sang bài chính; bản dựng tự thêm các dòng này vào `dist/_redirects` sau các dòng viết tay trong `public/_redirects`. Bài bị gộp bị loại khỏi thư viện, sitemap và danh sách liên quan; `relatedId` hoặc tiêu đề trích dẫn trỏ tới bài bị gộp được chuyển sang bài chính.
 
 ## Trang sản phẩm
 

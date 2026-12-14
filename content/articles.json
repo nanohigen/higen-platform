@@ -1351,6 +1351,7 @@
     "category": "research",
     "date": "2026-12-08",
     "title": "Hiệu suất lượng tử huỳnh quang (QY) của CQDs là gì và đo thế nào?",
+    "seoTitle": "Hiệu suất lượng tử huỳnh quang (QY) của CQDs: cách đo",
     "summary": "QY là tỷ lệ photon phát ra trên photon hấp thụ. Cách phân biệt QY với cường độ, đo tương đối với quinine sulfate, đo tuyệt đối bằng quả cầu tích phân và đọc QY trên CoA.",
     "body": [
       "Hiệu suất lượng tử huỳnh quang (photoluminescence quantum yield, viết tắt QY hoặc PLQY) của chấm lượng tử carbon (CQDs) là tỷ lệ giữa số photon mẫu phát ra dưới dạng huỳnh quang và số photon mẫu hấp thụ. QY 10 % nghĩa là cứ 100 photon được hấp thụ thì có 10 photon phát ra; phần năng lượng còn lại mất đi qua các quá trình không bức xạ. QY được đo theo hai cách: tương đối, so với chất chuẩn đã biết QY trên máy huỳnh quang thông thường, và tuyệt đối, bằng quả cầu tích phân. Bài này giải thích hai cách đo, vì sao QY của carbon dots chênh lệch nhiều giữa các báo cáo và cần ghi gì khi so sánh.",
@@ -2574,6 +2575,7 @@
     "category": "knowledge",
     "date": "2026-12-08",
     "title": "TDS vs SDS vs CoA: which document answers which question when buying nanomaterials",
+    "seoTitle": "TDS vs SDS vs CoA when buying nanomaterials",
     "summary": "A TDS describes a product grade, an SDS communicates hazards and safe handling, and a CoA reports test results for one lot. This guide compares their content, the nanoform rules for safety data sheets and which document to request for each purchasing decision.",
     "body": [
       "A TDS, an SDS and a CoA answer different questions. A technical data sheet (TDS) describes a product grade: nominal content, specification ranges, test methods and general use conditions. A safety data sheet (SDS) communicates hazards and how to handle, store and respond to incidents safely. A certificate of analysis (CoA) reports measured results for one identified lot. When buying nanomaterials, requesting the document that matches the decision shortens supplier exchanges and avoids comparing a specification range with a lot result.",
@@ -2623,6 +2625,7 @@
     "category": "knowledge",
     "date": "2026-12-08",
     "title": "ppm là gì? Đổi ppm sang mg/kg, mg/L và % cho nguyên liệu dạng lỏng",
+    "seoTitle": "ppm là gì? Đổi ppm sang mg/kg, mg/L và %",
     "summary": "ppm là một phần triệu. Với nguyên liệu lỏng, 1 ppm theo khối lượng là 1 mg/kg, chỉ bằng 1 mg/L khi khối lượng riêng gần 1 kg/L, và 10.000 ppm là 1 %. Bài trình bày công thức quy đổi, ví dụ tính, cách pha loãng đúng cơ sở và cách ghi đơn vị trên báo giá, CoA.",
     "description": "ppm là gì và cách đổi ppm sang mg/kg, mg/L, g/L và % cho nguyên liệu lỏng: công thức, khối lượng riêng, ví dụ và pha loãng đúng cơ sở.",
     "body": [
@@ -2665,6 +2668,7 @@
     "category": "knowledge",
     "date": "2026-12-08",
     "title": "What is ppm? Converting ppm to mg/kg, mg/L and % for liquid raw materials",
+    "seoTitle": "What is ppm? Converting ppm to mg/kg, mg/L and %",
     "summary": "ppm means parts per million. For liquid raw materials, 1 ppm by mass is 1 mg/kg, equals 1 mg/L only when density is close to 1 kg/L, and 10,000 ppm is 1 %. This guide gives the conversion formulas, worked examples, how to dilute on a consistent basis and how to state units on quotes and CoAs.",
     "description": "What ppm means and how to convert ppm to mg/kg, mg/L, g/L and % for liquid raw materials: formulas, density, worked examples and dilution.",
     "body": [
@@ -2858,6 +2862,7 @@
     "category": "research",
     "date": "2026-12-08",
     "title": "What is PDI in DLS? How to read the polydispersity index of nanomaterial dispersions",
+    "seoTitle": "What is PDI in DLS? Reading the polydispersity index",
     "summary": "The polydispersity index (PDI) comes from cumulants analysis of DLS data and indicates how broad a size distribution is. This guide covers how it is calculated, commonly quoted values and their limits, what makes PDI change and how to read it on a CoA when comparing lots.",
     "body": [
       "The polydispersity index (PDI) in dynamic light scattering (DLS) is a dimensionless number that indicates how narrow or broad a particle size distribution is around its mean. According to the NIST–NCL protocol PCC-1, PDI is derived from cumulants analysis of DLS data following ISO 13321 and represents the relative variance of the distribution. It runs from 0 for a perfectly uniform sample towards 1 for a highly polydisperse one. A low PDI suggests a narrow distribution, but it is a summary value that depends on how the sample was prepared and measured, and it cannot replace the distribution itself.",
@@ -4776,6 +4781,7 @@
     "id": "centrifugation-vs-real-time-silver-stability",
     "lang": "en",
     "title": "Centrifugation and accelerated stability testing of nano silver: reading screening results and when real-time data are needed",
+    "seoTitle": "Centrifugation and accelerated stability of nano silver",
     "summary": "Centrifugation and accelerated stability tests rank nano silver samples quickly, but they do not replace real-time storage data. This article explains how analytical centrifugation works, what ISO/TR 13097 and ICH Q1 say about accelerated testing, how to design a controlled screen and how to avoid over-reading shelf life.",
     "description": "Centrifugation and accelerated stability testing of nano silver: principles, controlled screening design and why fast tests cannot set shelf life.",
     "body": [
@@ -4870,6 +4876,7 @@
     "id": "investigating-silver-dispersion-condition-on-receipt",
     "lang": "en",
     "title": "Nano silver sample changed colour, settled or clumped on arrival: what to check and record",
+    "seoTitle": "Nano silver changed or settled on arrival: what to check",
     "summary": "When a nano silver sample arrives with an unusual colour, clarity or sediment, the first steps are to preserve its condition, record it systematically and compare it with a retained sample from the same lot. This guide covers the first hour after receipt, the measurements that separate agglomeration, dissolution and settling, and how to raise the issue with the supplier.",
     "description": "Nano silver sample changed colour or settled on arrival? Photograph it, record the lot, then compare UV-Vis, DLS and total silver with a retained sample.",
     "body": [
@@ -8309,6 +8316,7 @@
     "category": "research",
     "date": "2026-12-09",
     "title": "Carbon dots for plant drought, salinity and heat stress tolerance: mechanisms, evidence and trials",
+    "seoTitle": "Carbon dots for plant drought, salinity and heat stress",
     "summary": "Carbon dots are being studied as agents that help plants tolerate drought, salinity and heat, mainly by scavenging reactive oxygen species and priming defence signalling. This article reviews data on rice, soybean, pea, grapevine and Arabidopsis, the limits of the evidence, how to design an R&D trial and fertiliser registration requirements.",
     "description": "How can carbon dots help plants tolerate drought, salinity and heat? ROS scavenging, data on rice, soybean, pea and grapevine, limits and R&D trials.",
     "body": [
