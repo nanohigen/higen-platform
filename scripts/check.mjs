@@ -10,13 +10,13 @@ const config = JSON.parse(read("wrangler.jsonc"));
 const records = JSON.parse(read("content/articles.json"));
 const products = JSON.parse(read("content/products.json"));
 assert.equal(products.length, 2, "Expected exactly two public products");
-const { pages, sitemap } = renderPublications(records, products);
+const { pages, sitemap, redirects } = renderPublications(records, products);
 const html = renderHome(read("public/index.html"));
 const notFound = read("public/404.html");
 
 // Only these hand-authored public assets and the generated pages are deployed.
 const staticFiles = [
-  "404.html", "_headers", "_redirects", "site.css", "assets/higen-logo.png",
+  "404.html", "_headers", "site.css", "assets/higen-logo.png",
   "assets/structure.svg", "assets/silver-cover.jpg", "assets/cqds-cover.jpg",
   "favicon.ico", "assets/favicon-32.png", "assets/icon-192.png", "assets/apple-touch-icon.png"
 ];
@@ -53,7 +53,9 @@ if (business.showLegalInfo !== true) {
     for (const text of hidden) assert.ok(!page.includes(text), "Hidden legal info \"" + text + "\" appears on " + path);
 }
 
-const generated = new Map([["index.html", html], ["sitemap.xml", sitemap], ["robots.txt", "User-agent: *\nAllow: /\n\nSitemap: " + origin + "/sitemap.xml\n"]]);
+// _redirects = the hand-written rules in public/ plus one rule per merged article.
+const redirectFile = read("public/_redirects").trimEnd() + "\n# Merged articles, generated from mergedInto in content/articles.json.\n" + redirects.join("\n") + "\n";
+const generated = new Map([["_redirects", redirectFile], ["index.html", html], ["sitemap.xml", sitemap], ["robots.txt", "User-agent: *\nAllow: /\n\nSitemap: " + origin + "/sitemap.xml\n"]]);
 for (const [path, markup] of pages) generated.set(path.slice(1) + "index.html", markup);
 const publicPaths = new Set([...staticFiles, ...generated.keys()].map(path => "/" + path));
 const allPages = new Map([["/", html], ["/404.html", notFound], ...pages]);
@@ -69,13 +71,14 @@ for (const [path, page] of allPages) {
   }
 }
 // Permanent redirects must point at a generated page and never shadow one.
-for (const line of read("public/_redirects").split("\n")) {
+for (const line of redirectFile.split("\n")) {
   if (!line.trim() || line.startsWith("#")) continue;
   const [from, to, status] = line.trim().split(/\s+/);
   assert.equal(status, "301", "Redirects must be permanent: " + line);
   assert.ok(allPages.has(to), "Redirect target is not a published page: " + line);
   assert.ok(!allPages.has(from) && !allPages.has(from + "/"), "Redirect source still has a page: " + line);
 }
+assert.ok(lstatSync(join(root, "public/_redirects")).isFile(), "Missing public/_redirects");
 for (const path of staticFiles) assert.ok(lstatSync(join(root, "public", path)).isFile(), "Missing regular public asset " + path);
 
 // Dist is a disposable build output. Rebuild it so removed articles disappear.

@@ -34,6 +34,20 @@ const hasText = value => typeof value === "string" && value.trim().length > 0;
 const entity = { "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;" };
 const escape = value => value.replace(/[&<>"']/g, char => entity[char]);
 const articlePath = article => hubs[article.lang] + article.id + "/";
+// Search titles: Google shows about 60 characters, so the <title> uses `seoTitle` when given, otherwise the part of
+// the headline before the first ":" or "?", otherwise the headline cut at a word boundary. The H1 keeps the full headline.
+const maxTitle = 60;
+export function searchTitle(a) {
+  if (a.seoTitle) return a.seoTitle;
+  if (a.title.length <= maxTitle) return a.title;
+  const head = a.title.match(/^(.+?)(:|\?)\s/);
+  if (head) {
+    const text = head[2] === "?" ? head[1] + "?" : head[1];
+    if (text.length >= 20 && text.length <= maxTitle) return text;
+  }
+  return a.title.slice(0, maxTitle + 1).replace(/[\s,;:–—-]+[^\s]*$/, "");
+}
+const brandTitle = title => title + (title.length + 23 <= maxTitle ? " | HIGEN Nano Materials" : " | HIGEN");
 const productPath = (product, lang) => productHubs[lang] + product[lang].id + "/";
 const jsonLd = data => `  <script type="application/ld+json">${JSON.stringify(data).replace(/</g, "\\u003c")}</script>`;
 // Legal entity details (legal name, address, tax ID) are toggled by content/business.json.
@@ -82,6 +96,7 @@ function prepare(records) {
     assert.ok(typeof a.date === "string" && /^\d{4}-\d{2}-\d{2}$/.test(a.date) &&
       !Number.isNaN(Date.parse(a.date)) && new Date(a.date).toISOString().startsWith(a.date + "T"), "Invalid publication date for " + path);
     assert.ok(hasText(a.title) && hasText(a.summary), "Missing title or summary for " + path);
+    if (a.seoTitle !== undefined) assert.ok(hasText(a.seoTitle) && a.seoTitle.length <= maxTitle, "seoTitle must be 1–60 characters for " + path);
     if (a.description !== undefined) assert.ok(hasText(a.description) && a.description.length <= 155, "Invalid SEO description for " + path);
     if (a.updated !== undefined) assert.ok(typeof a.updated === "string" && /^\d{4}-\d{2}-\d{2}$/.test(a.updated) && a.updated >= a.date, "Invalid update date for " + path);
     if (a.mergedInto !== undefined) assert.ok(typeof a.mergedInto === "string" && slug.test(a.mergedInto) && a.mergedInto !== a.translationKey, "Invalid mergedInto for " + path);
@@ -130,13 +145,14 @@ function contactLinks(lang, mobile = false) {
     ${vi ? zalo + phone + whatsApp : whatsApp + phone + zalo}</div>`;
 }
 
-function layout({ lang, path, title, summary, links, intro, body, article, schema = [], type: pageType, canonical, noindex = false }) {
+function layout({ lang, path, title, headTitle, summary, links, intro, body, article, schema = [], type: pageType, canonical, noindex = false }) {
   const t = copy[lang];
   const other = otherLang(lang);
   const switchPath = links[other];
   const switchText = t.other;
   const alternates = Object.entries(links).map(([language, url]) =>
-    `  <link rel="alternate" hreflang="${language}" href="${origin}${url}">`).join("\n");
+    `  <link rel="alternate" hreflang="${language}" href="${origin}${url}">`).join("\n") +
+    (links.vi ? `\n  <link rel="alternate" hreflang="x-default" href="${origin}${links.vi}">` : "");
   const type = pageType ?? (article ? "article" : "website");
   return `<!doctype html>
 <html lang="${lang}">
@@ -144,7 +160,7 @@ function layout({ lang, path, title, summary, links, intro, body, article, schem
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <meta name="theme-color" content="#103632">
-  <title>${escape(title)} | HIGEN Nano Materials</title>
+  <title>${escape(brandTitle(headTitle ?? title))}</title>
   <meta name="description" content="${escape(summary)}">
   <link rel="canonical" href="${origin}${canonical ?? path}">
 ${noindex ? '  <meta name="robots" content="noindex, follow">' : alternates}
@@ -195,6 +211,17 @@ function indexPage(lang, articles) {
   return layout({ lang, path: hubs[lang], title: t.title, summary: t.intro, links: hubs, intro, body, schema });
 }
 
+// Body text names other articles by their quoted title. Turn each quoted title of a live article
+// (or of a merged one, pointing at its main article) in the same language into a link.
+let titleLinks = new Map();
+function linkTitles(html, a) {
+  const own = articlePath(a);
+  return html.replace(/&quot;([^&]{8,200}?)&quot;|“([^”]{8,200}?)”/g, (match, plain, curly) => {
+    const target = titleLinks.get(a.lang + "/" + (plain ?? curly));
+    return target && target !== own ? `<a href="${target}">${match}</a>` : match;
+  });
+}
+
 function articlePage(a, translation, related) {
   const t = copy[a.lang];
   const path = articlePath(a);
@@ -215,7 +242,7 @@ function articlePage(a, translation, related) {
   const contact = material.product === "san-pham" ? "" : vi
     ? '<p><a class="text-link" href="https://zalo.me/0934660397">Nhắn Zalo hỏi mẫu hoặc hồ sơ</a></p>'
     : '<p><a class="text-link" href="https://wa.me/84934660397">Ask HIGEN about a sample on WhatsApp</a> · <a href="mailto:admin.higen@gmail.com">Email HIGEN</a></p>';
-  const paragraph = p => p.startsWith("## ") ? `<h2>${escape(p.slice(3))}</h2>` : `<p>${escape(p)}</p>`;
+  const paragraph = p => p.startsWith("## ") ? `<h2>${escape(p.slice(3))}</h2>` : `<p>${linkTitles(escape(p), a)}</p>`;
   const body = `<div class="reading">${a.body.map(paragraph).join("\n")}
     ${references}${contact}${catalog}${relatedLinks}<br><a class="text-link" href="${hubs[a.lang]}#${a.series}">← ${t.name}</a></div>`;
   const schema = [{
@@ -225,7 +252,7 @@ function articlePage(a, translation, related) {
     author: { "@id": origin + "/#organization" }, publisher: { "@id": origin + "/#organization" },
     ...(a.sources.length ? { citation: a.sources.map(s => s.url) } : {})
   }, breadcrumbs([[vi ? "Trang chủ" : "Home", "/"], [t.name, hubs[a.lang]], [a.title, path]])];
-  return layout({ lang: a.lang, path, title: a.title, summary: a.description ?? a.summary, links, intro, body, article: a, schema });
+  return layout({ lang: a.lang, path, title: a.title, headTitle: searchTitle(a), summary: a.description ?? a.summary, links, intro, body, article: a, schema });
 }
 
 const productCopy = {
@@ -294,29 +321,26 @@ function productIndex(lang) {
   return layout({ lang, path: productHubs[lang], title: c.hubTitle, summary: c.hubIntro, links: productHubs, intro, body, schema });
 }
 
-function mergedPage(a, target, translation) {
-  const t = copy[a.lang], vi = a.lang === "vi";
-  const path = articlePath(a), targetPath = articlePath(target);
-  const intro = `<header class="editorial-intro"><div class="wrap"><p class="eyebrow">${seriesNames[a.series][a.lang]}</p>
-    <h1>${escape(a.title)}</h1><p class="article-lead">${vi ? "Nội dung này đã được gộp vào một bài đầy đủ hơn." : "This topic has been merged into a more complete article."}</p></div></header>`;
-  const body = `<div class="reading"><p>${escape(a.summary)}</p>
-    <p><a class="text-link" href="${targetPath}">${vi ? "Đọc bài: " : "Read: "}${escape(target.title)} →</a></p>
-    <a class="text-link" href="${hubs[a.lang]}">← ${t.name}</a></div>`;
-  return layout({ lang: a.lang, path, title: a.title, summary: a.summary, links: { [a.lang]: path, [translation.lang]: articlePath(translation) }, intro, body, canonical: targetPath, noindex: true });
-}
-
 export function renderPublications(records, products = []) {
   productList = products;
   const articles = prepare(records);
   const pages = new Map(Object.entries(hubs).map(([lang, path]) => [path, indexPage(lang, articles)]));
   const translations = new Map(articles.map(a => [a.lang + "/" + a.translationKey, a]));
   const articleLookup = new Map(articles.map(a => [a.lang + "/" + a.id, a]));
+  const live = a => a.mergedInto ? translations.get(a.lang + "/" + a.mergedInto) : a;
+  titleLinks = new Map(articles.map(a => [a.lang + "/" + a.title, articlePath(live(a))]));
+  // Merged topics have no page of their own: their URLs redirect permanently to the main article.
+  const redirects = articles.filter(a => a.mergedInto).flatMap(a => {
+    const from = articlePath(a), to = articlePath(live(a));
+    return [`${from} ${to} 301`, `${from.slice(0, -1)} ${to} 301`];
+  });
   for (const a of articles) {
     const partner = translations.get(otherLang(a.lang) + "/" + a.translationKey);
-    if (a.mergedInto) { pages.set(articlePath(a), mergedPage(a, translations.get(a.lang + "/" + a.mergedInto), partner)); continue; }
+    if (a.mergedInto) continue;
     const group = articles.filter(candidate => candidate.lang === a.lang && candidate.series === a.series && !candidate.mergedInto);
     const index = group.indexOf(a);
-    const selected = articleLookup.get(a.lang + "/" + a.relatedId);
+    const chosen = articleLookup.get(a.lang + "/" + a.relatedId);
+    const selected = chosen && live(chosen) !== a ? live(chosen) : undefined;
     const next = [...group.slice(index + 1), ...group.slice(0, index)].filter(candidate => candidate !== selected);
     if (selected) next.unshift(selected);
     pages.set(articlePath(a), articlePage(a, partner, next.slice(0, 3)));
@@ -329,8 +353,7 @@ export function renderPublications(records, products = []) {
   const modified = new Map([["/", newest], ...Object.values(hubs).map(path => [path, newest]), ...Object.values(productHubs).map(path => [path, newest])]);
   for (const a of articles) modified.set(articlePath(a), a.updated ?? a.date);
   for (const product of products) for (const lang of Object.keys(productHubs)) modified.set(productPath(product, lang), product.updated);
-  const merged = new Set(articles.filter(a => a.mergedInto).map(articlePath));
-  const urls = ["/", ...[...pages.keys()].filter(path => !merged.has(path))].map(path => `  <url><loc>${origin}${path}</loc><lastmod>${modified.get(path) ?? newest}</lastmod></url>`);
+  const urls = ["/", ...pages.keys()].map(path => `  <url><loc>${origin}${path}</loc><lastmod>${modified.get(path) ?? newest}</lastmod></url>`);
   const sitemap = `<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n${urls.join("\n")}\n</urlset>\n`;
-  return { pages, sitemap };
+  return { pages, sitemap, redirects };
 }
