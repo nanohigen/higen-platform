@@ -8920,5 +8920,125 @@
     "status": "published",
     "relatedId": "reading-stern-volmer-plots-for-carbon-dots",
     "updated": "2026-12-15"
+  },
+  {
+    "id": "carbon-dots-phat-hien-du-luong-thuoc-bao-ve-thuc-vat-tren-rau-qua",
+    "lang": "vi",
+    "translationKey": "cqd-pesticide-produce",
+    "series": "cqd",
+    "category": "research",
+    "date": "2026-12-16",
+    "title": "Carbon dots phát hiện dư lượng thuốc bảo vệ thực vật trên rau quả: nguyên lý, kết quả nghiên cứu và giới hạn",
+    "summary": "Carbon dots phát hiện dư lượng thuốc bảo vệ thực vật trên rau quả nhờ tín hiệu huỳnh quang thay đổi theo nồng độ thuốc, thường qua phản ứng ức chế enzyme acetylcholinesterase. Bài phân tích các nghiên cứu trên lê, cải bắp và nước ép, cách đọc giới hạn phát hiện, vì sao kết quả chỉ là sàng lọc và cần xác nhận bằng sắc ký ghép khối phổ.",
+    "description": "Carbon dots phát hiện dư lượng thuốc bảo vệ thực vật trên rau quả: nguyên lý, kết quả trên lê, cải bắp, giới hạn và vì sao cần xác nhận sắc ký.",
+    "body": [
+      "Carbon dots phát hiện dư lượng thuốc bảo vệ thực vật trên rau quả bằng cách biến sự có mặt của thuốc thành thay đổi huỳnh quang có thể đo được. Phần lớn nghiên cứu nhắm vào nhóm lân hữu cơ như acephate, chlorpyrifos, dichlorvos, dimethoate và fenitrothion, với giới hạn phát hiện báo cáo từ khoảng 0,05 đến vài ng/mL trong dung dịch đo, và độ thu hồi trên mẫu lê thêm chuẩn 93,5–111,2 %. Kết quả này đến từ phòng thí nghiệm với mẫu thêm chuẩn; cảm biến carbon dots là công cụ sàng lọc nhanh, chưa thay được phương pháp sắc ký ghép khối phổ mà cơ quan kiểm soát và nhà nhập khẩu chấp nhận.",
+      "## Vì sao cần sàng lọc nhanh dư lượng thuốc bảo vệ thực vật",
+      "Rau quả được thu hoạch, sơ chế và bán trong vài ngày, trong khi phân tích xác nhận bằng GC-MS/MS hoặc LC-MS/MS cần phòng thí nghiệm, thiết bị đắt tiền và người vận hành chuyên môn. Ngưỡng pháp lý lại rất thấp: theo Quy định (EC) số 396/2005 của Liên minh châu Âu, khi một hoạt chất chưa có mức dư lượng tối đa (MRL) riêng cho sản phẩm, mức mặc định áp dụng là 0,01 mg/kg, tức 10 µg/kg. Trong nước, giới hạn dư lượng tối đa trong thực phẩm do Bộ Y tế quy định. Hợp tác xã, bếp ăn tập thể, siêu thị và doanh nghiệp xuất khẩu vì vậy cần một bước sàng lọc rẻ và nhanh để chọn lô nào phải gửi phân tích xác nhận. Bộ kit ức chế enzyme đo màu đã được dùng cho vai trò này; carbon dots được nghiên cứu để tăng độ nhạy và cho phép đọc bằng huỳnh quang hoặc camera điện thoại.",
+      "## Cảm biến carbon dots phát hiện thuốc trừ sâu hoạt động thế nào",
+      "Thuốc lân hữu cơ và carbamate ức chế enzyme acetylcholinesterase (AChE). Đa số cảm biến carbon dots khai thác chính phản ứng này: khi không có thuốc, AChE thủy phân cơ chất tạo thiocholine hoặc sản phẩm trung gian, làm huỳnh quang của carbon dots tắt hoặc bật; khi có thuốc, enzyme bị ức chế và tín hiệu đổi theo nồng độ. Carbon dots đóng vai trò nguồn phát quang, còn ion kim loại (Cu²⁺, Fe³⁺, Ag⁺), hạt nano vàng hoặc sản phẩm màu là chất dập tắt. Một số thiết kế đo tỷ lệ hai đỉnh phát xạ để giảm sai số do đèn, nồng độ đầu dò và nền mẫu. Cơ chế dập tắt thường là hiệu ứng lọc trong, truyền năng lượng FRET hoặc dập tắt tĩnh; cách phân biệt được trình bày trong bài \"Đồ thị Stern–Volmer khi nghiên cứu CQDs: đọc K_SV và phân biệt dập tắt động, tĩnh, FRET, lọc trong\". Hệ dựa trên ức chế enzyme phản ứng với cả nhóm chất ức chế AChE, nên cho biết \"có hay không có thuốc nhóm này\" chứ không định danh hoạt chất. Muốn đặc hiệu từng hoạt chất, nhóm nghiên cứu phải thêm kháng thể, nanobody hoặc aptamer.",
+      "## Kết quả nghiên cứu: carbon dots phát hiện dư lượng thuốc bảo vệ thực vật trên rau quả",
+      "Acephate trên lê: Li và cộng sự (Analyst, 2022) kết hợp phản ứng ức chế AChE với chấm lượng tử carbon thương mại phát xạ ở 460 nm. Khi acephate ức chế enzyme, ion bạc oxy hóa o-phenylenediamine thành 2,3-diaminophenazine phát xạ ở 558 nm, chất này đồng thời dập tắt carbon dots qua hiệu ứng lọc trong, tạo tín hiệu tỷ lệ I558/I460. Đường chuẩn tuyến tính theo logarit nồng độ trong khoảng 0–100 ng/mL, giới hạn phát hiện 0,052 ppb. Độ thu hồi trên mẫu lê thêm chuẩn 93,51–111,15 % (RSD dưới 4,3 %), trên nước máy 95–106,65 %. Acetamiprid, thiram và một sulfonamide ở nồng độ gấp 10 lần cho tín hiệu gần mẫu trắng.",
+      "Chlorpyrifos trên cải bắp: Lin và cộng sự (Food Chemistry, 2018) tổng hợp carbon dots từ tro giấy thải. Fe³⁺ sinh ra từ Fe²⁺ bị H₂O₂ oxy hóa làm tắt huỳnh quang; thuốc lân hữu cơ ức chế AChE nên chặn quá trình tạo H₂O₂ và huỳnh quang được giữ lại. Với chlorpyrifos, khoảng tuyến tính 0,01–1,0 µg/mL, giới hạn phát hiện 3 ng/mL, và nhóm tác giả chụp được hình ảnh phân bố chlorpyrifos trên lá cải bắp.",
+      "Dichlorvos trong cải bắp và nước ép: Hou và cộng sự (Food Chemistry, 2016) dùng carbon dots từ lông vũ, bị Cu²⁺ dập tắt; thiocholine do AChE tạo ra kết hợp với Cu²⁺ và trả lại huỳnh quang. Dichlorvos ức chế quá trình này, khoảng tuyến tính 6,0×10⁻⁹ đến 6,0×10⁻⁸ mol/L, áp dụng trên mẫu cải bắp và nước ép trái cây.",
+      "Dimethoate và fenitrothion: Zhao và cộng sự (International Journal of Biological Macromolecules, 2025) ghép carbon dots phát xạ đỏ với enzyme nano mô phỏng oxidase, cho cả tín hiệu so màu và huỳnh quang; giới hạn phát hiện dimethoate trong dịch rau quả là 0,37 ng/mL (so màu) và 0,41 ng/mL (huỳnh quang). Để đạt độ đặc hiệu theo hoạt chất, Luo và cộng sự (Journal of Hazardous Materials, 2022) dùng nanobody nhận diện fenitrothion trong phép ELISA huỳnh quang có carbon dots đỏ; giới hạn phát hiện 0,14 ng/mL, thấp hơn 25 lần ELISA so màu thông thường, và kết quả trên mẫu thực phẩm được đối chiếu bằng GC-MS/MS.",
+      "## Giới hạn trước khi dùng ngoài thực tế",
+      "Thứ nhất, giới hạn phát hiện báo cáo trong dung dịch đo chưa phải giới hạn trên rau quả. Ví dụ, nếu 1 g mẫu được chiết vào 5 mL dung môi, mức 10 µg/kg trong mẫu chỉ còn khoảng 2 ng/mL trong dịch chiết, chưa kể các bước pha loãng tiếp theo; vì vậy cần quy đổi qua hệ số chiết và pha loãng trước khi so với MRL. Thứ hai, mẫu thật trong các nghiên cứu là vài loại rau quả thêm chuẩn với số lượng nhỏ; chưa có thử liên phòng hay so sánh trên nhiều mẫu nhiễm tự nhiên. Thứ ba, sắc tố, polyphenol và chất huỳnh quang tự nhiên trong rau lá, quả có màu có thể hấp thụ hoặc phát quang chồng lên tín hiệu; xem bài \"Hiệu ứng lọc trong (inner filter) khi đo huỳnh quang CQDs: nhận biết, pha loãng và hiệu chỉnh\" và \"Chọn mẫu trắng khi đo huỳnh quang CQDs: trừ nền, tán xạ Rayleigh và đỉnh Raman của nước\". Thứ tư, nhiều hoạt chất phổ biến như pyrethroid, neonicotinoid hay thuốc trừ nấm không ức chế AChE nên không được hệ enzyme phát hiện. Cuối cùng, theo hướng dẫn SANTE 11312/2021 của Ủy ban châu Âu về kiểm soát chất lượng phân tích dư lượng thuốc bảo vệ thực vật, phương pháp sàng lọc được thẩm định ở mức chấp nhận tỷ lệ âm tính giả 5 %, và mọi phát hiện từ sàng lọc chỉ là kết quả tạm thời, phải được xác nhận bằng phương pháp khẳng định. Kết quả âm tính từ cảm biến không phải chứng nhận lô rau quả đạt.",
+      "## Doanh nghiệp R&D thử carbon dots cho cảm biến thế nào",
+      "Một dự án cảm biến nên bắt đầu từ nguyên liệu có thông số ổn định giữa các lô. HiDots™ Carbon Quantum Dots của HIGEN có hàm lượng ≥ 1.000 ppm (khối lượng khô), đỉnh phát xạ 430–470 nm, hiệu suất lượng tử ≥ 10 % (so với quinine sulfate), kích thước 1–20 nm theo DLS và pH 4,0–8,0. Đây là thông số nguyên liệu; HIGEN chưa có dữ liệu riêng về phát hiện thuốc bảo vệ thực vật, và kết quả của các nghiên cứu trên không suy ra được cho HiDots™. Nhóm R&D cần tự xây dựng hệ phản ứng, xác định khoảng tuyến tính, giới hạn phát hiện quy về µg/kg trên từng nền rau quả, độ chọn lọc, độ lặp lại giữa các lô carbon dots và tỷ lệ âm tính giả; nghiệm thu nguyên liệu được trình bày trong bài \"Mua carbon quantum dots HiDots™ làm nguyên liệu R&D: cần kiểm tra gì?\". Bộ kit hoặc thiết bị thương mại dùng để kiểm tra an toàn thực phẩm phải được thẩm định phương pháp và đáp ứng quy định chuyên ngành của Việt Nam và thị trường nhập khẩu; mẫu dương tính hay nghi ngờ phải gửi phòng thử nghiệm được công nhận để xác nhận. Cùng nguyên lý áp dụng cho thủy sản có trong bài \"Carbon dots phát hiện dư lượng kháng sinh trong thủy sản: cảm biến huỳnh quang, kết quả trên tôm cá và giới hạn\", còn bức tranh chung có trong bài trụ cột \"Carbon dots trong nông nghiệp: ứng dụng, bằng chứng nghiên cứu và giới hạn\". Viện, trường và doanh nghiệp phát triển cảm biến có thể yêu cầu mẫu nghiên cứu, hồ sơ kỹ thuật và báo giá HiDots™ từ HIGEN."
+    ],
+    "sources": [
+      {
+        "title": "Li H, Deng R, Tavakoli H, Li X, Li X (2022) — Ultrasensitive detection of acephate based on carbon quantum dot-mediated fluorescence inner filter effects. Analyst",
+        "url": "https://doi.org/10.1039/d2an01552h"
+      },
+      {
+        "title": "Lin B, Yan Y, Guo M, et al. (2018) — Modification-free carbon dots as turn-on fluorescence probe for detection of organophosphorus pesticides. Food Chem",
+        "url": "https://doi.org/10.1016/j.foodchem.2017.11.038"
+      },
+      {
+        "title": "Hou J, Dong G, Tian Z, et al. (2016) — A sensitive fluorescent sensor for selective determination of dichlorvos based on the recovered fluorescence of carbon dots-Cu(II) system. Food Chem",
+        "url": "https://doi.org/10.1016/j.foodchem.2015.11.134"
+      },
+      {
+        "title": "Zhao H, Cao K, Zhang T, et al. (2025) — A colorimetric and fluorescent dual-mode biosensor based on Aloe vera polysaccharide stabilized core-shell nanoflowers and red carbon dots for organophosphorus pesticide detection. Int J Biol Macromol",
+        "url": "https://doi.org/10.1016/j.ijbiomac.2025.145066"
+      },
+      {
+        "title": "Luo L, Lin SQ, Wu ZY, et al. (2022) — Nanobody-based fluorescent immunoassay using carbon dots anchored cobalt oxyhydroxide composite for the sensitive detection of fenitrothion. J Hazard Mater",
+        "url": "https://doi.org/10.1016/j.jhazmat.2022.129701"
+      },
+      {
+        "title": "Regulation (EC) No 396/2005 on maximum residue levels of pesticides in or on food and feed of plant and animal origin",
+        "url": "https://eur-lex.europa.eu/eli/reg/2005/396/oj"
+      },
+      {
+        "title": "European Commission — SANTE 11312/2021: Analytical quality control and method validation procedures for pesticide residues analysis in food and feed",
+        "url": "https://food.ec.europa.eu/document/download/d4786faf-c574-4222-a5c6-45086b3920b8_en"
+      }
+    ],
+    "status": "published",
+    "relatedId": "carbon-dots-phat-hien-du-luong-khang-sinh-trong-thuy-san",
+    "updated": "2026-12-16"
+  },
+  {
+    "id": "carbon-dot-sensors-pesticide-residues",
+    "lang": "en",
+    "translationKey": "cqd-pesticide-produce",
+    "series": "cqd",
+    "category": "research",
+    "date": "2026-12-16",
+    "title": "Carbon dot sensors for pesticide residues in fruit and vegetables: how they work, research results and limits",
+    "summary": "Carbon dot sensors for pesticide residues turn the presence of a pesticide into a measurable fluorescence change, usually through acetylcholinesterase inhibition. This article reviews studies on pear, cabbage and juice, explains how to read detection limits, and why results are screening only and need chromatography-mass spectrometry confirmation.",
+    "description": "Carbon dot sensors for pesticide residues in fruit and vegetables: how they work, pear and cabbage results, limits, and why confirmation is needed.",
+    "body": [
+      "Carbon dot sensors for pesticide residues turn the presence of a pesticide in fruit or vegetables into a fluorescence change that can be measured. Most studies target organophosphates such as acephate, chlorpyrifos, dichlorvos, dimethoate and fenitrothion, with reported detection limits from about 0.05 to a few ng/mL in the measuring solution and recoveries of 93.5–111.2 % in spiked pear samples. These results come from laboratory work on spiked samples; carbon dot sensors are rapid screening tools and do not replace the chromatography-mass spectrometry methods that regulators and importers accept.",
+      "## Why rapid screening for pesticide residues matters",
+      "Fresh produce is harvested, packed and sold within days, while confirmatory GC-MS/MS or LC-MS/MS analysis needs a laboratory, costly instruments and trained staff. Legal thresholds are low: under EU Regulation (EC) No 396/2005, where no specific maximum residue level (MRL) is set for a product, a default of 0.01 mg/kg, or 10 µg/kg, applies. In Vietnam, maximum residue limits in food are set by the Ministry of Health. Cooperatives, canteens, retailers and exporters therefore need a cheap, fast screening step to decide which lots go for confirmatory analysis. Colorimetric enzyme-inhibition kits already fill this role; carbon dots are being studied to raise sensitivity and allow fluorescence or smartphone-camera readout.",
+      "## How carbon dot pesticide sensors work",
+      "Organophosphate and carbamate insecticides inhibit the enzyme acetylcholinesterase (AChE). Most carbon dot sensors exploit this reaction: without pesticide, AChE hydrolyses its substrate to thiocholine or another intermediate that switches the carbon dot fluorescence off or on; with pesticide, the enzyme is inhibited and the signal changes with concentration. The carbon dots are the emitter, while metal ions (Cu²⁺, Fe³⁺, Ag⁺), gold nanoparticles or coloured products act as quenchers. Some designs measure the ratio of two emission peaks to reduce errors from the lamp, probe concentration and sample background. Quenching usually works through the inner filter effect, FRET or static quenching; how to tell them apart is covered in \"Stern–Volmer plots for carbon dots: reading K_SV and telling dynamic, static, FRET and inner filter quenching apart\". Enzyme-inhibition systems respond to the whole class of AChE inhibitors, so they indicate whether such a pesticide is present rather than which one. Compound-specific detection needs an antibody, nanobody or aptamer.",
+      "## Research results: carbon dot sensors for pesticide residues in fruit and vegetables",
+      "Acephate in pear: Li et al. (Analyst, 2022) combined AChE inhibition with commercial carbon quantum dots emitting at 460 nm. When acephate inhibits the enzyme, silver ions oxidise o-phenylenediamine to 2,3-diaminophenazine, which emits at 558 nm and also quenches the carbon dots through the inner filter effect, giving a ratiometric I558/I460 signal. The calibration was linear against log concentration over 0–100 ng/mL, with a detection limit of 0.052 ppb. Recoveries were 93.51–111.15 % in spiked pear (RSD below 4.3 %) and 95–106.65 % in tap water. Acetamiprid, thiram and a sulfonamide at ten times the concentration gave signals close to the blank.",
+      "Chlorpyrifos on cabbage: Lin et al. (Food Chemistry, 2018) made carbon dots from waste-paper ash. Fe³⁺ formed when H₂O₂ oxidises Fe²⁺ switched the fluorescence off; organophosphates inhibit AChE, block H₂O₂ production and so keep the fluorescence on. For chlorpyrifos the linear range was 0.01–1.0 µg/mL with a detection limit of 3 ng/mL, and the authors imaged chlorpyrifos on cabbage leaves.",
+      "Dichlorvos in cabbage and juice: Hou et al. (Food Chemistry, 2016) used carbon dots made from feathers, quenched by Cu²⁺; thiocholine produced by AChE binds Cu²⁺ and restores the fluorescence. Dichlorvos blocks this step, giving a linear range of 6.0×10⁻⁹ to 6.0×10⁻⁸ mol/L, applied to cabbage and fruit juice samples.",
+      "Dimethoate and fenitrothion: Zhao et al. (International Journal of Biological Macromolecules, 2025) paired red-emitting carbon dots with an oxidase-mimicking nanozyme for both colorimetric and fluorescent readout; dimethoate detection limits in fruit and vegetable solutions were 0.37 ng/mL (colorimetric) and 0.41 ng/mL (fluorescent). For compound-level specificity, Luo et al. (Journal of Hazardous Materials, 2022) used a fenitrothion nanobody in a fluorescent ELISA with red carbon dots; the detection limit was 0.14 ng/mL, 25 times lower than a conventional colorimetric ELISA, and food sample results were checked by GC-MS/MS.",
+      "## Limits before field use",
+      "First, detection limits reported in the measuring solution are not limits in produce. For example, if 1 g of sample is extracted into 5 mL of solvent, 10 µg/kg in the sample becomes about 2 ng/mL in the extract before any further dilution, so values must be converted through the extraction and dilution factors before comparison with an MRL. Second, real samples in these studies are a few spiked fruit and vegetable types in small numbers; inter-laboratory trials and comparisons on many naturally contaminated samples are lacking. Third, pigments, polyphenols and natural fluorophores in leafy greens and coloured fruit can absorb or emit over the signal; see \"Inner filter effect in carbon dot fluorescence: how to spot it, dilute and correct\" and \"Choosing a blank for carbon dot fluorescence: background subtraction, Rayleigh scatter and the water Raman peak\". Fourth, many common actives such as pyrethroids, neonicotinoids and fungicides do not inhibit AChE and are missed by enzyme-based systems. Finally, the European Commission guidance SANTE 11312/2021 on analytical quality control for pesticide residues validates screening methods at an accepted false-negative rate of 5 %, and any screening detection is tentative until confirmed by a confirmatory method. A negative sensor result is not a certificate that a lot of produce complies.",
+      "## How R&D teams can trial carbon dots for sensors",
+      "A sensor project should start from a raw material that is consistent from lot to lot. HIGEN's HiDots™ Carbon Quantum Dots have a content of ≥ 1,000 ppm (gravimetric), an emission peak of 430–470 nm, a quantum yield of ≥ 10 % (relative to quinine sulfate), a DLS size of 1–20 nm and pH 4.0–8.0. These are material specifications; HIGEN has no data of its own on pesticide detection, and the results of the studies above cannot be transferred to HiDots™. The R&D team needs to build its own reaction system and establish the linear range, the detection limit expressed in µg/kg for each produce matrix, selectivity, repeatability across carbon dot lots and the false-negative rate; incoming material checks are covered in \"Sourcing HiDots™ carbon quantum dots for R&D: what to check\". Commercial kits or devices for food safety testing must undergo method validation and meet the sector rules of Vietnam and of the importing market; positive or suspect samples must go to an accredited laboratory for confirmation. The same principle applied to seafood is covered in \"Carbon dot sensors for antibiotic residues in seafood: how they work, shrimp and fish results, and limits\", and the wider picture in the pillar article \"Carbon dots in agriculture: applications, research evidence and limits\". Institutes, universities and companies developing sensors can request HiDots™ research samples, technical documents and a quotation from HIGEN."
+    ],
+    "sources": [
+      {
+        "title": "Li H, Deng R, Tavakoli H, Li X, Li X (2022) — Ultrasensitive detection of acephate based on carbon quantum dot-mediated fluorescence inner filter effects. Analyst",
+        "url": "https://doi.org/10.1039/d2an01552h"
+      },
+      {
+        "title": "Lin B, Yan Y, Guo M, et al. (2018) — Modification-free carbon dots as turn-on fluorescence probe for detection of organophosphorus pesticides. Food Chem",
+        "url": "https://doi.org/10.1016/j.foodchem.2017.11.038"
+      },
+      {
+        "title": "Hou J, Dong G, Tian Z, et al. (2016) — A sensitive fluorescent sensor for selective determination of dichlorvos based on the recovered fluorescence of carbon dots-Cu(II) system. Food Chem",
+        "url": "https://doi.org/10.1016/j.foodchem.2015.11.134"
+      },
+      {
+        "title": "Zhao H, Cao K, Zhang T, et al. (2025) — A colorimetric and fluorescent dual-mode biosensor based on Aloe vera polysaccharide stabilized core-shell nanoflowers and red carbon dots for organophosphorus pesticide detection. Int J Biol Macromol",
+        "url": "https://doi.org/10.1016/j.ijbiomac.2025.145066"
+      },
+      {
+        "title": "Luo L, Lin SQ, Wu ZY, et al. (2022) — Nanobody-based fluorescent immunoassay using carbon dots anchored cobalt oxyhydroxide composite for the sensitive detection of fenitrothion. J Hazard Mater",
+        "url": "https://doi.org/10.1016/j.jhazmat.2022.129701"
+      },
+      {
+        "title": "Regulation (EC) No 396/2005 on maximum residue levels of pesticides in or on food and feed of plant and animal origin",
+        "url": "https://eur-lex.europa.eu/eli/reg/2005/396/oj"
+      },
+      {
+        "title": "European Commission — SANTE 11312/2021: Analytical quality control and method validation procedures for pesticide residues analysis in food and feed",
+        "url": "https://food.ec.europa.eu/document/download/d4786faf-c574-4222-a5c6-45086b3920b8_en"
+      }
+    ],
+    "status": "published",
+    "relatedId": "carbon-dot-sensors-antibiotic-residues-seafood",
+    "updated": "2026-12-16"
   }
 ]

@@ -1,5 +1,10 @@
 # Changelog
 
+## 2026-12-16 — chủ đề mới: carbon dots phát hiện dư lượng thuốc bảo vệ thực vật trên rau quả
+
+- Đăng cặp bài "Carbon dots phát hiện dư lượng thuốc bảo vệ thực vật trên rau quả: nguyên lý, kết quả nghiên cứu và giới hạn" / "Carbon dot sensors for pesticide residues in fruit and vegetables: how they work, research results and limits" (`cqd-pesticide-produce`, 1.130–1.500 chữ, 5 mục), dòng 6 của hàng đợi ưu tiên nông nghiệp, thủy sản, thú y. Nguồn có DOI, đối chiếu qua PubMed (toàn văn PMC cho Li 2022): Li 2022 (Analyst, acephate trên lê), Lin 2018 (Food Chem, chlorpyrifos trên cải bắp), Hou 2016 (Food Chem, dichlorvos), Zhao 2025 (Int J Biol Macromol, dimethoate), Luo 2022 (J Hazard Mater, fenitrothion); Quy định (EC) 396/2005 (MRL mặc định 0,01 mg/kg) trên EUR-Lex và hướng dẫn SANTE 11312/2021 (sàng lọc, âm tính giả 5 %, xác nhận). Thông số HiDots™ lấy từ `content/products.json`. Bài liên kết bằng chữ tới bài trụ cột `cqd-agriculture`, bài kháng sinh thủy sản, Stern–Volmer, lọc trong, mẫu trắng và bài thu mua HiDots™.
+- Dòng "carbon dots phát hiện dư lượng thuốc bảo vệ thực vật" ở bảng lịch sử được đánh dấu gộp vào `cqd-pesticide-produce`.
+
 ## 2026-12-15 — chủ đề mới: carbon dots phát hiện dư lượng kháng sinh trong thủy sản
 
 - Đăng cặp bài "Carbon dots phát hiện dư lượng kháng sinh trong thủy sản: cảm biến huỳnh quang, kết quả trên tôm cá và giới hạn" / "Carbon dot sensors for antibiotic residues in seafood: how they work, shrimp and fish results, and limits" (`cqd-antibiotic-seafood`, 1.020–1.280 chữ, 5 mục), dòng 5 của hàng đợi ưu tiên nông nghiệp, thủy sản, thú y. Nguồn có DOI, đối chiếu qua PubMed: Tong 2022 (ACS Sens, tôm), Yang 2018 (Spectrochim Acta A, cá), Zhao 2025 (J Fluoresc, mẫu nuôi thủy sản), Wang 2025 (J Agric Food Chem, cá rô phi), Khoa 2025 (Anal Bioanal Chem, ĐH Bách khoa TP.HCM, mẫu nước); quy định EU 2019/1871 (RPA) và 2021/808 (sàng lọc và xác nhận) trên EUR-Lex. Thông số HiDots™ lấy từ `content/products.json`. Bài liên kết bằng chữ tới bài trụ cột `cqd-agriculture`, bài Stern–Volmer, lọc trong, nền muối và bài thu mua HiDots™.
