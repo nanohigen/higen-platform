@@ -9040,5 +9040,117 @@
     "status": "published",
     "relatedId": "carbon-dot-sensors-antibiotic-residues-seafood",
     "updated": "2026-12-16"
+  },
+  {
+    "id": "cam-bien-carbon-dots-phat-hien-kim-loai-nang-trong-nuoc-ao-nuoi",
+    "lang": "vi",
+    "translationKey": "cqd-heavy-metal-pond",
+    "series": "cqd",
+    "category": "research",
+    "date": "2026-12-17",
+    "title": "Cảm biến carbon dots phát hiện kim loại nặng trong nước ao nuôi: nguyên lý, kết quả nghiên cứu và giới hạn",
+    "summary": "Cảm biến carbon dots phát hiện kim loại nặng trong nước ao nuôi dựa trên huỳnh quang bị dập tắt hoặc phục hồi khi gặp ion đồng, thủy ngân, chì. Bài phân tích các nghiên cứu trên nước biển, nước sông, cách so giới hạn phát hiện với ngưỡng bảo vệ thủy sinh của US EPA, vì sao kết quả chỉ là sàng lọc và cần xác nhận bằng ICP, cùng cách nhóm R&D thử nguyên liệu HiDots™.",
+    "description": "Cảm biến carbon dots phát hiện kim loại nặng trong nước ao nuôi: kết quả với đồng, thủy ngân, chì, so với ngưỡng thủy sinh và giới hạn cần biết.",
+    "body": [
+      "Cảm biến carbon dots phát hiện kim loại nặng trong nước ao nuôi hoạt động nhờ một thay đổi dễ đo: huỳnh quang của chấm carbon bị dập tắt, hoặc được phục hồi, khi gặp ion kim loại như đồng (Cu²⁺), thủy ngân (Hg²⁺) hay chì (Pb²⁺), và mức thay đổi tăng theo nồng độ. Các nghiên cứu đã báo cáo giới hạn phát hiện từ khoảng 3 nmol/L với đồng trong nước biển đến hàng trăm µg/L với chì, độ thu hồi mẫu thêm chuẩn khoảng 94–116 %. Đây là công cụ sàng lọc nhanh, rẻ; chưa có nghiên cứu nào trong số được phân tích dưới đây đo trực tiếp trên nước ao tôm cá, và kết quả cần xác nhận bằng phương pháp phòng thí nghiệm như ICP.",
+      "## Vì sao trại nuôi cần theo dõi kim loại nặng trong nước",
+      "Kim loại nặng vào ao nuôi qua nước cấp từ sông, kênh gần khu công nghiệp, qua bùn đáy, thức ăn, hoặc từ hóa chất xử lý nước chứa đồng. Tôm cá nhạy với kim loại hòa tan ở nồng độ rất thấp. Bảng tiêu chí chất lượng nước bảo vệ thủy sinh của Cơ quan Bảo vệ Môi trường Hoa Kỳ (US EPA), tính theo kim loại hòa tan, cho thấy mức độ này: với nước ngọt, tiêu chí mạn tính của thủy ngân là 0,77 µg/L và của chì là 2,5 µg/L (ở độ cứng 100 mg/L); với nước mặn, tiêu chí mạn tính của đồng là 3,1 µg/L, thủy ngân 0,94 µg/L, chì 8,1 µg/L. Đây là tiêu chí tham chiếu của Hoa Kỳ cho nước mặt, không phải quy chuẩn Việt Nam; trại nuôi và doanh nghiệp cần đối chiếu quy chuẩn kỹ thuật quốc gia về chất lượng nước đang có hiệu lực. Đo các mức này bằng ICP-MS hay AAS chính xác nhưng phải gửi mẫu về phòng thí nghiệm, nên ngành nuôi cần một bước sàng lọc tại chỗ để quyết định khi nào lấy mẫu xác nhận.",
+      "## Cảm biến carbon dots phát hiện kim loại nặng hoạt động thế nào",
+      "Phần lớn cảm biến là kiểu \"tắt\" (turn-off): ion kim loại gắn vào nhóm amin, carboxyl hay thiol trên bề mặt chấm carbon và làm giảm huỳnh quang, thường qua dập tắt tĩnh hoặc truyền điện tử. Kiểu \"bật\" (turn-on) ghép chấm carbon với một chất dập tắt; kim loại mục tiêu phá liên kết đó và huỳnh quang trở lại, ít bị nhầm với các yếu tố làm tối tín hiệu. Kiểu đọc tỷ lệ hai đỉnh phát xạ hoặc đọc kép huỳnh quang và độ hấp thụ giúp giảm sai số do nền mẫu. Cách phân biệt các cơ chế dập tắt được trình bày trong bài \"Đồ thị Stern–Volmer khi nghiên cứu CQDs: đọc K_SV và phân biệt dập tắt động, tĩnh, FRET, lọc trong\". Điểm yếu cố hữu là độ chọn lọc: Cu²⁺, Hg²⁺, Fe³⁺ và Pb²⁺ đều có thể dập tắt cùng một loại chấm carbon, nên mỗi thiết kế phải chứng minh tín hiệu đến từ đúng kim loại cần đo.",
+      "## Kết quả nghiên cứu với đồng, thủy ngân, chì và sắt",
+      "Đồng trong nước biển: Guo và cộng sự (Spectrochimica Acta A, 2026), thuộc Viện Hải dương học, Viện Hàn lâm Khoa học Trung Quốc, chế tạo chấm carbon phát xạ đỏ sẫm ở 674 nm từ bã vi tảo Haematococcus pluvialis và pha tạp nitơ. Cảm biến tuyến tính trong khoảng 10–100 nmol/L, giới hạn phát hiện 3,03 nmol/L (khoảng 0,19 µg/L), tín hiệu ổn định ở pH 6–9 và độ mặn đến 50 ‰; độ thu hồi trên nước biển thật 94,10–106,45 %. Đây là kết quả hiếm hoi có giới hạn phát hiện thấp hơn tiêu chí mạn tính 3,1 µg/L của đồng trong nước mặn.",
+      "Thủy ngân: Thakuri và cộng sự (Journal of Hazardous Materials, 2024) dùng chấm carbon gắn tấm MnO₂ ở trạng thái tắt; khi có Hg²⁺, một thuốc thử sinh ra chất khử phá tấm MnO₂ và huỳnh quang bật trở lại. Giới hạn phát hiện 2 ppb (0,01 µmol/L), cảm biến cho độ thu hồi tốt với nước biển và nước sông thêm chuẩn, và được thử dạng hạt alginate để đo tại chỗ. Lưu ý 2 µg/L vẫn cao hơn tiêu chí mạn tính 0,77 µg/L của thủy ngân trong nước ngọt.",
+      "Đồng và chì cùng lúc: Cruz và cộng sự (Analytical Methods, 2026) tạo chấm carbon từ axit folic bằng plasma, đọc cả huỳnh quang và độ hấp thụ. Giới hạn phát hiện bằng huỳnh quang là 54,4 ppb với Cu²⁺ và 100,0 ppb với Pb²⁺; độ thu hồi trên nước máy, nước sông và nước biển lần lượt 94,07–114,74 % và 94,05–116,11 %, có đối chiếu với ICP. Nhóm tác giả phải hiệu chỉnh ảnh hưởng nền cho từng loại nước, một chi tiết quan trọng với nước ao giàu chất hữu cơ.",
+      "Đọc bằng điện thoại và màng rắn: Hao và cộng sự (Food Chemistry, 2024) dùng chấm carbon phát xạ vàng ở 560 nm với nền tảng điện thoại, giới hạn phát hiện 0,46 µmol/L với Cu²⁺ và 25,8 nmol/L với Hg²⁺ trong mẫu nước và thực phẩm. Akbar và cộng sự (International Journal of Biological Macromolecules, 2026), Khoa Thủy sản Đại học Syiah Kuala, gắn chấm carbon từ đinh hương vào màng tinh bột ngô để đo Fe³⁺, giới hạn phát hiện 0,163 ppm, độ thu hồi 94,8–104,0 % trên nước máy và nước ngầm.",
+      "## Giới hạn trước khi dùng ở ao nuôi",
+      "Thứ nhất, nhiều cảm biến chưa đủ nhạy. Quy đổi đơn vị cho thấy 0,46 µmol/L đồng tương đương khoảng 29 µg/L và 100 ppb chì là 100 µg/L, cao hơn nhiều lần tiêu chí mạn tính bảo vệ thủy sinh. Những cảm biến này chỉ báo được ô nhiễm nặng, không xác nhận được nước an toàn. Thứ hai, nước ao khác nước thí nghiệm: tảo, chất hữu cơ hòa tan, độ đục, độ mặn, độ kiềm và pH thay đổi trong ngày có thể dập tắt hoặc tán xạ tín hiệu, xem bài \"Độ bền CQDs trong nước muối: sàng lọc kết tụ và huỳnh quang theo lực ion\" và \"Hiệu ứng lọc trong (inner filter) khi đo huỳnh quang CQDs: nhận biết, pha loãng và hiệu chỉnh\". Thứ ba, tiêu chí EPA tính theo kim loại hòa tan, trong khi cảm biến phản ứng với dạng ion tự do; kim loại gắn với chất hữu cơ hoặc bùn có thể không được đo, và độc tính của đồng còn phụ thuộc hóa học nước. Thứ tư, các nghiên cứu dùng mẫu thêm chuẩn trong vài lô, chưa có thử liên phòng hay theo dõi dài hạn tại trại nuôi. Kết quả âm tính từ cảm biến không phải chứng nhận nước đạt chuẩn.",
+      "## Doanh nghiệp R&D thử HiDots™ cho cảm biến nước ao nuôi",
+      "HiDots™ Carbon Quantum Dots của HIGEN có hàm lượng ≥ 1.000 ppm (khối lượng khô), đỉnh phát xạ 430–470 nm, hiệu suất lượng tử ≥ 10 % (so với quinine sulfate), kích thước 1–20 nm theo DLS và pH 4,0–8,0. Đây là thông số nguyên liệu; HIGEN chưa có dữ liệu riêng về phát hiện kim loại nặng. Nhóm R&D cần tự xây dựng lớp nhận diện, đo khoảng tuyến tính và giới hạn phát hiện trong nước ao thật có độ mặn khác nhau, thử ion gây nhiễu (Fe³⁺, Cu²⁺, Hg²⁺, Pb²⁺, Ca²⁺, Mg²⁺), so sánh song song với ICP và kiểm tra độ lặp lại giữa các lô chấm carbon; kiểm tra nghiệm thu nguyên liệu có trong bài \"Mua carbon quantum dots HiDots™ làm nguyên liệu R&D: cần kiểm tra gì?\". Bộ kit hoặc thiết bị thương mại dùng trong quan trắc môi trường nuôi phải đáp ứng yêu cầu thẩm định phương pháp và quy định chuyên ngành của Việt Nam. Cảm biến cùng nguyên lý cho dư lượng trong sản phẩm được trình bày ở bài \"Carbon dots phát hiện dư lượng kháng sinh trong thủy sản: cảm biến huỳnh quang, kết quả trên tôm cá và giới hạn\", và bức tranh chung ở bài trụ cột \"Carbon dots trong nông nghiệp: ứng dụng, bằng chứng nghiên cứu và giới hạn\". Viện, trường và doanh nghiệp phát triển cảm biến có thể yêu cầu mẫu nghiên cứu, hồ sơ kỹ thuật và báo giá HiDots™ từ HIGEN."
+    ],
+    "sources": [
+      {
+        "title": "Guo S, Yang N, Yu W, Zhang L, Liu J (2026) — Haematococcus pluvialis residues derived deep red emissive carbon dots for ultrasensitive and selective Cu²⁺ detection in seawater. Spectrochim Acta A Mol Biomol Spectrosc",
+        "url": "https://doi.org/10.1016/j.saa.2025.127201"
+      },
+      {
+        "title": "Thakuri A, Bhosle AA, Hiremath SD, Banerjee M, Chatterjee A (2024) — A carbon dots-MnO₂ nanosheet-based turn-on pseudochemodosimeter as low-cost probe for selective detection of hazardous mercury ion contaminations in water. J Hazard Mater",
+        "url": "https://doi.org/10.1016/j.jhazmat.2024.133998"
+      },
+      {
+        "title": "Cruz J, Yap PL, Jalil MA, Tung TT, Losic D (2026) — Dual fluorescence and absorbance sensing of Cu²⁺ and Pb²⁺ ions using plasma-engineered carbon quantum dots. Anal Methods",
+        "url": "https://doi.org/10.1039/d6ay01444e"
+      },
+      {
+        "title": "Hao Y, Ji F, Li T, Tian M, Han X, Chai F (2024) — Portable smartphone platform utilizing AIE-featured carbon dots for multivariate visual detection for Cu²⁺, Hg²⁺ and BSA in real samples. Food Chem",
+        "url": "https://doi.org/10.1016/j.foodchem.2024.138843"
+      },
+      {
+        "title": "Akbar SA, Irham M, Hasan HA, Zulfahmi I, et al. (2026) — Fluorescent optical sensor for Fe³⁺ detection using Syzygium aromaticum derived carbon quantum dots embedded in corn starch biopolymeric film. Int J Biol Macromol",
+        "url": "https://doi.org/10.1016/j.ijbiomac.2026.151873"
+      },
+      {
+        "title": "U.S. EPA — National Recommended Water Quality Criteria: Aquatic Life Criteria Table",
+        "url": "https://www.epa.gov/wqc/national-recommended-water-quality-criteria-aquatic-life-criteria-table"
+      }
+    ],
+    "status": "published",
+    "relatedId": "carbon-dots-phat-hien-du-luong-khang-sinh-trong-thuy-san",
+    "updated": "2026-12-17"
+  },
+  {
+    "id": "carbon-dot-sensors-heavy-metals-aquaculture-water",
+    "lang": "en",
+    "translationKey": "cqd-heavy-metal-pond",
+    "series": "cqd",
+    "category": "research",
+    "date": "2026-12-17",
+    "title": "Carbon dot sensors for heavy metals in aquaculture water: how they work, research results and limits",
+    "summary": "Carbon dot sensors for heavy metals in aquaculture water read fluorescence that is quenched or restored by copper, mercury or lead ions. This article reviews studies in seawater and river water, compares detection limits with US EPA aquatic life criteria, explains why results are screening only and need ICP confirmation, and how R&D teams can trial HiDots™ raw material.",
+    "description": "Carbon dot sensors for heavy metals in aquaculture water: copper, mercury and lead results, comparison with aquatic life criteria, and key limits.",
+    "body": [
+      "Carbon dot sensors for heavy metals in aquaculture water rely on an easily measured change: carbon dot fluorescence is quenched, or restored, when metal ions such as copper (Cu²⁺), mercury (Hg²⁺) or lead (Pb²⁺) are present, and the change grows with concentration. Reported detection limits range from about 3 nmol/L for copper in seawater to hundreds of µg/L for lead, with spike recoveries of roughly 94–116 %. These are fast, low-cost screening tools; none of the studies reviewed below measured real shrimp or fish pond water, and results need confirmation by a laboratory method such as ICP.",
+      "## Why farms need to monitor heavy metals in water",
+      "Heavy metals reach ponds through intake water from rivers and canals near industrial areas, from sediment and feed, or from copper-based water treatment chemicals. Fish and shrimp are sensitive to dissolved metals at very low concentrations. The aquatic life criteria table of the US Environmental Protection Agency (US EPA), expressed as dissolved metal, shows the scale: in freshwater the chronic criterion is 0.77 µg/L for mercury and 2.5 µg/L for lead (at a hardness of 100 mg/L); in saltwater the chronic criteria are 3.1 µg/L for copper, 0.94 µg/L for mercury and 8.1 µg/L for lead. These are US reference criteria for surface water, not Vietnamese standards; farms and companies need to check the national technical regulation on water quality currently in force. ICP-MS or AAS measures these levels accurately but requires sending samples to a laboratory, so aquaculture needs an on-site screening step to decide when to take a confirmatory sample.",
+      "## How carbon dot sensors for heavy metals work",
+      "Most sensors are turn-off: the metal ion binds to amine, carboxyl or thiol groups on the carbon dot surface and lowers fluorescence, usually through static quenching or electron transfer. Turn-on designs pair the carbon dots with a quencher; the target metal breaks that pairing and fluorescence returns, which is less easily confused with other causes of signal loss. Ratiometric readout of two emission peaks, or dual fluorescence and absorbance readout, reduces errors from the sample matrix. How to tell quenching mechanisms apart is covered in \"Stern–Volmer plots for carbon dots: reading K_SV and telling dynamic, static, FRET and inner filter quenching apart\". The built-in weakness is selectivity: Cu²⁺, Hg²⁺, Fe³⁺ and Pb²⁺ can all quench the same kind of carbon dot, so each design has to show that the signal comes from the intended metal.",
+      "## Research results for copper, mercury, lead and iron",
+      "Copper in seawater: Guo et al. (Spectrochimica Acta A, 2026), at the Institute of Oceanology, Chinese Academy of Sciences, made deep red carbon dots emitting at 674 nm from Haematococcus pluvialis microalgal residues, then doped them with nitrogen. The sensor was linear from 10 to 100 nmol/L with a detection limit of 3.03 nmol/L (about 0.19 µg/L), stable at pH 6–9 and salinity up to 50 ‰, and recoveries in real seawater were 94.10–106.45 %. It is one of the few results with a detection limit below the 3.1 µg/L saltwater chronic criterion for copper.",
+      "Mercury: Thakuri et al. (Journal of Hazardous Materials, 2024) held carbon dots in an off state on MnO₂ nanosheets; in the presence of Hg²⁺ a reagent releases a reducing agent that breaks down the MnO₂ and fluorescence turns back on. The detection limit was 2 ppb (0.01 µmol/L), recoveries were good in spiked seawater and river water, and the assay was also tested as alginate beads for on-site use. Note that 2 µg/L is still above the 0.77 µg/L freshwater chronic criterion for mercury.",
+      "Copper and lead together: Cruz et al. (Analytical Methods, 2026) made carbon dots from folic acid by plasma treatment and read both fluorescence and absorbance. Fluorescence detection limits were 54.4 ppb for Cu²⁺ and 100.0 ppb for Pb²⁺; recoveries in tap, river and seawater were 94.07–114.74 % and 94.05–116.11 % respectively, checked against ICP. The authors had to correct for matrix effects in each water type, an important detail for pond water rich in organic matter.",
+      "Smartphone and solid film readout: Hao et al. (Food Chemistry, 2024) used yellow-emitting carbon dots (560 nm) with a smartphone platform, with detection limits of 0.46 µmol/L for Cu²⁺ and 25.8 nmol/L for Hg²⁺ in water and food samples. Akbar et al. (International Journal of Biological Macromolecules, 2026), from the aquaculture department of Universitas Syiah Kuala, embedded clove-derived carbon dots in a corn starch film to detect Fe³⁺, with a detection limit of 0.163 ppm and recoveries of 94.8–104.0 % in tap water and groundwater.",
+      "## Limits before use in ponds",
+      "First, many sensors are not sensitive enough. Unit conversion shows that 0.46 µmol/L copper is about 29 µg/L and 100 ppb lead is 100 µg/L, many times above chronic aquatic life criteria. Such sensors can flag heavy contamination but cannot confirm that water is safe. Second, pond water differs from laboratory water: algae, dissolved organic matter, turbidity, salinity, alkalinity and daily pH swings can quench or scatter the signal, see \"Carbon quantum dot stability in saline media: screening aggregation and fluorescence against ionic strength\" and \"Inner filter effect in carbon dot fluorescence: how to spot it, dilute and correct\". Third, EPA criteria refer to dissolved metal, while sensors respond to free ions; metal bound to organic matter or sediment may be missed, and copper toxicity also depends on water chemistry. Fourth, the studies used spiked samples from a few lots, with no inter-laboratory trials or long-term monitoring on farms. A negative sensor result is not a certificate that water complies.",
+      "## How R&D teams can trial HiDots™ for pond water sensors",
+      "HIGEN's HiDots™ Carbon Quantum Dots have a content of ≥ 1,000 ppm (gravimetric), an emission peak of 430–470 nm, a quantum yield of ≥ 10 % (relative to quinine sulfate), a DLS size of 1–20 nm and pH 4.0–8.0. These are material specifications; HIGEN has no data of its own on heavy metal detection. The R&D team needs to build its own recognition layer, establish the linear range and detection limit in real pond water at different salinities, test interfering ions (Fe³⁺, Cu²⁺, Hg²⁺, Pb²⁺, Ca²⁺, Mg²⁺), run side-by-side comparisons with ICP and check repeatability across carbon dot lots; incoming material checks are covered in \"Sourcing HiDots™ carbon quantum dots for R&D: what to check\". Commercial kits or devices used for monitoring aquaculture environments must meet method validation requirements and Vietnam's sector rules. Sensors built on the same principle for residues in products are covered in \"Carbon dot sensors for antibiotic residues in seafood: how they work, shrimp and fish results, and limits\", and the wider picture is in the pillar article \"Carbon dots in agriculture: applications, research evidence and limits\". Institutes, universities and companies developing sensors can request HiDots™ research samples, technical documents and a quotation from HIGEN."
+    ],
+    "sources": [
+      {
+        "title": "Guo S, Yang N, Yu W, Zhang L, Liu J (2026) — Haematococcus pluvialis residues derived deep red emissive carbon dots for ultrasensitive and selective Cu²⁺ detection in seawater. Spectrochim Acta A Mol Biomol Spectrosc",
+        "url": "https://doi.org/10.1016/j.saa.2025.127201"
+      },
+      {
+        "title": "Thakuri A, Bhosle AA, Hiremath SD, Banerjee M, Chatterjee A (2024) — A carbon dots-MnO₂ nanosheet-based turn-on pseudochemodosimeter as low-cost probe for selective detection of hazardous mercury ion contaminations in water. J Hazard Mater",
+        "url": "https://doi.org/10.1016/j.jhazmat.2024.133998"
+      },
+      {
+        "title": "Cruz J, Yap PL, Jalil MA, Tung TT, Losic D (2026) — Dual fluorescence and absorbance sensing of Cu²⁺ and Pb²⁺ ions using plasma-engineered carbon quantum dots. Anal Methods",
+        "url": "https://doi.org/10.1039/d6ay01444e"
+      },
+      {
+        "title": "Hao Y, Ji F, Li T, Tian M, Han X, Chai F (2024) — Portable smartphone platform utilizing AIE-featured carbon dots for multivariate visual detection for Cu²⁺, Hg²⁺ and BSA in real samples. Food Chem",
+        "url": "https://doi.org/10.1016/j.foodchem.2024.138843"
+      },
+      {
+        "title": "Akbar SA, Irham M, Hasan HA, Zulfahmi I, et al. (2026) — Fluorescent optical sensor for Fe³⁺ detection using Syzygium aromaticum derived carbon quantum dots embedded in corn starch biopolymeric film. Int J Biol Macromol",
+        "url": "https://doi.org/10.1016/j.ijbiomac.2026.151873"
+      },
+      {
+        "title": "U.S. EPA — National Recommended Water Quality Criteria: Aquatic Life Criteria Table",
+        "url": "https://www.epa.gov/wqc/national-recommended-water-quality-criteria-aquatic-life-criteria-table"
+      }
+    ],
+    "status": "published",
+    "relatedId": "carbon-dot-sensors-antibiotic-residues-seafood",
+    "updated": "2026-12-17"
   }
 ]

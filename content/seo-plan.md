@@ -16,7 +16,7 @@ Thứ tự xếp theo khả năng lên trang 1 trong 1 tháng (ít đối thủ 
 | [x] | 4 | nano bạc trong nuôi cấy mô thực vật | silver nanoparticles in plant tissue culture | Ag | Cao | Khử nhiễm mẫu, môi trường nuôi cấy; ứng dụng phòng nuôi cấy mô thương mại |
 | [x] | 5 | carbon dots phát hiện dư lượng kháng sinh trong thủy sản | carbon dot sensors for antibiotic residues in seafood | CQD | Cao | Ứng dụng phân tích, kiểm soát chất lượng thủy sản |
 | [x] | 6 | carbon dots phát hiện dư lượng thuốc bảo vệ thực vật trên rau quả | carbon dot sensors for pesticide residues | CQD | Cao | |
-| [~] | 7 | cảm biến carbon dots phát hiện kim loại nặng trong nước ao nuôi | carbon dot sensors for heavy metals in aquaculture water | CQD | Cao | Nước tưới và nước ao nuôi |
+| [x] | 7 | cảm biến carbon dots phát hiện kim loại nặng trong nước ao nuôi | carbon dot sensors for heavy metals in aquaculture water | CQD | Cao | Nước tưới và nước ao nuôi |
 | [ ] | 8 | carbon dots kháng nấm bệnh cây trồng | carbon dots against plant fungal pathogens | CQD | Cao | Chỉ nêu kết quả nghiên cứu; không tuyên bố HiDots™ phòng trị bệnh |
 | [ ] | 9 | carbon dots bảo quản nông sản sau thu hoạch | carbon dots for postharvest preservation | CQD | Cao | Màng phủ, bao bì |
 | [ ] | 10 | carbon dots trong nuôi trồng thủy sản | carbon dots in aquaculture | CQD | Cao | Chỉ dùng nghiên cứu trực tiếp trên tôm, cá hoặc nước nuôi; không suy từ cây hay tế bào |
@@ -70,7 +70,7 @@ Lịch sử và kho ý tưởng. Lịch chạy là bảng "Hàng đợi ưu tiê
 | [x] | carbon quantum dots tăng quang hợp cây trồng | cqd | Ứng dụng nông nghiệp |
 | [x] | carbon dots giúp cây chống chịu hạn, mặn, nhiệt | cqd | Ứng dụng nông nghiệp |
 | [x] gộp vào cqd-seed-priming, cqd-foliar | carbon dots và phân bón lá, xử lý hạt giống | cqd | Ứng dụng nông nghiệp |
-| [ ] | cảm biến huỳnh quang carbon dots phát hiện kim loại nặng | cqd | Ứng dụng phân tích |
+| [x] gộp vào cqd-heavy-metal-pond | cảm biến huỳnh quang carbon dots phát hiện kim loại nặng | cqd | Ứng dụng phân tích |
 | [x] gộp vào cqd-pesticide-produce | carbon dots phát hiện dư lượng thuốc bảo vệ thực vật | cqd | Ứng dụng phân tích |
 | [x] gộp vào cqd-library-cqds-mang-in-va-su-khac-biet-giua-nen | mực huỳnh quang chống hàng giả từ carbon dots | cqd | Ứng dụng vật liệu |
 | [ ] | carbon dots trong LED và vật liệu phát quang | cqd | Ứng dụng vật liệu |

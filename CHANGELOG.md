@@ -1,5 +1,10 @@
 # Changelog
 
+## 2026-12-17 — chủ đề mới: cảm biến carbon dots phát hiện kim loại nặng trong nước ao nuôi
+
+- Đăng cặp bài "Cảm biến carbon dots phát hiện kim loại nặng trong nước ao nuôi: nguyên lý, kết quả nghiên cứu và giới hạn" / "Carbon dot sensors for heavy metals in aquaculture water: how they work, research results and limits" (`cqd-heavy-metal-pond`, 1.130–1.410 chữ, 5 mục), dòng 7 của hàng đợi ưu tiên nông nghiệp, thủy sản, thú y. Nguồn có DOI, đối chiếu qua PubMed: Guo 2026 (Spectrochim Acta A, Cu²⁺ trong nước biển), Thakuri 2024 (J Hazard Mater, Hg²⁺), Cruz 2026 (Anal Methods, Cu²⁺/Pb²⁺, đối chiếu ICP), Hao 2024 (Food Chem, điện thoại), Akbar 2026 (Int J Biol Macromol, Fe³⁺); bảng tiêu chí thủy sinh của US EPA (giá trị mạn tính Hg, Pb, Cu). Bài ghi rõ chưa có nghiên cứu nào đo trên nước ao nuôi thật. Thông số HiDots™ lấy từ `content/products.json`. Bài liên kết bằng chữ tới bài trụ cột `cqd-agriculture`, bài kháng sinh thủy sản, Stern–Volmer, nền muối, lọc trong và bài thu mua HiDots™.
+- Dòng "cảm biến huỳnh quang carbon dots phát hiện kim loại nặng" ở bảng lịch sử được đánh dấu gộp vào `cqd-heavy-metal-pond`.
+
 ## 2026-12-16 — chủ đề mới: carbon dots phát hiện dư lượng thuốc bảo vệ thực vật trên rau quả
 
 - Đăng cặp bài "Carbon dots phát hiện dư lượng thuốc bảo vệ thực vật trên rau quả: nguyên lý, kết quả nghiên cứu và giới hạn" / "Carbon dot sensors for pesticide residues in fruit and vegetables: how they work, research results and limits" (`cqd-pesticide-produce`, 1.130–1.500 chữ, 5 mục), dòng 6 của hàng đợi ưu tiên nông nghiệp, thủy sản, thú y. Nguồn có DOI, đối chiếu qua PubMed (toàn văn PMC cho Li 2022): Li 2022 (Analyst, acephate trên lê), Lin 2018 (Food Chem, chlorpyrifos trên cải bắp), Hou 2016 (Food Chem, dichlorvos), Zhao 2025 (Int J Biol Macromol, dimethoate), Luo 2022 (J Hazard Mater, fenitrothion); Quy định (EC) 396/2005 (MRL mặc định 0,01 mg/kg) trên EUR-Lex và hướng dẫn SANTE 11312/2021 (sàng lọc, âm tính giả 5 %, xác nhận). Thông số HiDots™ lấy từ `content/products.json`. Bài liên kết bằng chữ tới bài trụ cột `cqd-agriculture`, bài kháng sinh thủy sản, Stern–Volmer, lọc trong, mẫu trắng và bài thu mua HiDots™.
