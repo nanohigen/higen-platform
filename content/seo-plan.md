@@ -17,7 +17,7 @@ Thứ tự xếp theo khả năng lên trang 1 trong 1 tháng (ít đối thủ 
 | [x] | 5 | carbon dots phát hiện dư lượng kháng sinh trong thủy sản | carbon dot sensors for antibiotic residues in seafood | CQD | Cao | Ứng dụng phân tích, kiểm soát chất lượng thủy sản |
 | [x] | 6 | carbon dots phát hiện dư lượng thuốc bảo vệ thực vật trên rau quả | carbon dot sensors for pesticide residues | CQD | Cao | |
 | [x] | 7 | cảm biến carbon dots phát hiện kim loại nặng trong nước ao nuôi | carbon dot sensors for heavy metals in aquaculture water | CQD | Cao | Nước tưới và nước ao nuôi |
-| [~] | 8 | carbon dots kháng nấm bệnh cây trồng | carbon dots against plant fungal pathogens | CQD | Cao | Chỉ nêu kết quả nghiên cứu; không tuyên bố HiDots™ phòng trị bệnh |
+| [x] | 8 | carbon dots kháng nấm bệnh cây trồng | carbon dots against plant fungal pathogens | CQD | Cao | Chỉ nêu kết quả nghiên cứu; không tuyên bố HiDots™ phòng trị bệnh |
 | [ ] | 9 | carbon dots bảo quản nông sản sau thu hoạch | carbon dots for postharvest preservation | CQD | Cao | Màng phủ, bao bì |
 | [ ] | 10 | carbon dots trong nuôi trồng thủy sản | carbon dots in aquaculture | CQD | Cao | Chỉ dùng nghiên cứu trực tiếp trên tôm, cá hoặc nước nuôi; không suy từ cây hay tế bào |
 | [ ] | 11 | carbon dots cho cây lúa | carbon dots in rice | CQD | Cao | Chỉ viết nếu có nghiên cứu riêng trên lúa, khác ý định bài quang hợp |
