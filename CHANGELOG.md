@@ -1,5 +1,10 @@
 # Changelog
 
+## 2026-12-18 — chủ đề mới: carbon dots bảo quản nông sản sau thu hoạch
+
+- Đăng cặp bài "Carbon dots bảo quản nông sản sau thu hoạch: màng phủ, bao bì, kết quả nghiên cứu và giới hạn" / "Carbon dots for postharvest preservation: coatings, packaging, research results and limits" (`cqd-postharvest`, 1.150–1.560 chữ, 5 mục), dòng 9 của hàng đợi ưu tiên nông nghiệp, thủy sản, thú y. Nguồn có DOI, đối chiếu qua PubMed (toàn văn PMC cho Leta): Priyadarshi 2024 (tổng quan an toàn màng phủ CQDs), Wang 2026 (gelatin, dâu tây và cà chua bi), Ma 2026 (chitosan, việt quất), Wen 2026 (râu ngô, táo tàu, dâu tây, mận, cam quýt), Ban 2025 (cải ngồng), Zhang 2024 (CDs/ZnO phân hủy ethylene, dưa chuột), Leta 2025 (tổng quan, khoảng trống về di chuyển và quy định). Bài ghi rõ không suy kết quả cho HiDots™, nêu yêu cầu của Luật An toàn thực phẩm và công bố sản phẩm theo Nghị định 15/2018/NĐ-CP. Thông số HiDots™ lấy từ `content/products.json`. Bài liên kết bằng chữ tới bài trụ cột `cqd-agriculture`, `cqd-antifungal-crops`, `cqd-pesticide-produce` và bài thu mua HiDots™.
+- Không có chủ đề trùng ý định để gộp.
+
 ## 2026-12-17 — chủ đề mới: carbon dots kháng nấm bệnh cây trồng
 
 - Đăng cặp bài "Carbon dots kháng nấm bệnh cây trồng: cơ chế, kết quả nghiên cứu và giới hạn" / "Carbon dots against plant fungal pathogens: mechanisms, research results and limits" (`cqd-antifungal-crops`, 1.280–1.720 chữ, 5 mục), dòng 8 của hàng đợi ưu tiên nông nghiệp, thủy sản, thú y. Nguồn có DOI, đối chiếu qua PubMed (toàn văn PMC cho Kou, Camilli và Jiang): Kou 2025 (Plant Biotechnol J, quang động và kích hoạt miễn dịch trên cà chua), Hao 2026 (J Agric Food Chem, mốc xám trong nhà kính), Camilli 2026 (ACS Appl Mater Interfaces, ức chế màng sinh học B. cinerea), Jiang 2026 (Plant Biotechnol J, chất mang dsRNA, đồng ruộng khô vằn lúa và gỉ sắt đậu tương). Bài ghi rõ không suy kết quả cho HiDots™, nêu yêu cầu đăng ký thuốc bảo vệ thực vật theo Luật Bảo vệ và kiểm dịch thực vật. Thông số HiDots™ lấy từ `content/products.json`. Bài liên kết bằng chữ tới bài trụ cột `cqd-agriculture`, `cqd-abiotic-stress`, `cqd-foliar`, `cqd-photo` và bài thu mua HiDots™.

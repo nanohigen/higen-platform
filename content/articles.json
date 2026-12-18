@@ -9248,5 +9248,127 @@
     "status": "published",
     "relatedId": "carbon-dots-in-agriculture",
     "updated": "2026-12-17"
+  },
+  {
+    "id": "carbon-dots-bao-quan-nong-san-sau-thu-hoach",
+    "lang": "vi",
+    "translationKey": "cqd-postharvest",
+    "series": "cqd",
+    "category": "research",
+    "date": "2026-12-18",
+    "title": "Carbon dots bảo quản nông sản sau thu hoạch: màng phủ, bao bì, kết quả nghiên cứu và giới hạn",
+    "summary": "Carbon dots bảo quản nông sản sau thu hoạch đang được nghiên cứu chủ yếu như thành phần của màng phủ ăn được và bao bì hoạt tính, nhờ hoạt tính kháng khuẩn, chống oxy hóa và chắn tia UV. Bài phân tích kết quả trên dâu tây, cà chua bi, việt quất, táo tàu, cải ngồng và dưa chuột, giải thích vì sao phần lớn hiệu quả đến từ cả hệ màng chứ không riêng carbon dots, và những câu hỏi an toàn, quy định cần trả lời trước khi thương mại hóa.",
+    "description": "Carbon dots bảo quản nông sản sau thu hoạch: màng phủ chitosan, gelatin, kết quả trên dâu tây, việt quất, cải ngồng và giới hạn an toàn, quy định.",
+    "body": [
+      "Carbon dots bảo quản nông sản sau thu hoạch trong các nghiên cứu hiện nay chủ yếu theo hai cách: trộn carbon dots vào màng phủ ăn được (chitosan, gelatin, pullulan, pectin) phủ trực tiếp lên quả, rau; hoặc đưa vào màng bao bì hoạt tính. Carbon dots góp phần nhờ hoạt tính kháng khuẩn, kháng nấm, khả năng bắt gốc tự do và chắn tia UV. Một số kết quả tiêu biểu: màng gelatin chứa carbon dots kéo dài thời gian bảo quản dâu tây và cà chua bi ở nhiệt độ phòng từ 4 lên 10 ngày; màng chitosan chứa carbon dots pha tạp nitơ giữ việt quất được 10 ngày. Tuy vậy, các thí nghiệm đều ở quy mô phòng thí nghiệm, so với quả không phủ, và vấn đề tồn dư, di chuyển của hạt nano vào thực phẩm chưa có đủ dữ liệu. Carbon dots chưa phải là chất bảo quản được phép dùng trực tiếp trên thực phẩm tại Việt Nam.",
+      "## Vì sao nông sản hư hỏng sau thu hoạch và màng phủ giải quyết điều gì",
+      "Sau khi hái, rau quả vẫn hô hấp, mất nước qua vỏ, bị enzyme làm mềm và hóa nâu, đồng thời nấm mốc và vi khuẩn phát triển trên bề mặt và vết thương. Với quả hô hấp đột biến, ethylene còn thúc chín nhanh. Biện pháp chính hiện nay là chuỗi lạnh, kiểm soát khí quyển, sáp và màng phủ, cùng các chất bảo quản được phép. Màng phủ ăn được tạo một lớp mỏng làm chậm trao đổi hơi nước và khí; khi thêm thành phần hoạt tính, màng có thể ức chế vi sinh vật và quá trình oxy hóa. Tổng quan của Priyadarshi, Uzun và Rhim (Advances in Colloid and Interface Science, 2024) nhận xét rằng carbon dots đã được nghiên cứu nhiều trong màng bao bì, nhưng số nghiên cứu phủ trực tiếp lên rau quả tươi còn tương đối ít, chủ yếu vì lo ngại về độc tính và khả năng ăn được khi hạt nano tiếp xúc trực tiếp với thực phẩm.",
+      "## Carbon dots bảo quản nông sản sau thu hoạch theo cơ chế nào",
+      "Các nghiên cứu nêu bốn vai trò. Thứ nhất, kháng khuẩn và kháng nấm: nhóm chức amin, carboxyl và điện tích bề mặt giúp carbon dots tương tác với màng tế bào vi sinh vật, làm tăng tính thấm màng và tạo gốc oxy hoạt động trong tế bào. Thứ hai, chống oxy hóa: nhóm hydroxyl và carboxyl bắt gốc tự do, làm chậm hóa nâu và mất vitamin C. Thứ ba, chắn tia UV khi nằm trong màng bao bì. Thứ tư, trong một số hệ, carbon dots kết hợp chất xúc tác quang để phân hủy ethylene. Tổng quan của Leta, Adeyemi và Fawole (Plants, 2025) về carbon dots tổng hợp từ phụ phẩm nông nghiệp tóm tắt các cơ chế này và nhấn mạnh hiệu quả thường đến từ sự phối hợp với nền polyme và các chất bảo quản khác. Điều này có nghĩa là kết quả bảo quản được đo cho cả hệ màng, không cho riêng carbon dots. Cơ chế kháng nấm liên quan đến gốc oxy hoạt động cũng được phân tích trong bài \"Carbon dots kháng nấm bệnh cây trồng: cơ chế, kết quả nghiên cứu và giới hạn\".",
+      "## Kết quả trên dâu tây, việt quất, táo tàu, cải ngồng và dưa chuột",
+      "Dâu tây và cà chua bi: Wang và cộng sự (Food Chemistry, 2026) phủ hydrogel gelatin chứa carbon dots. Ở điều kiện bảo quản thường, màng phủ làm chậm hư hỏng, kéo dài thời gian bảo quản từ 4 lên 10 ngày và giữ hơn 70 % khối lượng ban đầu của quả. Tác giả ghi nhận màng có độc tính thấp trong các thử nghiệm của họ.",
+      "Việt quất: Ma và cộng sự (Food Chemistry, 2026) tổng hợp carbon dots từ acid citric pha tạp nitơ, kích thước 1,86 ± 0,23 nm, rồi đưa vào màng chitosan. Màng có khả năng bắt gốc DPPH 81,62 % và ức chế E. coli, S. aureus; khi phủ lên việt quất, vi sinh vật phát triển chậm hơn và thời gian bảo quản kéo dài đến 10 ngày.",
+      "Táo tàu, dâu tây, mận và cam quýt: Wen và cộng sự (International Journal of Food Microbiology, 2026) tổng hợp carbon dots từ râu ngô, kích thước khoảng 1,8 nm. Vật liệu ức chế nấm mốc xanh Penicillium expansum trong ống nghiệm và làm giảm diện tích vết thối trên mận và cam quýt theo nồng độ. Phủ bề mặt ở nồng độ không quá 1,0 mg/mL giúp táo tàu và dâu tây giảm hao hụt khối lượng, giảm hóa nâu và giảm mật độ vi sinh vật trong thời gian bảo quản. Thử độc tính trên tế bào động vật có vú và giun tròn C. elegans không ghi nhận tác động bất lợi ở các nồng độ thử.",
+      "Cải ngồng: Ban và cộng sự (Food Chemistry, 2025) kết hợp muối amoni bậc bốn của chitosan, sericin và carbon dots từ sinh khối (thử 0,2–1,0 mg/mL). Khi bảo quản ở 10 °C, rau được phủ giảm hao hụt khối lượng, chậm tích lũy lignin, giữ acid ascorbic và chlorophyll, ức chế vi sinh vật và giữ cấu trúc, mùi thơm tốt hơn rau không phủ. Lưu ý rằng chính muối amoni bậc bốn của chitosan đã có hoạt tính kháng khuẩn mạnh.",
+      "Dưa chuột: Zhang và cộng sự (Food Chemistry, 2024) gắn carbon dots lên nano ZnO trong nền pullulan và pectin táo. Dưới chiếu UV 60 phút, màng loại bỏ 32,04 % ethylene; dưa chuột được xử lý sau mô phỏng vận chuyển giữ độ cứng và polysaccharide thành tế bào tốt hơn, hao hụt khối lượng thấp hơn đối chứng. Ở đây carbon dots đóng vai trò hỗ trợ chất xúc tác quang ZnO.",
+      "## Giới hạn trước khi đưa vào chuỗi cung ứng nông sản",
+      "Thứ nhất, các thí nghiệm có quy mô nhỏ, thời gian ngắn và đối chứng chủ yếu là quả không phủ; ít nghiên cứu so với màng nền không chứa carbon dots hoặc với biện pháp thương mại đang dùng, nên khó tách phần đóng góp riêng của carbon dots. Thứ hai, mỗi nghiên cứu dùng một loại carbon dots tự tổng hợp từ tiền chất khác nhau; kết quả không chuyển được sang vật liệu khác. Thứ ba, các nồng độ nêu trên là nồng độ thí nghiệm, không phải liều dùng. Thứ tư, dữ liệu về tồn dư trên vỏ, khả năng thấm vào thịt quả và di chuyển từ bao bì vào thực phẩm còn thiếu; Leta và cộng sự xác định đây là khoảng trống then chốt cho phê duyệt quy định. Thứ năm, các thử độc tính hiện có chủ yếu là tế bào và mô hình sinh vật nhỏ, chưa thay được đánh giá an toàn thực phẩm đầy đủ. Tại Việt Nam, chất phủ hay bao bì tiếp xúc trực tiếp với thực phẩm chịu sự điều chỉnh của Luật An toàn thực phẩm: phụ gia thực phẩm phải nằm trong danh mục được phép sử dụng, và phụ gia, chất hỗ trợ chế biến, vật liệu bao gói tiếp xúc trực tiếp với thực phẩm phải được công bố sản phẩm theo Nghị định 15/2018/NĐ-CP trước khi lưu hành. Thị trường xuất khẩu có hệ thống quy định riêng, thường đòi hỏi đánh giá riêng cho vật liệu nano.",
+      "## Doanh nghiệp R&D thử carbon dots cho bảo quản sau thu hoạch thế nào",
+      "HiDots™ Carbon Quantum Dots của HIGEN có hàm lượng ≥ 1.000 ppm (khối lượng khô), đỉnh phát xạ 430–470 nm, hiệu suất lượng tử ≥ 10 % (so với quinine sulfate), kích thước 1–20 nm theo DLS và pH 4,0–8,0. Đây là thông số nguyên liệu nghiên cứu; HIGEN chưa có dữ liệu riêng về hoạt tính kháng khuẩn, chống oxy hóa hay hiệu quả bảo quản nông sản của HiDots™, và các kết quả trên được thực hiện với những loại carbon dots khác, không suy ra được cho HiDots™. Một dự án R&D nên ưu tiên hướng bao bì và màng ngoài, nơi carbon dots không tiếp xúc trực tiếp với phần ăn được, trước khi tính đến màng phủ ăn được. Thiết kế thí nghiệm cần có đủ nhóm quả không phủ, màng nền không có carbon dots và màng có carbon dots; đo hao hụt khối lượng, độ cứng, màu, chất rắn hòa tan, vi sinh vật và tỷ lệ thối theo thời gian; và đo lượng carbon dots thôi ra khỏi màng. Nghiệm thu từng lô nguyên liệu được trình bày trong bài \"Mua carbon quantum dots HiDots™ làm nguyên liệu R&D: cần kiểm tra gì?\", ứng dụng phân tích an toàn thực phẩm có trong bài \"Carbon dots phát hiện dư lượng thuốc bảo vệ thực vật trên rau quả: nguyên lý, kết quả nghiên cứu và giới hạn\", và bức tranh chung có trong bài trụ cột \"Carbon dots trong nông nghiệp: ứng dụng, bằng chứng nghiên cứu và giới hạn\". Viện, trường, doanh nghiệp bao bì và công ty sau thu hoạch có thể yêu cầu mẫu nghiên cứu, hồ sơ kỹ thuật và báo giá HiDots™ từ HIGEN."
+    ],
+    "sources": [
+      {
+        "title": "Priyadarshi R, Uzun S, Rhim JW (2024) — Edible coating using carbon quantum dots for fresh produce preservation: A review of safety perspectives. Adv Colloid Interface Sci",
+        "url": "https://doi.org/10.1016/j.cis.2024.103211"
+      },
+      {
+        "title": "Wang P, Hu M, Miao H, et al. (2026) — Sustainable gelatin-carbon dot hydrogel coatings for fruit preservation: integrating antioxidant and antibacterial activities. Food Chem",
+        "url": "https://doi.org/10.1016/j.foodchem.2026.148245"
+      },
+      {
+        "title": "Ma X, Cheng C, Lei Y, et al. (2026) — Synthesis of nitrogen-doped citric acid carbon dots and their applications in chitosan-based antimicrobial coatings for blueberry preservation. Food Chem",
+        "url": "https://doi.org/10.1016/j.foodchem.2026.150404"
+      },
+      {
+        "title": "Wen YP, Wu MT, Kim KP, et al. (2026) — Synthesis and valorization of corn silk-derived carbon dots for antimicrobial fruit preservation. Int J Food Microbiol",
+        "url": "https://doi.org/10.1016/j.ijfoodmicro.2026.111926"
+      },
+      {
+        "title": "Ban Z, Jin L, Zhang Y, et al. (2025) — Green fabrication of biomass-derived carbon dots and bio-based coatings: Potential of enhancing postharvest quality on Chinese flowering cabbage. Food Chem",
+        "url": "https://doi.org/10.1016/j.foodchem.2024.141429"
+      },
+      {
+        "title": "Zhang L, Zhang M, Mujumdar AS, Ma Y (2024) — Construction of photocatalytic coating for alleviating the shriveling of postharvest fruit cucumber after simulated transportation. Food Chem",
+        "url": "https://doi.org/10.1016/j.foodchem.2023.138130"
+      },
+      {
+        "title": "Leta TB, Adeyemi JO, Fawole OA (2025) — Carbon dot nanoparticles synthesized from horticultural extracts for postharvest shelf-life extension of fruits and vegetables. Plants (Basel)",
+        "url": "https://doi.org/10.3390/plants14162523"
+      }
+    ],
+    "status": "published",
+    "relatedId": "carbon-dots-trong-nong-nghiep",
+    "updated": "2026-12-18"
+  },
+  {
+    "id": "carbon-dots-for-postharvest-preservation",
+    "lang": "en",
+    "translationKey": "cqd-postharvest",
+    "series": "cqd",
+    "category": "research",
+    "date": "2026-12-18",
+    "title": "Carbon dots for postharvest preservation: coatings, packaging, research results and limits",
+    "summary": "Carbon dots for postharvest preservation are studied mainly as ingredients of edible coatings and active packaging, for their antibacterial, antioxidant and UV-blocking activity. This article reviews results on strawberries, cherry tomatoes, blueberries, jujubes, Chinese flowering cabbage and cucumbers, explains why most of the effect comes from the whole coating rather than the carbon dots alone, and sets out the safety and regulatory questions to answer before commercial use.",
+    "description": "Carbon dots for postharvest preservation: chitosan and gelatin coatings, results on strawberries, blueberries, cabbage, and safety and regulatory limits.",
+    "body": [
+      "Carbon dots for postharvest preservation are used in current research in two main ways: mixed into edible coatings (chitosan, gelatin, pullulan, pectin) applied directly to fruit and vegetables, or built into active packaging films. Carbon dots contribute antibacterial and antifungal activity, radical scavenging and UV blocking. Typical results: a gelatin coating containing carbon dots extended the shelf life of strawberries and cherry tomatoes at room temperature from 4 to 10 days, and a chitosan coating with nitrogen-doped carbon dots kept blueberries for 10 days. However, all of these are laboratory-scale trials compared mostly with uncoated fruit, and data on residues and on nanoparticle migration into food are still insufficient. Carbon dots are not an approved preservative for direct use on food in Vietnam.",
+      "## Why produce spoils after harvest and what coatings address",
+      "After harvest, fruit and vegetables keep respiring, lose water through the skin, soften and brown through enzyme activity, and are colonised by moulds and bacteria on the surface and in wounds. In climacteric fruit, ethylene also speeds ripening. The main tools today are the cold chain, controlled atmosphere, waxes and coatings, and permitted preservatives. An edible coating forms a thin layer that slows the exchange of water vapour and gases; with an active ingredient, it can also inhibit microbes and oxidation. The review by Priyadarshi, Uzun and Rhim (Advances in Colloid and Interface Science, 2024) notes that carbon dots have been studied widely in packaging films, but relatively few studies coat fresh produce directly, mainly because of concerns about toxicity and edibility when nanoparticles touch food directly.",
+      "## How carbon dots support postharvest preservation",
+      "Studies describe four roles. First, antibacterial and antifungal action: amine and carboxyl groups and surface charge let carbon dots interact with microbial membranes, increase membrane permeability and raise reactive oxygen species inside cells. Second, antioxidant action: hydroxyl and carboxyl groups scavenge free radicals, slowing browning and vitamin C loss. Third, UV blocking when embedded in packaging films. Fourth, in some systems carbon dots work with a photocatalyst to break down ethylene. The review by Leta, Adeyemi and Fawole (Plants, 2025) on carbon dots made from horticultural by-products summarises these mechanisms and stresses that the effect usually comes from combination with the polymer matrix and other preservation agents. In other words, preservation results are measured for the whole coating, not for the carbon dots alone. Antifungal mechanisms based on reactive oxygen are also discussed in \"Carbon dots against plant fungal pathogens: mechanisms, research results and limits\".",
+      "## Results on strawberries, blueberries, jujubes, cabbage and cucumbers",
+      "Strawberries and cherry tomatoes: Wang and colleagues (Food Chemistry, 2026) applied a gelatin hydrogel containing carbon dots. Under ambient storage the coating delayed spoilage, extending shelf life from 4 to 10 days and retaining more than 70 % of the initial fruit weight. The authors report low toxicity of the coating in their tests.",
+      "Blueberries: Ma and colleagues (Food Chemistry, 2026) made nitrogen-doped citric acid carbon dots of 1.86 ± 0.23 nm and added them to a chitosan coating. The film scavenged 81.62 % of DPPH radicals and inhibited E. coli and S. aureus; on blueberries it slowed microbial growth and extended shelf life to 10 days.",
+      "Jujubes, strawberries, plums and citrus: Wen and colleagues (International Journal of Food Microbiology, 2026) made carbon dots of about 1.8 nm from corn silk. The material inhibited blue mould (Penicillium expansum) in vitro and reduced lesion area on plums and citrus in a dose-dependent way. As a surface coating at no more than 1.0 mg/mL, it reduced weight loss, browning and microbial load on jujubes and strawberries during storage. Tests on mammalian cells and on the nematode C. elegans showed no adverse effects at the tested concentrations.",
+      "Chinese flowering cabbage: Ban and colleagues (Food Chemistry, 2025) combined chitosan quaternary ammonium salt, sericin and biomass-derived carbon dots (0.2–1.0 mg/mL tested). Stored at 10 °C, coated cabbage lost less mass, accumulated lignin more slowly, retained ascorbic acid and chlorophyll, had fewer microbes and kept texture and aroma better than uncoated cabbage. Note that the chitosan quaternary ammonium salt itself had strong antibacterial activity.",
+      "Cucumbers: Zhang and colleagues (Food Chemistry, 2024) loaded carbon dots onto nano ZnO in a pullulan and apple pectin matrix. Under 60 minutes of UV light, the coating removed 32.04 % of ethylene; after simulated transport, treated cucumbers kept firmness and cell wall polysaccharides better and lost less weight than controls. Here the carbon dots support the ZnO photocatalyst.",
+      "## Limits before use in the produce supply chain",
+      "First, trials are small and short, and the control is usually uncoated fruit; few studies compare against the same coating without carbon dots or against current commercial practice, so the specific contribution of carbon dots is hard to isolate. Second, each study uses its own carbon dots made from different precursors; results do not transfer to another material. Third, the concentrations above are experimental concentrations, not application rates. Fourth, data on surface residues, penetration into the flesh and migration from packaging into food are lacking; Leta and colleagues identify this as a critical gap for regulatory approval. Fifth, existing toxicity tests are mostly cell and small-organism models and do not replace a full food safety assessment. In Vietnam, coatings and packaging in direct contact with food fall under the Law on Food Safety: food additives must be on the permitted list, and additives, processing aids and packaging materials in direct contact with food must be declared under Decree 15/2018/ND-CP before they are placed on the market. Export markets have their own rules, which often require a specific assessment for nanomaterials.",
+      "## How R&D teams can trial carbon dots for postharvest use",
+      "HIGEN's HiDots™ Carbon Quantum Dots have a content of ≥ 1,000 ppm (gravimetric), an emission peak of 430–470 nm, a quantum yield of ≥ 10 % (relative to quinine sulfate), a DLS size of 1–20 nm and pH 4.0–8.0. These are research material specifications; HIGEN has no data of its own on antibacterial or antioxidant activity or on produce preservation by HiDots™, and the studies above used other carbon dots, so their results cannot be applied to HiDots™. An R&D project should start with packaging and outer films, where carbon dots do not contact the edible part, before considering edible coatings. The design should include uncoated fruit, the base coating without carbon dots and the coating with carbon dots; measure weight loss, firmness, colour, soluble solids, microbial counts and decay over time; and measure how much carbon dot material leaves the film. Incoming lot checks are covered in \"Sourcing HiDots™ carbon quantum dots for R&D: what to check\", food safety testing applications in \"Carbon dot sensors for pesticide residues in fruit and vegetables: how they work, research results and limits\", and the wider picture in the pillar article \"Carbon dots in agriculture: applications, research evidence and limits\". Institutes, universities, packaging firms and postharvest companies can request HiDots™ research samples, technical documents and a quotation from HIGEN."
+    ],
+    "sources": [
+      {
+        "title": "Priyadarshi R, Uzun S, Rhim JW (2024) — Edible coating using carbon quantum dots for fresh produce preservation: A review of safety perspectives. Adv Colloid Interface Sci",
+        "url": "https://doi.org/10.1016/j.cis.2024.103211"
+      },
+      {
+        "title": "Wang P, Hu M, Miao H, et al. (2026) — Sustainable gelatin-carbon dot hydrogel coatings for fruit preservation: integrating antioxidant and antibacterial activities. Food Chem",
+        "url": "https://doi.org/10.1016/j.foodchem.2026.148245"
+      },
+      {
+        "title": "Ma X, Cheng C, Lei Y, et al. (2026) — Synthesis of nitrogen-doped citric acid carbon dots and their applications in chitosan-based antimicrobial coatings for blueberry preservation. Food Chem",
+        "url": "https://doi.org/10.1016/j.foodchem.2026.150404"
+      },
+      {
+        "title": "Wen YP, Wu MT, Kim KP, et al. (2026) — Synthesis and valorization of corn silk-derived carbon dots for antimicrobial fruit preservation. Int J Food Microbiol",
+        "url": "https://doi.org/10.1016/j.ijfoodmicro.2026.111926"
+      },
+      {
+        "title": "Ban Z, Jin L, Zhang Y, et al. (2025) — Green fabrication of biomass-derived carbon dots and bio-based coatings: Potential of enhancing postharvest quality on Chinese flowering cabbage. Food Chem",
+        "url": "https://doi.org/10.1016/j.foodchem.2024.141429"
+      },
+      {
+        "title": "Zhang L, Zhang M, Mujumdar AS, Ma Y (2024) — Construction of photocatalytic coating for alleviating the shriveling of postharvest fruit cucumber after simulated transportation. Food Chem",
+        "url": "https://doi.org/10.1016/j.foodchem.2023.138130"
+      },
+      {
+        "title": "Leta TB, Adeyemi JO, Fawole OA (2025) — Carbon dot nanoparticles synthesized from horticultural extracts for postharvest shelf-life extension of fruits and vegetables. Plants (Basel)",
+        "url": "https://doi.org/10.3390/plants14162523"
+      }
+    ],
+    "status": "published",
+    "relatedId": "carbon-dots-in-agriculture",
+    "updated": "2026-12-18"
   }
 ]
