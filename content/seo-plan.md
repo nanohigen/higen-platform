@@ -19,7 +19,7 @@ Thứ tự xếp theo khả năng lên trang 1 trong 1 tháng (ít đối thủ 
 | [x] | 7 | cảm biến carbon dots phát hiện kim loại nặng trong nước ao nuôi | carbon dot sensors for heavy metals in aquaculture water | CQD | Cao | Nước tưới và nước ao nuôi |
 | [x] | 8 | carbon dots kháng nấm bệnh cây trồng | carbon dots against plant fungal pathogens | CQD | Cao | Chỉ nêu kết quả nghiên cứu; không tuyên bố HiDots™ phòng trị bệnh |
 | [x] | 9 | carbon dots bảo quản nông sản sau thu hoạch | carbon dots for postharvest preservation | CQD | Cao | Màng phủ, bao bì |
-| [~] | 10 | carbon dots trong nuôi trồng thủy sản | carbon dots in aquaculture | CQD | Cao | Chỉ dùng nghiên cứu trực tiếp trên tôm, cá hoặc nước nuôi; không suy từ cây hay tế bào |
+| [x] | 10 | carbon dots trong nuôi trồng thủy sản | carbon dots in aquaculture | CQD | Cao | Chỉ dùng nghiên cứu trực tiếp trên tôm, cá hoặc nước nuôi; không suy từ cây hay tế bào |
 | [ ] | 11 | carbon dots cho cây lúa | carbon dots in rice | CQD | Cao | Chỉ viết nếu có nghiên cứu riêng trên lúa, khác ý định bài quang hợp |
 | [ ] | 12 | nano bạc bảo quản hoa cắt cành | silver nanoparticles vase life cut flowers | Ag | Trung bình | |
 | [ ] | 13 | quy định sản phẩm xử lý môi trường nuôi trồng thủy sản chứa nano | regulation of nano products for aquaculture in Vietnam | Ag, CQD | Trung bình | Luật Thủy sản và văn bản hướng dẫn; kiểm tra văn bản còn hiệu lực |

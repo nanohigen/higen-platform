@@ -9370,5 +9370,107 @@
     "status": "published",
     "relatedId": "carbon-dots-in-agriculture",
     "updated": "2026-12-18"
+  },
+  {
+    "id": "carbon-dots-trong-nuoi-trong-thuy-san",
+    "lang": "vi",
+    "translationKey": "cqd-aquaculture",
+    "series": "cqd",
+    "category": "research",
+    "date": "2026-12-19",
+    "title": "Carbon dots trong nuôi trồng thủy sản: nghiên cứu trên tôm, cá, nước nuôi và giới hạn",
+    "summary": "Carbon dots trong nuôi trồng thủy sản mới có dữ liệu ở quy mô thí nghiệm: carbon dots biến tính polyamine giảm tỷ lệ chết của tôm thẻ khi gây nhiễm virus đốm trắng, vật liệu carbon dots–TiO₂ tăng tỷ lệ sống của tôm nhiễm Vibrio harveyi và phân hủy kháng sinh trong nước muối mô phỏng nước thải nuôi. Bài phân tích thiết kế, kết quả, dữ liệu độc tính trên cá ngựa vằn và cá chép, cùng yêu cầu đăng ký thành phẩm theo quy định Việt Nam.",
+    "description": "Carbon dots trong nuôi trồng thủy sản: kết quả trên tôm thẻ nhiễm đốm trắng, Vibrio, xử lý kháng sinh trong nước thải, độc tính với cá và giới hạn.",
+    "body": [
+      "Carbon dots trong nuôi trồng thủy sản hiện mới ở giai đoạn nghiên cứu, với ba hướng có dữ liệu trực tiếp trên tôm, cá hoặc nước nuôi: dùng carbon dots như chất hỗ trợ chống tác nhân gây bệnh trong thí nghiệm trên tôm thẻ chân trắng, dùng vật liệu lai carbon dots và TiO₂ để bất hoạt vi khuẩn Vibrio hay phân hủy kháng sinh trong nước thải nuôi bằng ánh sáng mặt trời, và dùng carbon dots làm cảm biến kiểm tra nước, dư lượng. Ví dụ, tôm thẻ nhiễm Vibrio harveyi được ngâm trong vật liệu carbon dots–TiO₂ có tỷ lệ sống 83,33 % sau 96 giờ so với 20 % ở nhóm không xử lý. Tuy vậy, đây là thí nghiệm bể nhỏ, mỗi nghiên cứu dùng một loại vật liệu tự tổng hợp, và có nghiên cứu ghi nhận carbon dots tích lũy trong não cá chép. Chưa có sản phẩm carbon dots nào được phép lưu hành làm thuốc hay chế phẩm thủy sản tại Việt Nam dựa trên các kết quả này.",
+      "## Vì sao ngành thủy sản quan tâm đến carbon dots",
+      "Nuôi tôm và cá chịu thiệt hại lớn do dịch bệnh. Bệnh đốm trắng do virus WSSV có thể làm tôm he chết tới 100 % trong 2–7 ngày, và theo nhóm tác giả của nghiên cứu Đài Loan trình bày dưới đây, đến thời điểm công bố chưa có biện pháp thương mại nào chữa hay phòng được bệnh này. Vibrio harveyi là vi khuẩn gây bệnh trên tôm sú và tôm thẻ, có thể liên quan đến hoại tử gan tụy cấp. Carbon dots là hạt carbon vài nanomet, dễ biến tính bề mặt và phát huỳnh quang. Các nhóm nghiên cứu khai thác ba đặc điểm: bề mặt tích điện có thể tương tác với màng vi sinh vật, khả năng tăng hấp thụ ánh sáng khi ghép với chất xúc tác quang, và tín hiệu huỳnh quang dùng cho cảm biến. Bức tranh rộng hơn về carbon dots trong trồng trọt có trong bài trụ cột \"Carbon dots trong nông nghiệp: ứng dụng, bằng chứng nghiên cứu và giới hạn\".",
+      "## Nghiên cứu trên tôm thẻ chân trắng: virus đốm trắng và Vibrio",
+      "Huang và cộng sự (Scientific Reports, 2020) dùng carbon dots biến tính polyamine, đường kính khoảng 6 nm, trên tôm thẻ chân trắng Litopenaeus vannamei nuôi ở 25 °C, độ mặn 34 ‰. Trong ống nghiệm, virus đốm trắng được ủ trước với carbon dots rồi cho nhiễm vào tế bào máu tôm nuôi cấy sơ cấp; mức biểu hiện gen sớm ie1 của virus giảm so với đối chứng, và ảnh hiển vi điện tử lạnh cho thấy 6–11 hạt carbon dots bám trên vỏ bao mỗi hạt virus. Khi tôm được cho ăn thức ăn phủ carbon dots trong 7 ngày, nhiều gen miễn dịch bẩm sinh tăng biểu hiện, gồm proPO, transglutaminase, các peptide kháng khuẩn ALF, crustin, lysozyme, penaeidin và thụ thể Toll. Trong thử thách gây nhiễm bằng thịt tôm mang virus (ba lặp lại, mỗi lặp 20 con), nhóm ăn thức ăn có carbon dots có tỷ lệ chết thấp hơn nhiều so với nhóm đối chứng dương. Nhóm tác giả thừa nhận cơ chế chưa rõ, và phép đo gen miễn dịch chỉ dùng ba con mỗi nhóm cho mỗi lặp lại.",
+      "Alexpandi và cộng sự (Scientific Reports, 2020) chế tạo carbon dots từ lá cây Diplocyclos palmatus, rồi ghép với TiO₂ thành vật liệu nanocomposite. Dưới ánh sáng mặt trời, vật liệu này tạo gốc oxy hoạt động, làm tổn thương màng tế bào V. harveyi và ức chế màng sinh học. Trên tôm thẻ, nhóm tác giả thử độc tính trước: ở nồng độ chọn cho thí nghiệm, tỷ lệ sống không giảm, còn ở nồng độ cao hơn bốn lần, tỷ lệ sống còn 80 %; TiO₂ thương mại P25 cùng nồng độ lại gây độc rõ rệt. Sau khi gây nhiễm V. harveyi, tôm được chuyển sang nước biển chứa vật liệu: tỷ lệ sống sau 96 giờ là 83,33 % so với 20 % ở nhóm nhiễm không xử lý, mật độ vi khuẩn trong gan tụy giảm từ 8,63 × 10⁴ xuống 1,89 × 10⁴ CFU. Cần lưu ý thí nghiệm dùng 10 con mỗi xô, kéo dài 96 giờ, không cho ăn, và tác dụng đến từ cả hệ carbon dots–TiO₂ chứ không riêng carbon dots.",
+      "## Xử lý nước thải nuôi: phân hủy kháng sinh bằng ánh sáng",
+      "Louros và cộng sự (Toxics, 2021) ghép carbon dots tổng hợp từ acid citric và glycerol với TiO₂ để phân hủy hai kháng sinh dùng nhiều trong nuôi trồng là sulfadiazine và acid oxolinic dưới ánh sáng mặt trời mô phỏng. Trong nước siêu sạch, vật liệu nâng mức phân hủy sulfadiazine từ 23 % lên 97 % sau 4 giờ chiếu sáng. Trong nước muối biển tổng hợp 30 ‰, mô phỏng nước thải nuôi biển, thời gian bán hủy của sulfadiazine giảm từ 14,5 giờ xuống 0,38 giờ; nhưng với acid oxolinic, thời gian bán hủy gần như không đổi (3,5 và 3,9 giờ). Hiệu quả phụ thuộc vào kháng sinh và nền nước; nghiên cứu chưa thử trên nước thải ao nuôi thật, vốn có chất hữu cơ, chất rắn lơ lửng và độ đục cao. Các ứng dụng cảm biến dùng carbon dots được trình bày riêng trong bài \"Carbon dots phát hiện dư lượng kháng sinh trong thủy sản: cảm biến huỳnh quang, kết quả trên tôm cá và giới hạn\" và bài \"Cảm biến carbon dots phát hiện kim loại nặng trong nước ao nuôi: nguyên lý, kết quả nghiên cứu và giới hạn\".",
+      "## An toàn với cá và giới hạn của bằng chứng",
+      "Độc tính phụ thuộc mạnh vào loại carbon dots. Chung và cộng sự (Polymers, 2021) thử hai loại carbon dots trên cá ngựa vằn: liều gây chết 50 % ở phôi khoảng 500 ppm với loại từ amoni citrat và khoảng 100 ppm với loại từ spermidine, giảm còn 340 và 55 ppm ở giai đoạn ấu trùng mới nở; carbon dots được đào thải nhanh, và cá trưởng thành ăn carbon dots trong 12 tuần không có biểu hiện bất thường. Ngược lại, Cao và cộng sự (Aquatic Toxicology, 2023) phơi nhiễm cá chép Cyprinus carpio với carbon dots trong năm tuần và ghi nhận carbon dots tích lũy trong não, giảm biểu hiện gen của hàng rào máu não, ức chế enzyme acetylcholinesterase, suy giảm vận động và mất cân bằng hệ vi sinh đường ruột. Vì vậy không thể nói chung rằng mọi carbon dots đều an toàn.",
+      "Các giới hạn chính của bằng chứng hiện nay: thí nghiệm quy mô bể, xô, thời gian ngắn, chưa có thử nghiệm ao nuôi; mỗi nghiên cứu dùng một vật liệu riêng, kết quả không chuyển sang vật liệu khác; nồng độ trong các bài báo là nồng độ thí nghiệm, không phải liều dùng; thiếu dữ liệu về tồn dư trong thịt tôm cá, số phận của carbon dots trong bùn đáy và ảnh hưởng tới vi sinh vật có lợi trong ao. Tại Việt Nam, thức ăn thủy sản và sản phẩm xử lý môi trường nuôi trồng thủy sản chịu điều chỉnh của Luật Thủy sản 2017, còn thuốc thú y thủy sản và hóa chất sát trùng thuộc Luật Thú y 2015; thành phẩm chứa nguyên liệu nano phải được đăng ký hoặc công bố theo quy định chuyên ngành trước khi lưu hành, và công dụng trên nhãn phải dựa trên dữ liệu của chính thành phẩm.",
+      "## Doanh nghiệp R&D thủy sản nên bắt đầu thế nào",
+      "HiDots™ Carbon Quantum Dots của HIGEN có hàm lượng ≥ 1.000 ppm (khối lượng khô), đỉnh phát xạ 430–470 nm, hiệu suất lượng tử ≥ 10 % (so với quinine sulfate), kích thước 1–20 nm theo DLS và pH 4,0–8,0. Đây là thông số nguyên liệu nghiên cứu; HIGEN chưa có dữ liệu riêng về tác dụng của HiDots™ trên tôm, cá hay nước nuôi, và các kết quả trên dùng những loại carbon dots khác, không suy ra được cho HiDots™. Hướng ít rủi ro nhất để bắt đầu là các ứng dụng không đưa carbon dots vào ao, như cảm biến kiểm tra nước và dư lượng trong phòng thí nghiệm. Nếu thử trên vật nuôi, thiết kế cần có thử độc tính cấp trên chính loài nuôi, đối chứng âm và dương, đủ số con và lặp lại, đo tồn dư. Nghiệm thu từng lô nguyên liệu được trình bày trong bài \"Mua carbon quantum dots HiDots™ làm nguyên liệu R&D: cần kiểm tra gì?\". Viện, trường, công ty thức ăn, chế phẩm và thuốc thú y thủy sản có thể yêu cầu mẫu nghiên cứu, hồ sơ kỹ thuật và báo giá HiDots™ từ HIGEN."
+    ],
+    "sources": [
+      {
+        "title": "Huang HT, Lin HJ, Huang HJ, et al. (2020) — Synthesis and evaluation of polyamine carbon quantum dots (CQDs) in Litopenaeus vannamei as a therapeutic agent against WSSV. Sci Rep",
+        "url": "https://doi.org/10.1038/s41598-020-64325-5"
+      },
+      {
+        "title": "Alexpandi R, Gopi CVVM, Durgadevi R, et al. (2020) — Metal sensing-carbon dots loaded TiO2-nanocomposite for photocatalytic bacterial deactivation and application in aquaculture. Sci Rep",
+        "url": "https://doi.org/10.1038/s41598-020-69888-x"
+      },
+      {
+        "title": "Louros VL, Ferreira LM, Silva VG, et al. (2021) — Photodegradation of aquaculture antibiotics using carbon dots-TiO2 nanocomposites. Toxics",
+        "url": "https://doi.org/10.3390/toxics9120330"
+      },
+      {
+        "title": "Chung CY, Chen YJ, Kang CH, et al. (2021) — Toxic or not toxic, that is the carbon quantum dot's question: a comprehensive evaluation with zebrafish embryo, eleutheroembryo, and adult models. Polymers (Basel)",
+        "url": "https://doi.org/10.3390/polym13101598"
+      },
+      {
+        "title": "Cao X, Yuan R, Sun D, et al. (2023) — Assessment of the therapeutic potential of probiotics against carbon quantum dots-induced neurotoxicity in common carp (Cyprinus carpio). Aquat Toxicol",
+        "url": "https://doi.org/10.1016/j.aquatox.2023.106508"
+      }
+    ],
+    "status": "published",
+    "relatedId": "carbon-dots-trong-nong-nghiep",
+    "updated": "2026-12-19"
+  },
+  {
+    "id": "carbon-dots-in-aquaculture",
+    "lang": "en",
+    "translationKey": "cqd-aquaculture",
+    "series": "cqd",
+    "category": "research",
+    "date": "2026-12-19",
+    "title": "Carbon dots in aquaculture: research on shrimp, fish, culture water and the limits",
+    "summary": "Carbon dots in aquaculture have only laboratory-scale data so far: polyamine-modified carbon dots lowered mortality of whiteleg shrimp challenged with white spot virus, and carbon dot–TiO₂ materials raised survival of Vibrio harveyi-infected shrimp and degraded antibiotics in simulated marine effluent. This article reviews the designs, results, toxicity data on zebrafish and common carp, and the registration requirements for finished products in Vietnam.",
+    "description": "Carbon dots in aquaculture: results on shrimp with white spot virus and Vibrio, antibiotic removal from effluent, toxicity to fish, and key limits.",
+    "body": [
+      "Carbon dots in aquaculture are still at the research stage, with three directions backed by direct data on shrimp, fish or culture water: carbon dots as an aid against pathogens in trials on Pacific white shrimp, carbon dot–TiO₂ hybrids that inactivate Vibrio bacteria or break down antibiotics in farm effluent under sunlight, and carbon dots as sensors for water and residue testing. Notable results: whiteleg shrimp fed a diet coated with polyamine-modified carbon dots had clearly lower mortality when challenged with white spot syndrome virus, and shrimp infected with Vibrio harveyi and held in water containing a carbon dot–TiO₂ material had 83.33 % survival after 96 hours, against 20 % in untreated shrimp. However, these are small tank trials, each study used its own laboratory-made material, and one study found carbon dots accumulating in the brain of common carp. No carbon dot product is authorised as an aquaculture drug or treatment product in Vietnam on the basis of these results.",
+      "## Why the aquaculture industry is interested in carbon dots",
+      "Shrimp and fish farming suffer heavy losses from disease. White spot disease, caused by WSSV, can kill up to 100 % of penaeid shrimp within 2–7 days, and according to the authors of the Taiwanese study described below, no commercial treatment or preventive was available at the time of publication. Vibrio harveyi is a pathogen of black tiger and whiteleg shrimp and can be linked to acute hepatopancreatic necrosis. At the same time, antibiotics used on farms leave residues in effluent. Carbon dots are carbon particles a few nanometres across that are easy to make, easy to modify at the surface and fluorescent. Researchers use three of their features: charged surfaces that can interact with microbial membranes, better light absorption when combined with photocatalysts, and a fluorescence signal for sensors. The wider picture of carbon dots in crop production is in the pillar article \"Carbon dots in agriculture: applications, research evidence and limits\".",
+      "## Studies on whiteleg shrimp: white spot virus and Vibrio",
+      "Huang and colleagues (Scientific Reports, 2020) used polyamine-modified carbon dots about 6 nm in diameter on whiteleg shrimp, Litopenaeus vannamei, kept at 25 °C and 34 ‰ salinity. In vitro, white spot virus pre-incubated with the carbon dots and then added to primary cultured shrimp haemocytes showed lower expression of the viral early gene ie1 than controls, and cryo-electron microscopy showed 6–11 carbon dots attached to the envelope of each virion. When shrimp were fed carbon dot–coated feed for 7 days, several innate immune genes were upregulated, including proPO, transglutaminase, the antimicrobial peptides ALF, crustin, lysozyme and penaeidins, and the Toll receptor. In a challenge with virus-infected shrimp meat (three replicates of 20 shrimp), the group fed carbon dots had much lower mortality than the positive control. The authors describe this as the first study of its kind and acknowledge that the mechanism is not yet clear; immune gene measurements used three shrimp per group in each replicate.",
+      "Alexpandi and colleagues (Scientific Reports, 2020) made carbon dots from leaves of Diplocyclos palmatus and combined them with TiO₂ into a nanocomposite. Under sunlight, the material produced reactive oxygen species, damaged V. harveyi membranes and inhibited biofilm. On whiteleg shrimp, the authors first tested toxicity: at the concentration chosen for the trial, survival did not fall, while at four times that concentration survival was 80 %; commercial P25 TiO₂ at the same concentration was clearly toxic. After infection with V. harveyi, shrimp were moved to seawater containing the material: survival after 96 hours was 83.33 % against 20 % in the infected untreated group, bacterial counts in the hepatopancreas fell from 8.63 × 10⁴ to 1.89 × 10⁴ CFU, and tissue damage was milder. Note that the trial used 10 shrimp per bucket, lasted 96 hours without feeding, and the effect came from the carbon dot–TiO₂ system, not carbon dots alone.",
+      "## Treating farm effluent: breaking down antibiotics with light",
+      "Louros and colleagues (Toxics, 2021) combined carbon dots made from citric acid and glycerol with TiO₂ to degrade two antibiotics widely used in aquaculture, sulfadiazine and oxolinic acid, under simulated sunlight. In ultrapure water, the material raised sulfadiazine degradation from 23 % to 97 % after 4 hours of irradiation. In synthetic sea salt water at 30 ‰, simulating marine farm effluent, the half-life of sulfadiazine fell from 14.5 hours to 0.38 hours, but for oxolinic acid the half-life barely changed (3.5 and 3.9 hours). The results show that performance depends on the antibiotic and the water matrix, and the study did not test real pond effluent, which carries organic matter, suspended solids and high turbidity. Sensor applications of carbon dots are covered separately in \"Carbon dot sensors for antibiotic residues in seafood: how they work, shrimp and fish results, and limits\" and \"Carbon dot sensors for heavy metals in aquaculture water: how they work, research results and limits\".",
+      "## Safety for fish and the limits of the evidence",
+      "Toxicity depends strongly on the type of carbon dot. Chung and colleagues (Polymers, 2021) tested two carbon dots on zebrafish: the median lethal concentration for embryos was about 500 ppm for dots made from ammonium citrate and about 100 ppm for dots made from spermidine, falling to 340 and 55 ppm at the newly hatched larval stage; the dots were eliminated quickly, and adult fish fed carbon dots for 12 weeks showed no adverse effects. In contrast, Cao and colleagues (Aquatic Toxicology, 2023) exposed common carp, Cyprinus carpio, to carbon dots for five weeks and found carbon dots accumulating in the brain, reduced expression of blood–brain barrier genes, inhibited acetylcholinesterase, impaired movement and disturbed gut microbiota. So a statement that \"carbon dots are safe\" does not apply to every material.",
+      "The main limits of current evidence: trials are tank or bucket scale and short, with no pond trials yet; each study used its own material, and results do not transfer to other materials; concentrations in the papers are experimental concentrations, not application rates; and data are lacking on residues in shrimp and fish flesh, the fate of carbon dots in pond sediment and effects on beneficial microbes in the pond. In Vietnam, aquaculture feed and environmental treatment products are governed by the Law on Fisheries 2017, while aquatic veterinary drugs and disinfectants fall under the Law on Veterinary Medicine 2015; finished products containing nanomaterials must be registered or declared under sector rules before they are placed on the market, and label claims must rest on data for that finished product.",
+      "## How aquaculture R&D teams can start",
+      "HIGEN's HiDots™ Carbon Quantum Dots have a content of ≥ 1,000 ppm (gravimetric), an emission peak of 430–470 nm, a quantum yield of ≥ 10 % (relative to quinine sulfate), a DLS size of 1–20 nm and pH 4.0–8.0. These are research material specifications; HIGEN has no data of its own on effects of HiDots™ on shrimp, fish or culture water, and the studies above used other carbon dots (polyamine-modified, combined with TiO₂), so their results cannot be applied to HiDots™. The lowest-risk starting point is applications that keep carbon dots out of the pond, such as laboratory sensors for water and residue testing. For trials on animals, the design should include acute toxicity testing on the farmed species itself, negative and positive controls, enough animals and replicates, residue measurements, and compliance with rules on animal experiments. Incoming lot checks are covered in \"Sourcing HiDots™ carbon quantum dots for R&D: what to check\". Institutes, universities and companies making aquafeed, pond treatment products or aquatic veterinary products can request HiDots™ research samples, technical documents and a quotation from HIGEN."
+    ],
+    "sources": [
+      {
+        "title": "Huang HT, Lin HJ, Huang HJ, et al. (2020) — Synthesis and evaluation of polyamine carbon quantum dots (CQDs) in Litopenaeus vannamei as a therapeutic agent against WSSV. Sci Rep",
+        "url": "https://doi.org/10.1038/s41598-020-64325-5"
+      },
+      {
+        "title": "Alexpandi R, Gopi CVVM, Durgadevi R, et al. (2020) — Metal sensing-carbon dots loaded TiO2-nanocomposite for photocatalytic bacterial deactivation and application in aquaculture. Sci Rep",
+        "url": "https://doi.org/10.1038/s41598-020-69888-x"
+      },
+      {
+        "title": "Louros VL, Ferreira LM, Silva VG, et al. (2021) — Photodegradation of aquaculture antibiotics using carbon dots-TiO2 nanocomposites. Toxics",
+        "url": "https://doi.org/10.3390/toxics9120330"
+      },
+      {
+        "title": "Chung CY, Chen YJ, Kang CH, et al. (2021) — Toxic or not toxic, that is the carbon quantum dot's question: a comprehensive evaluation with zebrafish embryo, eleutheroembryo, and adult models. Polymers (Basel)",
+        "url": "https://doi.org/10.3390/polym13101598"
+      },
+      {
+        "title": "Cao X, Yuan R, Sun D, et al. (2023) — Assessment of the therapeutic potential of probiotics against carbon quantum dots-induced neurotoxicity in common carp (Cyprinus carpio). Aquat Toxicol",
+        "url": "https://doi.org/10.1016/j.aquatox.2023.106508"
+      }
+    ],
+    "status": "published",
+    "relatedId": "carbon-dots-in-agriculture",
+    "updated": "2026-12-19"
   }
 ]
