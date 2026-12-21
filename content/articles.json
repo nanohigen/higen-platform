@@ -9472,5 +9472,133 @@
     "status": "published",
     "relatedId": "carbon-dots-in-agriculture",
     "updated": "2026-12-19"
+  },
+  {
+    "id": "carbon-dots-cho-cay-lua",
+    "lang": "vi",
+    "translationKey": "cqd-rice",
+    "series": "cqd",
+    "category": "research",
+    "date": "2026-12-22",
+    "title": "Carbon dots cho cây lúa: thử nghiệm đồng ruộng, năng suất, đạo ôn và giới hạn",
+    "summary": "Carbon dots cho cây lúa đã được thử ngoài đồng tại Huế và Brazil với kết quả khác nhau. Bài phân tích số liệu năng suất, chất lượng gạo, chống đổ ngã, bệnh đạo ôn, cadimi, vùng nồng độ, giới hạn của bằng chứng và quy định tại Việt Nam.",
+    "description": "Carbon dots cho cây lúa: kết quả đồng ruộng tại Huế và Brazil, năng suất, đổ ngã, đạo ôn, cadimi, giới hạn bằng chứng và quy định.",
+    "body": [
+      "Carbon dots cho cây lúa đã được thử ngoài đồng, kể cả tại Huế, nhưng kết quả chưa đồng nhất. Thí nghiệm trên giống HT1 ở Thừa Thiên Huế năm 2024 ghi nhận năng suất cao nhất 6,13 tấn/ha ở mức 200 ppm, và tác dụng giảm khi tăng nồng độ. Ngược lại, thí nghiệm đồng ruộng ở Brazil không thấy năng suất tăng có ý nghĩa trong điều kiện thuận lợi, chỉ thấy lợi ích khi lúa bị nóng lúc trổ. Một số nghiên cứu khác ghi nhận lúa ít đổ ngã hơn, ít bệnh đạo ôn hơn hoặc tích lũy ít cadimi hơn. Mỗi nhóm dùng một loại carbon dots riêng, nên đây là hướng R&D đáng thử, chưa phải quy trình canh tác.",
+      "## Carbon dots cho cây lúa: thử nghiệm đồng ruộng tại Huế",
+      "Tran và cộng sự (Nanomaterials, 2026), gồm các tác giả Đại học Huế và Đại học Nam Bohemia (Séc), tổng hợp carbon dots từ lá ổi bằng phương pháp thủy nhiệt ở 200 °C trong 15 giờ. Hạt có kích thước trung bình 6,17 nm theo TEM, hiệu suất lượng tử 2,46 %. Ruộng thí nghiệm đặt tại phường Hương An, từ tháng 5 đến tháng 9/2024, theo khối ngẫu nhiên đầy đủ với ba lần lặp, ô 30 m². Tám công thức gồm một ô không phân bón và không carbon dots, một ô có phân bón nhưng không carbon dots, và sáu mức carbon dots từ 100 đến 600 ppm.",
+      "Mức 200 ppm cho kết quả tốt nhất: 280 bông/m² so với 253,67 ở đối chứng, 124,73 hạt chắc/bông so với 95,83, và năng suất thực thu 6,13 tấn/ha so với 3,90 tấn/ha. Từ 300 ppm trở lên, các chỉ tiêu này giảm dần so với mức tối ưu. Khi ngâm hạt, tỷ lệ nảy mầm không khác biệt có ý nghĩa, nhưng thân mầm và rễ dài hơn rõ, tốt nhất ở 200 ppm trong 24 giờ.",
+      "Cần đọc con số năng suất một cách thận trọng. Thí nghiệm có hai công thức không dùng carbon dots, một có và một không có phân bón, trong khi phần mô tả năng suất chỉ ghi \"đối chứng\" mà không nói rõ là ô nào. Nếu là ô không phân bón, một phần chênh lệch đến từ phân bón chứ không phải carbon dots. Đây cũng mới là một giống, một địa điểm và một vụ; các tác giả đề nghị đánh giá thêm ở môi trường, giống và điều kiện canh tác khác.",
+      "## Khi nào carbon dots không làm tăng năng suất lúa",
+      "Minello và cộng sự (Plants, 2026) làm hai thí nghiệm đồng ruộng tại Đại học Liên bang Pelotas, Brazil, trên giống IRGA 424 RI, bốn lần lặp, ô 14 m². Carbon dots từ tảo Spirulina được phun lá ở nồng độ 0,2 mg/mL vào ba thời điểm: bốn lá, phân hóa đòng và trổ bông. Trong điều kiện thuận lợi, năng suất đạt 11.529 kg/ha so với 11.047 kg/ha ở đối chứng, khác biệt không có ý nghĩa thống kê. Tỷ lệ gạo nguyên tăng, nhưng tỷ lệ hạt bạc phấn cũng tăng, từ 0,41 % lên 1,57 %.",
+      "Khi ruộng bị che nhà tạm 16 ngày lúc trổ, nhiệt độ tối đa cao hơn bên ngoài 12,5 °C, bức tranh khác hẳn. Lúa được phun đạt 11.085 kg/ha so với 8.240 kg/ha ở lúa chỉ chịu nóng, tỷ lệ lép giảm từ 32,67 % xuống 23,00 %. Đổi lại, tỷ lệ tấm tăng từ 2,26 % lên 6,28 %. Nhóm tác giả kết luận carbon dots loại này ít có ý nghĩa nông học khi điều kiện thuận lợi, và tác dụng phụ thuộc bối cảnh. Hạn, mặn và nóng được phân tích sâu hơn trong bài \"Carbon dots giúp cây chống chịu hạn, mặn, nhiệt: cơ chế, bằng chứng và cách thử\".",
+      "## Giảm đạm, chống đổ ngã và số liệu năng suất khác",
+      "Li G và cộng sự (Physiologia Plantarum, 2025) phun phối hợp carbon dots và melatonin trên ruộng lúa giảm 20 % lượng đạm. Công thức 0,3 mg/mL carbon dots cùng melatonin làm năng suất tăng 7,5–26,8 %. Thân ở gốc dày hơn, lực bẻ gãy lóng gốc tăng 8,7–66,7 %, nhờ đó lúa chống đổ tốt hơn. Vì hai chất được dùng cùng nhau, không thể quy toàn bộ kết quả cho carbon dots.",
+      "Trước đó, Li H và cộng sự (ACS Applied Bio Materials, 2018) thử carbon dots khoảng 5 nm và báo cáo tổng năng suất lúa tăng 14,8 %, kèm nảy mầm, chiều dài rễ và hoạt tính enzyme RuBisCO tăng. Nhóm này cho rằng cây phân hủy carbon dots thành chất tương tự hormone thực vật và CO₂. Cơ chế quang hợp được trình bày riêng trong bài \"Carbon quantum dots tăng quang hợp cây trồng: cơ chế, bằng chứng và giới hạn\"; còn kỹ thuật ngâm hạt có trong bài \"Carbon dots xử lý hạt giống: tăng tốc nảy mầm, bằng chứng nghiên cứu và giới hạn\".",
+      "## Nghiên cứu về bệnh đạo ôn và cadimi trong lúa",
+      "Bệnh đạo ôn: Lei và cộng sự (Eco-Environment & Health, 2025) trồng lúa trong chậu ở nhà kính, phun carbon dots tổng hợp từ acid citric trong một tuần trước khi lây nhiễm nấm Magnaporthe oryzae. Chỉ số bệnh là 74,5 % ở lúa nhiễm bệnh không xử lý, 30,8 % ở mức 100 mg/L và 39,0 % ở mức 200 mg/L, so với 57,3 % ở thuốc isoprothiolane. Mức 400 mg/L kém hơn, đạt 49,5 %, và nhóm tác giả ghi nhận dấu hiệu gây độc cho cây. Trên đĩa nuôi cấy, isoprothiolane lại ức chế nấm mạnh hơn carbon dots, gợi ý vật liệu này tác động nhiều qua phản ứng tự vệ của cây. Tác giả nêu rõ vẫn cần kiểm chứng ngoài đồng. Các bệnh nấm khác, gồm khô vằn lúa, có trong bài \"Carbon dots kháng nấm bệnh cây trồng: cơ chế, kết quả nghiên cứu và giới hạn\".",
+      "Cadimi: Li Y và cộng sự (Science of the Total Environment, 2024) ghi nhận phun lá carbon dots làm giảm cadimi trong rễ lúa 31,51 % và trong thân lá 17,93 %. Zhang và cộng sự (Plant Physiology and Biochemistry, 2025) dùng carbon dots từ vỏ trứng trên lúa bị nhiễm cadimi: cadimi trong hạt giảm 17,8 % và năng suất tăng 39,8 %. Mức giảm này không có nghĩa gạo từ đất ô nhiễm sẽ đạt giới hạn an toàn; điều đó phải được xác nhận bằng kiểm nghiệm từng lô gạo.",
+      "## Thử carbon dots trên lúa: giới hạn, thiết kế và quy định",
+      "Ba điểm chung rút ra từ các nghiên cứu trên. Một là nồng độ có vùng tối ưu, vượt qua thì tác dụng giảm; các nồng độ trong bài là điều kiện thí nghiệm, không phải liều khuyến nghị. Hai là lợi ích rõ hơn khi cây gặp stress, bệnh hoặc thiếu đạm. Ba là dữ liệu qua nhiều vụ, trên nhiều giống, về tồn lưu trong gạo, đất và nước ruộng còn thiếu. Một thử nghiệm R&D nên có ô phun nước, ô công thức nền không carbon dots, cùng mức phân bón ở mọi ô, một dải nồng độ, và đo cả năng suất lẫn chất lượng xay xát như gạo nguyên, tấm, bạc phấn.",
+      "HiDots™ Carbon Quantum Dots của HIGEN có hàm lượng ≥ 1.000 ppm (khối lượng khô), đỉnh phát xạ 430–470 nm, hiệu suất lượng tử ≥ 10 %, kích thước 1–20 nm theo DLS và pH 4,0–8,0. Đây là thông số nguyên liệu; HIGEN chưa công bố dữ liệu của HiDots™ trên lúa, và kết quả của các loại carbon dots nêu trên không suy ra được cho HiDots™. Bối cảnh chung nằm trong bài trụ cột \"Carbon dots trong nông nghiệp: ứng dụng, bằng chứng nghiên cứu và giới hạn\".",
+      "Tại Việt Nam, phân bón chứa carbon dots phải được công nhận lưu hành theo Luật Trồng trọt và quy định quản lý phân bón trước khi kinh doanh. Sản phẩm nêu công dụng phòng trừ đạo ôn hay bệnh khác thuộc diện thuốc bảo vệ thực vật và phải đăng ký theo Luật Bảo vệ và kiểm dịch thực vật. Đơn vị đứng tên thành phẩm chịu trách nhiệm đăng ký. Viện, trường và doanh nghiệp phân bón có thể yêu cầu mẫu nghiên cứu, hồ sơ kỹ thuật và báo giá HiDots™ từ HIGEN."
+    ],
+    "sources": [
+      {
+        "title": "Tran TXP, Konvalina P, Tran DH, et al. (2026) — Biomass-derived carbon dots from guava leaves promote rice growth and yield in a dose-dependent manner. Nanomaterials 16(12):780",
+        "url": "https://doi.org/10.3390/nano16120780"
+      },
+      {
+        "title": "Minello LVP, Dos Santos SL, Longaray LB, et al. (2026) — Spirulina-derived carbon dots promote context-dependent effects on rice metabolism, yield, and grain quality under non-stress and heat stress conditions. Plants 15(11):1657",
+        "url": "https://doi.org/10.3390/plants15111657"
+      },
+      {
+        "title": "Li G, Xu J, Zhu C, et al. (2025) — Foliar application of nano carbon dots and melatonin improves rice lodging resistance and yield. Physiol Plant 177(5):e70595",
+        "url": "https://doi.org/10.1111/ppl.70595"
+      },
+      {
+        "title": "Li H, Huang J, Lu F, et al. (2018) — Impacts of carbon dots on rice plants: boosting the growth and improving the disease resistance. ACS Appl Bio Mater 1(3):663–672",
+        "url": "https://doi.org/10.1021/acsabm.8b00345"
+      },
+      {
+        "title": "Lei S, Liu W, Xing B, et al. (2025) — Carbon dots as a green alternative for preventing Magnaporthe oryzae infection in rice: mechanisms of disease resistance. Eco Environ Health 4(3):100167",
+        "url": "https://doi.org/10.1016/j.eehl.2025.100167"
+      },
+      {
+        "title": "Li Y, Xu R, Qi J, et al. (2024) — Foliar spraying of carbon dots reduces cadmium accumulation in rice by regulating rhizosphere immobilization, root development, and subcellular distribution. Sci Total Environ 955:177236",
+        "url": "https://doi.org/10.1016/j.scitotenv.2024.177236"
+      },
+      {
+        "title": "Zhang J, Cheng B, Lei C, et al. (2025) — Mitigation of cadmium accumulation in rice by eggshell-derived carbon dots: insights into iron plaque formation. Plant Physiol Biochem 229:110830",
+        "url": "https://doi.org/10.1016/j.plaphy.2025.110830"
+      }
+    ],
+    "status": "published",
+    "relatedId": "carbon-dots-trong-nong-nghiep",
+    "updated": "2026-12-22"
+  },
+  {
+    "id": "carbon-dots-in-rice",
+    "lang": "en",
+    "translationKey": "cqd-rice",
+    "series": "cqd",
+    "category": "research",
+    "date": "2026-12-22",
+    "title": "Carbon dots in rice: field trials, yield, blast disease and the limits",
+    "summary": "Carbon dots in rice have been field-tested in Hue, Vietnam, and in Brazil with different outcomes. This article reviews the data on yield, grain quality, lodging, rice blast and cadmium, the concentration window, the limits of the evidence and Vietnamese regulation.",
+    "description": "Carbon dots in rice: field results from Vietnam and Brazil on yield, lodging, blast and cadmium, the limits of the evidence and regulation.",
+    "body": [
+      "Carbon dots in rice have been tested in real paddies, including in Hue, Vietnam, but the results are not consistent. A 2024 trial on the variety HT1 in Thua Thien Hue recorded its highest yield, 6.13 t/ha, at 200 ppm, with weaker effects at higher concentrations. A field study in Brazil, by contrast, found no significant yield gain under favourable conditions and a benefit only when rice was heat-stressed at flowering. Other studies report less lodging, less rice blast or lower cadmium accumulation. Each group used its own carbon dots, so this is a promising R&D direction rather than an established farming practice.",
+      "## Carbon dots in rice: a field trial in Hue, Vietnam",
+      "Tran and colleagues (Nanomaterials, 2026), from Hue University and the University of South Bohemia (Czech Republic), made carbon dots from guava leaves by hydrothermal treatment at 200 °C for 15 hours. The particles averaged 6.17 nm by TEM, with a quantum yield of 2.46 %. The field trial ran in Huong An ward from May to September 2024 as a randomised complete block design with three replicates and 30 m² plots. The eight treatments were a plot with neither fertiliser nor carbon dots, a fertilised plot without carbon dots, and six carbon dot levels from 100 to 600 ppm.",
+      "The 200 ppm level performed best: 280 panicles per m² against 253.67 in the control, 124.73 filled grains per panicle against 95.83, and an actual yield of 6.13 t/ha against 3.90 t/ha. From 300 ppm upwards these measures fell back from the optimum. In the seed-soaking test, germination percentage did not differ significantly, but shoots and roots were clearly longer, with the best result at 200 ppm for 24 hours.",
+      "The yield figure needs careful reading. The trial had two treatments without carbon dots, one fertilised and one not, while the yield section refers only to \"the control\" without saying which. If it was the unfertilised plot, part of the gap comes from fertiliser rather than carbon dots. It is also one variety, one site and one season, and the authors call for further work across environments, varieties and management conditions.",
+      "## When carbon dots do not raise rice yield",
+      "Minello and colleagues (Plants, 2026) ran two field experiments at the Federal University of Pelotas, Brazil, on the cultivar IRGA 424 RI, with four replicates and 14 m² plots. Spirulina-derived carbon dots were sprayed on leaves at 0.2 mg/mL at three stages: four leaves, panicle differentiation and flowering. Under favourable conditions yield was 11,529 kg/ha against 11,047 kg/ha in the control, a difference that was not statistically significant. The share of whole kernels rose, but so did chalky grains, from 0.41 % to 1.57 %.",
+      "The picture changed when plots were covered with temporary greenhouses for 16 days at flowering, raising maximum temperature by 12.5 °C. Sprayed rice yielded 11,085 kg/ha against 8,240 kg/ha for rice under heat alone, and spikelet sterility fell from 32.67 % to 23.00 %. The trade-off was more broken grains, up from 2.26 % to 6.28 %. The authors conclude that these carbon dots have limited agronomic relevance under favourable conditions and that their effects depend on context. Drought, salinity and heat are covered in more depth in \"Carbon dots for plant drought, salinity and heat stress tolerance: mechanisms, evidence and trials\".",
+      "## Reduced nitrogen, lodging and other yield data",
+      "Li G and colleagues (Physiologia Plantarum, 2025) sprayed carbon dots together with melatonin on field rice grown with 20 % less nitrogen. Carbon dots at 0.3 mg/mL plus melatonin raised grain yield by 7.5–26.8 %. Basal stems were thicker and their breaking resistance rose by 8.7–66.7 %, which improved lodging resistance. Because the two substances were applied together, the result cannot be credited to carbon dots alone.",
+      "Earlier, Li H and colleagues (ACS Applied Bio Materials, 2018) tested carbon dots of about 5 nm and reported a 14.8 % increase in total rice yield, along with better germination, root elongation and RuBisCO activity. They propose that plants degrade carbon dots into plant-hormone analogues and CO₂. The photosynthesis mechanisms are discussed in \"Carbon quantum dots and plant photosynthesis: mechanisms, evidence and limits\", and seed soaking in \"Carbon dots seed priming: faster germination, research evidence and limits\".",
+      "## Research on rice blast and cadmium",
+      "Rice blast: Lei and colleagues (Eco-Environment & Health, 2025) grew rice in greenhouse pots and sprayed carbon dots made from citric acid for a week before inoculating the plants with the fungus Magnaporthe oryzae. The disease index was 74.5 % in untreated infected rice, 30.8 % at 100 mg/L and 39.0 % at 200 mg/L, compared with 57.3 % for the fungicide isoprothiolane. The 400 mg/L level did less well, at 49.5 %, and the authors report phytotoxic effects. In culture, isoprothiolane inhibited the fungus more strongly than carbon dots did, which suggests that the material acts largely through the plant's own defences. The authors state that field validation is still essential. Other fungal diseases, including rice sheath blight, are covered in \"Carbon dots against plant fungal pathogens: mechanisms, research results and limits\".",
+      "Cadmium: Li Y and colleagues (Science of the Total Environment, 2024) found that foliar carbon dots lowered cadmium in rice roots by 31.51 % and in shoots by 17.93 %. Zhang and colleagues (Plant Physiology and Biochemistry, 2025) used eggshell-derived carbon dots on cadmium-stressed rice and reported 17.8 % less cadmium in the grain and 39.8 % higher yield. Reductions of this size do not mean that rice from polluted soil will meet safety limits; that has to be confirmed by testing each lot of rice.",
+      "## Testing carbon dots on rice: limits, design and regulation",
+      "Three points run through these studies. First, there is an optimum concentration, beyond which the effect weakens; the concentrations in this article are experimental conditions, not recommended rates. Second, benefits are clearer when plants face stress, disease or low nitrogen. Third, data are lacking across seasons and varieties, and on residues in grain, soil and paddy water. An R&D trial should include a water-sprayed plot, a blank formulation without carbon dots, the same fertiliser rate in every plot and a range of concentrations, and should measure milling quality (whole, broken and chalky grains) as well as yield.",
+      "HIGEN's HiDots™ Carbon Quantum Dots have a content of ≥ 1,000 ppm (gravimetric), an emission peak of 430–470 nm, a quantum yield of ≥ 10 %, a DLS size of 1–20 nm and pH 4.0–8.0. These are raw material specifications; HIGEN has not published data on HiDots™ in rice, and results from the carbon dots described above cannot be applied to HiDots™. The wider context is in the pillar article \"Carbon dots in agriculture: applications, research evidence and limits\".",
+      "In Vietnam, a fertiliser containing carbon dots must be recognised for circulation under the Law on Crop Production and the fertiliser management regulations before it is sold. A product claiming to control blast or any other disease is a plant protection product and must be registered under the Law on Plant Protection and Quarantine. Other markets have their own rules. Registration is the responsibility of the company that markets the finished product. Institutes, universities and fertiliser companies can request HiDots™ research samples, technical documents and a quotation from HIGEN."
+    ],
+    "sources": [
+      {
+        "title": "Tran TXP, Konvalina P, Tran DH, et al. (2026) — Biomass-derived carbon dots from guava leaves promote rice growth and yield in a dose-dependent manner. Nanomaterials 16(12):780",
+        "url": "https://doi.org/10.3390/nano16120780"
+      },
+      {
+        "title": "Minello LVP, Dos Santos SL, Longaray LB, et al. (2026) — Spirulina-derived carbon dots promote context-dependent effects on rice metabolism, yield, and grain quality under non-stress and heat stress conditions. Plants 15(11):1657",
+        "url": "https://doi.org/10.3390/plants15111657"
+      },
+      {
+        "title": "Li G, Xu J, Zhu C, et al. (2025) — Foliar application of nano carbon dots and melatonin improves rice lodging resistance and yield. Physiol Plant 177(5):e70595",
+        "url": "https://doi.org/10.1111/ppl.70595"
+      },
+      {
+        "title": "Li H, Huang J, Lu F, et al. (2018) — Impacts of carbon dots on rice plants: boosting the growth and improving the disease resistance. ACS Appl Bio Mater 1(3):663–672",
+        "url": "https://doi.org/10.1021/acsabm.8b00345"
+      },
+      {
+        "title": "Lei S, Liu W, Xing B, et al. (2025) — Carbon dots as a green alternative for preventing Magnaporthe oryzae infection in rice: mechanisms of disease resistance. Eco Environ Health 4(3):100167",
+        "url": "https://doi.org/10.1016/j.eehl.2025.100167"
+      },
+      {
+        "title": "Li Y, Xu R, Qi J, et al. (2024) — Foliar spraying of carbon dots reduces cadmium accumulation in rice by regulating rhizosphere immobilization, root development, and subcellular distribution. Sci Total Environ 955:177236",
+        "url": "https://doi.org/10.1016/j.scitotenv.2024.177236"
+      },
+      {
+        "title": "Zhang J, Cheng B, Lei C, et al. (2025) — Mitigation of cadmium accumulation in rice by eggshell-derived carbon dots: insights into iron plaque formation. Plant Physiol Biochem 229:110830",
+        "url": "https://doi.org/10.1016/j.plaphy.2025.110830"
+      }
+    ],
+    "status": "published",
+    "relatedId": "carbon-dots-in-agriculture",
+    "updated": "2026-12-22"
   }
 ]
