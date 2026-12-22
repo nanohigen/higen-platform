@@ -9600,5 +9600,143 @@
     "status": "published",
     "relatedId": "carbon-dots-in-agriculture",
     "updated": "2026-12-22"
+  },
+  {
+    "id": "nano-bac-bao-quan-hoa-cat-canh",
+    "lang": "vi",
+    "translationKey": "ag-cut-flowers",
+    "series": "ag",
+    "category": "research",
+    "date": "2026-12-23",
+    "title": "Nano bạc bảo quản hoa cắt cành: kết quả trên cẩm chướng, hồng, cát tường và giới hạn",
+    "summary": "Nano bạc bảo quản hoa cắt cành được nghiên cứu để hạn chế vi khuẩn làm tắc mạch dẫn ở gốc cành. Bài phân tích kết quả trên cẩm chướng, hoa hồng, cát tường, mõm sói và thủy tiên Peru, vai trò của đường sucrose, các trường hợp không có lợi, cách thiết kế thử và quy định tại Việt Nam.",
+    "description": "Nano bạc bảo quản hoa cắt cành: số ngày cắm bình trên cẩm chướng, hồng, cát tường, vai trò của đường, giới hạn, cách thử và quy định.",
+    "body": [
+      "Nano bạc bảo quản hoa cắt cành chủ yếu bằng cách hạn chế vi khuẩn ở gốc cành và trong nước cắm, nhờ đó cành hút nước tốt hơn. Trong các thí nghiệm có đối chứng nước, hoa cẩm chướng cắm được lâu hơn khoảng 2 đến 7 ngày, còn cát tường cắm trong dung dịch nano bạc kèm đường đạt trung bình 26,2 ngày so với 17,0 ngày. Kết quả không đồng đều: có nghiệm thức xử lý ngắn không kéo dài tuổi thọ hoa, và nồng độ cao hơn có khi cho kết quả kém hơn. Nano bạc cũng không cung cấp năng lượng cho hoa, nên nhiều nghiên cứu phối hợp với đường sucrose. Các số liệu này thuộc về vật liệu và giống hoa của từng nghiên cứu, không phải kết quả của sản phẩm HIGEN.",
+      "## Vì sao hoa cắt cành nhanh héo",
+      "Sau khi cắt, hoa mất nguồn nước và đường từ cây mẹ. Vi khuẩn bám vào mặt cắt, tiết chất nhầy và làm tắc mạch gỗ, khiến cành không hút đủ nước dù vẫn đứng trong bình. Ở các loài nhạy ethylene như cẩm chướng, hormone này còn thúc cánh hoa cuộn và tàn. Trong nghiên cứu của Naing và cộng sự (Frontiers in Plant Science, 2017), đoạn gốc cành cẩm chướng 'Omea' cắm nước cất có mật độ vi khuẩn 2,7 × 10¹⁰ cfu/mL vào ngày thứ 6, đúng lúc hoa bắt đầu tàn. Không phải vi khuẩn nào cũng có hại như nhau: cũng trong bài này, chủng Enterobacter cloacae bổ sung vào nước lại giúp hoa cắm lâu hơn 3 ngày.",
+      "Có hai cách đưa nano bạc vào quy trình. Xử lý ngắn (pulse) là ngâm gốc cành một thời gian, thường 24 giờ, rồi chuyển sang nước hoặc dung dịch khác. Dung dịch cắm là để hoa đứng liên tục trong nước có nano bạc ở nồng độ thấp hơn.",
+      "## Kết quả nghiên cứu nano bạc bảo quản hoa cắt cành",
+      "Cẩm chướng 'Omea' (Hàn Quốc, 2017): ngâm 24 giờ trong nano bạc 25 hoặc 50 mg/L rồi chuyển sang nước cất. Hoa đối chứng tàn vào ngày 6 đến 7, nhóm 50 mg/L vào ngày 11 và nhóm 25 mg/L vào ngày 13. Không phát hiện khuẩn lạc trong đoạn gốc cành đã xử lý ở ngày 6, và lượng ethylene thấp hơn đối chứng. Nồng độ gấp đôi cho kết quả kém hơn; nhóm tác giả cho rằng có thể do độc tính với mô hoa.",
+      "Cẩm chướng 'Edun' (Park và cộng sự, 2017): đối chứng nước cất đạt 17 ngày, nano bạc 60 nm ở 0,23 mM (khoảng 25 mg/L bạc theo quy đổi của chúng tôi) đạt 21 ngày, và nano bạc cùng sucrose 58 mM đạt 23 ngày. Đáng chú ý, chỉ dùng sucrose thì tuổi thọ giảm còn 15 ngày vì gốc cành bị tắc nhiều hơn. Trên cẩm chướng chùm 'Prince', tóm tắt của Lin và cộng sự (2019) ghi nhận dung dịch cắm có 1–5 mg/L nano bạc kéo dài thêm 2,1–4,6 ngày, và 5 mg/L cùng 3 % sucrose kéo dài thêm 6,6 ngày.",
+      "Cát tường 'Mariachi Blue' (Skutnik và cộng sự, Agronomy, 2021), 10 cành mỗi nghiệm thức: dung dịch cắm 1 mg/L nano bạc cùng 2 % sucrose đạt trung bình 26,2 ngày, so với 20,9 ngày ở chất bảo quản chuẩn 8-HQC cùng đường và 17,0 ngày ở nước. Ngược lại, chỉ ngâm trước 24 giờ trong 5 mg/L nano bạc rồi cắm nước cho 17,6 ngày, không khác biệt đáng kể với nước.",
+      "Hoa hồng và các loài khác: Wu và cộng sự (Horticulture Research, 2025) tổng hợp 45 công bố và thấy nhóm vật liệu nano kéo dài tuổi thọ hoa tốt hơn các nhóm chất bảo quản khác, nhưng đây là nhóm gộp, không riêng nano bạc. Thí nghiệm kiểm chứng của họ trên hoa hồng 'Carola' cho ngoại hình tốt nhất khi ngâm 24 giờ trong 30 mg/L nano bạc rồi cắm trong 2 % sucrose; mỗi nhóm chỉ có 5 cành. Trên hoa mõm sói, tóm tắt của Rabiza-Świder và cộng sự (2020) cho biết 1 mg/L nano bạc cùng 2 % sucrose giúp hoa bền hơn so với nước hoặc nano bạc đơn lẻ, nhưng nano bạc không ngăn được tắc mạch do vi khuẩn.",
+      "## Giới hạn khi dùng nano bạc cho hoa cắt cành",
+      "Thứ nhất, liều cao hơn không đồng nghĩa với tốt hơn. Ngoài cẩm chướng 'Omea', nghiên cứu trên thủy tiên Peru (Alstroemeria) của Abid và cộng sự (Scientific Reports, 2026) ghi nhận nano bạc tổng hợp hóa học ở mức cao nhất cho tuổi thọ ngắn nhất, 13 ngày, trong khi nano bạc tổng hợp từ dịch chiết cây đại ở mức thấp nhất đạt 18 ngày. Bài này ghi nồng độ không thống nhất giữa ml/L và mg/L, nên không nên dùng để suy ra hàm lượng bạc.",
+      "Thứ hai, kết quả thay đổi theo loài, giống, độ nở khi cắt, nhiệt độ và loại nano bạc. Một nồng độ hiệu quả trên cẩm chướng không chuyển thẳng sang hoa hồng, cúc hay đồng tiền. Thứ ba, đa số thí nghiệm dùng nước cất hoặc nước khử ion, trong phòng ổn định và số cành ít. Nước máy hoặc nước giếng chứa clorua và ion gây cứng có thể làm nano bạc kết tụ; xem bài \"Nước pha ảnh hưởng thế nào đến nano bạc? Độ cứng, độ mặn, clorua và cách thử\". Thứ tư, nước cắm sau sử dụng vẫn chứa bạc, nên cơ sở xử lý lượng lớn cần tính đến thu gom và nước thải. Nồng độ nêu trong bài là điều kiện thí nghiệm, không phải liều khuyến nghị.",
+      "## Cách thiết kế thử tại nhà vườn hoặc cơ sở đóng gói",
+      "Nên bắt đầu bằng thử nhỏ trên đúng giống hoa và nguồn nước đang dùng. Cần ít nhất các nhóm: nước đang dùng, nước khử ion, chỉ đường, chất bảo quản hiện hành, nano bạc ở vài nồng độ và nano bạc kèm đường. Nhóm chỉ có đường là bắt buộc nếu công thức chứa đường, vì kết quả trên 'Edun' cho thấy đường đơn lẻ có thể làm hoa tàn sớm hơn. Các cành phải cùng lô, cùng độ nở, cắt lại cùng chiều dài và phân ngẫu nhiên; mỗi cành một bình giúp tránh việc nước của một bình ảnh hưởng cả nhóm.",
+      "Định nghĩa trước thời điểm kết thúc tuổi thọ, ví dụ cánh héo, cong cổ hoặc vàng lá, rồi theo dõi hằng ngày khối lượng tươi, lượng nước hút, độ nở và màu hoa. Nếu có điều kiện, đếm vi khuẩn ở gốc cành. Nên mô phỏng cả giai đoạn vận chuyển khô và lạnh, vì hoa thương mại hiếm khi được cắm ngay sau khi cắt. Lặp lại qua nhiều đợt thu hoạch trước khi kết luận.",
+      "Về nguyên liệu, Nano Silver 15.000 ppm của HIGEN là keo nền nước có hàm lượng bạc 14.500–16.500 ppm (ICP-OES/AAS), λmax 395–420 nm, kích thước hạt ≤ 100 nm theo DLS và pH 6,0–9,0, theo TCCS 01:2026/HIGEN; chỉ pha loãng bằng nước khử ion hoặc nước cất. Các thông số này mô tả nguyên liệu, không chứng minh hiệu quả trên hoa cắt cành. Cách quy đổi hàm lượng nằm trong bài \"Nano Silver 15.000 ppm nghĩa là gì? Cách đọc và quy đổi\". Ứng dụng khác của nano bạc trong ngành hoa có trong bài \"Nano bạc trong nuôi cấy mô thực vật: khử nhiễm, môi trường không hấp và giới hạn\", và hướng vật liệu nano cho nông sản sau thu hoạch có trong bài \"Carbon dots bảo quản nông sản sau thu hoạch: màng phủ, bao bì, kết quả nghiên cứu và giới hạn\".",
+      "## Quy định tại Việt Nam với chế phẩm bảo quản hoa",
+      "Luật Bảo vệ và kiểm dịch thực vật định nghĩa thuốc bảo vệ thực vật gồm cả chất hoặc chế phẩm có tác dụng bảo quản thực vật, bên cạnh tác dụng phòng trừ sinh vật gây hại và điều hòa sinh trưởng. Vì vậy, doanh nghiệp muốn bán chế phẩm nano bạc với công dụng bảo quản hoa nên hỏi cơ quan quản lý chuyên ngành về cách phân loại trước khi ghi nhãn. Nếu thuộc diện này, thành phẩm phải được đăng ký và có trong Danh mục thuốc được phép sử dụng thì mới được sản xuất, buôn bán và quảng cáo. Luật đã được sửa đổi nhiều lần, trong đó có sửa đổi hiệu lực từ 01/01/2026 và 01/01/2027, nên cần đối chiếu văn bản hiện hành.",
+      "HIGEN cung cấp Nano Silver 15.000 ppm làm nguyên liệu cho nghiên cứu và phát triển; đơn vị đứng tên thành phẩm chịu trách nhiệm đăng ký hoặc công bố. Nhà vườn, cơ sở đóng gói, viện, trường và doanh nghiệp chế phẩm có thể yêu cầu mẫu nghiên cứu, hồ sơ kỹ thuật và báo giá từ HIGEN."
+    ],
+    "sources": [
+      {
+        "title": "Naing AH, Win NM, Han JS, et al. (2017) — Role of nano-silver and the bacterial strain Enterobacter cloacae in increasing vase life of cut carnation 'Omea'. Front Plant Sci 8:1590",
+        "url": "https://doi.org/10.3389/fpls.2017.01590"
+      },
+      {
+        "title": "Park DY, Naing AH, Ai TN, et al. (2017) — Synergistic effect of nano-sliver with sucrose on extending vase life of the carnation cv. Edun. Front Plant Sci 8:1601",
+        "url": "https://doi.org/10.3389/fpls.2017.01601"
+      },
+      {
+        "title": "Lin X, Li H, Lin S, et al. (2019) — Improving the postharvest performance of cut spray 'Prince' carnations by vase treatments with nano-silver and sucrose. J Hortic Sci Biotechnol 94(4):513–521",
+        "url": "https://doi.org/10.1080/14620316.2019.1572461"
+      },
+      {
+        "title": "Skutnik E, Łukaszewska A, Rabiza-Świder J (2021) — Effects of postharvest treatments with nanosilver on senescence of cut lisianthus (Eustoma grandiflorum (Raf.) Shinn.) flowers. Agronomy 11(2):215",
+        "url": "https://doi.org/10.3390/agronomy11020215"
+      },
+      {
+        "title": "Rabiza-Świder J, Skutnik E, Jędrzejuk A, Rochala J (2020) — Nanosilver and sucrose delay the senescence of cut snapdragon flowers. Postharvest Biol Technol 165:111165",
+        "url": "https://doi.org/10.1016/j.postharvbio.2020.111165"
+      },
+      {
+        "title": "Wu Y, Zhu J, Zhang J, et al. (2025) — Postharvest preservation efficacy and optimization strategies of fresh cut flowers: a meta-analysis and machine learning approach. Hortic Res 12(12):uhaf227",
+        "url": "https://doi.org/10.1093/hr/uhaf227"
+      },
+      {
+        "title": "Abid N, Samsampour D, Babarabie M (2026) — Silver nanoparticles derived from Calotropis and Plumeria plants as a green approach to extend the vase life of Alstroemeria flowers. Sci Rep 16(1)",
+        "url": "https://doi.org/10.1038/s41598-026-39654-6"
+      },
+      {
+        "title": "Luật Bảo vệ và kiểm dịch thực vật, văn bản hợp nhất năm 2026 — Điều 3 khoản 16, Điều 13, Điều 48. Cổng Thông tin điện tử Chính phủ",
+        "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2026/10/151-vbhn-vpqh.signed.pdf"
+      }
+    ],
+    "status": "published",
+    "relatedId": "nano-bac-trong-nuoi-cay-mo-thuc-vat",
+    "updated": "2026-12-23"
+  },
+  {
+    "id": "silver-nanoparticles-vase-life-cut-flowers",
+    "lang": "en",
+    "translationKey": "ag-cut-flowers",
+    "series": "ag",
+    "category": "research",
+    "date": "2026-12-23",
+    "title": "Silver nanoparticles and vase life of cut flowers: carnation, rose and lisianthus results and limits",
+    "summary": "Silver nanoparticles are studied as a way to extend the vase life of cut flowers by limiting the bacteria that block stem vessels. This article reviews results in carnation, rose, lisianthus, snapdragon and alstroemeria, the role of sucrose, cases with no benefit, trial design and regulation in Vietnam.",
+    "description": "Silver nanoparticles and vase life of cut flowers: days gained in carnation, rose and lisianthus, the role of sucrose, limits, trials and rules.",
+    "body": [
+      "Silver nanoparticles extend the vase life of cut flowers mainly by limiting bacteria at the stem end and in the vase water, so the stem keeps taking up water. In trials with a water control, carnations lasted roughly 2 to 7 days longer, and lisianthus held in nano silver plus sugar averaged 26.2 days against 17.0 days in water. Results are uneven: one short soak gave no benefit, and a higher concentration sometimes did worse. Nano silver also supplies no energy to the flower, which is why many studies pair it with sucrose. These figures belong to the materials and cultivars used in each study. They are not results for a HIGEN product.",
+      "## Why cut flowers wilt early",
+      "Once cut, a flower loses the water and sugar supplied by the parent plant. Bacteria settle on the cut surface, release slime and block the xylem, so the stem cannot take up enough water even while standing in it. In ethylene-sensitive species such as carnation, that hormone also drives petal in-rolling and senescence. In work by Naing and colleagues (Frontiers in Plant Science, 2017), stem ends of 'Omea' carnations held in distilled water carried 2.7 × 10¹⁰ cfu/mL of bacteria on day 6, just as the flowers began to fade. Not all bacteria are equally harmful: in the same paper, adding an Enterobacter cloacae strain to the water extended vase life by 3 days.",
+      "Nano silver can enter the process in two ways. A pulse treatment soaks the stem ends for a set time, often 24 hours, before the flowers move to water or another solution; this suits growers and packhouses. A holding (vase) solution keeps the stems continuously in water with a lower concentration, closer to retail and home use.",
+      "## Research results: silver nanoparticles and vase life of cut flowers",
+      "Carnation 'Omea' (South Korea, 2017): stems were pulsed for 24 hours in 25 or 50 mg/L nano silver, then moved to distilled water. Control flowers senesced on days 6 to 7, the 50 mg/L group on day 11 and the 25 mg/L group on day 13. No bacterial colonies were found in treated stem ends on day 6, and ethylene production was lower than in the control. Doubling the concentration gave a poorer result, which the authors suggest may reflect toxicity to flower tissue.",
+      "Carnation 'Edun' (Park and colleagues, 2017): the distilled water control lasted 17 days, 60 nm nano silver at 0.23 mM (about 25 mg/L silver by our conversion) lasted 21 days, and nano silver with 58 mM sucrose lasted 23 days. Sucrose alone shortened vase life to 15 days because stem ends became more blocked. In spray carnation 'Prince', the abstract by Lin and colleagues (2019) reports that vase solutions with 1–5 mg/L nano silver added 2.1–4.6 days, and that 5 mg/L with 3 % sucrose added 6.6 days.",
+      "Lisianthus 'Mariachi Blue' (Skutnik and colleagues, Agronomy, 2021), 10 stems per treatment: a holding solution of 1 mg/L nano silver with 2 % sucrose averaged 26.2 days, against 20.9 days for the standard preservative 8-HQC with sugar and 17.0 days for water. By contrast, a 24-hour pre-soak in 5 mg/L nano silver followed by plain water gave 17.6 days, with no detectable effect on longevity.",
+      "Rose and other species: Wu and colleagues (Horticulture Research, 2025) pooled 45 publications and found that nanomaterials extended vase life more than other preservative groups, but this is a combined group and not nano silver alone. In their own check on 'Carola' roses, the best appearance came from a 24-hour pulse in 30 mg/L silver nanoparticles followed by 2 % sucrose; each group had only 5 stems. In snapdragon, the abstract by Rabiza-Świder and colleagues (2020) reports that 1 mg/L nano silver with 2 % sucrose outlasted water or nano silver alone, but that nano silver did not prevent blockage caused by bacteria.",
+      "## Limits of nano silver for cut flowers",
+      "First, more is not better. Besides 'Omea' carnation, a study of alstroemeria by Abid and colleagues (Scientific Reports, 2026) found the shortest vase life, 13 days, with chemically synthesised silver nanoparticles at the highest level, while particles made with Plumeria leaf extract at the lowest level reached 18 days. That paper gives concentrations inconsistently as ml/L and mg/L, so it should not be used to infer silver content.",
+      "Second, results change with species, cultivar, opening stage at harvest, temperature and the nano silver itself. A concentration that works in carnation does not carry over to rose, chrysanthemum or gerbera. Third, most trials used distilled or deionised water, stable rooms and few stems. Chloride and hardness in tap or well water can make nano silver aggregate; see \"How dilution water affects nano silver: hardness, salinity, chloride and how to test\". Fourth, used vase water still contains silver, so sites treating large volumes need to plan for collection and wastewater. Concentrations in this article are experimental conditions, not recommended rates.",
+      "## Designing a trial at a farm or packhouse",
+      "Start small, with the cultivar and water source you actually use. Include at least these groups: your current water, deionised water, sugar alone, your current preservative, nano silver at several concentrations, and nano silver with sugar. The sugar-only group is essential if the formula contains sugar, because the 'Edun' result shows sugar alone can shorten vase life. Stems should come from one lot at one opening stage, be recut to the same length and be allocated at random. One stem per vase avoids a single vase of water influencing a whole group.",
+      "Define the end of vase life in advance, for example petal wilting, bent neck or leaf yellowing, then record fresh weight, water uptake, opening and colour daily. Count bacteria at the stem end if you can. Simulate dry and cold transport as well, since commercial flowers rarely go straight from cutting to a vase. Repeat over several harvests before drawing a conclusion.",
+      "On the raw material side, HIGEN's Nano Silver 15,000 ppm is a water-based colloid with a silver content of 14,500–16,500 ppm (ICP-OES/AAS), λmax of 395–420 nm, a DLS particle size of ≤ 100 nm and pH 6.0–9.0 under TCCS 01:2026/HIGEN; dilute it only with deionised or distilled water. These figures describe the raw material and do not show performance on cut flowers. Content conversion is covered in \"What does 15,000 ppm nano silver mean? Reading and converting it\". Another use of nano silver in the flower industry is covered in \"Silver nanoparticles in plant tissue culture: decontamination, non-autoclaved media and limits\", and nanomaterials for harvested produce in \"Carbon dots for postharvest preservation: coatings, packaging, research results and limits\".",
+      "## Regulation of flower preservatives in Vietnam",
+      "Vietnam's Law on Plant Protection and Quarantine defines plant protection products to include substances or preparations that preserve plants, alongside those that control pests or regulate growth. A company that wants to sell a nano silver preparation with a flower preservation claim should therefore ask the competent authority how it will be classified before writing a label. If it falls in this group, the finished product must be registered and appear on the list of permitted products before it can be produced, traded or advertised. The law has been amended several times, including changes effective 1 January 2026 and 1 January 2027, so check the current text.",
+      "HIGEN supplies Nano Silver 15,000 ppm as a raw material for research and development; the company that markets the finished product is responsible for registration or declaration. Growers, packhouses, institutes, universities and formulators can request research samples, technical documents and a quotation from HIGEN."
+    ],
+    "sources": [
+      {
+        "title": "Naing AH, Win NM, Han JS, et al. (2017) — Role of nano-silver and the bacterial strain Enterobacter cloacae in increasing vase life of cut carnation 'Omea'. Front Plant Sci 8:1590",
+        "url": "https://doi.org/10.3389/fpls.2017.01590"
+      },
+      {
+        "title": "Park DY, Naing AH, Ai TN, et al. (2017) — Synergistic effect of nano-sliver with sucrose on extending vase life of the carnation cv. Edun. Front Plant Sci 8:1601",
+        "url": "https://doi.org/10.3389/fpls.2017.01601"
+      },
+      {
+        "title": "Lin X, Li H, Lin S, et al. (2019) — Improving the postharvest performance of cut spray 'Prince' carnations by vase treatments with nano-silver and sucrose. J Hortic Sci Biotechnol 94(4):513–521",
+        "url": "https://doi.org/10.1080/14620316.2019.1572461"
+      },
+      {
+        "title": "Skutnik E, Łukaszewska A, Rabiza-Świder J (2021) — Effects of postharvest treatments with nanosilver on senescence of cut lisianthus (Eustoma grandiflorum (Raf.) Shinn.) flowers. Agronomy 11(2):215",
+        "url": "https://doi.org/10.3390/agronomy11020215"
+      },
+      {
+        "title": "Rabiza-Świder J, Skutnik E, Jędrzejuk A, Rochala J (2020) — Nanosilver and sucrose delay the senescence of cut snapdragon flowers. Postharvest Biol Technol 165:111165",
+        "url": "https://doi.org/10.1016/j.postharvbio.2020.111165"
+      },
+      {
+        "title": "Wu Y, Zhu J, Zhang J, et al. (2025) — Postharvest preservation efficacy and optimization strategies of fresh cut flowers: a meta-analysis and machine learning approach. Hortic Res 12(12):uhaf227",
+        "url": "https://doi.org/10.1093/hr/uhaf227"
+      },
+      {
+        "title": "Abid N, Samsampour D, Babarabie M (2026) — Silver nanoparticles derived from Calotropis and Plumeria plants as a green approach to extend the vase life of Alstroemeria flowers. Sci Rep 16(1)",
+        "url": "https://doi.org/10.1038/s41598-026-39654-6"
+      },
+      {
+        "title": "Law on Plant Protection and Quarantine of Vietnam, 2026 consolidated text (in Vietnamese) — Article 3(16), Article 13, Article 48. Government Portal",
+        "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2026/10/151-vbhn-vpqh.signed.pdf"
+      }
+    ],
+    "status": "published",
+    "relatedId": "silver-nanoparticles-in-plant-tissue-culture",
+    "updated": "2026-12-23"
   }
 ]

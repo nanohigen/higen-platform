@@ -1,5 +1,10 @@
 # Changelog
 
+## 2026-12-23 — chủ đề mới: nano bạc bảo quản hoa cắt cành
+
+- Đăng cặp bài "Nano bạc bảo quản hoa cắt cành: kết quả trên cẩm chướng, hồng, cát tường và giới hạn" / "Silver nanoparticles and vase life of cut flowers: carnation, rose and lisianthus results and limits" (`ag-cut-flowers`, 5 mục), dòng 12 của hàng đợi ưu tiên nông nghiệp, thủy sản, thú y. Nguồn có DOI, đối chiếu qua PubMed/OpenAlex. Đọc toàn văn: Naing 2017 và Park 2017 (Front Plant Sci, cẩm chướng), Skutnik 2021 (Agronomy, cát tường), Wu 2025 (Hortic Res, phân tích gộp và hoa hồng), Abid 2026 (Sci Rep, Alstroemeria). Chỉ đọc tóm tắt: Lin 2019 (cẩm chướng chùm), Rabiza-Świder 2020 (mõm sói). Bài nêu cả kết quả không có lợi, không suy kết quả cho Nano Silver của HIGEN, không đưa liều; phần quy định dựa trên văn bản hợp nhất năm 2026 của Luật Bảo vệ và kiểm dịch thực vật (định nghĩa thuốc bảo vệ thực vật gồm tác dụng bảo quản thực vật).
+- Không có chủ đề trùng ý định để gộp.
+
 ## 2026-12-22 — chủ đề mới: carbon dots cho cây lúa
 
 - Đăng cặp bài "Carbon dots cho cây lúa: thử nghiệm đồng ruộng, năng suất, đạo ôn và giới hạn" / "Carbon dots in rice: field trials, yield, blast disease and the limits" (`cqd-rice`, 5 mục), dòng 11 của hàng đợi ưu tiên nông nghiệp, thủy sản, thú y (lần nhận ngày 20/12 UTC chưa hoàn thành). Nguồn có DOI, đối chiếu qua PubMed. Toàn văn PMC: Tran 2026 (Nanomaterials, ruộng tại Huế), Minello 2026 (Plants, hai thí nghiệm đồng ruộng ở Brazil), Lei 2025 (Eco Environ Health, đạo ôn). Tóm tắt: Li G 2025 (Physiol Plant, giảm đạm và đổ ngã), Li H 2018 (ACS Appl Bio Mater), Li Y 2024 và Zhang 2025 (cadimi). Bài nêu rõ ô đối chứng năng suất trong nghiên cứu Huế không được ghi cụ thể, không suy kết quả cho HiDots™ và nhắc yêu cầu công nhận phân bón, đăng ký thuốc bảo vệ thực vật.
