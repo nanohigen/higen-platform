@@ -22,7 +22,7 @@ Thứ tự xếp theo khả năng lên trang 1 trong 1 tháng (ít đối thủ 
 | [x] | 10 | carbon dots trong nuôi trồng thủy sản | carbon dots in aquaculture | CQD | Cao | Chỉ dùng nghiên cứu trực tiếp trên tôm, cá hoặc nước nuôi; không suy từ cây hay tế bào |
 | [x] | 11 | carbon dots cho cây lúa | carbon dots in rice | CQD | Cao | Chỉ viết nếu có nghiên cứu riêng trên lúa, khác ý định bài quang hợp |
 | [x] | 12 | nano bạc bảo quản hoa cắt cành | silver nanoparticles vase life cut flowers | Ag | Trung bình | |
-| [ ] | 13 | quy định sản phẩm xử lý môi trường nuôi trồng thủy sản chứa nano | regulation of nano products for aquaculture in Vietnam | Ag, CQD | Trung bình | Luật Thủy sản và văn bản hướng dẫn; kiểm tra văn bản còn hiệu lực |
+| [~] | 13 | quy định sản phẩm xử lý môi trường nuôi trồng thủy sản chứa nano | regulation of nano products for aquaculture in Vietnam | Ag, CQD | Trung bình | Luật Thủy sản và văn bản hướng dẫn; kiểm tra văn bản còn hiệu lực |
 | [ ] | 14 | quy định thuốc thú y chứa nguyên liệu nano | registering veterinary products with nanomaterials in Vietnam | Ag | Trung bình | Luật Thú y; hóa chất sát trùng thú y cũng thuộc diện đăng ký |
 | [ ] | 15 | quy định phân bón và thuốc bảo vệ thực vật chứa nano tại Việt Nam | nano fertilizers and pesticides regulation in Vietnam | Ag, CQD | Trung bình | Gộp hai dòng quy định cũ ở bảng dưới |
 | [ ] | 16 | nano bạc trong nuôi trồng thủy sản: nghiên cứu và quy định | silver nanoparticles in aquaculture | Ag | Thấp trong 1 tháng | Nhiều trang bán hàng cạnh tranh; vẫn viết để xây chủ đề |
