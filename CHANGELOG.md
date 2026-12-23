@@ -1,5 +1,10 @@
 # Changelog
 
+## 2026-12-24 — chủ đề mới: quy định sản phẩm xử lý môi trường nuôi trồng thủy sản chứa nano
+
+- Đăng cặp bài "Quy định sản phẩm xử lý môi trường nuôi trồng thủy sản chứa nano: danh mục, khảo nghiệm và hồ sơ" / "Regulation of nano products for aquaculture in Vietnam: permitted lists, trials and dossiers" (`aqua-nano-regulation`, 6 mục), dòng 13 của hàng đợi ưu tiên. Nguồn: Luật Thủy sản (hợp nhất 91/VBHN-VPQH), Luật 21/2026/QH16 (hiệu lực 01/01/2027), Nghị định 41/2026/NĐ-CP, Thông tư 16/2026/TT-BNNMT, Nghị quyết 66.19/2026/NQ-CP, Luật Thú y hợp nhất; Salari Joo 2013 và Asadi Dokht Lish 2019 đọc ở mức tóm tắt trên PubMed. Bài ghi rõ bạc và carbon dots không được nêu tên trong Phụ lục I, II của Thông tư 16/2026 theo phần đã đọc, không đưa liều và không tuyên bố hiệu quả sản phẩm HIGEN.
+- Cần rà lại khi nghị định hướng dẫn Luật 21/2026/QH16 được ban hành và khi Nghị quyết 66.19/2026/NQ-CP hết hiệu lực (28/02/2027).
+
 ## 2026-12-23 — chủ đề mới: nano bạc bảo quản hoa cắt cành
 
 - Đăng cặp bài "Nano bạc bảo quản hoa cắt cành: kết quả trên cẩm chướng, hồng, cát tường và giới hạn" / "Silver nanoparticles and vase life of cut flowers: carnation, rose and lisianthus results and limits" (`ag-cut-flowers`, 5 mục), dòng 12 của hàng đợi ưu tiên nông nghiệp, thủy sản, thú y. Nguồn có DOI, đối chiếu qua PubMed/OpenAlex. Đọc toàn văn: Naing 2017 và Park 2017 (Front Plant Sci, cẩm chướng), Skutnik 2021 (Agronomy, cát tường), Wu 2025 (Hortic Res, phân tích gộp và hoa hồng), Abid 2026 (Sci Rep, Alstroemeria). Chỉ đọc tóm tắt: Lin 2019 (cẩm chướng chùm), Rabiza-Świder 2020 (mõm sói). Bài nêu cả kết quả không có lợi, không suy kết quả cho Nano Silver của HIGEN, không đưa liều; phần quy định dựa trên văn bản hợp nhất năm 2026 của Luật Bảo vệ và kiểm dịch thực vật (định nghĩa thuốc bảo vệ thực vật gồm tác dụng bảo quản thực vật).
