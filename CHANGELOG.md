@@ -1,5 +1,11 @@
 # Changelog
 
+## 2026-12-25 — chủ đề mới: quy định thuốc thú y chứa nguyên liệu nano
+
+- Đăng cặp bài "Quy định thuốc thú y chứa nguyên liệu nano: phân loại, khảo nghiệm và hồ sơ đăng ký" / "Registering veterinary products with nanomaterials in Vietnam: classification, trials and dossiers" (`vet-nano-regulation`, 6 mục), dòng 14 của hàng đợi ưu tiên. Nguồn: Luật Thú y (hợp nhất 153/2026, đọc phần định nghĩa và điều cấm; Điều 80 đọc theo bản gốc 2015), Thông tư 89/2026/TT-BNNMT (hiệu lực 15/02/2027), nghị định hợp nhất 17/VBHN-BNNMT, thời hạn theo Thông tư 15/2026 qua VnEconomy, tài liệu EMA/CVMP về hạt nano và Hassanen 2023 (BMC Vet Res, toàn văn PMC). Bài không đưa liều và không tuyên bố công dụng sản phẩm HIGEN.
+- Gộp dòng "nguyên liệu nano cho thuốc thú y thủy sản: quy định" vào bài này.
+- Cần rà lại sau ngày 15/02/2027 (Thông tư 13/2016 hết hiệu lực), đối chiếu thời hạn 05 năm của giấy chứng nhận với toàn văn bản hợp nhất, và khi EMA ban hành hướng dẫn cuối về hạt nano.
+
 ## 2026-12-24 — chủ đề mới: quy định sản phẩm xử lý môi trường nuôi trồng thủy sản chứa nano
 
 - Đăng cặp bài "Quy định sản phẩm xử lý môi trường nuôi trồng thủy sản chứa nano: danh mục, khảo nghiệm và hồ sơ" / "Regulation of nano products for aquaculture in Vietnam: permitted lists, trials and dossiers" (`aqua-nano-regulation`, 6 mục), dòng 13 của hàng đợi ưu tiên. Nguồn: Luật Thủy sản (hợp nhất 91/VBHN-VPQH), Luật 21/2026/QH16 (hiệu lực 01/01/2027), Nghị định 41/2026/NĐ-CP, Thông tư 16/2026/TT-BNNMT, Nghị quyết 66.19/2026/NQ-CP, Luật Thú y hợp nhất; Salari Joo 2013 và Asadi Dokht Lish 2019 đọc ở mức tóm tắt trên PubMed. Bài ghi rõ bạc và carbon dots không được nêu tên trong Phụ lục I, II của Thông tư 16/2026 theo phần đã đọc, không đưa liều và không tuyên bố hiệu quả sản phẩm HIGEN.

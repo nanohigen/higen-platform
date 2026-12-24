@@ -23,7 +23,7 @@ Thứ tự xếp theo khả năng lên trang 1 trong 1 tháng (ít đối thủ 
 | [x] | 11 | carbon dots cho cây lúa | carbon dots in rice | CQD | Cao | Chỉ viết nếu có nghiên cứu riêng trên lúa, khác ý định bài quang hợp |
 | [x] | 12 | nano bạc bảo quản hoa cắt cành | silver nanoparticles vase life cut flowers | Ag | Trung bình | |
 | [x] | 13 | quy định sản phẩm xử lý môi trường nuôi trồng thủy sản chứa nano | regulation of nano products for aquaculture in Vietnam | Ag, CQD | Trung bình | Luật Thủy sản và văn bản hướng dẫn; kiểm tra văn bản còn hiệu lực |
-| [~] | 14 | quy định thuốc thú y chứa nguyên liệu nano | registering veterinary products with nanomaterials in Vietnam | Ag | Trung bình | Luật Thú y; hóa chất sát trùng thú y cũng thuộc diện đăng ký |
+| [x] | 14 | quy định thuốc thú y chứa nguyên liệu nano | registering veterinary products with nanomaterials in Vietnam | Ag | Trung bình | Luật Thú y; hóa chất sát trùng thú y cũng thuộc diện đăng ký |
 | [ ] | 15 | quy định phân bón và thuốc bảo vệ thực vật chứa nano tại Việt Nam | nano fertilizers and pesticides regulation in Vietnam | Ag, CQD | Trung bình | Gộp hai dòng quy định cũ ở bảng dưới |
 | [ ] | 16 | nano bạc trong nuôi trồng thủy sản: nghiên cứu và quy định | silver nanoparticles in aquaculture | Ag | Thấp trong 1 tháng | Nhiều trang bán hàng cạnh tranh; vẫn viết để xây chủ đề |
 | [ ] | 17 | nano bạc có độc với tôm cá không | silver nanoparticle toxicity to fish and shrimp | Ag | Trung bình | Rủi ro, an toàn môi trường |
@@ -103,7 +103,7 @@ Lịch sử và kho ý tưởng. Lịch chạy là bảng "Hàng đợi ưu tiê
 | [x] gộp vào buy-zeta | thế zeta và độ bền hệ keo | buy | Kỹ thuật phân tích |
 | [ ] | bảo quản nguyên liệu nano dạng lỏng | buy | Hướng dẫn kỹ thuật |
 | [ ] | đăng ký thuốc bảo vệ thực vật chứa nano | buy | Quy định |
-| [ ] | nguyên liệu nano cho thuốc thú y thủy sản: quy định | buy | Quy định |
+| [x] gộp vào vet-nano-regulation | nguyên liệu nano cho thuốc thú y thủy sản: quy định | buy | Quy định |
 | [x] gộp vào ag-forms | so sánh nano bạc và ion bạc | ag | Kiến thức khoa học |
 | [ ] | thử tương thích nguyên liệu nano trong công thức | buy | Kỹ thuật R&D |
 
