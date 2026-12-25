@@ -24,7 +24,7 @@ Thứ tự xếp theo khả năng lên trang 1 trong 1 tháng (ít đối thủ 
 | [x] | 12 | nano bạc bảo quản hoa cắt cành | silver nanoparticles vase life cut flowers | Ag | Trung bình | |
 | [x] | 13 | quy định sản phẩm xử lý môi trường nuôi trồng thủy sản chứa nano | regulation of nano products for aquaculture in Vietnam | Ag, CQD | Trung bình | Luật Thủy sản và văn bản hướng dẫn; kiểm tra văn bản còn hiệu lực |
 | [x] | 14 | quy định thuốc thú y chứa nguyên liệu nano | registering veterinary products with nanomaterials in Vietnam | Ag | Trung bình | Luật Thú y; hóa chất sát trùng thú y cũng thuộc diện đăng ký |
-| [~] | 15 | quy định phân bón và thuốc bảo vệ thực vật chứa nano tại Việt Nam | nano fertilizers and pesticides regulation in Vietnam | Ag, CQD | Trung bình | Gộp hai dòng quy định cũ ở bảng dưới |
+| [x] | 15 | quy định phân bón và thuốc bảo vệ thực vật chứa nano tại Việt Nam | nano fertilizers and pesticides regulation in Vietnam | Ag, CQD | Trung bình | Gộp hai dòng quy định cũ ở bảng dưới |
 | [ ] | 16 | nano bạc trong nuôi trồng thủy sản: nghiên cứu và quy định | silver nanoparticles in aquaculture | Ag | Thấp trong 1 tháng | Nhiều trang bán hàng cạnh tranh; vẫn viết để xây chủ đề |
 | [ ] | 17 | nano bạc có độc với tôm cá không | silver nanoparticle toxicity to fish and shrimp | Ag | Trung bình | Rủi ro, an toàn môi trường |
 | [ ] | 18 | nano bạc trong chăn nuôi: nghiên cứu và quy định | silver nanoparticles in livestock farming | Ag | Thấp trong 1 tháng | |
@@ -78,7 +78,7 @@ Lịch sử và kho ý tưởng. Lịch chạy là bảng "Hàng đợi ưu tiê
 | [ ] | hoạt tính kháng khuẩn của carbon dots | cqd | Kiến thức khoa học |
 | [ ] | carbon dots trong hình ảnh sinh học (bioimaging) | cqd | Ứng dụng nghiên cứu |
 | [ ] | độc tính và an toàn của carbon dots | cqd | Rủi ro, quản lý |
-| [ ] | carbon dots và quy định phân bón, chế phẩm sinh học tại Việt Nam | cqd | Quy định |
+| [x] gộp vào agri-nano-regulation | carbon dots và quy định phân bón, chế phẩm sinh học tại Việt Nam | cqd | Quy định |
 | [ ] | thị trường carbon quantum dots toàn cầu | cqd | Thương mại |
 | [ ] | so sánh carbon dots với chấm lượng tử bán dẫn (CdSe) | cqd | Kiến thức khoa học |
 | [x] gộp vào cqd-library-carbon-quantum-dots-nguyen-lieu-rd | đọc CoA carbon quantum dots: QY, phát xạ, DLS | cqd | Kỹ thuật thu mua |
@@ -102,7 +102,7 @@ Lịch sử và kho ý tưởng. Lịch chạy là bảng "Hàng đợi ưu tiê
 | [ ] | DLS và TEM khác nhau thế nào | buy | Kỹ thuật phân tích |
 | [x] gộp vào buy-zeta | thế zeta và độ bền hệ keo | buy | Kỹ thuật phân tích |
 | [ ] | bảo quản nguyên liệu nano dạng lỏng | buy | Hướng dẫn kỹ thuật |
-| [ ] | đăng ký thuốc bảo vệ thực vật chứa nano | buy | Quy định |
+| [x] gộp vào agri-nano-regulation | đăng ký thuốc bảo vệ thực vật chứa nano | buy | Quy định |
 | [x] gộp vào vet-nano-regulation | nguyên liệu nano cho thuốc thú y thủy sản: quy định | buy | Quy định |
 | [x] gộp vào ag-forms | so sánh nano bạc và ion bạc | ag | Kiến thức khoa học |
 | [ ] | thử tương thích nguyên liệu nano trong công thức | buy | Kỹ thuật R&D |

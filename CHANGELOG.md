@@ -1,5 +1,11 @@
 # Changelog
 
+## 2026-12-26 — chủ đề mới: quy định phân bón và thuốc bảo vệ thực vật chứa nano
+
+- Đăng cặp bài "Quy định phân bón và thuốc bảo vệ thực vật chứa nano tại Việt Nam: phân loại, khảo nghiệm và hồ sơ" / "Nano fertilizers and pesticides regulation in Vietnam: classification, trials and dossiers" (`agri-nano-regulation`, 6 mục), dòng 15 của hàng đợi ưu tiên. Nguồn: Luật Trồng trọt (hợp nhất 152/2026), Luật Bảo vệ và kiểm dịch thực vật (hợp nhất 151/2026), Thông tư 07/2026 và 80/2026/TT-BNNMT, Nghị quyết 66.19/2026/NQ-CP, Thông tư 21/2015 (bản tiếng Anh 2015), QUATEST 3 về TCVN 13712:2023, hướng dẫn EFSA 2021 và Kah 2018 (tóm tắt trên PubMed). Các văn bản được đọc qua công cụ trích nội dung trang, chưa đối chiếu nguyên văn từng khoản. Bài không đưa liều và không tuyên bố công dụng sản phẩm HIGEN.
+- Gộp hai dòng "carbon dots và quy định phân bón, chế phẩm sinh học tại Việt Nam" và "đăng ký thuốc bảo vệ thực vật chứa nano" vào bài này.
+- Cần rà lại: bạc có trong Danh mục thuốc bảo vệ thực vật được phép sử dụng hay không (chưa đọc được trọn danh mục), bản sửa đổi hiện hành của Thông tư 21/2015, Danh mục mới dự kiến năm 2027 và khi Nghị quyết 66.19/2026/NQ-CP hết hiệu lực (28/02/2027).
+
 ## 2026-12-25 — chủ đề mới: quy định thuốc thú y chứa nguyên liệu nano
 
 - Đăng cặp bài "Quy định thuốc thú y chứa nguyên liệu nano: phân loại, khảo nghiệm và hồ sơ đăng ký" / "Registering veterinary products with nanomaterials in Vietnam: classification, trials and dossiers" (`vet-nano-regulation`, 6 mục), dòng 14 của hàng đợi ưu tiên. Nguồn: Luật Thú y (hợp nhất 153/2026, đọc phần định nghĩa và điều cấm; Điều 80 đọc theo bản gốc 2015), Thông tư 89/2026/TT-BNNMT (hiệu lực 15/02/2027), nghị định hợp nhất 17/VBHN-BNNMT, thời hạn theo Thông tư 15/2026 qua VnEconomy, tài liệu EMA/CVMP về hạt nano và Hassanen 2023 (BMC Vet Res, toàn văn PMC). Bài không đưa liều và không tuyên bố công dụng sản phẩm HIGEN.
