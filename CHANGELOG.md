@@ -1,5 +1,10 @@
 # Changelog
 
+## 2026-12-27 — chủ đề mới: nano bạc trong nuôi trồng thủy sản
+
+- Đăng cặp bài "Nano bạc trong nuôi trồng thủy sản: nghiên cứu trên tôm, cá và quy định tại Việt Nam" / "Silver nanoparticles in aquaculture: shrimp and fish research, risks and Vietnamese rules" (`ag-aquaculture`, 6 mục), dòng 16 của hàng đợi ưu tiên. Đọc toàn văn PMC: Romo Quiñonez 2022 (PeerJ), León-Valdez 2024 (Microorganisms), Farag 2023 (Biomedicines); toàn văn qua công cụ trích nội dung: Nguyễn Văn Khánh 2019 (Đại học Huế). Chỉ đọc tóm tắt PubMed: Meneses-Márquez 2019, Moustafa 2026, Chávez-Sánchez 2021, Krishnasamy Sekar 2023. Bài nêu rõ hai nghiên cứu có số liệu lệch giữa phần tóm tắt và phần kết quả, không đưa liều, không tuyên bố hiệu quả sản phẩm HIGEN. Phần quy định dựa trên các văn bản đã rà cho `aqua-nano-regulation` ngày 24/12, không đọc lại toàn văn.
+- Dòng "nano bạc trong nuôi trồng thủy sản" ở bảng lịch sử được đánh dấu gộp vào bài này. Độc tính chỉ nêu ngắn để dành cho dòng 17.
+
 ## 2026-12-26 — chủ đề mới: quy định phân bón và thuốc bảo vệ thực vật chứa nano
 
 - Đăng cặp bài "Quy định phân bón và thuốc bảo vệ thực vật chứa nano tại Việt Nam: phân loại, khảo nghiệm và hồ sơ" / "Nano fertilizers and pesticides regulation in Vietnam: classification, trials and dossiers" (`agri-nano-regulation`, 6 mục), dòng 15 của hàng đợi ưu tiên. Nguồn: Luật Trồng trọt (hợp nhất 152/2026), Luật Bảo vệ và kiểm dịch thực vật (hợp nhất 151/2026), Thông tư 07/2026 và 80/2026/TT-BNNMT, Nghị quyết 66.19/2026/NQ-CP, Thông tư 21/2015 (bản tiếng Anh 2015), QUATEST 3 về TCVN 13712:2023, hướng dẫn EFSA 2021 và Kah 2018 (tóm tắt trên PubMed). Các văn bản được đọc qua công cụ trích nội dung trang, chưa đối chiếu nguyên văn từng khoản. Bài không đưa liều và không tuyên bố công dụng sản phẩm HIGEN.

@@ -10195,5 +10195,185 @@
     "status": "published",
     "relatedId": "carbon-dots-in-agriculture",
     "updated": "2026-12-26"
+  },
+  {
+    "id": "nano-bac-trong-nuoi-trong-thuy-san",
+    "lang": "vi",
+    "translationKey": "ag-aquaculture",
+    "series": "ag",
+    "category": "research",
+    "date": "2026-12-27",
+    "title": "Nano bạc trong nuôi trồng thủy sản: nghiên cứu trên tôm, cá và quy định tại Việt Nam",
+    "summary": "Nano bạc trong nuôi trồng thủy sản có kết quả ức chế Vibrio, Aeromonas trong phòng thí nghiệm và một số thử nghiệm bể trên tôm thẻ, cá thần tiên, cá rô phi. Bài phân tích thiết kế và những chỗ số liệu chưa nhất quán, dữ liệu tổn thương mô và tích lũy bạc, rồi tóm tắt quy định Việt Nam áp dụng cho thành phẩm.",
+    "description": "Nano bạc trong nuôi trồng thủy sản: kết quả trên tôm thẻ, cá rô phi, vi khuẩn ao nuôi ở Huế, rủi ro tích lũy bạc và quy định cần biết.",
+    "body": [
+      "Nano bạc trong nuôi trồng thủy sản mới được chứng minh ở quy mô phòng thí nghiệm và bể nhỏ. Trên đĩa thạch, hạt bạc ức chế được Vibrio và Aeromonas phân lập từ ao nuôi. Trên tôm thẻ chân trắng và cá, một số thử nghiệm gây nhiễm ghi nhận tỷ lệ sống cao hơn đối chứng, nhưng cũng có thử nghiệm không khác đối chứng và nhiều nghiên cứu ghi nhận tổn thương mô hoặc bạc tích lũy trong cơ thể. Trong các nghiên cứu dẫn ở đây không có thử nghiệm nào làm tại ao nuôi thương phẩm. Về pháp lý, bạc không được nêu tên trong danh mục được phép dùng cho sản phẩm xử lý môi trường theo phần văn bản chúng tôi đã đọc, nên thành phẩm cần được khảo nghiệm hoặc đăng ký trước khi lưu hành.",
+      "## Nano bạc trong nuôi trồng thủy sản được nghiên cứu theo hướng nào",
+      "Có ba hướng chính. Hướng thứ nhất là thử khả năng ức chế vi khuẩn trong ống nghiệm hoặc trên đĩa thạch. Hướng thứ hai là trộn hạt bạc vào thức ăn rồi gây nhiễm để so sánh tỷ lệ sống. Hướng thứ ba là đưa hạt bạc vào nước bể. Vi khuẩn bị ức chế trên đĩa thạch chưa có nghĩa vật nuôi được bảo vệ.",
+      "Dữ liệu trong nước có nghiên cứu của Nguyễn Văn Khánh và Phan Văn Cư (Đại học Huế, 2019). Nhóm dùng hạt bạc hình cầu trung bình 15 nm, đỉnh hấp thụ 415 nm, thử trên Aeromonas hydrophila và A. caviae từ ao cá nước ngọt, cùng Vibrio harveyi và V. alginolyticus từ ao tôm thẻ. Hạt bạc ức chế cả bốn chủng; Vibrio nhạy hơn Aeromonas. Ở nồng độ thấp, khuẩn chỉ bị ức chế tạm thời rồi mọc lại. Toàn bộ thí nghiệm làm trong phòng thí nghiệm, và nhóm tác giả nêu rõ cần nghiên cứu ở quy mô ao trước khi áp dụng vào sản xuất.",
+      "## Kết quả trên tôm thẻ chân trắng: có tín hiệu, chưa nhất quán",
+      "Romo Quiñonez và cộng sự (PeerJ, 2022) cho tôm thẻ ăn thức ăn có hạt bạc trong 28 ngày theo ba nhịp: hằng ngày, bốn ngày một lần và bảy ngày một lần. Mỗi nhóm có ba bể, 20 con mỗi bể. Tăng trưởng và tỷ lệ sống trong giai đoạn nuôi không khác đối chứng. Sau đó tôm bị gây nhiễm virus đốm trắng qua đường miệng và theo dõi 10 ngày. Nhóm đối chứng nhiễm bệnh chết 93 %, nhóm ăn hằng ngày chết 90 %, nhóm bốn ngày một lần chết 70 %. Với nhóm bảy ngày một lần, phần kết quả ghi tỷ lệ chết 53 %, còn phần tóm tắt lại ghi tỷ lệ sống 53 %. Dù đọc theo cách nào, nhóm này vẫn tốt nhất.",
+      "Điểm đáng chú ý là dùng thường xuyên hơn lại cho kết quả kém hơn. Tổn thương gan tụy nặng nhất ở nhóm ăn hằng ngày, và biểu hiện của một số gen miễn dịch giảm sau 28 ngày. Nhóm tác giả cho rằng lượng bạc dư có thể làm tôm dễ nhiễm virus hơn.",
+      "Với bệnh hoại tử gan tụy cấp (AHPND), León-Valdez và cộng sự (Microorganisms, 2024) cho tôm thẻ ăn hạt bạc tổng hợp từ dịch chiết cây Larrea tridentata trong 35 ngày rồi gây nhiễm Vibrio parahaemolyticus. Phần tóm tắt nói tỷ lệ sống trên 85 % và cao hơn đối chứng. Nhưng phần kết quả ghi hai nhóm dùng bạc, 95 % và 85 %, không khác biệt có ý nghĩa so với nhóm ăn thức ăn thương mại. Mật độ Vibrio trong nước bể có hạt bạc cũng không thấp hơn đối chứng. Vì vậy không nên dẫn bài này như bằng chứng rằng nano bạc bảo vệ tôm trước AHPND.",
+      "## Kết quả trên cá: thử nghiệm bể và dữ liệu trái chiều",
+      "Trên cá thần tiên nhiễm Vibrio fluvialis, Meneses-Márquez và cộng sự (2019) ghi nhận 88 % cá sống ở nhóm xử lý bằng hạt bạc, trong khi toàn bộ cá không xử lý đều chết. Hạt trong nghiên cứu này khá lớn, từ 60 đến 170,8 nm. Trên cá rô phi vằn, Moustafa và cộng sự (2026) cho cá tiếp xúc với hạt bạc trong nước bể ba tuần, sau đó tiêm A. hydrophila và theo dõi năm ngày; tóm tắt bài báo kết luận tỷ lệ chết giảm và chỉ số miễn dịch thay đổi. Cả hai nghiên cứu được đọc ở mức tóm tắt.",
+      "Một nghiên cứu khác trên cùng loài cho kết quả ngược lại. Farag và cộng sự (Biomedicines, 2023) cho cá rô phi vằn tiếp xúc hạt bạc 60 ngày ở nồng độ bằng một phần mười LC₅₀. Men gan ALT và AST tăng gấp hai đến ba lần, enzyme tiêu hóa giảm, protein và lipid toàn thân thấp hơn đối chứng. Lượng vi khuẩn Aeromonas trong ruột tăng chứ không giảm; nhóm tác giả cho rằng hạt bạc có thể đã làm rối loạn hệ vi sinh đường ruột.",
+      "## Rủi ro: tổn thương mô, tồn dư và nước thải",
+      "Chávez-Sánchez và cộng sự (2021) ghi nhận tổn thương ở cơ, mang, tim và cơ quan lympho của tôm thẻ non ở các mức dưới ngưỡng gây chết, cùng các đám hạt đen trong mang, cơ và cơ quan lympho. Ở cá chép nuôi 28 ngày với hạt bạc sinh học, Krishnasamy Sekar và cộng sự (2023) thấy bạc tích lũy nhiều nhất ở mang, kế đến là gan và cơ. Cơ là phần người tiêu dùng ăn, nên tồn dư trong thịt là dữ liệu bắt buộc phải có, không phải phần bổ sung.",
+      "Bạc cũng không tự phân hủy như một hợp chất hữu cơ. Nó có thể đổi dạng, lắng xuống bùn hoặc theo nước thải ra ngoài. Độ mặn, clorua và chất hữu cơ trong ao còn làm thay đổi trạng thái hạt; bài \"Nước pha ảnh hưởng thế nào đến nano bạc? Độ cứng, độ mặn, clorua và cách thử\" trình bày cách kiểm tra. Khả năng ức chế vi khuẩn không chọn lọc cũng đặt ra câu hỏi về vi sinh có lợi, lọc sinh học và chế phẩm vi sinh dùng cùng ao.",
+      "## Quy định nào áp dụng cho sản phẩm nano bạc dùng trong thủy sản",
+      "Công dụng dự kiến quyết định nhóm quản lý. Sản phẩm điều chỉnh tính chất môi trường nuôi thuộc Luật Thủy sản, Nghị định 41/2026/NĐ-CP và Thông tư 16/2026/TT-BNNMT. Trong phần phụ lục chúng tôi đã đọc, bạc không có tên trong danh mục cấm và cũng không có tên trong danh mục được phép. Thành phần ngoài danh mục được phép phải qua khảo nghiệm và được công nhận kết quả trước khi lưu thông. Từ 01/01/2027, Luật 21/2026/QH16 sửa một số điều kiện kinh doanh, nhưng không bãi bỏ nghĩa vụ khảo nghiệm này.",
+      "Sản phẩm ghi công dụng phòng bệnh, chữa bệnh hoặc khử trùng môi trường nuôi có thể thuộc Luật Thú y, với yêu cầu đăng ký lưu hành. Hạt bạc trộn vào thức ăn, như trong các thử nghiệm trên tôm, còn phải đối chiếu quy định về thức ăn thủy sản. Nên hỏi cơ quan quản lý bằng văn bản trước khi thiết kế khảo nghiệm. Chi tiết về hồ sơ và thời hạn có trong bài \"Quy định sản phẩm xử lý môi trường nuôi trồng thủy sản chứa nano: danh mục, khảo nghiệm và hồ sơ\" và bài \"Quy định thuốc thú y chứa nguyên liệu nano: phân loại, khảo nghiệm và hồ sơ đăng ký\".",
+      "## Doanh nghiệp R&D nên thử nano bạc như thế nào",
+      "Một đề cương có ích cần trả lời cả câu hỏi hiệu quả lẫn an toàn. Nên có đúng loài và giai đoạn nuôi, đúng độ mặn, đối chứng không xử lý, đối chứng ion bạc để tách tác động của hạt khỏi bạc hòa tan, và đủ số bể lặp lại. Chỉ tiêu nên gồm tỷ lệ sống, tăng trưởng, mô học gan tụy hoặc gan, bạc trong thịt, nước và bùn, vi sinh có lợi, cùng giai đoạn theo dõi sau khi ngừng dùng. Nồng độ trong các bài báo là điều kiện thí nghiệm với vật liệu riêng của từng nhóm, không phải liều dùng.",
+      "Nano Silver 15.000 ppm của HIGEN có hàm lượng bạc 14.500 – 16.500 ppm (ICP-OES hoặc AAS), đỉnh hấp thụ 395 – 420 nm, kích thước hạt ≤ 100 nm theo DLS và pH 6,0 – 9,0. Đây là nguyên liệu, không phải thuốc thú y, thức ăn hay sản phẩm xử lý ao nuôi đã được công nhận. Kết quả của các nghiên cứu trên thuộc về vật liệu khác, không suy ra được cho Nano Silver của HIGEN. Nếu đang so sánh vật liệu, bài \"Carbon dots trong nuôi trồng thủy sản: nghiên cứu trên tôm, cá, nước nuôi và giới hạn\" tóm tắt bằng chứng cho carbon dots. Doanh nghiệp chế phẩm, viện và trường có thể yêu cầu mẫu nghiên cứu, hồ sơ kỹ thuật và báo giá từ HIGEN."
+    ],
+    "sources": [
+      {
+        "title": "Romo Quiñonez CR, Alvarez-Ruiz P, Mejía-Ruiz CH, et al. (2022) — Chronic toxicity of shrimp feed added with silver nanoparticles (Argovit-4®) in Litopenaeus vannamei and immune response to white spot syndrome virus infection. PeerJ",
+        "url": "https://doi.org/10.7717/peerj.14231"
+      },
+      {
+        "title": "León-Valdez G, Valenzuela-Quiñónez W, Álvarez-Ruiz P, et al. (2024) — The extract of Larrea tridentata promotes the synthesis of silver nanoparticles and stimulates immune responses in Penaeus vannamei against Vibrio spp. Microorganisms",
+        "url": "https://doi.org/10.3390/microorganisms12112219"
+      },
+      {
+        "title": "Meneses-Márquez JC, Hamdan-Partida A, Monroy-Dosta MC, et al. (2019) — Use of silver nanoparticles to control Vibrio fluvialis in cultured angelfish Pterophyllum scalare. Dis Aquat Organ",
+        "url": "https://doi.org/10.3354/dao03423"
+      },
+      {
+        "title": "Moustafa BH, Massoud RG, Malash MA, et al. (2026) — Silver nanoparticles treatment for Aeromonas hydrophila infection in Nile tilapia (Oreochromis niloticus). Fish Shellfish Immunol",
+        "url": "https://doi.org/10.1016/j.fsi.2026.111100"
+      },
+      {
+        "title": "Nguyễn Văn Khánh, Phan Văn Cư (2019) — Antibacterial activity of silver nanoparticles against Aeromonas spp. and Vibrio spp. isolated from aquaculture water environment in Thua Thien Hue. Hue University Journal of Science",
+        "url": "https://doi.org/10.26459/hueuni-jard.v128i3b.4615"
+      },
+      {
+        "title": "Farag MR, Abo-Al-Ela HG, Alagawany M, et al. (2023) — Effect of quercetin nanoparticles on hepatic and intestinal enzymes and stress-related genes in Nile tilapia fish exposed to silver nanoparticles. Biomedicines",
+        "url": "https://doi.org/10.3390/biomedicines11030663"
+      },
+      {
+        "title": "Chávez-Sánchez MC, Abad-Rosales S, Lozano-Olvera R, et al. (2021) — Silver nanoparticles induce histopathological alterations in juvenile Penaeus vannamei. Environ Sci Pollut Res Int",
+        "url": "https://doi.org/10.1007/s11356-020-11175-3"
+      },
+      {
+        "title": "Krishnasamy Sekar R, Arunachalam R, Anbazhagan M, et al. (2023) — Accumulation, chronicity, and induction of oxidative stress regulating genes through Allium cepa L. functionalized silver nanoparticles in freshwater common carp (Cyprinus carpio). Biol Trace Elem Res",
+        "url": "https://doi.org/10.1007/s12011-022-03164-z"
+      },
+      {
+        "title": "Luật Thủy sản 18/2017/QH14, văn bản hợp nhất 91/VBHN-VPQH (2026)",
+        "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2026/3/91-vbhn-vpqh.pdf"
+      },
+      {
+        "title": "Luật 21/2026/QH16 sửa đổi, bổ sung một số điều của 10 luật lĩnh vực nông nghiệp và môi trường (hiệu lực 01/01/2027)",
+        "url": "https://luatnguyen.vn/van-ban-phap-luat/luat-so-21-2026-qh16-sua-doi-bo-sung-mot-so-dieu-cua-10-luat-lien-quan-den-thu-tuc-hanh-chinh-dieu-kien-kinh-doanh-trong-linh-vuc-nong-nghiep-va-moi-truong-4355.html"
+      },
+      {
+        "title": "Nghị định 41/2026/NĐ-CP quy định chi tiết một số điều và biện pháp thi hành Luật Thủy sản (Công báo)",
+        "url": "https://congbao.chinhphu.vn/van-ban/nghi-dinh-so-41-2026-nd-cp-468858/62241.htm"
+      },
+      {
+        "title": "Thông tư 16/2026/TT-BNNMT về giống thủy sản, thức ăn thủy sản và sản phẩm xử lý môi trường nuôi trồng thủy sản",
+        "url": "https://vasep.com.vn/DATA/DOCUMENT/2026/03/vanha/16%202026%20TT-BNNMT.pdf"
+      },
+      {
+        "title": "Luật Thú y 79/2015/QH13, văn bản hợp nhất của Văn phòng Quốc hội (10/2026)",
+        "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2026/10/153-vbhn-vpqh.signed.pdf"
+      }
+    ],
+    "status": "published",
+    "relatedId": "quy-dinh-san-pham-xu-ly-moi-truong-nuoi-trong-thuy-san-chua-nano",
+    "updated": "2026-12-27"
+  },
+  {
+    "id": "silver-nanoparticles-in-aquaculture",
+    "lang": "en",
+    "translationKey": "ag-aquaculture",
+    "series": "ag",
+    "category": "research",
+    "date": "2026-12-27",
+    "title": "Silver nanoparticles in aquaculture: shrimp and fish research, risks and Vietnamese rules",
+    "summary": "Silver nanoparticles in aquaculture inhibit Vibrio and Aeromonas in the laboratory and have been tested in tanks on whiteleg shrimp, angelfish and Nile tilapia. This article reviews the designs, the places where reported figures disagree, the evidence on tissue damage and silver accumulation, and the Vietnamese rules for finished products.",
+    "description": "Silver nanoparticles in aquaculture: results on whiteleg shrimp, tilapia and pond bacteria, silver accumulation risks and the rules in Vietnam.",
+    "body": [
+      "Silver nanoparticles in aquaculture have been tested only at laboratory and small-tank scale in the studies reviewed here. On agar plates they inhibit Vibrio and Aeromonas isolated from ponds. In whiteleg shrimp and fish, some challenge trials report better survival than controls, but at least one shows no significant difference, and several studies record tissue damage or silver accumulating in the animal. None of the studies cited here was run in a commercial grow-out pond. On the regulatory side, silver is not named on Vietnam's permitted list for aquaculture environmental treatment products in the text we read, so finished products need a trial or registration before they are marketed.",
+      "## How silver nanoparticles in aquaculture are being studied",
+      "There are three main lines of work. The first tests inhibition of bacteria in tubes or on agar. The second mixes silver particles into feed and then challenges the animals with a pathogen to compare survival. The third adds particles to tank water. They answer different questions: inhibition on a plate does not show that an animal is protected, and a result in a tank does not show that a pond will behave the same way.",
+      "Vietnamese data include a study by Nguyen Van Khanh and Phan Van Cu (Hue University, 2019). They used spherical particles averaging 15 nm with an absorption peak at 415 nm against Aeromonas hydrophila and A. caviae from freshwater fish ponds, and Vibrio harveyi and V. alginolyticus from whiteleg shrimp ponds. All four strains were inhibited, and Vibrio was more sensitive than Aeromonas. At low concentrations the bacteria were held back only temporarily and then regrew. All the work was done in vitro, and the authors state that pond-scale studies are needed before use in production.",
+      "## Results in whiteleg shrimp: a signal, but not a consistent one",
+      "Romo Quiñonez and colleagues (PeerJ, 2022) gave whiteleg shrimp feed containing silver nanoparticles for 28 days on three schedules: daily, every four days and every seven days. Each group had three tanks of 20 shrimp. Growth and survival during the feeding period did not differ from the control. The shrimp were then challenged orally with white spot syndrome virus and followed for 10 days. Mortality was 93 % in infected controls, 90 % with daily feeding and 70 % with feeding every four days. For the seven-day schedule, the results section gives 53 % mortality while the abstract gives 53 % survival. On either reading it was the best group.",
+      "The notable point is that more frequent feeding did worse. Hepatopancreas damage was highest in the daily group, and expression of some immune genes was lower after 28 days. The authors suggest that excess silver made shrimp more vulnerable to the virus.",
+      "For acute hepatopancreatic necrosis disease (AHPND), León-Valdez and colleagues (Microorganisms, 2024) fed whiteleg shrimp silver nanoparticles made with Larrea tridentata extract for 35 days, then challenged them with Vibrio parahaemolyticus. The abstract says survival exceeded 85 % and was higher than the control. The results section, however, reports that survival in the two silver groups, 95 % and 85 %, was not significantly different from shrimp on commercial feed. Vibrio counts in the water of the silver tanks were not lower than the control either. This paper should not be cited as proof that nano silver protects shrimp against AHPND.",
+      "## Results in fish: tank trials that point in different directions",
+      "In angelfish infected with Vibrio fluvialis, Meneses-Márquez and colleagues (2019) reported 88 % survival with silver nanoparticle treatment, while all untreated fish died. The particles were fairly large, from 60 to 170.8 nm. In Nile tilapia, Moustafa and colleagues (2026) exposed fish to silver nanoparticles in aquarium water for three weeks, injected A. hydrophila and monitored them for five days; the abstract concludes that mortality fell and immune indicators changed. We read both studies at abstract level.",
+      "Another study on the same species found the opposite kind of effect. Farag and colleagues (Biomedicines, 2023) exposed Nile tilapia to silver nanoparticles for 60 days at one tenth of the LC₅₀. The liver enzymes ALT and AST rose to two to three times the control values, digestive enzyme activity fell, and whole-body protein and lipid were lower. Intestinal Aeromonas counts went up, not down; the authors suggest that the particles may have disturbed the gut microbiota. Differences in concentration, duration, particle type and endpoints may explain part of the gap between studies.",
+      "## Risks: tissue damage, residues and effluent",
+      "Chávez-Sánchez and colleagues (2021) recorded damage in the muscle, gills, heart and lymphoid organ of juvenile whiteleg shrimp at sublethal levels, along with clusters of black particles in the gills, muscle and lymphoid organ. In common carp exposed to biogenic silver nanoparticles for 28 days, Krishnasamy Sekar and colleagues (2023) found silver mainly in the gills, followed by the liver and muscle. Muscle is the part people eat, so residue data in flesh are essential for any product dossier.",
+      "Silver also does not break down the way an organic compound can. It may change form, settle into sediment or leave with effluent. Salinity, chloride and organic matter in a pond alter the state of the particles as well; \"How dilution water affects nano silver: hardness, salinity, chloride and how to test\" explains how to check this. Because its antibacterial action is not selective, silver raises questions about beneficial microbes, biofilters and probiotics used in the same system.",
+      "## Which Vietnamese rules apply to nano silver products for aquaculture",
+      "Intended use decides the regulatory group. Products that adjust the culture environment fall under the Law on Fisheries, Decree 41/2026/ND-CP and Circular 16/2026/TT-BNNMT. In the annexes we read, silver is not named on the banned list or on the permitted list. An ingredient outside the permitted list must go through a trial, with the results recognised, before the product is sold. Law 21/2026/QH16 changes some business conditions from 1 January 2027 but does not repeal this trial requirement.",
+      "Products that claim to prevent or treat disease, or to disinfect the culture environment, may fall under the Law on Veterinary Medicine, which requires marketing registration. Silver mixed into feed, as in the shrimp trials, also has to be checked against the rules for aquafeed. It is best to ask the authority in writing before designing a trial. Dossiers and timelines are covered in \"Regulation of nano products for aquaculture in Vietnam: permitted lists, trials and dossiers\" and \"Registering veterinary products with nanomaterials in Vietnam: classification, trials and dossiers\". Companies selling elsewhere need to check the rules of their own market.",
+      "## How an R&D team should test nano silver",
+      "A useful protocol answers both the efficacy and the safety question. It should use the actual species, life stage and salinity, an untreated control, an ionic silver control to separate the effect of particles from dissolved silver, and enough replicate tanks. Endpoints should include survival, growth, histology of the hepatopancreas or liver, silver in flesh, water and sediment, beneficial microbes, and a follow-up period after dosing stops. Concentrations in the papers are experimental conditions for each group's own material, not application rates.",
+      "HIGEN's Nano Silver 15,000 ppm has a silver content of 14,500 – 16,500 ppm (ICP-OES or AAS), an absorption peak at 395 – 420 nm, a DLS particle size of ≤ 100 nm and pH 6.0 – 9.0. It is a raw material, not a registered veterinary drug, a feed or a recognised pond treatment product. The results above belong to other materials and cannot be transferred to HIGEN's Nano Silver. If you are comparing materials, \"Carbon dots in aquaculture: research on shrimp, fish, culture water and the limits\" summarises the evidence for carbon dots. Formulators, institutes and universities can request research samples, technical documents and a quotation from HIGEN."
+    ],
+    "sources": [
+      {
+        "title": "Romo Quiñonez CR, Alvarez-Ruiz P, Mejía-Ruiz CH, et al. (2022) — Chronic toxicity of shrimp feed added with silver nanoparticles (Argovit-4®) in Litopenaeus vannamei and immune response to white spot syndrome virus infection. PeerJ",
+        "url": "https://doi.org/10.7717/peerj.14231"
+      },
+      {
+        "title": "León-Valdez G, Valenzuela-Quiñónez W, Álvarez-Ruiz P, et al. (2024) — The extract of Larrea tridentata promotes the synthesis of silver nanoparticles and stimulates immune responses in Penaeus vannamei against Vibrio spp. Microorganisms",
+        "url": "https://doi.org/10.3390/microorganisms12112219"
+      },
+      {
+        "title": "Meneses-Márquez JC, Hamdan-Partida A, Monroy-Dosta MC, et al. (2019) — Use of silver nanoparticles to control Vibrio fluvialis in cultured angelfish Pterophyllum scalare. Dis Aquat Organ",
+        "url": "https://doi.org/10.3354/dao03423"
+      },
+      {
+        "title": "Moustafa BH, Massoud RG, Malash MA, et al. (2026) — Silver nanoparticles treatment for Aeromonas hydrophila infection in Nile tilapia (Oreochromis niloticus). Fish Shellfish Immunol",
+        "url": "https://doi.org/10.1016/j.fsi.2026.111100"
+      },
+      {
+        "title": "Nguyễn Văn Khánh, Phan Văn Cư (2019) — Antibacterial activity of silver nanoparticles against Aeromonas spp. and Vibrio spp. isolated from aquaculture water environment in Thua Thien Hue. Hue University Journal of Science",
+        "url": "https://doi.org/10.26459/hueuni-jard.v128i3b.4615"
+      },
+      {
+        "title": "Farag MR, Abo-Al-Ela HG, Alagawany M, et al. (2023) — Effect of quercetin nanoparticles on hepatic and intestinal enzymes and stress-related genes in Nile tilapia fish exposed to silver nanoparticles. Biomedicines",
+        "url": "https://doi.org/10.3390/biomedicines11030663"
+      },
+      {
+        "title": "Chávez-Sánchez MC, Abad-Rosales S, Lozano-Olvera R, et al. (2021) — Silver nanoparticles induce histopathological alterations in juvenile Penaeus vannamei. Environ Sci Pollut Res Int",
+        "url": "https://doi.org/10.1007/s11356-020-11175-3"
+      },
+      {
+        "title": "Krishnasamy Sekar R, Arunachalam R, Anbazhagan M, et al. (2023) — Accumulation, chronicity, and induction of oxidative stress regulating genes through Allium cepa L. functionalized silver nanoparticles in freshwater common carp (Cyprinus carpio). Biol Trace Elem Res",
+        "url": "https://doi.org/10.1007/s12011-022-03164-z"
+      },
+      {
+        "title": "Law on Fisheries 18/2017/QH14, consolidated text 91/VBHN-VPQH (2026, in Vietnamese)",
+        "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2026/3/91-vbhn-vpqh.pdf"
+      },
+      {
+        "title": "Law 21/2026/QH16 amending 10 laws on agriculture and environment (effective 1 January 2027, in Vietnamese)",
+        "url": "https://luatnguyen.vn/van-ban-phap-luat/luat-so-21-2026-qh16-sua-doi-bo-sung-mot-so-dieu-cua-10-luat-lien-quan-den-thu-tuc-hanh-chinh-dieu-kien-kinh-doanh-trong-linh-vuc-nong-nghiep-va-moi-truong-4355.html"
+      },
+      {
+        "title": "Decree 41/2026/ND-CP detailing the Law on Fisheries (Official Gazette, in Vietnamese)",
+        "url": "https://congbao.chinhphu.vn/van-ban/nghi-dinh-so-41-2026-nd-cp-468858/62241.htm"
+      },
+      {
+        "title": "Circular 16/2026/TT-BNNMT on aquatic seed, aquafeed and aquaculture environmental treatment products (in Vietnamese)",
+        "url": "https://vasep.com.vn/DATA/DOCUMENT/2026/03/vanha/16%202026%20TT-BNNMT.pdf"
+      },
+      {
+        "title": "Law on Veterinary Medicine 79/2015/QH13, National Assembly Office consolidated text (October 2026, in Vietnamese)",
+        "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2026/10/153-vbhn-vpqh.signed.pdf"
+      }
+    ],
+    "status": "published",
+    "relatedId": "regulation-of-nano-products-for-aquaculture-in-vietnam",
+    "updated": "2026-12-27"
   }
 ]
