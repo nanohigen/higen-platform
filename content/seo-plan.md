@@ -26,8 +26,8 @@ Thứ tự xếp theo khả năng lên trang 1 trong 1 tháng (ít đối thủ 
 | [x] | 14 | quy định thuốc thú y chứa nguyên liệu nano | registering veterinary products with nanomaterials in Vietnam | Ag | Trung bình | Luật Thú y; hóa chất sát trùng thú y cũng thuộc diện đăng ký |
 | [x] | 15 | quy định phân bón và thuốc bảo vệ thực vật chứa nano tại Việt Nam | nano fertilizers and pesticides regulation in Vietnam | Ag, CQD | Trung bình | Gộp hai dòng quy định cũ ở bảng dưới |
 | [x] | 16 | nano bạc trong nuôi trồng thủy sản: nghiên cứu và quy định | silver nanoparticles in aquaculture | Ag | Thấp trong 1 tháng | Nhiều trang bán hàng cạnh tranh; vẫn viết để xây chủ đề |
-| [ ] | 17 | nano bạc có độc với tôm cá không | silver nanoparticle toxicity to fish and shrimp | Ag | Trung bình | Rủi ro, an toàn môi trường |
-| [ ] | 18 | nano bạc trong chăn nuôi: nghiên cứu và quy định | silver nanoparticles in livestock farming | Ag | Thấp trong 1 tháng | |
+| [tạm dừng] | 17 | nano bạc có độc với tôm cá không | silver nanoparticle toxicity to fish and shrimp | Ag | Trung bình | Rủi ro, an toàn môi trường. Tạm dừng 28/12/2026: bộ lọc an toàn tự động dừng phần viết bài; chủ sở hữu đổi lại thành `[ ]` nếu muốn mở lại |
+| [~] | 18 | nano bạc trong chăn nuôi: nghiên cứu và quy định | silver nanoparticles in livestock farming | Ag | Thấp trong 1 tháng | |
 | [ ] | 19 | ứng dụng nano bạc trong nông nghiệp | silver nanoparticles in agriculture | Ag | Thấp trong 1 tháng | Bài trụ cột Ag; liên kết tới các bài Ag ứng dụng |
 | [ ] | 20 | độc tính carbon dots với cây trồng và môi trường | carbon dot toxicity to plants | CQD | Cao | Gộp hai dòng độc tính/liều cũ; không đưa liều cho thành phẩm |
 | [ ] | 21 | nâng cấp cqd-photosynthesis và cqd-abiotic-stress | | CQD | | Thêm liên kết tới bài trụ cột và bài mới, cập nhật `updated` |
