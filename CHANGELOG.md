@@ -1,5 +1,10 @@
 # Changelog
 
+## 2026-12-29 — chủ đề mới: ứng dụng nano bạc trong nông nghiệp
+
+- Đăng cặp bài "Ứng dụng nano bạc trong nông nghiệp: kết quả đồng ruộng, rủi ro và quy định" / "Silver nanoparticles in agriculture: field results, risks and Vietnamese rules" (`ag-agriculture`, 6 mục), dòng 19 của hàng đợi ưu tiên, bài trụ cột nano bạc cho trồng trọt. Đọc toàn văn PMC: Jaskulski 2022, Lamsal 2011 (hai bài trên Mycobiology), Colman 2013; đọc các phần liên quan của Ashraf 2025 và Yan & Chen 2019. Chỉ đọc tóm tắt: Yang 2018. Với Ashraf 2025, số liệu lấy từ Bảng 2 vì phần tóm tắt diễn đạt mức giảm bệnh khác với bảng. Phần quy định dựa trên các văn bản đã rà cho `agri-nano-regulation` ngày 26/12, không đọc lại. Bài không đưa liều và không tuyên bố hiệu quả sản phẩm HIGEN.
+- Dòng "nano bạc trong nông nghiệp" ở bảng lịch sử được đánh dấu gộp vào bài này.
+
 ## 2026-12-28 — chủ đề mới: nano bạc trong chăn nuôi
 
 - Đăng cặp bài "Nano bạc trong chăn nuôi: nghiên cứu trên gà, lợn, bò và quy định tại Việt Nam" / "Silver nanoparticles in livestock farming: poultry, pig and cattle research and Vietnamese rules" (`ag-livestock`, 5 mục), dòng 18 của hàng đợi ưu tiên. Đọc toàn văn PMC: Vadalasetty 2018, Khafaga 2022 (BMC Vet Res), Huerta-Saquero 2025 (PLoS One). Chỉ đọc tóm tắt: Pineda 2012, Kumar 2020, Fondevila 2009, Carnino 2025. Luật Chăn nuôi hợp nhất 2026, Thông tư 83/2026 và 86/2026/TT-BNNMT được đọc qua công cụ trích nội dung, chưa đối chiếu nguyên văn. Bài không đưa liều và không tuyên bố hiệu quả sản phẩm HIGEN.

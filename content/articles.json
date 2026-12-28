@@ -10543,5 +10543,157 @@
     "status": "published",
     "relatedId": "registering-veterinary-products-with-nanomaterials-in-vietnam",
     "updated": "2026-12-28"
+  },
+  {
+    "id": "ung-dung-nano-bac-trong-nong-nghiep",
+    "lang": "vi",
+    "translationKey": "ag-agriculture",
+    "series": "ag",
+    "category": "research",
+    "date": "2026-12-29",
+    "title": "Ứng dụng nano bạc trong nông nghiệp: kết quả đồng ruộng, rủi ro và quy định",
+    "summary": "Ứng dụng nano bạc trong nông nghiệp gồm nghiên cứu nấm bệnh, phun lá, xử lý hạt giống, nuôi cấy mô và bảo quản hoa. Bài phân tích thử nghiệm đồng ruộng trên ớt, dưa chuột, cà chua, cải dầu, lượng bạc trong quả và đất, cách thiết kế thử nghiệm và khung pháp lý tại Việt Nam.",
+    "description": "Ứng dụng nano bạc trong nông nghiệp: thử nghiệm đồng ruộng trên ớt, dưa chuột, cà chua, cải dầu; bạc tồn dư, tác động lên đất và quy định.",
+    "body": [
+      "Ứng dụng nano bạc trong nông nghiệp được nghiên cứu nhiều nhất ở năm hướng: hạn chế nấm bệnh trên cây, phun lá, xử lý hạt giống, khử nhiễm trong nuôi cấy mô và bảo quản hoa cắt cành. Một số thử nghiệm đồng ruộng cho kết quả tích cực. Trên ớt ở Hàn Quốc, tỷ lệ lá nhiễm thán thư thấp nhất là 9,7 % khi phun trước lúc bệnh bùng phát, so với 84,1 % ở đối chứng. Tuy nhiên, năng suất không tăng ở mọi vụ, bạc có thể đi vào quả và hạt, và vi sinh vật đất có thể bị ảnh hưởng. Đây là hướng nghiên cứu có cơ sở, không phải công dụng mặc định của mọi sản phẩm nano bạc.",
+      "## Nano bạc được nghiên cứu ở những khâu nào trong trồng trọt",
+      "Phần lớn ứng dụng dựa trên khả năng ức chế vi sinh vật của hạt bạc và ion bạc mà hạt giải phóng. Vì vậy, nên hỏi trước tiên là dùng ở khâu nào, trên đối tượng nào và với loại hạt nào.",
+      "Hai khâu đã có bài riêng. Nuôi cấy mô là môi trường kín, dễ kiểm soát, được phân tích trong bài \"Nano bạc trong nuôi cấy mô thực vật: khử nhiễm, môi trường không hấp và giới hạn\". Hoa cắt cành là khâu sau thu hoạch và không phải thực phẩm, xem bài \"Nano bạc bảo quản hoa cắt cành: kết quả trên cẩm chướng, hồng, cát tường và giới hạn\". Bài này tập trung vào phần khó hơn: cây trồng ngoài đồng, nơi có mưa, nắng, đất và nông sản để ăn.",
+      "## Nấm bệnh cây trồng: thời điểm phun quan trọng không kém nồng độ",
+      "Nhóm Lamsal tại Đại học Quốc gia Kangwon (Hàn Quốc) thử nano bạc trên ruộng ớt nhiễm thán thư tự nhiên. Mỗi nghiệm thức được đếm trên 150 lá, lặp lại ba lần. Kết quả tốt nhất, 9,7 % lá bệnh, đến từ mức 50 ppm phun trước khi bệnh bùng phát, không phải từ mức cao nhất là 100 ppm. Ở mọi nghiệm thức, phun sau khi bệnh đã bùng phát đều kém hơn phun trước.",
+      "Trên dưa chuột nhiễm phấn trắng, cùng nhóm ghi nhận đối chứng có 82 % lá bệnh. Mức 100 ppm cho 18 % khi phun trước và 20 % khi phun sau. Thuốc hóa học Fenari dùng làm đối chứng dương chỉ còn 3 %. Nano bạc giảm bệnh so với nước nhưng ở đây không bằng thuốc hóa học này. Trên bí ngô, xu hướng tương tự.",
+      "Trên cà chua, Ashraf và cộng sự (Scientific Reports, 2025) thử hạt bạc 1–3,5 nm tổng hợp từ dịch chiết thực vật với bệnh héo Fusarium trong hai năm. Theo bảng số liệu của bài, mức độ bệnh năm 2021 là 23,8 % ở nhóm nano bạc, 39,2 % ở nhóm thuốc trừ nấm và 67,1 % ở đối chứng nhiễm bệnh. Năm 2022 kết quả gần như lặp lại. Năng suất cao hơn đối chứng nhiễm bệnh 41,8 % và 48,2 %. Cần đọc đúng con số này: đó là phần năng suất giữ được khi cây bị bệnh, không phải mức tăng trên ruộng khỏe.",
+      "## Phun lá và xử lý hạt giống: lợi ích phụ thuộc vào mùa vụ",
+      "Thử nghiệm có đối chứng chặt nhất trong các bài chúng tôi đọc là của Jaskulski và cộng sự (Materials, 2022) tại Ba Lan. Nhóm này so ba nghiệm thức: ure kèm nano bạc, chỉ ure và chỉ nước. Nhờ vậy có thể tách phần tác động của bạc khỏi phần của đạm. Hạt bạc có kích thước trung bình 48 nm.",
+      "Cải dầu tăng năng suất hạt 7,8 % so với phun ure vào năm 2020, nhưng không khác biệt có ý nghĩa vào năm 2021. Dưa chuột tăng 6,6–7,0 % vào năm 2019, rồi không khác biệt có ý nghĩa vào năm 2020 và 2021. Như vậy chỉ hai trong năm vụ thử có lợi ích rõ, và nhóm tác giả cho biết đó là những năm thời tiết bất lợi, năng suất thấp.",
+      "Trong phòng thí nghiệm, nhóm này cũng làm ẩm giá thể nảy mầm bằng dung dịch ure có nano bạc. Khi nhiệt độ thấp hơn tối ưu 5 °C, tỷ lệ hạt dưa chuột nhiễm nấm là 7,0 %, so với 15,5 % ở nhóm chỉ có ure. Ở nhiệt độ tối ưu, tỷ lệ nảy mầm không tăng có ý nghĩa ở cả sáu loài được thử. Lợi ích chủ yếu là giảm nhiễm nấm trong điều kiện khó.",
+      "## Rủi ro: bạc trong nông sản, độc tính với cây và vi sinh vật đất",
+      "Thứ nhất là tồn dư. Trong thử nghiệm cà chua nói trên, lượng bạc năm 2021 cao gấp 12,9 lần đối chứng ở rễ, 24,8 lần ở thân lá và 2,29 lần ở quả. Nhóm tác giả cho rằng mức trong quả là thấp nhưng vẫn đề nghị nghiên cứu thêm trên động vật. Tổng quan của Yan và Chen (2019) dẫn một nghiên cứu trên đậu tương và lúa, trong đó phơi nhiễm qua lá làm cây tích lũy bạc nhiều hơn 17–200 lần so với qua rễ. Vì vậy phun lá cần dữ liệu tồn dư riêng.",
+      "Thứ hai là độc tính với cây. Cùng tổng quan này tập hợp nhiều nghiên cứu ghi nhận nano bạc làm chậm nảy mầm, rút ngắn rễ và giảm diệp lục, thường nặng hơn khi nồng độ tăng. Yang và cộng sự (2018) trồng lúa mì bốn tháng trong đất trộn nano bạc 20–2.000 mg/kg. Theo phần tóm tắt, sinh khối và khối lượng hạt giảm khi mức bạc tăng, còn hạt chứa ít sắt, đồng và kẽm hơn. Các mức này cao, nhưng cho thấy cần theo dõi bạc tích tụ trong đất.",
+      "Thứ ba là vi sinh vật đất. Colman và cộng sự (PLoS One, 2013) bón một lần bùn thải có nano bạc vào các thùng đất trồng cây đặt ngoài trời, tương đương 0,14 mg bạc trên mỗi kg đất. Sau 50 ngày, sinh khối vi sinh vật ở lớp đất mặt thấp hơn 35 % so với nhóm chỉ có bùn. Một trong năm loài cây thử giảm 32 % sinh khối, trong khi tổng sinh khối cây không đổi. Đây là đường tiếp xúc qua bùn thải, không phải phun lá, nên không suy thẳng ra được cho ruộng phun. Dù vậy, bạc ở mức thấp vẫn có thể tác động đến đất.",
+      "## Thiết kế thử nghiệm và chọn nguyên liệu",
+      "Từ các bài trên có thể rút ra vài yêu cầu tối thiểu. Thử nghiệm cần đối chứng nước, đối chứng công thức nền không có bạc và sản phẩm đang được phép dùng trên cây đó. Nên thêm nhóm muối bạc để tách tác động của hạt khỏi ion. Thời điểm phun phải được ghi theo giai đoạn bệnh. Cần làm ít nhất hai vụ, vì kết quả ở Ba Lan thay đổi theo năm. Ngoài bệnh và năng suất, hãy đo bạc trong phần ăn được và trong đất sau thu hoạch, đồng thời quan sát cháy lá. Các nồng độ nêu trong bài là điều kiện thí nghiệm của từng vật liệu, không phải khuyến nghị sử dụng.",
+      "Nước pha cũng là một biến số. Clorua và độ cứng trong nước giếng có thể làm hạt kết tụ, xem bài \"Nước pha ảnh hưởng thế nào đến nano bạc? Độ cứng, độ mặn, clorua và cách thử\". Nano Silver 15.000 ppm của HIGEN có hàm lượng bạc 14.500 – 16.500 ppm (ICP-OES hoặc AAS), đỉnh hấp thụ 395 – 420 nm, kích thước hạt ≤ 100 nm theo DLS và pH 6,0 – 9,0. Các thông số này mô tả nguyên liệu. Kết quả nêu trên thuộc về vật liệu khác, và HIGEN không tuyên bố Nano Silver phòng trừ bệnh cây hay tăng năng suất. Về một vật liệu nano khác, xem bài \"Carbon dots trong nông nghiệp: ứng dụng, bằng chứng nghiên cứu và giới hạn\".",
+      "## Quy định khi ứng dụng nano bạc trong nông nghiệp tại Việt Nam",
+      "Công dụng ghi trên nhãn quyết định khung pháp lý. Chế phẩm nano bạc bán để phòng trừ nấm, khuẩn hại cây là thuốc bảo vệ thực vật, phải khảo nghiệm, đăng ký và có trong Danh mục được phép sử dụng trước khi lưu hành. Sản phẩm bán như phân bón lá phải có Quyết định công nhận phân bón lưu hành và không được quảng cáo công dụng trừ bệnh. Kết quả nghiên cứu ở nước ngoài không thay cho khảo nghiệm trong nước.",
+      "Hồ sơ, thời hạn và những thay đổi từ ngày 01/01/2027 có trong bài \"Quy định phân bón và thuốc bảo vệ thực vật chứa nano tại Việt Nam: phân loại, khảo nghiệm và hồ sơ\". HIGEN cung cấp nguyên liệu cho nghiên cứu và phát triển; đơn vị đứng tên thành phẩm chịu trách nhiệm khảo nghiệm và đăng ký. Doanh nghiệp chế phẩm, viện và trường có thể yêu cầu mẫu nghiên cứu, hồ sơ kỹ thuật và báo giá từ HIGEN."
+    ],
+    "sources": [
+      {
+        "title": "Jaskulski D, Jaskulska I, Majewska J, et al. (2022) — Silver nanoparticles (AgNPs) in urea solution in laboratory tests and field experiments with crops and vegetables. Materials 15(3):870",
+        "url": "https://doi.org/10.3390/ma15030870"
+      },
+      {
+        "title": "Lamsal K, Kim SW, Jung JH, et al. (2011) — Application of silver nanoparticles for the control of Colletotrichum species in vitro and pepper anthracnose disease in field. Mycobiology 39(3):194–199",
+        "url": "https://doi.org/10.5941/MYCO.2011.39.3.194"
+      },
+      {
+        "title": "Lamsal K, Kim SW, Jung JH, et al. (2011) — Inhibition effects of silver nanoparticles against powdery mildews on cucumber and pumpkin. Mycobiology 39(1):26–32",
+        "url": "https://doi.org/10.4489/MYCO.2011.39.1.026"
+      },
+      {
+        "title": "Ashraf H, Anjum T, Ahmad IS, et al. (2025) — Phytofabricated silver nanoparticles unlock new potential in tomato plants by combating wilt infection and enhancing plant growth. Sci Rep 15:10527",
+        "url": "https://doi.org/10.1038/s41598-025-89724-4"
+      },
+      {
+        "title": "Yang J, Jiang F, Ma C, et al. (2018) — Alteration of crop yield and quality of wheat upon exposure to silver nanoparticles in a life cycle study. J Agric Food Chem 66(11):2589–2597",
+        "url": "https://doi.org/10.1021/acs.jafc.7b04904"
+      },
+      {
+        "title": "Yan A, Chen Z (2019) — Impacts of silver nanoparticles on plants: a focus on the phytotoxicity and underlying mechanism. Int J Mol Sci 20(5):1003",
+        "url": "https://doi.org/10.3390/ijms20051003"
+      },
+      {
+        "title": "Colman BP, Arnaout CL, Anciaux S, et al. (2013) — Low concentrations of silver nanoparticles in biosolids cause adverse ecosystem responses under realistic field scenario. PLoS One 8(2):e57189",
+        "url": "https://doi.org/10.1371/journal.pone.0057189"
+      },
+      {
+        "title": "Luật Trồng trọt, văn bản hợp nhất 152/2026/VBHN-LQ-VPQH (Điều 2, 9, 36–41, 47, 48)",
+        "url": "https://luatvietnam.vn/nong-nghiep/van-ban-hop-nhat-152-2026-vbhn-lq-vpqh-2026-hop-nhat-luat-trong-trot-450319-d5.html"
+      },
+      {
+        "title": "Luật Bảo vệ và kiểm dịch thực vật, văn bản hợp nhất 151/2026/VBHN-LQ-VPQH (Điều 3, 48–56)",
+        "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2026/10/151-vbhn-vpqh.signed.pdf"
+      }
+    ],
+    "status": "published",
+    "relatedId": "quy-dinh-phan-bon-va-thuoc-bao-ve-thuc-vat-chua-nano-tai-viet-nam",
+    "updated": "2026-12-29"
+  },
+  {
+    "id": "silver-nanoparticles-in-agriculture",
+    "lang": "en",
+    "translationKey": "ag-agriculture",
+    "series": "ag",
+    "category": "research",
+    "date": "2026-12-29",
+    "title": "Silver nanoparticles in agriculture: field results, risks and Vietnamese rules",
+    "summary": "Silver nanoparticles in agriculture are studied for fungal disease, foliar sprays, seed treatment, tissue culture and cut flowers. This article reviews field trials in pepper, cucumber, tomato and oilseed rape, silver found in fruit and soil, how to design a trial, and the legal route in Vietnam.",
+    "description": "Silver nanoparticles in agriculture: field trials in pepper, cucumber, tomato and rape, silver residues, soil effects and Vietnamese regulation.",
+    "body": [
+      "Silver nanoparticles in agriculture are studied mainly for five uses: suppressing fungal disease on crops, foliar spraying, seed treatment, decontamination in tissue culture, and extending the vase life of cut flowers. Some field trials are encouraging. On pepper in Korea, the lowest share of leaves with anthracnose was 9.7 % when plants were sprayed before the outbreak, against 84.1 % in the control. But yield did not rise in every season, silver can reach fruit and grain, and soil microbes can be affected. This is a well-grounded research direction, not a built-in benefit of every nano silver product.",
+      "## Where silver nanoparticles are studied in crop production",
+      "Most uses rely on the antimicrobial action of the particles and of the silver ions they release. So the first thing to ask is at which step, on which target and with which particle.",
+      "Two steps have their own articles. Tissue culture is a closed, controllable setting, covered in \"Silver nanoparticles in plant tissue culture: decontamination, non-autoclaved media and limits\". Cut flowers are a postharvest, non-food use, covered in \"Silver nanoparticles and vase life of cut flowers: carnation, rose and lisianthus results and limits\". This article looks at the harder case: crops in the field, with rain, sunlight, soil and produce that people eat.",
+      "## Fungal disease: spray timing matters as much as concentration",
+      "Lamsal and colleagues at Kangwon National University, Korea, tested silver nanoparticles in a pepper field with natural anthracnose infection. They counted 150 leaves per treatment and repeated the experiment three times. The best result, 9.7 % diseased leaves, came from 50 ppm sprayed before the outbreak, not from the highest level, 100 ppm. In every treatment, spraying after the outbreak worked less well than spraying before it.",
+      "On cucumber with powdery mildew, the same group found 82 % diseased leaves in the control. At 100 ppm the figure was 18 % when sprayed before the outbreak and 20 % when sprayed after. The chemical fungicide Fenari, used as a positive control, brought it down to 3 %. Nano silver reduced disease compared with water, but in this trial it did not match the chemical product. Pumpkin showed a similar pattern.",
+      "On tomato, Ashraf and colleagues (Scientific Reports, 2025) tested 1–3.5 nm silver particles made with a plant extract against Fusarium wilt over two years. According to the paper's data table, disease severity in 2021 was 23.8 % with silver nanoparticles, 39.2 % with a fungicide and 67.1 % in the infected control. The 2022 results were nearly the same. Yield was 41.8 % and 48.2 % higher than in the infected control. That figure needs careful reading: it is yield protected in diseased plants, not a gain over a healthy crop.",
+      "## Foliar sprays and seed treatment: the benefit depends on the season",
+      "Of the papers we read, the trial by Jaskulski and colleagues in Poland (Materials, 2022) had the most informative controls. It compared urea with silver nanoparticles, urea alone and water alone, so the effect of silver can be separated from that of nitrogen. The particles averaged 48 nm.",
+      "Oilseed rape gave 7.8 % more seed than the urea control in 2020, but there was no significant difference in 2021. Cucumber gained 6.6–7.0 % in 2019, then showed no significant difference in 2020 or 2021. Only two of five crop seasons showed a clear benefit, and the authors note that those were the low-yielding years with unfavourable weather.",
+      "In the laboratory, the group also moistened the germination substrate with urea solution containing silver nanoparticles. At 5 °C below the optimum temperature, fungal infection of cucumber seeds was 7.0 %, against 15.5 % with urea alone. At the optimum temperature, germination capacity did not rise significantly in any of the six species tested. The benefit was mainly less infection under difficult conditions.",
+      "## Risks: silver in produce, plant toxicity and soil microbes",
+      "The first risk is residue. In the tomato trial above, silver in 2021 was 12.9 times the control level in roots, 24.8 times in shoots and 2.29 times in fruit. The authors considered the level in fruit low, but still recommended further animal studies. A review by Yan and Chen (2019) cites work on soybean and rice in which exposure through leaves led to 17–200 times more silver accumulation than exposure through roots. Foliar products therefore need their own residue data.",
+      "The second is toxicity to the plant itself. The same review gathers many studies in which silver nanoparticles slowed germination, shortened roots and lowered chlorophyll, often more strongly as concentration rose. Yang and colleagues (2018) grew wheat for four months in soil containing 20–2,000 mg/kg of silver nanoparticles. According to the abstract, biomass and grain weight fell as the silver level rose, and the grain held less iron, copper and zinc. These levels are high, but they show why build-up in soil should be tracked.",
+      "The third is soil life. Colman and colleagues (PLoS One, 2013) applied sewage biosolids containing silver nanoparticles once to large planted soil tubs kept outdoors, equal to 0.14 mg of silver per kg of soil. After 50 days, microbial biomass in the surface soil was 35 % lower than with biosolids alone. One of the five plant species lost 32 % of its biomass, while total plant biomass did not change. The route here was biosolids, not a leaf spray, so the result cannot be transferred directly to sprayed fields. It does show that low levels of silver can still affect soil.",
+      "## Designing a trial and choosing the raw material",
+      "These papers point to a few minimum requirements. Include a water control, a blank formulation without silver, and a product already permitted on that crop. A silver salt group helps separate the effect of particles from that of ions. Record spray timing against disease stage. Run at least two seasons, because the Polish results changed from year to year. Besides disease and yield, measure silver in the edible part and in soil after harvest, and check for leaf burn. Concentrations quoted in this article are experimental conditions for each material, not recommended rates.",
+      "Dilution water is another variable. Chloride and hardness in well water can make particles aggregate; see \"How dilution water affects nano silver: hardness, salinity, chloride and how to test\". HIGEN's Nano Silver 15,000 ppm has a silver content of 14,500 – 16,500 ppm (ICP-OES or AAS), an absorption peak at 395 – 420 nm, a DLS particle size of ≤ 100 nm and pH 6.0 – 9.0. These figures describe the raw material. The results above belong to other materials, and HIGEN does not claim that Nano Silver controls plant disease or raises yield. If you are comparing nanomaterials, \"Carbon dots in agriculture: applications, research evidence and limits\" covers a different option.",
+      "## Regulation of silver nanoparticles in agriculture in Vietnam",
+      "The claim on the label decides the legal route. A nano silver product sold to control fungal or bacterial plant disease is a plant protection product. It must go through trials, be registered and appear in the list of permitted pesticides before it is marketed. A product sold as a foliar fertilizer needs a fertilizer recognition decision and may not advertise disease control. Research results from other countries do not replace trials in Vietnam, and other markets have their own rules.",
+      "Dossiers, time limits and the changes from 1 January 2027 are covered in \"Nano fertilizers and pesticides regulation in Vietnam: classification, trials and dossiers\". HIGEN supplies raw material for research and development; the company that markets the finished product is responsible for trials and registration. Formulators, institutes and universities can request research samples, technical documents and a quotation from HIGEN."
+    ],
+    "sources": [
+      {
+        "title": "Jaskulski D, Jaskulska I, Majewska J, et al. (2022) — Silver nanoparticles (AgNPs) in urea solution in laboratory tests and field experiments with crops and vegetables. Materials 15(3):870",
+        "url": "https://doi.org/10.3390/ma15030870"
+      },
+      {
+        "title": "Lamsal K, Kim SW, Jung JH, et al. (2011) — Application of silver nanoparticles for the control of Colletotrichum species in vitro and pepper anthracnose disease in field. Mycobiology 39(3):194–199",
+        "url": "https://doi.org/10.5941/MYCO.2011.39.3.194"
+      },
+      {
+        "title": "Lamsal K, Kim SW, Jung JH, et al. (2011) — Inhibition effects of silver nanoparticles against powdery mildews on cucumber and pumpkin. Mycobiology 39(1):26–32",
+        "url": "https://doi.org/10.4489/MYCO.2011.39.1.026"
+      },
+      {
+        "title": "Ashraf H, Anjum T, Ahmad IS, et al. (2025) — Phytofabricated silver nanoparticles unlock new potential in tomato plants by combating wilt infection and enhancing plant growth. Sci Rep 15:10527",
+        "url": "https://doi.org/10.1038/s41598-025-89724-4"
+      },
+      {
+        "title": "Yang J, Jiang F, Ma C, et al. (2018) — Alteration of crop yield and quality of wheat upon exposure to silver nanoparticles in a life cycle study. J Agric Food Chem 66(11):2589–2597",
+        "url": "https://doi.org/10.1021/acs.jafc.7b04904"
+      },
+      {
+        "title": "Yan A, Chen Z (2019) — Impacts of silver nanoparticles on plants: a focus on the phytotoxicity and underlying mechanism. Int J Mol Sci 20(5):1003",
+        "url": "https://doi.org/10.3390/ijms20051003"
+      },
+      {
+        "title": "Colman BP, Arnaout CL, Anciaux S, et al. (2013) — Low concentrations of silver nanoparticles in biosolids cause adverse ecosystem responses under realistic field scenario. PLoS One 8(2):e57189",
+        "url": "https://doi.org/10.1371/journal.pone.0057189"
+      },
+      {
+        "title": "Law on Crop Production, consolidated text 152/2026/VBHN-LQ-VPQH (Articles 2, 9, 36–41, 47, 48; in Vietnamese)",
+        "url": "https://luatvietnam.vn/nong-nghiep/van-ban-hop-nhat-152-2026-vbhn-lq-vpqh-2026-hop-nhat-luat-trong-trot-450319-d5.html"
+      },
+      {
+        "title": "Law on Plant Protection and Quarantine, consolidated text 151/2026/VBHN-LQ-VPQH (Articles 3, 48–56; in Vietnamese)",
+        "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2026/10/151-vbhn-vpqh.signed.pdf"
+      }
+    ],
+    "status": "published",
+    "relatedId": "nano-fertilizers-and-pesticides-regulation-in-vietnam",
+    "updated": "2026-12-29"
   }
 ]

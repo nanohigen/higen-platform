@@ -28,7 +28,7 @@ Thứ tự xếp theo khả năng lên trang 1 trong 1 tháng (ít đối thủ 
 | [x] | 16 | nano bạc trong nuôi trồng thủy sản: nghiên cứu và quy định | silver nanoparticles in aquaculture | Ag | Thấp trong 1 tháng | Nhiều trang bán hàng cạnh tranh; vẫn viết để xây chủ đề |
 | [tạm dừng] | 17 | nano bạc có độc với tôm cá không | silver nanoparticle toxicity to fish and shrimp | Ag | Trung bình | Rủi ro, an toàn môi trường. Tạm dừng 28/12/2026: bộ lọc an toàn tự động dừng phần viết bài; chủ sở hữu đổi lại thành `[ ]` nếu muốn mở lại |
 | [x] | 18 | nano bạc trong chăn nuôi: nghiên cứu và quy định | silver nanoparticles in livestock farming | Ag | Thấp trong 1 tháng | |
-| [~] | 19 | ứng dụng nano bạc trong nông nghiệp | silver nanoparticles in agriculture | Ag | Thấp trong 1 tháng | Bài trụ cột Ag; liên kết tới các bài Ag ứng dụng |
+| [x] | 19 | ứng dụng nano bạc trong nông nghiệp | silver nanoparticles in agriculture | Ag | Thấp trong 1 tháng | Bài trụ cột Ag; liên kết tới các bài Ag ứng dụng |
 | [ ] | 20 | độc tính carbon dots với cây trồng và môi trường | carbon dot toxicity to plants | CQD | Cao | Gộp hai dòng độc tính/liều cũ; không đưa liều cho thành phẩm |
 | [ ] | 21 | nâng cấp cqd-photosynthesis và cqd-abiotic-stress | | CQD | | Thêm liên kết tới bài trụ cột và bài mới, cập nhật `updated` |
 
@@ -89,7 +89,7 @@ Lịch sử và kho ý tưởng. Lịch chạy là bảng "Hàng đợi ưu tiê
 | [x] gộp vào cqd-library-cqds-mang-in-va-su-khac-biet-giua-nen | mực huỳnh quang chống hàng giả carbon dots | cqd | Ứng dụng vật liệu |
 | [ ] | độc tính và liều dùng carbon dots trên cây | cqd | Rủi ro, liều |
 | [ ] | nano bạc là gì, ứng dụng | ag | Tìm hiểu tổng quan |
-| [ ] | nano bạc trong nông nghiệp | ag | Ứng dụng, nghiên cứu cây trồng |
+| [x] gộp vào ag-agriculture | nano bạc trong nông nghiệp | ag | Ứng dụng, nghiên cứu cây trồng |
 | [x] gộp vào ag-aquaculture | nano bạc trong nuôi trồng thủy sản | ag | Ứng dụng, quy định |
 | [ ] | cơ chế kháng khuẩn của nano bạc | ag | Kiến thức khoa học |
 | [ ] | nano bạc và an toàn môi trường | ag | Rủi ro, quản lý |
