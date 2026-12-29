@@ -1,5 +1,10 @@
 # Changelog
 
+## 2026-12-30 — chủ đề mới: độc tính carbon dots với cây trồng và môi trường
+
+- Đăng cặp bài "Độc tính carbon dots với cây trồng và môi trường: ngưỡng ức chế, tảo, đất và cách thử" / "Carbon dot toxicity to plants and the environment: inhibition levels, algae, soil and testing" (`cqd-toxicity`, 6 mục), dòng 20 của hàng đợi ưu tiên. Yan 2021 và Barrientos 2021 được đọc qua công cụ trích nội dung trang; Andleeb 2025 đọc các phần nói về độc tính. Chỉ đọc tóm tắt: Li 2016, Yao 2018, Xiao 2016, Liu 2022, Ma 2023, Feng 2023, Cheng 2026. Số liệu Lei 2025 lấy từ bài `cqd-rice`, không đọc lại. Bài không đưa liều hay ngưỡng an toàn cho HiDots™.
+- Gộp hai dòng độc tính carbon dots ở bảng lịch sử vào bài này.
+
 ## 2026-12-29 — chủ đề mới: ứng dụng nano bạc trong nông nghiệp
 
 - Đăng cặp bài "Ứng dụng nano bạc trong nông nghiệp: kết quả đồng ruộng, rủi ro và quy định" / "Silver nanoparticles in agriculture: field results, risks and Vietnamese rules" (`ag-agriculture`, 6 mục), dòng 19 của hàng đợi ưu tiên, bài trụ cột nano bạc cho trồng trọt. Đọc toàn văn PMC: Jaskulski 2022, Lamsal 2011 (hai bài trên Mycobiology), Colman 2013; đọc các phần liên quan của Ashraf 2025 và Yan & Chen 2019. Chỉ đọc tóm tắt: Yang 2018. Với Ashraf 2025, số liệu lấy từ Bảng 2 vì phần tóm tắt diễn đạt mức giảm bệnh khác với bảng. Phần quy định dựa trên các văn bản đã rà cho `agri-nano-regulation` ngày 26/12, không đọc lại. Bài không đưa liều và không tuyên bố hiệu quả sản phẩm HIGEN.

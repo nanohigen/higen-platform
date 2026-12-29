@@ -29,7 +29,7 @@ Thứ tự xếp theo khả năng lên trang 1 trong 1 tháng (ít đối thủ 
 | [tạm dừng] | 17 | nano bạc có độc với tôm cá không | silver nanoparticle toxicity to fish and shrimp | Ag | Trung bình | Rủi ro, an toàn môi trường. Tạm dừng 28/12/2026: bộ lọc an toàn tự động dừng phần viết bài; chủ sở hữu đổi lại thành `[ ]` nếu muốn mở lại |
 | [x] | 18 | nano bạc trong chăn nuôi: nghiên cứu và quy định | silver nanoparticles in livestock farming | Ag | Thấp trong 1 tháng | |
 | [x] | 19 | ứng dụng nano bạc trong nông nghiệp | silver nanoparticles in agriculture | Ag | Thấp trong 1 tháng | Bài trụ cột Ag; liên kết tới các bài Ag ứng dụng |
-| [~] | 20 | độc tính carbon dots với cây trồng và môi trường | carbon dot toxicity to plants | CQD | Cao | Gộp hai dòng độc tính/liều cũ; không đưa liều cho thành phẩm |
+| [x] | 20 | độc tính carbon dots với cây trồng và môi trường | carbon dot toxicity to plants | CQD | Cao | Gộp hai dòng độc tính/liều cũ; không đưa liều cho thành phẩm |
 | [ ] | 21 | nâng cấp cqd-photosynthesis và cqd-abiotic-stress | | CQD | | Thêm liên kết tới bài trụ cột và bài mới, cập nhật `updated` |
 
 Từ khóa đầu ngành như "nano bạc", "nano bạc nông nghiệp" hay "carbon quantum dots" không đặt mục tiêu trang 1 trong 1 tháng vì đối thủ lâu năm và tên miền mới ra mắt 08/12/2026.
@@ -77,7 +77,7 @@ Lịch sử và kho ý tưởng. Lịch chạy là bảng "Hàng đợi ưu tiê
 | [ ] | carbon dots làm xúc tác quang xử lý nước | cqd | Ứng dụng môi trường |
 | [ ] | hoạt tính kháng khuẩn của carbon dots | cqd | Kiến thức khoa học |
 | [ ] | carbon dots trong hình ảnh sinh học (bioimaging) | cqd | Ứng dụng nghiên cứu |
-| [ ] | độc tính và an toàn của carbon dots | cqd | Rủi ro, quản lý |
+| [x] gộp vào cqd-toxicity | độc tính và an toàn của carbon dots | cqd | Rủi ro, quản lý |
 | [x] gộp vào agri-nano-regulation | carbon dots và quy định phân bón, chế phẩm sinh học tại Việt Nam | cqd | Quy định |
 | [ ] | thị trường carbon quantum dots toàn cầu | cqd | Thương mại |
 | [ ] | so sánh carbon dots với chấm lượng tử bán dẫn (CdSe) | cqd | Kiến thức khoa học |
@@ -87,7 +87,7 @@ Lịch sử và kho ý tưởng. Lịch chạy là bảng "Hàng đợi ưu tiê
 | [x] gộp vào cqd-abiotic-stress | carbon dots giúp cây chống chịu hạn mặn | cqd | Ứng dụng, nghiên cứu |
 | [ ] | cảm biến huỳnh quang carbon dots | cqd | Ứng dụng phân tích |
 | [x] gộp vào cqd-library-cqds-mang-in-va-su-khac-biet-giua-nen | mực huỳnh quang chống hàng giả carbon dots | cqd | Ứng dụng vật liệu |
-| [ ] | độc tính và liều dùng carbon dots trên cây | cqd | Rủi ro, liều |
+| [x] gộp vào cqd-toxicity | độc tính và liều dùng carbon dots trên cây | cqd | Rủi ro, liều |
 | [ ] | nano bạc là gì, ứng dụng | ag | Tìm hiểu tổng quan |
 | [x] gộp vào ag-agriculture | nano bạc trong nông nghiệp | ag | Ứng dụng, nghiên cứu cây trồng |
 | [x] gộp vào ag-aquaculture | nano bạc trong nuôi trồng thủy sản | ag | Ứng dụng, quy định |

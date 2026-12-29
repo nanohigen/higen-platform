@@ -10695,5 +10695,173 @@
     "status": "published",
     "relatedId": "nano-fertilizers-and-pesticides-regulation-in-vietnam",
     "updated": "2026-12-29"
+  },
+  {
+    "id": "doc-tinh-carbon-dots-voi-cay-trong-va-moi-truong",
+    "lang": "vi",
+    "translationKey": "cqd-toxicity",
+    "series": "cqd",
+    "category": "research",
+    "date": "2026-12-30",
+    "title": "Độc tính carbon dots với cây trồng và môi trường: ngưỡng ức chế, tảo, đất và cách thử",
+    "summary": "Độc tính carbon dots với cây trồng phụ thuộc vào vật liệu, nồng độ và loài cây. Bài đối chiếu nghiên cứu trên Arabidopsis, đậu xanh, lúa, tảo, rận nước, cá ngựa vằn và hệ đất–ngô, giải thích vì sao kết quả trái ngược nhau và gợi ý cách sàng lọc an toàn trước khi thử nghiệm.",
+    "description": "Độc tính carbon dots với cây trồng và môi trường: kết quả trên Arabidopsis, đậu xanh, lúa, tảo, rận nước, dữ liệu về đất và cách thử an toàn.",
+    "body": [
+      "Độc tính carbon dots với cây trồng nhìn chung thấp ở nồng độ loãng, nhưng không bằng không và không giống nhau giữa các loại vật liệu. Một loại carbon dots ức chế 55 % sinh trưởng rễ chính của cây Arabidopsis ở 40 mg/L, trong khi một loại khác không gây độc cho đậu xanh ở 100–1.000 mg/L. Trong nước, tảo thường nhạy hơn cá. Vì vậy câu hỏi đúng không phải là \"carbon dots có độc không\" mà là \"loại nào, nồng độ nào, trên loài nào và trong bao lâu\".",
+      "## Độc tính carbon dots với cây trồng: các nghiên cứu nói gì",
+      "Kết quả bất lợi rõ nhất đến từ Yan và cộng sự (Ecotoxicology and Environmental Safety, 2021). Nhóm nuôi cây con Arabidopsis trên đĩa thạch chứa 0,1–40 mg/L carbon dots nhỏ hơn 4 nm, tổng hợp từ acid citric trong muối nitrat/nitrit nóng chảy, trong 4 ngày. Mức ức chế tăng theo nồng độ. Ở 40 mg/L, sinh trưởng rễ chính giảm 55 %, khối lượng tươi của rễ giảm 55 % và của chồi giảm 24 %. Hạt tập trung ở nhân tế bào vùng mô phân sinh đầu rễ, các gen tổng hợp auxin giảm hoạt động và phân bào chậm lại. Khi bổ sung auxin, rễ phục hồi một phần.",
+      "Kết quả ngược lại đến từ Li và cộng sự (ACS Applied Materials & Interfaces, 2016). Đậu xanh được ủ với carbon dots phát xạ đỏ ở 0,1–1,0 mg/mL, tức 100–1.000 mg/L, và nhóm không ghi nhận độc tính lên sinh trưởng. Chiều dài rễ và thân có xu hướng tăng đến mức 0,4 mg/mL.",
+      "Giữa hai thái cực là dạng đáp ứng thường gặp: có lợi ở mức thấp, bất lợi ở mức cao. Trong thử nghiệm bệnh đạo ôn của Lei và cộng sự trên lúa trồng chậu, mức 100 mg/L cho kết quả tốt nhất, còn ở 400 mg/L nhóm ghi nhận dấu hiệu gây độc cho cây. Chi tiết có trong bài \"Carbon dots cho cây lúa: thử nghiệm đồng ruộng, năng suất, đạo ôn và giới hạn\". Tổng quan của Andleeb và cộng sự (Planta, 2025) nhận định đa số nghiên cứu báo cáo độc tính thấp ở nồng độ dưới 100 mg/L. Kết quả trên Arabidopsis cho thấy không nên coi con số này là ngưỡng an toàn chung.",
+      "## Vì sao cùng là carbon dots mà kết quả trái ngược",
+      "Nguyên liệu đầu là một biến số lớn. Barrientos và cộng sự (Processes, 2021) làm carbon dots từ ba loại than sinh học bằng cùng phương pháp thủy nhiệt rồi thử trên vi khuẩn phát quang Vibrio fischeri (Microtox, 15 phút). Nồng độ gây ức chế một nửa (EC50) là 23,5 mg/L với vật liệu từ gỗ vân sam, 419,2 mg/L với vật liệu từ cỏ Molinia, còn vật liệu từ cọ dầu được xếp loại không độc. Cả ba đều có nguồn gốc sinh khối, nên nhãn \"xanh\" hay \"từ thực vật\" không thay cho phép thử độc tính.",
+      "Nguyên tố pha tạp cũng có vai trò. Xiao và cộng sự (2016) so sánh trên tảo Chlorella pyrenoidosa sau 96 giờ: EC50 là 38,56 mg/L với carbon dots pha tạp nitơ và lưu huỳnh, 185,83 mg/L khi chỉ pha tạp nitơ và 232,47 mg/L khi không pha tạp. EC50 càng thấp thì vật liệu càng độc.",
+      "Yếu tố thứ ba là tạp chất. Theo Andleeb và cộng sự, tổng hợp thủy nhiệt có thể để lại aldehyde, ketone và acid carboxylic. Các chất này thường không phát huỳnh quang nên phép đo quang không thấy; cần FTIR, GC–MS hoặc HPLC. Một mẫu chưa tinh chế có thể gây độc vì tạp chất hoặc vì pH thấp, không phải vì hạt.",
+      "## Độc tính với tảo, rận nước và cá",
+      "Nước mưa và nước tưới dư có thể đưa carbon dots từ ruộng xuống ao, kênh, nên dữ liệu thủy sinh cần được xem cùng dữ liệu trên cây. Yao và cộng sự (Environmental Science & Technology, 2018) thử một loại carbon dots trên ba bậc dinh dưỡng. Tảo Scenedesmus obliquus nhạy nhất, EC50 96 giờ là 74,8 mg/L. Rận nước Daphnia magna có EC50 48 giờ là 97,5 mg/L và LC50 là 160,3 mg/L. Cá ngựa vằn đào thải được vật liệu và hầu như không bị ảnh hưởng đến 200 mg/L. Nhóm ghi nhận stress oxy hóa ở tảo và pH môi trường nuôi giảm, tức là một phần tác động có thể do nước bị acid hóa.",
+      "Phép thử ngắn ngày chưa đủ. Khi phơi nhiễm rận nước suốt vòng đời, Ma và cộng sự (2023) thấy tốc độ ăn và số con giảm khi nồng độ tăng, đồng thời hệ vi sinh cộng sinh bị xáo trộn. Liu và cộng sự (2022) dùng carbon dots đánh dấu ¹⁴C và nhận thấy vật liệu đi từ tảo sang rận nước; phơi nhiễm qua thức ăn có khả năng gây hại cao hơn phơi nhiễm qua nước. Với tôm và cá nuôi, xem bài \"Carbon dots trong nuôi trồng thủy sản: nghiên cứu trên tôm, cá, nước nuôi và giới hạn\".",
+      "## Carbon dots trong đất: phân hủy, tồn lưu và vi sinh vật",
+      "Carbon dots không chứa kim loại nặng trong cấu trúc cơ bản, nhưng điều đó không có nghĩa là chúng biến mất nhanh. Trong thí nghiệm ¹⁴C của Liu và cộng sự, thực hiện trong nước chứ không phải trong đất, hơn 80 % phóng xạ ban đầu vẫn nằm trong nước và chỉ khoảng 3 % trở xuống được thu hồi dưới dạng CO₂. Vật liệu có thể bị biến đổi sinh học: Feng và cộng sự (2023) cho thấy enzyme laccase của nấm cắt carbon dots thành mảnh nhỏ hơn và có thể làm giảm độc tính với cây. Cùng nghiên cứu đo được carbon dots đánh dấu ¹³C trong rễ, thân và lá đậu xanh sau 5 ngày ở 10 mg/L, lần lượt khoảng 291, 239 và 152 µg/g. Con số này cho thấy cần đo tồn dư trong phần ăn được.",
+      "Tác động lên đất không phải lúc nào cũng xấu. Cheng và cộng sự (Journal of Environmental Management, 2026) phun carbon dots làm từ ure ở 10 mg/L lên ngô. Một phần vật liệu rơi xuống đất và làm thay đổi hệ vi sinh vùng rễ; phát thải N₂O từ đất giảm 11,2 % và NH₃ giảm 60,0 %. Tuy vậy, thay đổi hệ vi sinh là một tác động cần theo dõi qua nhiều vụ, và chúng tôi chưa tìm thấy dữ liệu dài hạn ngoài đồng đủ để kết luận về tích lũy trong đất.",
+      "## Cách sàng lọc độc tính trước khi thử trên cây trồng",
+      "Một quy trình R&D hợp lý nên đi từ nhỏ đến lớn. Trước hết, ghi rõ hồ sơ vật liệu: hàm lượng theo khối lượng khô, kích thước, pH, nguyên tố pha tạp, cách tinh chế và mã lô. Tiếp theo, thử nảy mầm và chiều dài rễ trên đúng loài cây mục tiêu với một dãy nồng độ, gồm cả mức dự kiến gây hại, để thấy điểm bắt đầu ức chế. Rễ là chỉ tiêu nên đo sớm vì ở nghiên cứu trên Arabidopsis, rễ bị ảnh hưởng mạnh hơn chồi.",
+      "Đối chứng quyết định giá trị của phép thử. Ngoài đối chứng nước, nên có đối chứng cùng pH và đối chứng dịch lọc không chứa hạt để tách tác động của hạt khỏi tác động của acid và tạp chất. Bài \"Mẫu trắng và mẫu đối chứng khi thử nguyên liệu nano: chọn loại nào và đặt ở đâu\" hướng dẫn cách bố trí. Nếu kết quả trên cây tốt, bước sau là thử trên tảo và rận nước, đo vi sinh vật đất và tồn dư trong nông sản, rồi mới ra ruộng. Không xả dung dịch đậm đặc hoặc nước rửa dụng cụ xuống ao, kênh.",
+      "HiDots™ Carbon Quantum Dots của HIGEN có hàm lượng ≥ 1.000 ppm, đỉnh phát xạ 430–470 nm, kích thước 1–20 nm theo DLS và pH 4,0–8,0. Đây là dung dịch gốc phải pha loãng, và nồng độ sử dụng phải được xác định bằng thử nghiệm. Các kết quả trên thuộc về những vật liệu khác; bài này không đưa ra ngưỡng an toàn cho HiDots™ và các nồng độ nêu trên không phải liều khuyến cáo.",
+      "## Đánh giá an toàn và quy định tại Việt Nam",
+      "Nguyên liệu dùng trong nghiên cứu khác với thành phẩm bán cho nông dân. Sản phẩm bán như phân bón hoặc thuốc bảo vệ thực vật phải qua khảo nghiệm và được công nhận hoặc đăng ký trước khi lưu hành; sản phẩm xử lý môi trường nuôi thủy sản có quy định riêng. Xem bài \"Quy định phân bón và thuốc bảo vệ thực vật chứa nano tại Việt Nam: phân loại, khảo nghiệm và hồ sơ\".",
+      "Bức tranh chung về lợi ích và bằng chứng có trong bài \"Carbon dots trong nông nghiệp: ứng dụng, bằng chứng nghiên cứu và giới hạn\". Viện, trường và doanh nghiệp muốn tự đánh giá độc tính có thể yêu cầu HIGEN gửi mẫu nghiên cứu, hồ sơ kỹ thuật theo lô và báo giá."
+    ],
+    "sources": [
+      {
+        "title": "Yan X, Xu Q, Li D, et al. (2021) — Carbon dots inhibit root growth by disrupting auxin biosynthesis and transport in Arabidopsis. Ecotoxicology and Environmental Safety 216:112168",
+        "url": "https://doi.org/10.1016/j.ecoenv.2021.112168"
+      },
+      {
+        "title": "Li W, Zheng Y, Zhang H, et al. (2016) — Phytotoxicity, uptake, and translocation of fluorescent carbon dots in mung bean plants. ACS Applied Materials & Interfaces 8(31):19939–19945",
+        "url": "https://doi.org/10.1021/acsami.6b07268"
+      },
+      {
+        "title": "Lei S, Liu W, Xing B, et al. (2025) — Carbon dots as a green alternative for preventing Magnaporthe oryzae infection in rice: mechanisms of disease resistance. Eco Environ Health 4(3):100167",
+        "url": "https://doi.org/10.1016/j.eehl.2025.100167"
+      },
+      {
+        "title": "Yao K, Lv X, Zheng G, et al. (2018) — Effects of carbon quantum dots on aquatic environments: comparison of toxicity to organisms at different trophic levels. Environmental Science & Technology 52(24):14445–14451",
+        "url": "https://doi.org/10.1021/acs.est.8b04235"
+      },
+      {
+        "title": "Xiao A, Wang C, Chen J, et al. (2016) — Carbon and metal quantum dots toxicity on the microalgae Chlorella pyrenoidosa. Ecotoxicology and Environmental Safety 133:211–217",
+        "url": "https://doi.org/10.1016/j.ecoenv.2016.07.026"
+      },
+      {
+        "title": "Barrientos K, Gaviria-Arroyave MI, Arango JP, et al. (2021) — Synthesis, characterization and ecotoxicity evaluation of biochar-derived carbon dots from spruce tree, purple moor-grass and African oil palm. Processes 9(7):1095",
+        "url": "https://doi.org/10.3390/pr9071095"
+      },
+      {
+        "title": "Liu Y, Ma Y, Chen M, et al. (2022) — Trophic transfer and environmental safety of carbon dots from microalgae to Daphnia. Science of the Total Environment 844:157201",
+        "url": "https://doi.org/10.1016/j.scitotenv.2022.157201"
+      },
+      {
+        "title": "Ma Y, Liu Y, Chen W, et al. (2023) — Carbon quantum dot-induced developmental toxicity in Daphnia magna involves disturbance of symbiotic microorganisms. Science of the Total Environment 904:166825",
+        "url": "https://doi.org/10.1016/j.scitotenv.2023.166825"
+      },
+      {
+        "title": "Feng Y, He Y, Ye W, et al. (2023) — Mechanistic insights into the biodegradation of carbon dots by fungal laccase. Environmental Science & Technology 57(32):11977–11987",
+        "url": "https://doi.org/10.1021/acs.est.3c02305"
+      },
+      {
+        "title": "Cheng B, Chang T, Ren Y, et al. (2026) — Environmental behavior and synergistic effects of urea-derived carbon dots on the maize-soil system. Journal of Environmental Management 403:129166",
+        "url": "https://doi.org/10.1016/j.jenvman.2026.129166"
+      },
+      {
+        "title": "Andleeb N, Zafar S, Rahim Z, et al. (2025) — Carbon quantum dots as versatile nanomaterials for improving soil health and plant stress tolerance: a comprehensive review. Planta 262(2):44",
+        "url": "https://doi.org/10.1007/s00425-025-04758-2"
+      }
+    ],
+    "status": "published",
+    "relatedId": "carbon-dots-trong-nong-nghiep",
+    "updated": "2026-12-30"
+  },
+  {
+    "id": "carbon-dot-toxicity-to-plants",
+    "lang": "en",
+    "translationKey": "cqd-toxicity",
+    "series": "cqd",
+    "category": "research",
+    "date": "2026-12-30",
+    "title": "Carbon dot toxicity to plants and the environment: inhibition levels, algae, soil and testing",
+    "summary": "Carbon dot toxicity to plants depends on the material, the concentration and the species. This article compares studies in Arabidopsis, mung bean, rice, algae, Daphnia, zebrafish and a maize–soil system, explains why results conflict, and suggests how to screen a material before crop trials.",
+    "description": "Carbon dot toxicity to plants and the environment: results in Arabidopsis, mung bean, rice, algae and Daphnia, soil fate, and how to screen safely.",
+    "body": [
+      "Carbon dot toxicity to plants is generally low in dilute solutions, but it is not zero and it differs between materials. One type of carbon dot cut primary root growth in Arabidopsis by 55 % at 40 mg/L, while another caused no toxicity in mung bean at 100–1,000 mg/L. In water, algae tend to be more sensitive than fish. The useful question is therefore which material, at what concentration, on which species and for how long.",
+      "## Carbon dot toxicity to plants: what the studies show",
+      "The clearest adverse result comes from Yan and colleagues (Ecotoxicology and Environmental Safety, 2021). They grew Arabidopsis seedlings for 4 days on agar plates containing 0.1–40 mg/L of carbon dots smaller than 4 nm, made from citric acid in a molten nitrate/nitrite salt. Inhibition rose with concentration. At 40 mg/L, primary root growth fell by 55 %, root fresh weight by 55 % and shoot fresh weight by 24 %. The particles collected in the nuclei of root tip meristem cells, auxin biosynthesis genes became less active and cell division slowed. Adding auxin partly restored root growth.",
+      "Li and colleagues (ACS Applied Materials & Interfaces, 2016) found the opposite. They incubated mung bean with red-emitting carbon dots at 0.1–1.0 mg/mL, which is 100–1,000 mg/L, and saw no toxic effect on growth. Root and stem length tended to increase up to 0.4 mg/mL.",
+      "Between these extremes lies a common pattern: benefit at low levels and harm at high ones. In a rice blast trial in pots, Lei and colleagues got their best result at 100 mg/L and noted signs of phytotoxicity at 400 mg/L. Details are in \"Carbon dots in rice: field trials, yield, blast disease and the limits\". A review by Andleeb and colleagues (Planta, 2025) states that most studies report low toxicity below 100 mg/L. The Arabidopsis result shows why that figure should not be read as a universal safe limit.",
+      "## Why carbon dots give conflicting toxicity results",
+      "The starting material matters a great deal. Barrientos and colleagues (Processes, 2021) made carbon dots from three biochars by the same hydrothermal route and tested them on the luminescent bacterium Vibrio fischeri (Microtox, 15 minutes). The concentration causing half-maximal inhibition (EC50) was 23.5 mg/L for the spruce material and 419.2 mg/L for the moor-grass material, while the oil palm material was classed as non-toxic. All three came from biomass, so a \"green\" or \"plant-derived\" label does not replace a toxicity test.",
+      "Doping also plays a part. Xiao and colleagues (2016) compared materials on the alga Chlorella pyrenoidosa over 96 hours. The EC50 was 38.56 mg/L for carbon dots doped with nitrogen and sulfur, 185.83 mg/L with nitrogen alone and 232.47 mg/L without doping. A lower EC50 means a more toxic material.",
+      "Impurities are a third factor. According to Andleeb and colleagues, hydrothermal synthesis can leave aldehydes, ketones and carboxylic acids behind. These are often non-fluorescent, so optical measurements miss them and FTIR, GC–MS or HPLC is needed. An unpurified sample may be harmful because of residues or low pH, not because of the particles.",
+      "## Toxicity to algae, Daphnia and fish",
+      "Rain and excess irrigation can carry carbon dots from fields into ponds and canals, so aquatic data belong next to plant data. Yao and colleagues (Environmental Science & Technology, 2018) tested one type of carbon dot at three trophic levels. The alga Scenedesmus obliquus was the most sensitive, with a 96-hour EC50 of 74.8 mg/L. The water flea Daphnia magna had a 48-hour EC50 of 97.5 mg/L and an LC50 of 160.3 mg/L. Zebrafish cleared the material, with negligible toxicity up to 200 mg/L. The authors found oxidative stress in the algae and a drop in the pH of the medium, so acidification may explain part of the effect.",
+      "Short tests are not enough. When Ma and colleagues (2023) exposed Daphnia over a full life cycle, feeding rate and offspring number fell as concentration rose, and the symbiotic microbial community was disturbed. Liu and colleagues (2022) used ¹⁴C-labelled carbon dots to follow transfer from algae to Daphnia and concluded that exposure through food was more likely to cause harm than exposure through water. For farmed species, see \"Carbon dots in aquaculture: research on shrimp, fish, culture water and the limits\".",
+      "## Carbon dots in soil: breakdown, persistence and microbes",
+      "Basic carbon dots contain no heavy metals, but that does not mean they disappear quickly. In the ¹⁴C study by Liu and colleagues, which was done in water, more than 80 % of the initial radioactivity stayed in the water and only about 3 % or less was recovered as CO₂. Biological transformation is possible. Feng and colleagues (2023) showed that a fungal laccase breaks carbon dots into smaller fragments and could reduce their toxicity to plants. The same study measured ¹³C-labelled carbon dots in mung bean after 5 days at 10 mg/L: about 291 µg/g in roots, 239 in stems and 152 in leaves. Those figures are a reason to measure residues in the edible parts of a crop.",
+      "Effects on soil are not always negative. Cheng and colleagues (Journal of Environmental Management, 2026) sprayed maize with urea-derived carbon dots at 10 mg/L. Some of the spray reached the soil and altered the rhizosphere microbial community; soil N₂O emissions fell by 11.2 % and NH₃ by 60.0 %. Even so, a shift in soil microbes should be followed over several seasons, and we found no long-term field data sufficient to draw conclusions about accumulation in soil.",
+      "## How to screen toxicity before a crop trial",
+      "A sensible R&D sequence runs from small to large. Start with the material record: content by dry mass, size, pH, dopants, purification method and lot number. Then run germination and root length tests on the target species across a range of concentrations, including levels expected to cause harm, so that the onset of inhibition is visible. Measure roots early, because in the Arabidopsis study they were affected more strongly than shoots.",
+      "Controls decide how much the test is worth. Besides a water control, include a pH-matched control and a particle-free filtrate, so that particle effects can be separated from those of acidity and impurities. If the plant results are good, continue with algae and Daphnia tests, soil microbial measurements and residue analysis in the harvested crop before going to the field. Do not discharge concentrated stock or equipment rinse water into ponds or canals.",
+      "HIGEN's HiDots™ Carbon Quantum Dots have a content of ≥ 1,000 ppm, an emission peak at 430–470 nm, a DLS size of 1–20 nm and pH 4.0–8.0. This is a stock solution that must be diluted, and working concentrations have to be established by testing. The results above belong to other materials. This article does not set a safe limit for HiDots™, and none of the concentrations quoted is a recommended dose.",
+      "## Safety assessment and regulation in Vietnam",
+      "A research raw material is not the same as a finished product sold to growers. Products sold as fertilizers or pesticides must go through trials and be recognised or registered before they are marketed, and products for treating aquaculture water have their own rules. See \"Nano fertilizers and pesticides regulation in Vietnam: classification, trials and dossiers\".",
+      "For the wider picture of benefits and evidence, read \"Carbon dots in agriculture: applications, research evidence and limits\". Institutes, universities and companies that want to run their own toxicity assessment can ask HIGEN for research samples, lot-specific technical documents and a quotation."
+    ],
+    "sources": [
+      {
+        "title": "Yan X, Xu Q, Li D, et al. (2021) — Carbon dots inhibit root growth by disrupting auxin biosynthesis and transport in Arabidopsis. Ecotoxicology and Environmental Safety 216:112168",
+        "url": "https://doi.org/10.1016/j.ecoenv.2021.112168"
+      },
+      {
+        "title": "Li W, Zheng Y, Zhang H, et al. (2016) — Phytotoxicity, uptake, and translocation of fluorescent carbon dots in mung bean plants. ACS Applied Materials & Interfaces 8(31):19939–19945",
+        "url": "https://doi.org/10.1021/acsami.6b07268"
+      },
+      {
+        "title": "Lei S, Liu W, Xing B, et al. (2025) — Carbon dots as a green alternative for preventing Magnaporthe oryzae infection in rice: mechanisms of disease resistance. Eco Environ Health 4(3):100167",
+        "url": "https://doi.org/10.1016/j.eehl.2025.100167"
+      },
+      {
+        "title": "Yao K, Lv X, Zheng G, et al. (2018) — Effects of carbon quantum dots on aquatic environments: comparison of toxicity to organisms at different trophic levels. Environmental Science & Technology 52(24):14445–14451",
+        "url": "https://doi.org/10.1021/acs.est.8b04235"
+      },
+      {
+        "title": "Xiao A, Wang C, Chen J, et al. (2016) — Carbon and metal quantum dots toxicity on the microalgae Chlorella pyrenoidosa. Ecotoxicology and Environmental Safety 133:211–217",
+        "url": "https://doi.org/10.1016/j.ecoenv.2016.07.026"
+      },
+      {
+        "title": "Barrientos K, Gaviria-Arroyave MI, Arango JP, et al. (2021) — Synthesis, characterization and ecotoxicity evaluation of biochar-derived carbon dots from spruce tree, purple moor-grass and African oil palm. Processes 9(7):1095",
+        "url": "https://doi.org/10.3390/pr9071095"
+      },
+      {
+        "title": "Liu Y, Ma Y, Chen M, et al. (2022) — Trophic transfer and environmental safety of carbon dots from microalgae to Daphnia. Science of the Total Environment 844:157201",
+        "url": "https://doi.org/10.1016/j.scitotenv.2022.157201"
+      },
+      {
+        "title": "Ma Y, Liu Y, Chen W, et al. (2023) — Carbon quantum dot-induced developmental toxicity in Daphnia magna involves disturbance of symbiotic microorganisms. Science of the Total Environment 904:166825",
+        "url": "https://doi.org/10.1016/j.scitotenv.2023.166825"
+      },
+      {
+        "title": "Feng Y, He Y, Ye W, et al. (2023) — Mechanistic insights into the biodegradation of carbon dots by fungal laccase. Environmental Science & Technology 57(32):11977–11987",
+        "url": "https://doi.org/10.1021/acs.est.3c02305"
+      },
+      {
+        "title": "Cheng B, Chang T, Ren Y, et al. (2026) — Environmental behavior and synergistic effects of urea-derived carbon dots on the maize-soil system. Journal of Environmental Management 403:129166",
+        "url": "https://doi.org/10.1016/j.jenvman.2026.129166"
+      },
+      {
+        "title": "Andleeb N, Zafar S, Rahim Z, et al. (2025) — Carbon quantum dots as versatile nanomaterials for improving soil health and plant stress tolerance: a comprehensive review. Planta 262(2):44",
+        "url": "https://doi.org/10.1007/s00425-025-04758-2"
+      }
+    ],
+    "status": "published",
+    "relatedId": "carbon-dots-in-agriculture",
+    "updated": "2026-12-30"
   }
 ]
