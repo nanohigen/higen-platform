@@ -29,7 +29,7 @@ Thứ tự xếp theo khả năng lên trang 1 trong 1 tháng (ít đối thủ 
 | [tạm dừng] | 17 | nano bạc có độc với tôm cá không | silver nanoparticle toxicity to fish and shrimp | Ag | Trung bình | Rủi ro, an toàn môi trường. Tạm dừng 28/12/2026: bộ lọc an toàn tự động dừng phần viết bài; chủ sở hữu đổi lại thành `[ ]` nếu muốn mở lại |
 | [x] | 18 | nano bạc trong chăn nuôi: nghiên cứu và quy định | silver nanoparticles in livestock farming | Ag | Thấp trong 1 tháng | |
 | [x] | 19 | ứng dụng nano bạc trong nông nghiệp | silver nanoparticles in agriculture | Ag | Thấp trong 1 tháng | Bài trụ cột Ag; liên kết tới các bài Ag ứng dụng |
-| [ ] | 20 | độc tính carbon dots với cây trồng và môi trường | carbon dot toxicity to plants | CQD | Cao | Gộp hai dòng độc tính/liều cũ; không đưa liều cho thành phẩm |
+| [~] | 20 | độc tính carbon dots với cây trồng và môi trường | carbon dot toxicity to plants | CQD | Cao | Gộp hai dòng độc tính/liều cũ; không đưa liều cho thành phẩm |
 | [ ] | 21 | nâng cấp cqd-photosynthesis và cqd-abiotic-stress | | CQD | | Thêm liên kết tới bài trụ cột và bài mới, cập nhật `updated` |
 
 Từ khóa đầu ngành như "nano bạc", "nano bạc nông nghiệp" hay "carbon quantum dots" không đặt mục tiêu trang 1 trong 1 tháng vì đối thủ lâu năm và tên miền mới ra mắt 08/12/2026.
