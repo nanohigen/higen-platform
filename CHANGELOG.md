@@ -1,5 +1,11 @@
 # Changelog
 
+## 2026-12-31 — nâng cấp bài quang hợp và bài chống chịu hạn, mặn, nhiệt
+
+- Dòng 21, dòng cuối của hàng đợi ưu tiên. Giữ nguyên URL, tiêu đề và ngày xuất bản của `cqd-photosynthesis` và `cqd-abiotic-stress` (vi và en); cập nhật `updated`, tóm tắt, mô tả, bài liên quan (trỏ về bài trụ cột `cqd-agriculture`) và nhắc tên các bài phân bón lá, lúa, hạt giống, độc tính, quy định.
+- Quang hợp: thêm mục số liệu trên ngô, cà chua, đậu cô ve và ngoài đồng (Wang 2021, Li S 2025, Milenković 2024 và 2025) cùng phân tích gộp Li J 2024; các nguồn này đọc ở mức tóm tắt trên PubMed trong lần chạy này.
+- Chống chịu stress: thêm hai nghiên cứu cà chua chịu mặn (Rismani 2026 và Zhang 2025, đọc toàn văn PMC) và đậu tương theo giống (Su 2026, tóm tắt); bổ sung nguồn còn thiếu cho nghiên cứu đan sâm (Li Y 2022, ACS Nano, tóm tắt). Bài không đưa liều và không suy kết quả cho HiDots™.
+
 ## 2026-12-30 — chủ đề mới: độc tính carbon dots với cây trồng và môi trường
 
 - Đăng cặp bài "Độc tính carbon dots với cây trồng và môi trường: ngưỡng ức chế, tảo, đất và cách thử" / "Carbon dot toxicity to plants and the environment: inhibition levels, algae, soil and testing" (`cqd-toxicity`, 6 mục), dòng 20 của hàng đợi ưu tiên. Yan 2021 và Barrientos 2021 được đọc qua công cụ trích nội dung trang; Andleeb 2025 đọc các phần nói về độc tính. Chỉ đọc tóm tắt: Li 2016, Yao 2018, Xiao 2016, Liu 2022, Ma 2023, Feng 2023, Cheng 2026. Số liệu Lei 2025 lấy từ bài `cqd-rice`, không đọc lại. Bài không đưa liều hay ngưỡng an toàn cho HiDots™.
